@@ -622,6 +622,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s33-bloc2/">↓ Bloc II · S33:21–48 — Le rasūl, uswa ḥasana · le choix offert aux épouses du nabī · rijs et ṭahāra, ahl al-bayt · Zayd et le mariage voulu par Allaah · khātam an-nabiyyīn</option>
       <option value="/etudes/trad-s33-bloc3/">↓ Bloc III · S33:49–73 — Rupture avant consommation · les épouses licites du nabī · le ḥijāb et l'étiquette des maisons · jalābīb · les munāfiqūn de Madīna · l'Heure · Mūsā · al-Amāna — clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 34 · Sabaʾ — S34:1–54 (complète)">
+      <option value="/etudes/trad-s34-bloc1/">↓ Bloc I · S34:1–27 — al-Ḥamd et le ghayb · Dāwūd et Sulaymān · Sabaʾ et le sayl al-ʿarim · nul associé</option>
+      <option value="/etudes/trad-s34-bloc2/">↓ Bloc II · S34:28–54 — Mission universelle · le dialogue en Enfer · rizq mesuré · le jinn adoré · la saisie finale</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -666,6 +670,7 @@ permalink: /traduction/
     <option value="/sourate/31/">↓ Sourate 31 · Luqmān — S31:1–34 (complète)</option>
     <option value="/sourate/32/">↓ Sourate 32 · As-Sajda — S32:1–30 (complète)</option>
     <option value="/sourate/33/">↓ Sourate 33 · Al-Aḥzāb — S33:1–73 (complète)</option>
+    <option value="/sourate/34/">↓ Sourate 34 · Sabaʾ — S34:1–54 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
