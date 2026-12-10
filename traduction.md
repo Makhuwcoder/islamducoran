@@ -617,6 +617,11 @@ permalink: /traduction/
     <optgroup label="Sourate 32 · As-Sajda — S32:1–30 (complète)">
       <option value="/etudes/trad-s32-bloc1/">↓ Bloc unique · S32:1–30 — La création en six jours · l'istiwāʾ sur le ʿArsh · l'humain d'argile et de rūḥ · le malak al-mawt · la prosternation des croyants</option>
     </optgroup>
+    <optgroup label="Sourate 33 · Al-Aḥzāb — S33:1–73 (complète)">
+      <option value="/etudes/trad-s33-bloc1/">↓ Bloc I · S33:1–20 — Adresse au nabī · le ẕihār et les fils adoptifs · ses épouses, leurs mères · le mīthāq des nabiyyūn · le siège et les munāfiqūn</option>
+      <option value="/etudes/trad-s33-bloc2/">↓ Bloc II · S33:21–48 — Le rasūl, uswa ḥasana · le choix offert aux épouses du nabī · rijs et ṭahāra, ahl al-bayt · Zayd et le mariage voulu par Allaah · khātam an-nabiyyīn</option>
+      <option value="/etudes/trad-s33-bloc3/">↓ Bloc III · S33:49–73 — Rupture avant consommation · les épouses licites du nabī · le ḥijāb et l'étiquette des maisons · jalābīb · les munāfiqūn de Madīna · l'Heure · Mūsā · al-Amāna — clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -660,6 +665,7 @@ permalink: /traduction/
     <option value="/sourate/30/">↓ Sourate 30 · Ar-Rūm — S30:1–60 (complète)</option>
     <option value="/sourate/31/">↓ Sourate 31 · Luqmān — S31:1–34 (complète)</option>
     <option value="/sourate/32/">↓ Sourate 32 · As-Sajda — S32:1–30 (complète)</option>
+    <option value="/sourate/33/">↓ Sourate 33 · Al-Aḥzāb — S33:1–73 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
