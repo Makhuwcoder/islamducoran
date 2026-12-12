@@ -630,6 +630,11 @@ permalink: /traduction/
       <option value="/etudes/trad-s35-bloc1/">↓ Bloc I · S35:1–23 — Fāṭir des cieux · malāʾika ailés · nul fardeau d'autrui · dichotomies</option>
       <option value="/etudes/trad-s35-bloc2/">↓ Bloc II · S35:24–45 — al-ʿulamāʾ craignent · commerce qui ne périt pas · trois catégories d'héritiers · sunnat Allaah</option>
     </optgroup>
+    <optgroup label="Sourate 36 · Yā-Sīn — S36:1–83 (complète)">
+      <option value="/etudes/trad-s36-bloc1/">↓ Bloc I · S36:1–32 — Serment par le Qurʾān al-Ḥakīm · les dénégateurs scellés · la parabole de la cité et des trois envoyés · nul retour</option>
+      <option value="/etudes/trad-s36-bloc2/">↓ Bloc II · S36:33–54 — Les signes de la terre, de la nuit et du jour, du soleil et de la lune · l'argument contre la dépense · le Cri unique et le rassemblement</option>
+      <option value="/etudes/trad-s36-bloc3/">↓ Bloc III · S36:55–83 — Les gens du Jardin, aujourd'hui · la séparation des mujrimūn · le pacte avec les fils d'Ādam · Jahannam · la création renouvelée · kun fa-yakūn · clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -676,6 +681,7 @@ permalink: /traduction/
     <option value="/sourate/33/">↓ Sourate 33 · Al-Aḥzāb — S33:1–73 (complète)</option>
     <option value="/sourate/34/">↓ Sourate 34 · Sabaʾ — S34:1–54 (complète)</option>
     <option value="/sourate/35/">↓ Sourate 35 · Fāṭir — S35:1–45 (complète)</option>
+    <option value="/sourate/36/">↓ Sourate 36 · Yā-Sīn — S36:1–83 (complète)</option>
   </select>
 
   <div class="trad-nav__row">

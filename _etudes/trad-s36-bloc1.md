@@ -415,7 +415,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.36:16"
    ar="قَالُوا رَبُّنَا يَعْلَمُ إِنَّا إِلَيْكُمْ لَمُرْسَلُونَ"
    trl="Qālū rabbunā yaʿlamu innā ilaykum la-mursalūn"
-   trad="Ils dirent : « Notre Rabb sait que nous sommes, certes, vers vous, des mursalūn.
+   trad="Ils dirent : « Notre Rabb sait que nous sommes, certes, vers vous, des mursalūn."
 %}
 
 <div class="notes-lexicales">

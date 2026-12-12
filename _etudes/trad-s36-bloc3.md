@@ -366,7 +366,7 @@ methode: "Dit / Non-dit / Inférence"
 %}
 
 <div class="notes-lexicales">
-<span class="notes-lexicales__titre"></span>
+<span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
 <div class="lex-entree" id="man-kana-hayyan-s36-70">
 <dt><span class="lex-trl">man kāna ḥayyan</span></dt>
