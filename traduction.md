@@ -626,6 +626,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s34-bloc1/">↓ Bloc I · S34:1–27 — al-Ḥamd et le ghayb · Dāwūd et Sulaymān · Sabaʾ et le sayl al-ʿarim · nul associé</option>
       <option value="/etudes/trad-s34-bloc2/">↓ Bloc II · S34:28–54 — Mission universelle · le dialogue en Enfer · rizq mesuré · le jinn adoré · la saisie finale</option>
     </optgroup>
+    <optgroup label="Sourate 35 · Fāṭir — S35:1–45 (complète)">
+      <option value="/etudes/trad-s35-bloc1/">↓ Bloc I · S35:1–23 — Fāṭir des cieux · malāʾika ailés · nul fardeau d'autrui · dichotomies</option>
+      <option value="/etudes/trad-s35-bloc2/">↓ Bloc II · S35:24–45 — al-ʿulamāʾ craignent · commerce qui ne périt pas · trois catégories d'héritiers · sunnat Allaah</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -671,6 +675,7 @@ permalink: /traduction/
     <option value="/sourate/32/">↓ Sourate 32 · As-Sajda — S32:1–30 (complète)</option>
     <option value="/sourate/33/">↓ Sourate 33 · Al-Aḥzāb — S33:1–73 (complète)</option>
     <option value="/sourate/34/">↓ Sourate 34 · Sabaʾ — S34:1–54 (complète)</option>
+    <option value="/sourate/35/">↓ Sourate 35 · Fāṭir — S35:1–45 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
