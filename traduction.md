@@ -665,6 +665,11 @@ permalink: /traduction/
       <option value="/etudes/trad-s42-bloc1/">↓ Bloc I · S42:1–26 — Tanẕīh absolu (laysa ka-mithlihi shayʾun) · dīn commun aux rusul · al-Laṭīf · al-mawadda fī l-qurbā</option>
       <option value="/etudes/trad-s42-bloc2/">↓ Bloc II · S42:27–53 — Ash-Shūrā, le nom de la sourate · riposte proportionnée · don des enfants · trois modes de la parole d'Allaah</option>
     </optgroup>
+    <optgroup label="Sourate 43 · Az-Zukhruf — S43:1–89 (complète)">
+      <option value="/etudes/trad-s43-bloc1/">↓ Bloc I · S43:1–35 — Exorde · le Kitāb manifeste · création acceptée mais associée · filles attribuées à Allaah · Ibrāhīm · richesse d'ici-bas</option>
+      <option value="/etudes/trad-s43-bloc2/">↓ Bloc II · S43:36–65 — Le shayṭān qarīn · Mūsā et Firʿawn · ibn Maryam cité en parabole</option>
+      <option value="/etudes/trad-s43-bloc3/">↓ Bloc III · S43:66–89 — Jardin et Jahannam en miroir · Mālik · crux tanẕīh S43:84 · clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -718,6 +723,7 @@ permalink: /traduction/
     <option value="/sourate/40/">↓ Sourate 40 · Ghāfir (Al-Muʾmin) — S40:1–85 (complète)</option>
     <option value="/sourate/41/">↓ Sourate 41 · Fuṣṣilat (Ḥā-Mīm as-Sajda) — S41:1–54 (complète)</option>
     <option value="/sourate/42/">↓ Sourate 42 · Ash-Shūrā — S42:1–53 (complète)</option>
+    <option value="/sourate/43/">↓ Sourate 43 · Az-Zukhruf — S43:1–89 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
