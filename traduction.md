@@ -647,6 +647,11 @@ permalink: /traduction/
       <option value="/etudes/trad-s38-bloc2/">↓ Bloc II · S38:31–54 — Sulaymān : les chevaux, la disparition derrière le voile, le jasad sur le trône · le vent et les shayāṭīn assujettis · Ayyūb · Ibrāhīm, Isḥāq, Yaʿqūb, Ismāʿīl, al-Yasaʿ, Dhū l-Kifl · clôture sur la destination des muttaqīn</option>
       <option value="/etudes/trad-s38-bloc3/">↓ Bloc III · S38:55–88 — Destination des ṭāghīn · dispute des gens du Feu · al-Wāḥid al-Qahhār · création d'Ādam, refus d'Iblīs, délai et serment · clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 39 · Az-Zumar — S39:1–75 (complète)">
+      <option value="/etudes/trad-s39-bloc1/">↓ Bloc I · S39:1–31 — exorde · dīn exclusif · origine commune · qānit nocturne · Ṭāghūt évité · Qurʾān arabe</option>
+      <option value="/etudes/trad-s39-bloc2/">↓ Bloc II · S39:32–52 — mensonge sur Allaah · muhsinūn · tawakkul · reprise des âmes · shafāʿa à Allaah seul · rançon impossible</option>
+      <option value="/etudes/trad-s39-bloc3/">↓ Bloc III · S39:53–75 — ne pas désespérer de la raḥma · trois regrets · qabḑa et Yamīn · le Ṣūr · zumar · clôture al-ḥamd</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -696,6 +701,7 @@ permalink: /traduction/
     <option value="/sourate/36/">↓ Sourate 36 · Yā-Sīn — S36:1–83 (complète)</option>
     <option value="/sourate/37/">↓ Sourate 37 · Aṣ-Ṣāffāt — S37:1–182 (complète)</option>
     <option value="/sourate/38/">↓ Sourate 38 · Ṣād — S38:1–88 (complète)</option>
+    <option value="/sourate/39/">↓ Sourate 39 · Az-Zumar — S39:1–75 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
