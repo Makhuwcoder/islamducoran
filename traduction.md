@@ -657,6 +657,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s40-bloc2/">↓ Bloc II · S40:36–60 — La tour de Firʿawn · plaidoyer du croyant · dispute dans le Feu · « Invoquez-Moi »</option>
       <option value="/etudes/trad-s40-bloc3/">↓ Bloc III · S40:61–85 — Signes cosmiques · étapes de la création · al-Ḥayy · chaînes dans le Feu · clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 41 · Fuṣṣilat (Ḥā-Mīm as-Sajda) — S41:1–54 (complète)">
+      <option value="/etudes/trad-s41-bloc1/">↓ Bloc I · S41:1–32 — Exorde · la création en jours · ʿĀd et Thamūd · témoignage des julūd · les qarīn · la constance récompensée</option>
+      <option value="/etudes/trad-s41-bloc2/">↓ Bloc II · S41:33–54 — Repousser par le meilleur · prosternation réservée à Allaah · le Dhikr rejeté · le savoir de l'Heure · l'humain devant le bien et le mal</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -708,6 +712,7 @@ permalink: /traduction/
     <option value="/sourate/38/">↓ Sourate 38 · Ṣād — S38:1–88 (complète)</option>
     <option value="/sourate/39/">↓ Sourate 39 · Az-Zumar — S39:1–75 (complète)</option>
     <option value="/sourate/40/">↓ Sourate 40 · Ghāfir (Al-Muʾmin) — S40:1–85 (complète)</option>
+    <option value="/sourate/41/">↓ Sourate 41 · Fuṣṣilat (Ḥā-Mīm as-Sajda) — S41:1–54 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
