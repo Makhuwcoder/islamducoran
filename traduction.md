@@ -674,6 +674,9 @@ permalink: /traduction/
       <option value="/etudes/trad-s44-bloc1/">↓ Bloc I · S44:1–33 — Exorde · la nuit porteuse de baraka · le signe de la fumée · Mūsā face à Firʿawn · Banū Isrāʾīl sauvés</option>
       <option value="/etudes/trad-s44-bloc2/">↓ Bloc II · S44:34–59 — Déni de la résurrection · le peuple de Tubbaʿ · création non par jeu · l'arbre du zaqqūm · les muttaqīn et les ḥūr · clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 45 · Al-Jāthiya — S45:1–37 (complète)">
+      <option value="/etudes/trad-s45-bloc1/">↓ Bloc I · S45:1–37 — Exorde · āyāt cosmiques · le menteur invétéré · ilāhahu hawāhu · jāthiya · clôture al-kibriyāʾ</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -729,6 +732,7 @@ permalink: /traduction/
     <option value="/sourate/42/">↓ Sourate 42 · Ash-Shūrā — S42:1–53 (complète)</option>
     <option value="/sourate/43/">↓ Sourate 43 · Az-Zukhruf — S43:1–89 (complète)</option>
     <option value="/sourate/44/">↓ Sourate 44 · Ad-Dukhān — S44:1–59 (complète)</option>
+    <option value="/sourate/45/">↓ Sourate 45 · Al-Jāthiya — S45:1–37 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
