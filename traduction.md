@@ -642,6 +642,11 @@ permalink: /traduction/
       <option value="/etudes/trad-s37-bloc4/">↓ Bloc IV · S37:114–148 — Mūsā et Hārūn · Ilyās et Baʿl · Lūṭ, la vieille restée en arrière · Yūnus et le grand poisson</option>
       <option value="/etudes/trad-s37-bloc5/">↓ Bloc V · S37:149–182 — Filles attribuées à Allaah · nasab prétendu avec le jinn · subḥāna … ʿammā yaṣifūn · les rangs et le tasbīḥ · clôture</option>
     </optgroup>
+    <optgroup label="Sourate 38 · Ṣād — S38:1–88 (complète)">
+      <option value="/etudes/trad-s38-bloc1/">↓ Bloc I · S38:1–30 — Exorde et dissension des kāfirūn · catalogue des peuples démentis · Dāwūd : le miḥrāb, les deux disputants, khalīfa · clôture sur le Livre béni</option>
+      <option value="/etudes/trad-s38-bloc2/">↓ Bloc II · S38:31–54 — Sulaymān : les chevaux, la disparition derrière le voile, le jasad sur le trône · le vent et les shayāṭīn assujettis · Ayyūb · Ibrāhīm, Isḥāq, Yaʿqūb, Ismāʿīl, al-Yasaʿ, Dhū l-Kifl · clôture sur la destination des muttaqīn</option>
+      <option value="/etudes/trad-s38-bloc3/">↓ Bloc III · S38:55–88 — Destination des ṭāghīn · dispute des gens du Feu · al-Wāḥid al-Qahhār · création d'Ādam, refus d'Iblīs, délai et serment · clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -690,6 +695,7 @@ permalink: /traduction/
     <option value="/sourate/35/">↓ Sourate 35 · Fāṭir — S35:1–45 (complète)</option>
     <option value="/sourate/36/">↓ Sourate 36 · Yā-Sīn — S36:1–83 (complète)</option>
     <option value="/sourate/37/">↓ Sourate 37 · Aṣ-Ṣāffāt — S37:1–182 (complète)</option>
+    <option value="/sourate/38/">↓ Sourate 38 · Ṣād — S38:1–88 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
