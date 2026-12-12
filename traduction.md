@@ -635,6 +635,13 @@ permalink: /traduction/
       <option value="/etudes/trad-s36-bloc2/">↓ Bloc II · S36:33–54 — Les signes de la terre, de la nuit et du jour, du soleil et de la lune · l'argument contre la dépense · le Cri unique et le rassemblement</option>
       <option value="/etudes/trad-s36-bloc3/">↓ Bloc III · S36:55–83 — Les gens du Jardin, aujourd'hui · la séparation des mujrimūn · le pacte avec les fils d'Ādam · Jahannam · la création renouvelée · kun fa-yakūn · clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 37 · Aṣ-Ṣāffāt — S37:1–182 (complète)">
+      <option value="/etudes/trad-s37-bloc1/">↓ Bloc I · S37:1–34 — Serment par trois réalités non identifiées · l'ilāh unique · le ciel protégé · création d'argile · le dialogue des deux groupes</option>
+      <option value="/etudes/trad-s37-bloc2/">↓ Bloc II · S37:35–74 — Il est venu avec le ḥaqq · les ʿibād Allaah al-mukhlaṣīn au Jardin · le dialogue des compagnons · l'arbre du zaqqūm en miroir</option>
+      <option value="/etudes/trad-s37-bloc3/">↓ Bloc III · S37:75–113 — Nūḥ secouru de la détresse immense · Ibrāhīm, les idoles brisées · le songe du sacrifice · la bushrā d'Isḥāq</option>
+      <option value="/etudes/trad-s37-bloc4/">↓ Bloc IV · S37:114–148 — Mūsā et Hārūn · Ilyās et Baʿl · Lūṭ, la vieille restée en arrière · Yūnus et le grand poisson</option>
+      <option value="/etudes/trad-s37-bloc5/">↓ Bloc V · S37:149–182 — Filles attribuées à Allaah · nasab prétendu avec le jinn · subḥāna … ʿammā yaṣifūn · les rangs et le tasbīḥ · clôture</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -682,6 +689,7 @@ permalink: /traduction/
     <option value="/sourate/34/">↓ Sourate 34 · Sabaʾ — S34:1–54 (complète)</option>
     <option value="/sourate/35/">↓ Sourate 35 · Fāṭir — S35:1–45 (complète)</option>
     <option value="/sourate/36/">↓ Sourate 36 · Yā-Sīn — S36:1–83 (complète)</option>
+    <option value="/sourate/37/">↓ Sourate 37 · Aṣ-Ṣāffāt — S37:1–182 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
