@@ -652,6 +652,11 @@ permalink: /traduction/
       <option value="/etudes/trad-s39-bloc2/">↓ Bloc II · S39:32–52 — mensonge sur Allaah · muhsinūn · tawakkul · reprise des âmes · shafāʿa à Allaah seul · rançon impossible</option>
       <option value="/etudes/trad-s39-bloc3/">↓ Bloc III · S39:53–75 — ne pas désespérer de la raḥma · trois regrets · qabḑa et Yamīn · le Ṣūr · zumar · clôture al-ḥamd</option>
     </optgroup>
+    <optgroup label="Sourate 40 · Ghāfir (Al-Muʾmin) — S40:1–85 (complète)">
+      <option value="/etudes/trad-s40-bloc1/">↓ Bloc I · S40:1–35 — Exorde · porteurs du ʿArsh · réprobation d'Allaah · Mūsā et Firʿawn · le croyant de la famille de Firʿawn</option>
+      <option value="/etudes/trad-s40-bloc2/">↓ Bloc II · S40:36–60 — La tour de Firʿawn · plaidoyer du croyant · dispute dans le Feu · « Invoquez-Moi »</option>
+      <option value="/etudes/trad-s40-bloc3/">↓ Bloc III · S40:61–85 — Signes cosmiques · étapes de la création · al-Ḥayy · chaînes dans le Feu · clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -702,6 +707,7 @@ permalink: /traduction/
     <option value="/sourate/37/">↓ Sourate 37 · Aṣ-Ṣāffāt — S37:1–182 (complète)</option>
     <option value="/sourate/38/">↓ Sourate 38 · Ṣād — S38:1–88 (complète)</option>
     <option value="/sourate/39/">↓ Sourate 39 · Az-Zumar — S39:1–75 (complète)</option>
+    <option value="/sourate/40/">↓ Sourate 40 · Ghāfir (Al-Muʾmin) — S40:1–85 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
