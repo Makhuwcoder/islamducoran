@@ -677,6 +677,9 @@ permalink: /traduction/
     <optgroup label="Sourate 45 · Al-Jāthiya — S45:1–37 (complète)">
       <option value="/etudes/trad-s45-bloc1/">↓ Bloc I · S45:1–37 — Exorde · āyāt cosmiques · le menteur invétéré · ilāhahu hawāhu · jāthiya · clôture al-kibriyāʾ</option>
     </optgroup>
+    <optgroup label="Sourate 46 · Al-Aḥqāf — S46:1–35 (complète)">
+      <option value="/etudes/trad-s46-bloc1/">↓ Bloc I · S46:1–35 — Exorde · kitāb de Mūsā imām et raḥma · le verset des parents · akhā ʿĀd · les jinn auditeurs · ulū l-ʿazm</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -733,6 +736,7 @@ permalink: /traduction/
     <option value="/sourate/43/">↓ Sourate 43 · Az-Zukhruf — S43:1–89 (complète)</option>
     <option value="/sourate/44/">↓ Sourate 44 · Ad-Dukhān — S44:1–59 (complète)</option>
     <option value="/sourate/45/">↓ Sourate 45 · Al-Jāthiya — S45:1–37 (complète)</option>
+    <option value="/sourate/46/">↓ Sourate 46 · Al-Aḥqāf — S46:1–35 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
