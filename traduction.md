@@ -670,6 +670,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s43-bloc2/">↓ Bloc II · S43:36–65 — Le shayṭān qarīn · Mūsā et Firʿawn · ibn Maryam cité en parabole</option>
       <option value="/etudes/trad-s43-bloc3/">↓ Bloc III · S43:66–89 — Jardin et Jahannam en miroir · Mālik · crux tanẕīh S43:84 · clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 44 · Ad-Dukhān — S44:1–59 (complète)">
+      <option value="/etudes/trad-s44-bloc1/">↓ Bloc I · S44:1–33 — Exorde · la nuit porteuse de baraka · le signe de la fumée · Mūsā face à Firʿawn · Banū Isrāʾīl sauvés</option>
+      <option value="/etudes/trad-s44-bloc2/">↓ Bloc II · S44:34–59 — Déni de la résurrection · le peuple de Tubbaʿ · création non par jeu · l'arbre du zaqqūm · les muttaqīn et les ḥūr · clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -724,6 +728,7 @@ permalink: /traduction/
     <option value="/sourate/41/">↓ Sourate 41 · Fuṣṣilat (Ḥā-Mīm as-Sajda) — S41:1–54 (complète)</option>
     <option value="/sourate/42/">↓ Sourate 42 · Ash-Shūrā — S42:1–53 (complète)</option>
     <option value="/sourate/43/">↓ Sourate 43 · Az-Zukhruf — S43:1–89 (complète)</option>
+    <option value="/sourate/44/">↓ Sourate 44 · Ad-Dukhān — S44:1–59 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
