@@ -697,6 +697,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s51-bloc1/">↓ Bloc I · S51:1–30 — adh-Dhāriyāt · serments · kharrāṣūn · sāʾil wa-l-maḥrūm · hôtes d'Ibrāhīm</option>
       <option value="/etudes/trad-s51-bloc2/">↓ Bloc II · S51:31–60 — mission à Lūṭ · Mūsā/Firʿawn · ʿĀd · Thamūd · Nūḥ · finalité de la création</option>
     </optgroup>
+    <optgroup label="Sourate 52 · Aṭ-Ṭūr — S52:1–49 (complète)">
+      <option value="/etudes/trad-s52-bloc1/">↓ Bloc I · S52:1–28 — serments cosmiques · le châtiment inévitable · dénégateurs et muttaqīn · la descendance rejointe</option>
+      <option value="/etudes/trad-s52-bloc2/">↓ Bloc II · S52:29–49 — défense du nabī · série des « am » · tawḥīd · endurance et tasbīḥ</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -759,6 +763,7 @@ permalink: /traduction/
     <option value="/sourate/49/">↓ Sourate 49 · Al-Ḥujurāt — S49:1–18 (complète)</option>
     <option value="/sourate/50/">↓ Sourate 50 · Qāf — S50:1–45 (complète)</option>
     <option value="/sourate/51/">↓ Sourate 51 · Adh-Dhāriyāt — S51:1–60 (complète)</option>
+    <option value="/sourate/52/">↓ Sourate 52 · Aṭ-Ṭūr — S52:1–49 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
