@@ -683,6 +683,9 @@ permalink: /traduction/
     <optgroup label="Sourate 47 · Muḥammad — S47:1–38 (complète)">
       <option value="/etudes/trad-s47-bloc1/">↓ Bloc unique · S47:1–38 — Deux œuvres opposées · ḑarb ar-riqāb · mawlā · sūra muḥkama · munāfiqūn · al-Ghaniyy/al-fuqarāʾ</option>
     </optgroup>
+    <optgroup label="Sourate 48 · Al-Fatḥ — S48:1–29 (complète)">
+      <option value="/etudes/trad-s48-bloc1/">↓ Bloc unique · S48:1–29 — al-fatḥ mubīn · sakīna · Yad Allaah fawqa aydīhim · bayʿa sous l'arbre · Muḥammad rasūlu llāh</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -741,6 +744,7 @@ permalink: /traduction/
     <option value="/sourate/45/">↓ Sourate 45 · Al-Jāthiya — S45:1–37 (complète)</option>
     <option value="/sourate/46/">↓ Sourate 46 · Al-Aḥqāf — S46:1–35 (complète)</option>
     <option value="/sourate/47/">↓ Sourate 47 · Muḥammad — S47:1–38 (complète)</option>
+    <option value="/sourate/48/">↓ Sourate 48 · Al-Fatḥ — S48:1–29 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
