@@ -686,6 +686,9 @@ permalink: /traduction/
     <optgroup label="Sourate 48 · Al-Fatḥ — S48:1–29 (complète)">
       <option value="/etudes/trad-s48-bloc1/">↓ Bloc unique · S48:1–29 — al-fatḥ mubīn · sakīna · Yad Allaah fawqa aydīhim · bayʿa sous l'arbre · Muḥammad rasūlu llāh</option>
     </optgroup>
+    <optgroup label="Sourate 49 · Al-Ḥujurāt — S49:1–18 (complète)">
+      <option value="/etudes/trad-s49-bloc1/">↓ Bloc unique · S49:1–18 — bayna yaday Allaah wa rasūlihi · fāsiq/tabayyanū · akramakum ʿinda llāhi atqākum · aslamnā ≠ āmannā · ightiyāb</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -745,6 +748,7 @@ permalink: /traduction/
     <option value="/sourate/46/">↓ Sourate 46 · Al-Aḥqāf — S46:1–35 (complète)</option>
     <option value="/sourate/47/">↓ Sourate 47 · Muḥammad — S47:1–38 (complète)</option>
     <option value="/sourate/48/">↓ Sourate 48 · Al-Fatḥ — S48:1–29 (complète)</option>
+    <option value="/sourate/49/">↓ Sourate 49 · Al-Ḥujurāt — S49:1–18 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
