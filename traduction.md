@@ -689,6 +689,10 @@ permalink: /traduction/
     <optgroup label="Sourate 49 · Al-Ḥujurāt — S49:1–18 (complète)">
       <option value="/etudes/trad-s49-bloc1/">↓ Bloc unique · S49:1–18 — bayna yaday Allaah wa rasūlihi · fāsiq/tabayyanū · akramakum ʿinda llāhi atqākum · aslamnā ≠ āmannā · ightiyāb</option>
     </optgroup>
+    <optgroup label="Sourate 50 · Qāf — S50:1–45 (complète)">
+      <option value="/etudes/trad-s50-bloc1/">↓ Bloc I · S50:1–23 — Qāf · Qur'ān majīd · aṣḥāb ar-Rass/al-Ayka/Tubbaʿ · aqrabu min ḥabli l-warīd · al-mutalaqqiyān</option>
+      <option value="/etudes/trad-s50-bloc2/">↓ Bloc II · S50:24–45 — Jahannam/Jardin rapprochés · le qarīn qui se défend · six jours sans fatigue · tasbīḥ</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -749,6 +753,7 @@ permalink: /traduction/
     <option value="/sourate/47/">↓ Sourate 47 · Muḥammad — S47:1–38 (complète)</option>
     <option value="/sourate/48/">↓ Sourate 48 · Al-Fatḥ — S48:1–29 (complète)</option>
     <option value="/sourate/49/">↓ Sourate 49 · Al-Ḥujurāt — S49:1–18 (complète)</option>
+    <option value="/sourate/50/">↓ Sourate 50 · Qāf — S50:1–45 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
