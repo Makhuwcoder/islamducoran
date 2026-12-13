@@ -701,6 +701,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s52-bloc1/">↓ Bloc I · S52:1–28 — serments cosmiques · le châtiment inévitable · dénégateurs et muttaqīn · la descendance rejointe</option>
       <option value="/etudes/trad-s52-bloc2/">↓ Bloc II · S52:29–49 — défense du nabī · série des « am » · tawḥīd · endurance et tasbīḥ</option>
     </optgroup>
+    <optgroup label="Sourate 53 · An-Najm — S53:1–62 (complète)">
+      <option value="/etudes/trad-s53-bloc1/">↓ Bloc I · S53:1–30 — Vision rapprochée · al-Lāt, al-ʿUzzā, Manāt · intercession subordonnée</option>
+      <option value="/etudes/trad-s53-bloc2/">↓ Bloc II · S53:31–62 — Rétribution selon l'effort · ʿĀd, Thamūd, le peuple de Nūḥ · al-Āzifa · prosternation finale</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -764,6 +768,7 @@ permalink: /traduction/
     <option value="/sourate/50/">↓ Sourate 50 · Qāf — S50:1–45 (complète)</option>
     <option value="/sourate/51/">↓ Sourate 51 · Adh-Dhāriyāt — S51:1–60 (complète)</option>
     <option value="/sourate/52/">↓ Sourate 52 · Aṭ-Ṭūr — S52:1–49 (complète)</option>
+    <option value="/sourate/53/">↓ Sourate 53 · An-Najm — S53:1–62 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
