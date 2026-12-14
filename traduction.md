@@ -783,6 +783,10 @@ permalink: /traduction/
     <optgroup label="Sourate 76 · Al-Insān (Ad-Dahr) — S76:1–31 (complète)">
       <option value="/etudes/trad-s76-bloc1/">↓ Bloc unique · S76:1–31 — nuṭfa amshāj · al-abrār · ṣabr · wa mā tashāʾūna illā an yashāʾa llāh</option>
     </optgroup>
+    <optgroup label="Sourate 77 · Al-Mursalāt — S77:1–50 (complète)">
+      <option value="/etudes/trad-s77-bloc1/">↓ Bloc I · S77:1–28 — cinq serments non identifiés · ʿurfā · yawm al-faṣl · refrain wayl · qadar concret (gestation) · kifātan</option>
+      <option value="/etudes/trad-s77-bloc2/">↓ Bloc II · S77:29–50 — ombre à trois branches · jimālatun ṣufr · ẕilāl des muttaqīn · rukūʿ refusé · clôture ḥadīth</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -870,6 +874,7 @@ permalink: /traduction/
     <option value="/sourate/74/">↓ Sourate 74 · Al-Muddaththir — S74:1–56 (complète)</option>
     <option value="/sourate/75/">↓ Sourate 75 · Al-Qiyāma — S75:1–40 (complète)</option>
     <option value="/sourate/76/">↓ Sourate 76 · Al-Insān (Ad-Dahr) — S76:1–31 (complète)</option>
+    <option value="/sourate/77/">↓ Sourate 77 · Al-Mursalāt — S77:1–50 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
