@@ -831,6 +831,9 @@ permalink: /traduction/
     <optgroup label="Sourate 91 · Ash-Shams — S91:1–15 (complète)">
       <option value="/etudes/trad-s91-bloc1/">↓ Bloc unique · S91:1–15 — serment sextuple · nafs, fujūr et taqwā · falāḥ / khaybah · Thamūd et la chamelle d'Allaah</option>
     </optgroup>
+    <optgroup label="Sourate 92 · Al-Layl — S92:1–21 (complète)">
+      <option value="/etudes/trad-s92-bloc1/">↓ Bloc unique · S92:1–21 — serment triple · efforts divergents · donner/se prémunir, tenir pour vrai · thésauriser, se juger dispensé · le Rabb al-Aʿlā</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -933,6 +936,7 @@ permalink: /traduction/
     <option value="/sourate/89/">↓ Sourate 89 · Al-Fajr — S89:1–30 (complète)</option>
     <option value="/sourate/90/">↓ Sourate 90 · Al-Balad — S90:1–20 (complète)</option>
     <option value="/sourate/91/">↓ Sourate 91 · Ash-Shams — S91:1–15 (complète)</option>
+    <option value="/sourate/92/">↓ Sourate 92 · Al-Layl — S92:1–21 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
