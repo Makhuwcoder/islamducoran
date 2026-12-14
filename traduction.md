@@ -864,6 +864,9 @@ permalink: /traduction/
     <optgroup label="Sourate 102 · At-Takāthur — S102:1–8 (complète)">
       <option value="/etudes/trad-s102-bloc1/">↓ Bloc unique · S102:1–8 — at-takāthur · ʿilm al-yaqīn · ʿayn al-yaqīn · al-Jaḥīm · an-naʿīm</option>
     </optgroup>
+    <optgroup label="Sourate 103 · Al-ʿAṣr — S103:1–3 (complète)">
+      <option value="/etudes/trad-s103-bloc1/">↓ Bloc unique · S103:1–3 — al-ʿaṣr · khusr · tawāṣaw bi-l-ḥaqq · tawāṣaw bi-ṣ-ṣabr</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -977,6 +980,7 @@ permalink: /traduction/
     <option value="/sourate/100/">↓ Sourate 100 · Al-ʿĀdiyāt — S100:1–11 (complète)</option>
     <option value="/sourate/101/">↓ Sourate 101 · Al-Qāriʿa — S101:1–11 (complète)</option>
     <option value="/sourate/102/">↓ Sourate 102 · At-Takāthur — S102:1–8 (complète)</option>
+    <option value="/sourate/103/">↓ Sourate 103 · Al-ʿAṣr — S103:1–3 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
