@@ -719,6 +719,9 @@ permalink: /traduction/
       <option value="/etudes/trad-s56-bloc2/">↓ Bloc II · S56:27–56 — aṣḥāb al-yamīn · aṣḥāb ash-shimāl · zaqqūm · shurb al-hīm</option>
       <option value="/etudes/trad-s56-bloc3/">↓ Bloc III · S56:57–96 — tumnūn · nashʾa al-ūlā · mawāqiʿ an-nujūm · kitāb maknūn · sakarāt al-mawt · clôture des trois catégories</option>
     </optgroup>
+    <optgroup label="Sourate 57 · Al-Ḥadīd — S57:1–29 (complète)">
+      <option value="/etudes/trad-s57-bloc1/">↓ Bloc unique · S57:1–29 — al-Awwal/al-Ākhir/aẕ-Ẕāhir/al-Bāṭin · istiwāʾ sur le ʿArsh (7ᵉ et dernière occurrence) · al-ḥadīd · Yad Allaah</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -786,6 +789,7 @@ permalink: /traduction/
     <option value="/sourate/54/">↓ Sourate 54 · Al-Qamar — S54:1–55 (complète)</option>
     <option value="/sourate/55/">↓ Sourate 55 · Ar-Raḥmān — S55:1–78 (complète)</option>
     <option value="/sourate/56/">↓ Sourate 56 · Al-Wāqiʿa — S56:1–96 (complète)</option>
+    <option value="/sourate/57/">↓ Sourate 57 · Al-Ḥadīd — S57:1–29 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
