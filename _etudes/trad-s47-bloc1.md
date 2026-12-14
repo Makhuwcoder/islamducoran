@@ -570,7 +570,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.47:27-28"
    ar="فَكَيْفَ إِذَا تَوَفَّتْهُمُ الْمَلَائِكَةُ يَضْرِبُونَ وُجُوهَهُمْ وَأَدْبَارَهُمْ ۝ ذَٰلِكَ بِأَنَّهُمُ اتَّبَعُوا مَا أَسْخَطَ اللَّهَ وَكَرِهُوا رِضْوَانَهُ فَأَحْبَطَ أَعْمَالَهُمْ"
    trl="Fa-kayfa idhā tawaffathumu l-malāʾikatu yaḑribūna wujūhahum wa-adbārahum. Dhālika bi-annahumu ttabaʿū mā askhaṭa llāha wa-karihū riḑwānahu fa-aḥbaṭa aʿmālahum."
-   trad="Qu'en sera-t-il donc quand les malāʾika les feront passer (tawaffathum), les frappant au visage et de dos ? Cela, parce qu'ils ont suivi ce qui a courroucé (askhaṭa) Allaah et ont détesté Son agrément (riḑwānahu) — Il a donc annulé leurs œuvres."
+   trad="Qu'en sera-t-il donc quand les malāʾika les feront passer (tawaffathum), les frappant au visage et de dos ? Cela, parce qu'ils ont suivi ce qui a attiré sur eux le *sakhaṭ* d'Allaah (askhaṭa) et ont détesté Son agrément (riḑwānahu) — Il a donc annulé leurs œuvres."
 %}
 
 <div class="notes-lexicales">
@@ -582,7 +582,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">askhaṭa llāha wa-karihū riḑwānahu</span></dt>
-<dd>racine <em>s-kh-ṭ</em> (le courroux, l'opposé de l'agrément) et racine <em>r-ḑ-w</em> (<em>riḑwān</em>, l'agrément plein et satisfait) — deux termes opposés, « ce que l'on peut dire lorsqu'on parle d'Allaah » étant ici une disposition de rejet ou d'agrément envers les actes humains, non un sentiment éprouvé au sens humain du terme.</dd>
+<dd>racine <em>s-kh-ṭ</em> (le rejet, l'opposé de l'agrément) et racine <em>r-ḑ-w</em> (<em>riḑwān</em>, l'agrément plein et satisfait) — deux termes opposés, « ce que l'on peut dire lorsqu'on parle d'Allaah » étant ici une disposition de rejet ou d'agrément envers les actes humains, non un sentiment éprouvé au sens humain du terme.</dd>
 </div>
 </dl>
 </div>

@@ -405,7 +405,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.42:16"
    ar="وَالَّذِينَ يُحَاجُّونَ فِي اللَّهِ مِنْ بَعْدِ مَا اسْتُجِيبَ لَهُ حُجَّتُهُمْ دَاحِضَةٌ عِنْدَ رَبِّهِمْ وَعَلَيْهِمْ غَضَبٌ وَلَهُمْ عَذَابٌ شَدِيدٌ"
    trl="Wa lladhīna yuḥājjūna fi llāhi min baʿdi ma stujība lahu, ḥujjatuhum dāḥiḑatun ʿinda rabbihim, wa ʿalayhim ghaḑabun wa lahum ʿadhābun shadīd."
-   trad="Et ceux qui disputent à propos d'Allaah après qu'il Lui a été répondu favorablement — leur argument est sans fondement (dāḥiḑa) ʿinda leur Rabb, et sur eux une colère, et pour eux un châtiment sévère."
+   trad="Et ceux qui disputent à propos d'Allaah après qu'il Lui a été répondu favorablement — leur argument est sans fondement (dāḥiḑa) ʿinda leur Rabb, et sur eux le ghaḍab, et pour eux un châtiment sévère."
 %}
 
 <div class="notes-lexicales">

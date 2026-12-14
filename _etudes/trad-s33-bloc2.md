@@ -141,7 +141,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-ghayẕihim</span></dt>
-<dd>racine *gh-y-ẕ*, distincte de *ghaḑab* (la colère déjà établie) : une rage de frustration, l'emportement devant un but manqué.</dd>
+<dd>racine *gh-y-ẕ*, distincte de *ghaḍab* (déjà établi : un rejet, un retrait de la faveur) : une rage de frustration, l'emportement devant un but manqué.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kafā llāhu l-muʾminīna l-qitāla</span></dt>
