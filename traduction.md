@@ -756,6 +756,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s68-bloc1/">↓ Bloc I · S68:1–33 — le calame · défense du nabī · parabole du jardin</option>
       <option value="/etudes/trad-s68-bloc2/">↓ Bloc II · S68:34–52 — muttaqīn et mujrimīn · le défi des serments · le jour du shin dévoilé · clôture sur Yūnus et le dhikr</option>
     </optgroup>
+    <optgroup label="Sourate 69 · Al-Ḥāqqa — S69:1–52 (complète)">
+      <option value="/etudes/trad-s69-bloc1/">↓ Bloc I · S69:1–37 — al-Ḥāqqa · Thamūd et ʿĀd · déluge de Nūḥ · trompette unique · livre en main droite/gauche · le damné saisi</option>
+      <option value="/etudes/trad-s69-bloc2/">↓ Bloc II · S69:38–52 — serment par le visible et l'invisible · parole d'un rasūl noble · l'aorte tranchée · tadhkira pour les muttaqīn · ḥaqqu l-yaqīn</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -835,6 +839,7 @@ permalink: /traduction/
     <option value="/sourate/66/">↓ Sourate 66 · At-Taḥrīm — S66:1–12 (complète)</option>
     <option value="/sourate/67/">↓ Sourate 67 · Al-Mulk — S67:1–30 (complète)</option>
     <option value="/sourate/68/">↓ Sourate 68 · Al-Qalam — S68:1–52 (complète)</option>
+    <option value="/sourate/69/">↓ Sourate 69 · Al-Ḥāqqa — S69:1–52 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
