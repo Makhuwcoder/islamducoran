@@ -849,6 +849,9 @@ permalink: /traduction/
     <optgroup label="Sourate 97 · Al-Qadr — S97:1–5 (complète)">
       <option value="/etudes/trad-s97-bloc1/">↓ Bloc unique · S97:1–5 — laylat al-qadr · mesure et valeur · descente des anges et d'ar-Rūḥ · paix jusqu'à l'aube</option>
     </optgroup>
+    <optgroup label="Sourate 98 · Al-Bayyina — S98:1–8 (complète)">
+      <option value="/etudes/trad-s98-bloc1/">↓ Bloc I · S98:1–8 — al-bayyina · ahl al-kitāb et mushrikīn · ḥunafāʾ, ṣalāt, zakāt · khayr/shar al-bariyyah</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -957,6 +960,7 @@ permalink: /traduction/
     <option value="/sourate/95/">↓ Sourate 95 · At-Tīn — S95:1–8 (complète)</option>
     <option value="/sourate/96/">↓ Sourate 96 · Al-ʿAlaq — S96:1–19 (complète)</option>
     <option value="/sourate/97/">↓ Sourate 97 · Al-Qadr — S97:1–5 (complète)</option>
+    <option value="/sourate/98/">↓ Sourate 98 · Al-Bayyina — S98:1–8 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
