@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II — Sourate 40 (Ghāfir), S40:36–60.** Neuf mouvements, qui poursuivent sans interruption le récit et le discours ouverts dans le Bloc I. D'abord la tour que Firʿawn ordonne à Hāmān de construire pour « monter voir » l'ilāh de Mūsā, et l'issue de cette entreprise (S40:36–37). Puis la suite du plaidoyer de l'homme croyant de la famille de Firʿawn : l'opposition entre la vie d'ici-bas et la demeure de permanence, la rétribution exacte, l'appel au salut contre l'appel au Feu, l'invocation exclusive d'al-ʿAzīz al-Ghaffār, le constat qu'aucune divinité invoquée en dehors d'Allaah n'a de pouvoir réel d'invocation, et l'abandon de son propre amr à Allaah (S40:38–44). Puis le sort de Firʿawn et des siens — protection accordée au croyant, saisie des autres, exposition au Feu matin et soir avant même l'Heure (S40:45–46). Puis la dispute, dans le Feu, entre les faibles et ceux qui s'enflaient d'orgueil (S40:47–48). Puis le dialogue des gens du Feu avec ses gardiens (S40:49–50). Puis la promesse de secours aux rusul et aux croyants, et le Jour où se dresseront les témoins (S40:51–52). Puis le rappel de Mūsā et de l'héritage du Kitāb donné aux Banī Isrāʾīl (S40:53–54). Puis l'ordre adressé au nabī — patience, demande de pardon, glorification matin et soir — suivi d'un nouveau rappel sur ceux qui disputent sans autorité et sur la mesure de la création (S40:55–57). Enfin, trois versets de clôture : l'inégalité entre l'aveugle et le voyant, l'Heure qui vient sans doute possible, et l'ordre final : « Invoquez-Moi, Je vous répondrai » (S40:58–60).
+**Structure du Bloc II — Sourate 40 (Ghāfir), S40:36–60.** Neuf mouvements, qui poursuivent sans interruption le récit et le discours ouverts dans le Bloc I. D'abord la tour que Firʿawn ordonne à Hāmān de construire pour « monter voir » l'ilāh de Mūsā, et l'issue de cette entreprise (S40:36–37). Puis la suite du plaidoyer de l'homme croyant de la famille de Firʿawn : l'opposition entre la vie d'ici-bas et la demeure de permanence, la rétribution exacte, l'appel au salut contre l'appel au Feu, l'invocation exclusive d'al-ʿAzīz al-Ghaffār, le constat qu'aucune divinité invoquée en dehors d'Allaah n'a de pouvoir réel d'invocation, et l'abandon de son propre amr à Allaah (S40:38–44). Puis le sort de Firʿawn et des siens — protection accordée au croyant, saisie des autres, exposition au Feu matin et soir avant même l'Heure (S40:45–46). Puis la dispute, dans le Feu, entre les faibles et ceux qui s'enflaient d'orgueil (S40:47–48). Puis le dialogue des gens du Feu avec ses gardiens (S40:49–50). Puis la promesse de secours aux rusul et aux croyants, et le Jour où se dresseront les témoins (S40:51–52). Puis le rappel de Mūsā et de l'héritage du Kitāb donné aux Banī Isrāʾīl (S40:53–54). Puis l'ordre adressé au nabī — patience, demande de pardon, glorification matin et soir — suivi d'un nouveau rappel sur ceux qui disputent sans autorité et sur la mesure de la création (S40:55–57). Enfin, trois versets de clôture : l'inégalité entre l'aveugle et le voyant, l'Heure qui vient sans doute possible, et l'ordre final : « Invoquez-Moi, Je vous exaucerai » (S40:58–60).
 
 {:.callout .callout--avertissement}
 **Avertissement de méthode.** Ce Bloc reprend, presque mot pour mot par endroits, des formules déjà rencontrées ailleurs — la dispute des faibles et des orgueilleux dans le Feu (S14:21), le dialogue avec les gardiens de Jahannam (S39:71–72, Bloc III), la formule de clôture sur ceux qui disputent sans autorité (S40:4/23/35, ce Bloc même, Bloc I). Chaque reprise est signalée comme telle, avec ses variantes exactes, sans que les versets ne soient fondus entre eux.
@@ -36,7 +36,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.40:56–57 | Ceux qui disputent sans autorité — la création des cieux et de la terre |
 | S.40:58 | L'aveugle et le voyant ne sont pas égaux |
 | S.40:59 | L'Heure vient, sans doute possible |
-| S.40:60 | Clôture — « Invoquez-Moi, Je vous répondrai » |
+| S.40:60 | Clôture — « Invoquez-Moi, Je vous exaucerai » |
 
 ---
 
@@ -422,16 +422,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Clôture — « Invoquez-Moi, Je vous répondrai » · S40:60
+## Clôture — « Invoquez-Moi, Je vous exaucerai » · S40:60
 
 {:.callout .callout--pivot}
-**Point de méthode — l'invocation (*duʿāʾ*) identifiée au service (*ʿibāda*).** **Dit** : ce verset promet une réponse (*istijāba*) à l'invocation, et qualifie, dans la même phrase, ceux qui s'en détournent avec orgueil de « *mustakbirīn ʿan ʿibādatī* » [s'enflant d'orgueil à l'égard de Mon culte] — assimilant ainsi, par cette seule construction, le refus d'invoquer à un refus de servir. **Non-dit** : ce seul verset ne précise ni le délai, ni la forme concrète de la réponse promise — ce Bloc n'importe ici aucune modalité supplémentaire.
+**Point de méthode — l'invocation (*duʿāʾ*) identifiée au culte (*ʿibāda*).** **Dit** : ce verset promet un exaucement (*istijāba*) à l'invocation, et qualifie, dans la même phrase, ceux qui s'en détournent avec orgueil de « *mustakbirīn ʿan ʿibādatī* » [s'enflant d'orgueil à l'égard de Mon culte] — assimilant ainsi, par cette seule construction, le refus d'invoquer à un refus de servir. **Non-dit** : ce seul verset ne précise ni le délai, ni la forme concrète de l'exaucement promis — ce Bloc n'importe ici aucune modalité supplémentaire.
 
 {% include verset.html
    ref="S.40:60"
    ar="وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ ۚ إِنَّ الَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِي سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ"
    trl="Wa-qāla rabbukumu dʿūnī astajib lakum inna lladhīna yastakbirūna ʿan ʿibādatī sa-yadkhulūna jahannama dākhirīn"
-   trad="Et votre Rabb a dit : « Invoquez-Moi (dʿūnī), Je vous répondrai (astajib) » — ceux qui s'enflent d'orgueil (yastakbirūna) à l'égard de Mon culte (ʿibādatī) entreront dans Jahannam, humblement soumis (dākhirīn)."
+   trad="Et votre Rabb a dit : « Invoquez-Moi (dʿūnī), Je vous exaucerai (astajib) » — ceux qui s'enflent d'orgueil (yastakbirūna) à l'égard de Mon culte (ʿibādatī) entreront dans Jahannam, humblement soumis (dākhirīn)."
 %}
 
 <div class="notes-lexicales">
