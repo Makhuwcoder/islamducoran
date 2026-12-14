@@ -777,6 +777,9 @@ permalink: /traduction/
       <option value="/etudes/trad-s74-bloc1/">↓ Bloc I · S74:1–31 — adresse initiale et ordres gradués · le rujz à fuir · l'homme obstiné et Saqar · les dix-neuf, épreuve et certitude</option>
       <option value="/etudes/trad-s74-bloc2/">↓ Bloc II · S74:32–56 — serment lune/nuit/aube · compagnons de la droite · dialogue des criminels dans Saqar · ânes effarouchés et qaswara · clôture ahl at-taqwā/al-maghfira</option>
     </optgroup>
+    <optgroup label="Sourate 75 · Al-Qiyāma — S75:1–40 (complète)">
+      <option value="/etudes/trad-s75-bloc1/">↓ Bloc unique · S75:1–40 — Résurrection · nafs lawwāma · révélation gardée · regard vers le Rabb · étapes de la création</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -862,6 +865,7 @@ permalink: /traduction/
     <option value="/sourate/72/">↓ Sourate 72 · Al-Jinn — S72:1–28 (complète)</option>
     <option value="/sourate/73/">↓ Sourate 73 · Al-Muzzammil — S73:1–20 (complète)</option>
     <option value="/sourate/74/">↓ Sourate 74 · Al-Muddaththir — S74:1–56 (complète)</option>
+    <option value="/sourate/75/">↓ Sourate 75 · Al-Qiyāma — S75:1–40 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
