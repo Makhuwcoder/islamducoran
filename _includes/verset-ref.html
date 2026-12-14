@@ -1,0 +1,9 @@
+{% comment %}
+  Affiche un verset du corpus (_data/verses/sN.yml) par sa référence exacte, ex. ref="S.39:68" ou "S.35:16-17".
+  Les corrections de traduction se répercutent ainsi automatiquement dans les études.
+{% endcomment %}
+{% assign vr_p = include.ref | split: ':' %}
+{% assign vr_n = vr_p[0] | remove: 'S.' %}
+{% assign vr_key = 's' | append: vr_n %}
+{% assign vr_tbl = site.data.verses[vr_key] %}
+{% for v in vr_tbl %}{% if v.ref == include.ref %}{% include verset.html ref=v.ref ar=v.ar trl=v.trl trad=v.trad notes=v.notes %}{% endif %}{% endfor %}
