@@ -780,6 +780,9 @@ permalink: /traduction/
     <optgroup label="Sourate 75 · Al-Qiyāma — S75:1–40 (complète)">
       <option value="/etudes/trad-s75-bloc1/">↓ Bloc unique · S75:1–40 — Résurrection · nafs lawwāma · révélation gardée · regard vers le Rabb · étapes de la création</option>
     </optgroup>
+    <optgroup label="Sourate 76 · Al-Insān (Ad-Dahr) — S76:1–31 (complète)">
+      <option value="/etudes/trad-s76-bloc1/">↓ Bloc unique · S76:1–31 — nuṭfa amshāj · al-abrār · ṣabr · wa mā tashāʾūna illā an yashāʾa llāh</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -866,6 +869,7 @@ permalink: /traduction/
     <option value="/sourate/73/">↓ Sourate 73 · Al-Muzzammil — S73:1–20 (complète)</option>
     <option value="/sourate/74/">↓ Sourate 74 · Al-Muddaththir — S74:1–56 (complète)</option>
     <option value="/sourate/75/">↓ Sourate 75 · Al-Qiyāma — S75:1–40 (complète)</option>
+    <option value="/sourate/76/">↓ Sourate 76 · Al-Insān (Ad-Dahr) — S76:1–31 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
