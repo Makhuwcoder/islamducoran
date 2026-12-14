@@ -855,6 +855,9 @@ permalink: /traduction/
     <optgroup label="Sourate 99 · Az-Zalzala — S99:1–8 (complète)">
       <option value="/etudes/trad-s99-bloc1/">↓ Bloc unique · S99:1–8 — zalzala · ébranlement de la terre · athqāl mis au jour · awḥā à la terre · mithqāl dharra</option>
     </optgroup>
+    <optgroup label="Sourate 100 · Al-ʿĀdiyāt — S100:1–11 (complète)">
+      <option value="/etudes/trad-s100-bloc1/">↓ Bloc unique · S100:1–11 — serment quintuple · coursières et razzia · kanūd · exhumé des tombes · Rabb Khabīr</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -965,6 +968,7 @@ permalink: /traduction/
     <option value="/sourate/97/">↓ Sourate 97 · Al-Qadr — S97:1–5 (complète)</option>
     <option value="/sourate/98/">↓ Sourate 98 · Al-Bayyina — S98:1–8 (complète)</option>
     <option value="/sourate/99/">↓ Sourate 99 · Az-Zalzala — S99:1–8 (complète)</option>
+    <option value="/sourate/100/">↓ Sourate 100 · Al-ʿĀdiyāt — S100:1–11 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
