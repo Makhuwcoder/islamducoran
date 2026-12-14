@@ -885,6 +885,9 @@ permalink: /traduction/
     <optgroup label="Sourate 109 · Al-Kāfirūn — S109:1–6 (complète)">
       <option value="/etudes/trad-s109-bloc1/">↓ Bloc unique · S109:1–6 — al-kāfirūn · lā aʿbudu mā taʿbudūn · lakum dīnukum wa-liya dīn</option>
     </optgroup>
+    <optgroup label="Sourate 110 · An-Naṣr — S110:1–3 (complète)">
+      <option value="/etudes/trad-s110-bloc1/">↓ Bloc unique · S110:1–3 — naṣr · al-fatḥ · dīn afwājan · tasbīḥ/istighfār · at-Tawwāb</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -1005,6 +1008,7 @@ permalink: /traduction/
     <option value="/sourate/107/">↓ Sourate 107 · Al-Māʿūn — S107:1–7 (complète)</option>
     <option value="/sourate/108/">↓ Sourate 108 · Al-Kawthar — S108:1–3 (complète)</option>
     <option value="/sourate/109/">↓ Sourate 109 · Al-Kāfirūn — S109:1–6 (complète)</option>
+    <option value="/sourate/110/">↓ Sourate 110 · An-Naṣr — S110:1–3 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
