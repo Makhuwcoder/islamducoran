@@ -749,6 +749,9 @@ permalink: /traduction/
     <optgroup label="Sourate 66 · At-Taḥrīm — S66:1–12 (complète)">
       <option value="/etudes/trad-s66-bloc1/">↓ Bloc unique · S66:1–12 — serment délié · secret confié · tawba naṣūḥ · modèles des épouses</option>
     </optgroup>
+    <optgroup label="Sourate 67 · Al-Mulk — S67:1–30 (complète)">
+      <option value="/etudes/trad-s67-bloc1/">↓ Bloc I · S67:1–30 — royauté · tanẕīh du ciel · Yad Allaah · mulk</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -826,6 +829,7 @@ permalink: /traduction/
     <option value="/sourate/64/">↓ Sourate 64 · At-Taghābun — S64:1–18 (complète)</option>
     <option value="/sourate/65/">↓ Sourate 65 · Aṭ-Ṭalāq — S65:1–12 (complète)</option>
     <option value="/sourate/66/">↓ Sourate 66 · At-Taḥrīm — S66:1–12 (complète)</option>
+    <option value="/sourate/67/">↓ Sourate 67 · Al-Mulk — S67:1–30 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
