@@ -746,6 +746,9 @@ permalink: /traduction/
     <optgroup label="Sourate 65 · Aṭ-Ṭalāq — S65:1–12 (complète)">
       <option value="/etudes/trad-s65-bloc1/">↓ Bloc I · S65:1–12 — Ṭalāq et ʿidda · ḥudūd Allaah · tawakkul et taqwā · sept cieux</option>
     </optgroup>
+    <optgroup label="Sourate 66 · At-Taḥrīm — S66:1–12 (complète)">
+      <option value="/etudes/trad-s66-bloc1/">↓ Bloc unique · S66:1–12 — serment délié · secret confié · tawba naṣūḥ · modèles des épouses</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -822,6 +825,7 @@ permalink: /traduction/
     <option value="/sourate/63/">↓ Sourate 63 · Al-Munāfiqūn — S63:1–11 (complète)</option>
     <option value="/sourate/64/">↓ Sourate 64 · At-Taghābun — S64:1–18 (complète)</option>
     <option value="/sourate/65/">↓ Sourate 65 · Aṭ-Ṭalāq — S65:1–12 (complète)</option>
+    <option value="/sourate/66/">↓ Sourate 66 · At-Taḥrīm — S66:1–12 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
