@@ -894,6 +894,9 @@ permalink: /traduction/
     <optgroup label="Sourate 112 · Al-Ikhlāṣ — S112:1–4 (complète)">
       <option value="/etudes/trad-s112-bloc1/">↓ Bloc unique · S112:1–4 — aḥad · aṣ-ṣamad · lam yalid wa-lam yūlad · kufuwan</option>
     </optgroup>
+    <optgroup label="Sourate 113 · Al-Falaq — S113:1–5 (complète)">
+      <option value="/etudes/trad-s113-bloc1/">↓ Bloc I · S113:1–5 — Refuge · al-Falaq · ghāsiq · naffāthāt · ḥāsid</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -1017,6 +1020,7 @@ permalink: /traduction/
     <option value="/sourate/110/">↓ Sourate 110 · An-Naṣr — S110:1–3 (complète)</option>
     <option value="/sourate/111/">↓ Sourate 111 · Al-Masad — S111:1–5 (complète)</option>
     <option value="/sourate/112/">↓ Sourate 112 · Al-Ikhlāṣ — S112:1–4 (complète)</option>
+    <option value="/sourate/113/">↓ Sourate 113 · Al-Falaq — S113:1–5 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
