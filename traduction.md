@@ -794,6 +794,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s79-bloc1/">↓ Bloc I · S79:1–26 — cinq serments sans sujet nommé · ar-rājifah/ar-rādifah · al-ḥāfirah · as-sāhirah · le récit de Mūsā et Firʿawn</option>
       <option value="/etudes/trad-s79-bloc2/">↓ Bloc II · S79:27–46 — signes de la création · aṭ-ṭāmmat al-kubrā · khāfa maqāma rabbihi · ayyāna mursāhā · clôture sur ḑuḥā</option>
     </optgroup>
+    <optgroup label="Sourate 80 · ʿAbasa — S80:1–42 (complète)">
+      <option value="/etudes/trad-s80-bloc1/">↓ Bloc I · S80:1–23 — ʿabasa/tawallā · tadhkira · ṣuḥuf · nuṭfa/qaddarahu/ansharahu</option>
+      <option value="/etudes/trad-s80-bloc2/">↓ Bloc II · S80:24–42 — ṭaʿām · aṣ-ṣākhkha · fuite des proches · visages musfira/ghabarah</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -884,6 +888,7 @@ permalink: /traduction/
     <option value="/sourate/77/">↓ Sourate 77 · Al-Mursalāt — S77:1–50 (complète)</option>
     <option value="/sourate/78/">↓ Sourate 78 · An-Nabaʾ — S78:1–40 (complète)</option>
     <option value="/sourate/79/">↓ Sourate 79 · An-Nāziʿāt — S79:1–46 (complète)</option>
+    <option value="/sourate/80/">↓ Sourate 80 · ʿAbasa — S80:1–42 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
