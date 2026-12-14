@@ -879,6 +879,9 @@ permalink: /traduction/
     <optgroup label="Sourate 107 · Al-Māʿūn — S107:1–7 (complète)">
       <option value="/etudes/trad-s107-bloc1/">↓ Bloc unique · S107:1–7 — a-raʾayta · yaduʿʿu l-yatīm · ṭaʿām al-miskīn · al-muṣallīn sāhūn · yurāʾūn · al-māʿūn</option>
     </optgroup>
+    <optgroup label="Sourate 108 · Al-Kawthar — S108:1–3 (complète)">
+      <option value="/etudes/trad-s108-bloc1/">↓ Bloc unique · S108:1–3 — al-Kawthar · fa-ṣalli li-rabbika wa-nḥar · shāniʾaka l-abtar</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -997,6 +1000,7 @@ permalink: /traduction/
     <option value="/sourate/105/">↓ Sourate 105 · Al-Fīl — S105:1–5 (complète)</option>
     <option value="/sourate/106/">↓ Sourate 106 · Quraysh — S106:1–4 (complète)</option>
     <option value="/sourate/107/">↓ Sourate 107 · Al-Māʿūn — S107:1–7 (complète)</option>
+    <option value="/sourate/108/">↓ Sourate 108 · Al-Kawthar — S108:1–3 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
