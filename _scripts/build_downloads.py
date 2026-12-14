@@ -12,13 +12,26 @@ H.log_message = lambda *a, **k: None
 class S(socketserver.ThreadingTCPServer): allow_reuse_address = True
 srv = S(('127.0.0.1', PORT), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
 chrome = shutil.which('google-chrome') or shutil.which('chromium') or shutil.which('chromium-browser')
+import pikepdf
+LOCAL = f'http://127.0.0.1:{PORT}'; PUBLIC = 'https://islamducoran.fr'
+def fix_links(dst):
+    """Les liens générés pointent vers le serveur local : on les réécrit vers le site public."""
+    with pikepdf.open(dst, allow_overwriting_input=True) as pdf:
+        n = 0
+        for pg in pdf.pages:
+            for a in pg.get('/Annots', []):
+                A = a.get('/A')
+                if A is not None and '/URI' in A and str(A.URI).startswith(LOCAL):
+                    A.URI = pikepdf.String(PUBLIC + str(A.URI)[len(LOCAL):]); n += 1
+        if n: pdf.save(dst)
 def pdf(path, fname):
     dst = f'{OUT}/{fname}'
     cmd = [chrome, '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
            '--virtual-time-budget=10000', f'--print-to-pdf={dst}', f'http://127.0.0.1:{PORT}{path}']
     for _ in range(3):
         r = subprocess.run(cmd, capture_output=True, timeout=420)
-        if os.path.exists(dst) and os.path.getsize(dst) > 2000: return True
+        if os.path.exists(dst) and os.path.getsize(dst) > 2000:
+            fix_links(dst); return True
     print('ECHEC PDF', path, r.stderr[-200:]); return False
 jobs = []
 for k, d in dl.items():

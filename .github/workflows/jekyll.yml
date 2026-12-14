@@ -51,7 +51,7 @@ jobs:
       - name: PDF et EPUB (Chrome headless + pandoc)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq pandoc fonts-hosny-amiri fonts-noto-core >/dev/null
-          pip install beautifulsoup4 pyyaml
+          pip install beautifulsoup4 pyyaml pikepdf
           python3 _scripts/build_downloads.py
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
