@@ -656,7 +656,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.19:65"
    ar="رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا فَاعْبُدْهُ وَاصْطَبِرْ لِعِبَادَتِهِ ۚ هَلْ تَعْلَمُ لَهُ سَمِيًّا"
    trl="Rabbu s-samāwāti wa-l-arḍi wa-mā baynahumā fa-ʿbudhu wa-ṣṭabir li-ʿibādatihi hal taʿlamu lahu samiyyā"
-   trad="Rabb des cieux et de la terre, et de ce qui est entre eux — sers-Le donc, et sois constant (iṣṭabir) dans Son service (ʿibāda). Lui connais-tu un homonyme (samiyy) ?"
+   trad="Rabb des cieux et de la terre, et de ce qui est entre eux — sers-Le donc, et sois constant (iṣṭabir) dans Son culte (ʿibāda). Lui connais-tu un homonyme (samiyy) ?"
 %}
 
 <div class="notes-lexicales">

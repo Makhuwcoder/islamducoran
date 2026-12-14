@@ -92,7 +92,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fal-yabudu-s106-3">
 <dt><span class="lex-trl">fal-yaʿbudū</span></dt>
-<dd>Racine <em>ʿ-b-d</em> : servir, se tenir en position de servitude — précédent extensivement établi dans ce corpus, rendu par « servir » lorsque l'objet est Allaah (S1:5, S16:36 : « Servez Allaah »), par « adorer » lorsque l'objet est une idole, le shayṭān ou le ṭāghūt. Jussif à la 3ᵉ personne du pluriel, valeur d'ordre indirect : « qu'ils servent ». Le <em>fa</em> introduit la réponse attendue depuis le v.1 — voir la note sur <em>li-īlāfi</em> ci-dessus.</dd>
+<dd>Racine <em>ʿ-b-d</em> : servir, se tenir en position de servitude — précédent extensivement établi dans ce corpus, rendu par « servir » lorsque l'objet est Allaah (S1:5, S16:36 : « Servez Allaah »), par « adorer » lorsque l'objet est une idole, le shayṭān ou le ṭāghūt ; le nom <em>ʿibāda</em> est rendu « culte », quel que soit l'objet. Jussif à la 3ᵉ personne du pluriel, valeur d'ordre indirect : « qu'ils servent ». Le <em>fa</em> introduit la réponse attendue depuis le v.1 — voir la note sur <em>li-īlāfi</em> ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="rabba-hadha-l-bayt-s106-3">
 <dt><span class="lex-trl">rabba hādhā l-bayti</span></dt>

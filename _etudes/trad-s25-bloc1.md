@@ -72,7 +72,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="abdihi-s25">
 <dt><span class="lex-trl">ʿabdihi</span></dt>
-<dd>racine *ʿ-b-d* (le service, l'adoration), très largement établie. **Non-dit** : ce seul verset ne nomme pas ce *ʿabd* ; son identification au *nabī* Muḥammad repose sur la cohérence d'ensemble du Coran (le *Furqān*/Qurʾān descendu sur lui), non sur une affirmation explicite de ce verset.</dd>
+<dd>racine *ʿ-b-d* (le service, le culte), très largement établie. **Non-dit** : ce seul verset ne nomme pas ce *ʿabd* ; son identification au *nabī* Muḥammad repose sur la cohérence d'ensemble du Coran (le *Furqān*/Qurʾān descendu sur lui), non sur une affirmation explicite de ce verset.</dd>
 </div>
 <div class="lex-entree" id="nadhir-s25">
 <dt><span class="lex-trl">nadhīran li-l-ʿālamīn</span></dt>

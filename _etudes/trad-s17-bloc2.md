@@ -54,7 +54,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:23"
    ar="۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَرِيمًا"
    trl="Wa-qaḍā rabbuka allā taʿbudū illā iyyāhu wa-bi-l-wālidayni iḥsānan immā yablughanna ʿindaka l-kibara aḥaduhumā aw kilāhumā fa-lā taqul lahumā uffin wa-lā tanharhumā wa-qul lahumā qawlan karīmā"
-   trad="Et ton Rabb a décrété (qaḍā) que vous ne serviez (ʿibāda) que Lui seul, et [qu'il y ait], envers les deux parents (al-wālidayn), l'excellence (iḥsān) — si l'un des deux, ou tous deux, atteignent auprès de toi la vieillesse, ne leur dis pas « uff » [le moindre soupir d'agacement], ne les rabroue pas (lā tanharhumā), et adresse-leur une parole noble (qawlan karīmā)."
+   trad="Et ton Rabb a décrété (qaḍā) que vous ne serviez que Lui seul, et [qu'il y ait], envers les deux parents (al-wālidayn), l'excellence (iḥsān) — si l'un des deux, ou tous deux, atteignent auprès de toi la vieillesse, ne leur dis pas « uff » [le moindre soupir d'agacement], ne les rabroue pas (lā tanharhumā), et adresse-leur une parole noble (qawlan karīmā)."
 %}
 
 <div class="notes-lexicales">

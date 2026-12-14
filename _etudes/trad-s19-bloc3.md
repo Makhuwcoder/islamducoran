@@ -282,7 +282,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.19:81–82"
    ar="وَاتَّخَذُوا مِنْ دُونِ اللَّهِ آلِهَةً لِيَكُونُوا لَهُمْ عِزًّا كَلَّا ۚ سَيَكْفُرُونَ بِعِبَادَتِهِمْ وَيَكُونُونَ عَلَيْهِمْ ضِدًّا"
    trl="Wa-ttakhadhū min dūni llāhi ālihatan li-yakūnū lahum ʿizzā — kallā sa-yakfurūna bi-ʿibādatihim wa-yakūnūna ʿalayhim ḍiddā"
-   trad="Et ils ont pris, en dehors d'Allaah, des ālihah, pour qu'elles leur soient une force (ʿizz). Bien au contraire ! Elles renieront leur adoration (sa-yakfurūna bi-ʿibādatihim), et elles seront, contre eux, des opposants (ḍidd)."
+   trad="Et ils ont pris, en dehors d'Allaah, des ālihah, pour qu'elles leur soient une force (ʿizz). Bien au contraire ! Elles renieront leur culte (sa-yakfurūna bi-ʿibādatihim), et elles seront, contre eux, des opposants (ḍidd)."
 %}
 
 <div class="notes-lexicales">

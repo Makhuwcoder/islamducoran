@@ -248,7 +248,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:28"
    ar="وَيَوْمَ نَحْشُرُهُمْ جَمِيعًا ثُمَّ نَقُولُ لِلَّذِينَ أَشْرَكُوا مَكَانَكُمْ أَنْتُمْ وَشُرَكَاؤُكُمْ ۚ فَزَيَّلْنَا بَيْنَهُمْ ۖ وَقَالَ شُرَكَاؤُهُمْ مَا كُنْتُمْ إِيَّانَا تَعْبُدُونَ فَكَفَىٰ بِاللَّهِ شَهِيدًا بَيْنَنَا وَبَيْنَكُمْ إِنْ كُنَّا عَنْ عِبَادَتِكُمْ لَغَافِلِينَ"
    trl="Wa-yawma naḥshuruhum jamīʿan thumma naqūlu li-lladhīna ashrakū makānakum antum wa-shurakāʾukum — fa-zayyalnā baynahum — wa-qāla shurakāʾuhum mā kuntum iyyānā taʿbudūn — fa-kafā bi-llāhi shahīdan baynanā wa-baynakum in kunnā ʿan ʿibādatikum la-ghāfilīn"
-   trad="Et le Jour où Nous les rassemblerons tous ensemble, puis Nous dirons à ceux qui ont pratiqué le *shirk* : « À votre place, vous et vos associés (*shurakāʾ*) ! » — Nous les séparerons alors (*fa-zayyalnā baynahum*), et leurs associés diront : « Ce n’est pas nous que vous adoriez. Allaah suffit comme témoin entre nous et vous — nous étions certes insouciants (*ghāfilīn*) de votre adoration. »"
+   trad="Et le Jour où Nous les rassemblerons tous ensemble, puis Nous dirons à ceux qui ont pratiqué le *shirk* : « À votre place, vous et vos associés (*shurakāʾ*) ! » — Nous les séparerons alors (*fa-zayyalnā baynahum*), et leurs associés diront : « Ce n’est pas nous que vous adoriez. Allaah suffit comme témoin entre nous et vous — nous étions certes insouciants (*ghāfilīn*) de votre culte. »"
 %}
 
 <div class="notes-lexicales">
@@ -260,7 +260,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ghāfilīn</span></dt>
-<dd>même racine que *ghāfilūn* (S10:7 : l’inattention, l’absence de vigilance). **Dit** : les associés eux-mêmes se déclarent ici insouciants de l’adoration qui leur était vouée — le texte fait porter la désolidarisation sur les associés adorés, non sur les adorateurs.</dd>
+<dd>même racine que *ghāfilūn* (S10:7 : l’inattention, l’absence de vigilance). **Dit** : les associés eux-mêmes se déclarent ici insouciants du culte qui leur était voué — le texte fait porter la désolidarisation sur les associés adorés, non sur les adorateurs.</dd>
 </div>
 </dl>
 </div>

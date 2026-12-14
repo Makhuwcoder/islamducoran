@@ -425,13 +425,13 @@ methode: "Dit / Non-dit / Inférence"
 ## Clôture — « Invoquez-Moi, Je vous répondrai » · S40:60
 
 {:.callout .callout--pivot}
-**Point de méthode — l'invocation (*duʿāʾ*) identifiée au service (*ʿibāda*).** **Dit** : ce verset promet une réponse (*istijāba*) à l'invocation, et qualifie, dans la même phrase, ceux qui s'en détournent avec orgueil de « *mustakbirīn ʿan ʿibādatī* » [s'enflant d'orgueil à l'égard de Mon service] — assimilant ainsi, par cette seule construction, le refus d'invoquer à un refus de servir. **Non-dit** : ce seul verset ne précise ni le délai, ni la forme concrète de la réponse promise — ce Bloc n'importe ici aucune modalité supplémentaire.
+**Point de méthode — l'invocation (*duʿāʾ*) identifiée au service (*ʿibāda*).** **Dit** : ce verset promet une réponse (*istijāba*) à l'invocation, et qualifie, dans la même phrase, ceux qui s'en détournent avec orgueil de « *mustakbirīn ʿan ʿibādatī* » [s'enflant d'orgueil à l'égard de Mon culte] — assimilant ainsi, par cette seule construction, le refus d'invoquer à un refus de servir. **Non-dit** : ce seul verset ne précise ni le délai, ni la forme concrète de la réponse promise — ce Bloc n'importe ici aucune modalité supplémentaire.
 
 {% include verset.html
    ref="S.40:60"
    ar="وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ ۚ إِنَّ الَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِي سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ"
    trl="Wa-qāla rabbukumu dʿūnī astajib lakum inna lladhīna yastakbirūna ʿan ʿibādatī sa-yadkhulūna jahannama dākhirīn"
-   trad="Et votre Rabb a dit : « Invoquez-Moi (dʿūnī), Je vous répondrai (astajib) » — ceux qui s'enflent d'orgueil (yastakbirūna) à l'égard de Mon service (ʿibādatī) entreront dans Jahannam, humblement soumis (dākhirīn)."
+   trad="Et votre Rabb a dit : « Invoquez-Moi (dʿūnī), Je vous répondrai (astajib) » — ceux qui s'enflent d'orgueil (yastakbirūna) à l'égard de Mon culte (ʿibādatī) entreront dans Jahannam, humblement soumis (dākhirīn)."
 %}
 
 <div class="notes-lexicales">
