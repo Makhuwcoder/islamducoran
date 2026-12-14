@@ -7,7 +7,7 @@ Usage:
    trad="Le ḥajj se tient sur **des mois connus**."
 %}
 {% endcomment %}
-<div class="verset" data-ref="{{ include.ref | escape }}">
+<div class="verset" id="ayah-{{ include.ref | slugify }}" data-ref="{{ include.ref | escape }}">
   {% if include.ref %}
   <span class="verset__ref">{{ include.ref }}</span>
   {% endif %}
@@ -36,6 +36,26 @@ Usage:
     </a>
     {% endfor %}
   </div>
+  {% endif %}
+  {% comment %} Pont lecture continue ↔ étude par blocs (pilote S35) — table : _data/verse_bridge.yml {% endcomment %}
+  {% if include.ref contains 'S.' %}
+    {% assign br_parts = include.ref | split: ':' %}
+    {% assign br_key = br_parts[0] | remove: 'S.' | prepend: 's' %}
+    {% assign br_table = site.data.verse_bridge[br_key] %}
+    {% if br_table %}
+      {% assign br_num = br_parts[1] | split: '–' | first | split: '-' | first | plus: 0 %}
+      {% assign br_id = 'ayah-' | append: include.ref | slugify %}
+      {% assign br_sn = br_parts[0] | remove: 'S.' %}
+      {% if page.layout == 'sourate' %}
+        {% for b in br_table %}
+          {% if br_num >= b.from and br_num <= b.to %}
+  <div class="verset__bridge"><a class="verset__note-badge" href="{{ b.url | append: '#' | append: br_id | relative_url }}" title="Voir ce verset dans l'étude par blocs">▸ Étude par blocs</a></div>
+          {% endif %}
+        {% endfor %}
+      {% elsif page.layout == 'etude' %}
+  <div class="verset__bridge"><a class="verset__note-badge" href="{{ '/sourate/' | append: br_sn | append: '/#' | append: br_id | relative_url }}" title="Voir ce verset en lecture continue">▸ Lecture continue</a></div>
+      {% endif %}
+    {% endif %}
   {% endif %}
   <!-- Lecteur audio auto-généré -->
   <div class="verset__audio" aria-label="Écouter ce verset"></div>

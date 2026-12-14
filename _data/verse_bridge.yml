@@ -1,0 +1,5 @@
+# Pont verset par verset : lecture continue (/sourate/N/) <-> étude par blocs.
+# Une entrée par plage de versets ; clé = sN. Pilote : S35 (extension aux autres sourates ensuite).
+s35:
+  - { from: 1,  to: 23, url: /etudes/trad-s35-bloc1/ }
+  - { from: 24, to: 45, url: /etudes/trad-s35-bloc2/ }
