@@ -1,5 +1,394 @@
 # Pont verset par verset : lecture continue (/sourate/N/) <-> étude par blocs.
-# Une entrée par plage de versets ; clé = sN. Pilote : S35 (extension aux autres sourates ensuite).
+# Généré depuis les ref= de chaque _etudes/trad-sN-*.md (plage min–max de versets par bloc).
+# Une entrée par plage ; clé = sN.
+s1:
+  - { from: 1, to: 7, url: /etudes/trad-s1-al-talab/ }
+s2:
+  - { from: 1, to: 29, url: /etudes/trad-s2-bloc1/ }
+  - { from: 30, to: 74, url: /etudes/trad-s2-bloc2/ }
+  - { from: 75, to: 103, url: /etudes/trad-s2-bloc3/ }
+  - { from: 104, to: 129, url: /etudes/trad-s2-bloc4/ }
+  - { from: 130, to: 157, url: /etudes/trad-s2-bloc5/ }
+  - { from: 158, to: 179, url: /etudes/trad-s2-bloc6/ }
+  - { from: 180, to: 199, url: /etudes/trad-s2-bloc7/ }
+  - { from: 200, to: 227, url: /etudes/trad-s2-bloc8/ }
+  - { from: 228, to: 242, url: /etudes/trad-s2-bloc9/ }
+  - { from: 243, to: 253, url: /etudes/trad-s2-bloc10/ }
+  - { from: 254, to: 266, url: /etudes/trad-s2-bloc11/ }
+  - { from: 267, to: 283, url: /etudes/trad-s2-bloc12/ }
+  - { from: 284, to: 286, url: /etudes/trad-s2-bloc13/ }
+s3:
+  - { from: 1, to: 32, url: /etudes/trad-s3-bloc1/ }
+  - { from: 33, to: 63, url: /etudes/trad-s3-bloc2/ }
+  - { from: 64, to: 99, url: /etudes/trad-s3-bloc3/ }
+  - { from: 100, to: 129, url: /etudes/trad-s3-bloc4/ }
+  - { from: 130, to: 148, url: /etudes/trad-s3-bloc5/ }
+  - { from: 149, to: 180, url: /etudes/trad-s3-bloc6/ }
+  - { from: 181, to: 200, url: /etudes/trad-s3-bloc7/ }
+s4:
+  - { from: 1, to: 23, url: /etudes/trad-s4-bloc1/ }
+  - { from: 24, to: 43, url: /etudes/trad-s4-bloc2/ }
+  - { from: 44, to: 57, url: /etudes/trad-s4-bloc3/ }
+  - { from: 58, to: 70, url: /etudes/trad-s4-bloc4/ }
+  - { from: 71, to: 91, url: /etudes/trad-s4-bloc5/ }
+  - { from: 92, to: 100, url: /etudes/trad-s4-bloc6/ }
+  - { from: 101, to: 115, url: /etudes/trad-s4-bloc7/ }
+  - { from: 116, to: 134, url: /etudes/trad-s4-bloc8/ }
+  - { from: 135, to: 152, url: /etudes/trad-s4-bloc9/ }
+  - { from: 153, to: 176, url: /etudes/trad-s4-bloc10/ }
+s5:
+  - { from: 1, to: 6, url: /etudes/trad-s5-bloc1/ }
+  - { from: 7, to: 16, url: /etudes/trad-s5-bloc2/ }
+  - { from: 17, to: 32, url: /etudes/trad-s5-bloc3/ }
+  - { from: 33, to: 40, url: /etudes/trad-s5-bloc4/ }
+  - { from: 41, to: 50, url: /etudes/trad-s5-bloc5/ }
+  - { from: 51, to: 64, url: /etudes/trad-s5-bloc6/ }
+  - { from: 65, to: 71, url: /etudes/trad-s5-bloc7/ }
+  - { from: 72, to: 81, url: /etudes/trad-s5-bloc8/ }
+  - { from: 82, to: 89, url: /etudes/trad-s5-bloc9/ }
+  - { from: 90, to: 108, url: /etudes/trad-s5-bloc10/ }
+  - { from: 109, to: 120, url: /etudes/trad-s5-bloc11/ }
+s6:
+  - { from: 1, to: 18, url: /etudes/trad-s6-bloc1/ }
+  - { from: 19, to: 45, url: /etudes/trad-s6-bloc2/ }
+  - { from: 46, to: 73, url: /etudes/trad-s6-bloc3/ }
+  - { from: 74, to: 90, url: /etudes/trad-s6-bloc4/ }
+  - { from: 91, to: 108, url: /etudes/trad-s6-bloc5/ }
+  - { from: 109, to: 135, url: /etudes/trad-s6-bloc6/ }
+  - { from: 136, to: 165, url: /etudes/trad-s6-bloc7/ }
+s7:
+  - { from: 1, to: 34, url: /etudes/trad-s7-bloc1/ }
+  - { from: 35, to: 58, url: /etudes/trad-s7-bloc2/ }
+  - { from: 59, to: 93, url: /etudes/trad-s7-bloc3/ }
+  - { from: 94, to: 129, url: /etudes/trad-s7-bloc4/ }
+  - { from: 130, to: 156, url: /etudes/trad-s7-bloc5/ }
+  - { from: 157, to: 178, url: /etudes/trad-s7-bloc6/ }
+  - { from: 179, to: 206, url: /etudes/trad-s7-bloc7/ }
+s8:
+  - { from: 1, to: 19, url: /etudes/trad-s8-bloc1/ }
+  - { from: 20, to: 40, url: /etudes/trad-s8-bloc2/ }
+  - { from: 41, to: 75, url: /etudes/trad-s8-bloc3/ }
+s9:
+  - { from: 1, to: 28, url: /etudes/trad-s9-bloc1/ }
+  - { from: 29, to: 60, url: /etudes/trad-s9-bloc2/ }
+  - { from: 61, to: 89, url: /etudes/trad-s9-bloc3/ }
+  - { from: 90, to: 110, url: /etudes/trad-s9-bloc4/ }
+  - { from: 111, to: 129, url: /etudes/trad-s9-bloc5/ }
+s10:
+  - { from: 1, to: 20, url: /etudes/trad-s10-bloc1/ }
+  - { from: 21, to: 40, url: /etudes/trad-s10-bloc2/ }
+  - { from: 41, to: 70, url: /etudes/trad-s10-bloc3/ }
+  - { from: 71, to: 103, url: /etudes/trad-s10-bloc4/ }
+  - { from: 104, to: 109, url: /etudes/trad-s10-bloc5/ }
+s11:
+  - { from: 1, to: 24, url: /etudes/trad-s11-bloc1/ }
+  - { from: 25, to: 49, url: /etudes/trad-s11-bloc2/ }
+  - { from: 50, to: 83, url: /etudes/trad-s11-bloc3/ }
+  - { from: 84, to: 109, url: /etudes/trad-s11-bloc4/ }
+  - { from: 110, to: 123, url: /etudes/trad-s11-bloc5/ }
+s12:
+  - { from: 1, to: 20, url: /etudes/trad-s12-bloc1/ }
+  - { from: 21, to: 35, url: /etudes/trad-s12-bloc2/ }
+  - { from: 36, to: 57, url: /etudes/trad-s12-bloc3/ }
+  - { from: 58, to: 79, url: /etudes/trad-s12-bloc4/ }
+  - { from: 80, to: 111, url: /etudes/trad-s12-bloc5/ }
+s13:
+  - { from: 1, to: 18, url: /etudes/trad-s13-bloc1/ }
+  - { from: 19, to: 43, url: /etudes/trad-s13-bloc2/ }
+s14:
+  - { from: 1, to: 18, url: /etudes/trad-s14-bloc1/ }
+  - { from: 19, to: 52, url: /etudes/trad-s14-bloc2/ }
+s15:
+  - { from: 1, to: 25, url: /etudes/trad-s15-bloc1/ }
+  - { from: 26, to: 48, url: /etudes/trad-s15-bloc2/ }
+  - { from: 49, to: 77, url: /etudes/trad-s15-bloc3/ }
+  - { from: 78, to: 99, url: /etudes/trad-s15-bloc4/ }
+s16:
+  - { from: 1, to: 29, url: /etudes/trad-s16-bloc1/ }
+  - { from: 30, to: 63, url: /etudes/trad-s16-bloc2/ }
+  - { from: 64, to: 97, url: /etudes/trad-s16-bloc3/ }
+  - { from: 98, to: 128, url: /etudes/trad-s16-bloc4/ }
+s17:
+  - { from: 1, to: 22, url: /etudes/trad-s17-bloc1/ }
+  - { from: 23, to: 39, url: /etudes/trad-s17-bloc2/ }
+  - { from: 40, to: 70, url: /etudes/trad-s17-bloc3/ }
+  - { from: 71, to: 93, url: /etudes/trad-s17-bloc4/ }
+  - { from: 94, to: 111, url: /etudes/trad-s17-bloc5/ }
+s18:
+  - { from: 1, to: 26, url: /etudes/trad-s18-bloc1/ }
+  - { from: 27, to: 59, url: /etudes/trad-s18-bloc2/ }
+  - { from: 60, to: 82, url: /etudes/trad-s18-bloc3/ }
+  - { from: 83, to: 110, url: /etudes/trad-s18-bloc4/ }
+s19:
+  - { from: 1, to: 33, url: /etudes/trad-s19-bloc1/ }
+  - { from: 34, to: 65, url: /etudes/trad-s19-bloc2/ }
+  - { from: 66, to: 98, url: /etudes/trad-s19-bloc3/ }
+s20:
+  - { from: 1, to: 24, url: /etudes/trad-s20-bloc1/ }
+  - { from: 25, to: 56, url: /etudes/trad-s20-bloc2/ }
+  - { from: 57, to: 76, url: /etudes/trad-s20-bloc3/ }
+  - { from: 77, to: 98, url: /etudes/trad-s20-bloc4/ }
+  - { from: 99, to: 114, url: /etudes/trad-s20-bloc5/ }
+  - { from: 115, to: 135, url: /etudes/trad-s20-bloc6/ }
+s21:
+  - { from: 1, to: 29, url: /etudes/trad-s21-bloc1/ }
+  - { from: 30, to: 50, url: /etudes/trad-s21-bloc2/ }
+  - { from: 51, to: 75, url: /etudes/trad-s21-bloc3/ }
+  - { from: 76, to: 93, url: /etudes/trad-s21-bloc4/ }
+  - { from: 94, to: 112, url: /etudes/trad-s21-bloc5/ }
+s22:
+  - { from: 1, to: 24, url: /etudes/trad-s22-bloc1/ }
+  - { from: 25, to: 54, url: /etudes/trad-s22-bloc2/ }
+  - { from: 55, to: 78, url: /etudes/trad-s22-bloc3/ }
+s23:
+  - { from: 1, to: 30, url: /etudes/trad-s23-bloc1/ }
+  - { from: 31, to: 50, url: /etudes/trad-s23-bloc2/ }
+  - { from: 51, to: 77, url: /etudes/trad-s23-bloc3/ }
+  - { from: 78, to: 100, url: /etudes/trad-s23-bloc4/ }
+  - { from: 101, to: 118, url: /etudes/trad-s23-bloc5/ }
+s24:
+  - { from: 1, to: 10, url: /etudes/trad-s24-bloc1/ }
+  - { from: 11, to: 20, url: /etudes/trad-s24-bloc2/ }
+  - { from: 21, to: 34, url: /etudes/trad-s24-bloc3/ }
+  - { from: 35, to: 46, url: /etudes/trad-s24-bloc4/ }
+  - { from: 47, to: 64, url: /etudes/trad-s24-bloc5/ }
+s25:
+  - { from: 1, to: 20, url: /etudes/trad-s25-bloc1/ }
+  - { from: 21, to: 44, url: /etudes/trad-s25-bloc2/ }
+  - { from: 45, to: 59, url: /etudes/trad-s25-bloc3/ }
+  - { from: 60, to: 77, url: /etudes/trad-s25-bloc4/ }
+s26:
+  - { from: 1, to: 33, url: /etudes/trad-s26-bloc1/ }
+  - { from: 34, to: 68, url: /etudes/trad-s26-bloc2/ }
+  - { from: 69, to: 104, url: /etudes/trad-s26-bloc3/ }
+  - { from: 105, to: 140, url: /etudes/trad-s26-bloc4/ }
+  - { from: 141, to: 159, url: /etudes/trad-s26-bloc5/ }
+  - { from: 160, to: 191, url: /etudes/trad-s26-bloc6/ }
+  - { from: 192, to: 227, url: /etudes/trad-s26-bloc7/ }
+s27:
+  - { from: 1, to: 26, url: /etudes/trad-s27-bloc1/ }
+  - { from: 27, to: 44, url: /etudes/trad-s27-bloc2/ }
+  - { from: 45, to: 58, url: /etudes/trad-s27-bloc3/ }
+  - { from: 59, to: 75, url: /etudes/trad-s27-bloc4/ }
+  - { from: 76, to: 93, url: /etudes/trad-s27-bloc5/ }
+s28:
+  - { from: 1, to: 21, url: /etudes/trad-s28-bloc1/ }
+  - { from: 22, to: 43, url: /etudes/trad-s28-bloc2/ }
+  - { from: 44, to: 50, url: /etudes/trad-s28-bloc3/ }
+  - { from: 51, to: 57, url: /etudes/trad-s28-bloc4/ }
+  - { from: 58, to: 58, url: /etudes/trad-s28-bloc5/ }
+  - { from: 59, to: 88, url: /etudes/trad-s28-bloc6/ }
+s29:
+  - { from: 1, to: 13, url: /etudes/trad-s29-bloc1/ }
+  - { from: 14, to: 27, url: /etudes/trad-s29-bloc2/ }
+  - { from: 28, to: 43, url: /etudes/trad-s29-bloc3/ }
+  - { from: 44, to: 69, url: /etudes/trad-s29-bloc4/ }
+s30:
+  - { from: 1, to: 19, url: /etudes/trad-s30-bloc1/ }
+  - { from: 20, to: 39, url: /etudes/trad-s30-bloc2/ }
+  - { from: 40, to: 60, url: /etudes/trad-s30-bloc3/ }
+s31:
+  - { from: 1, to: 34, url: /etudes/trad-s31-bloc1/ }
+s32:
+  - { from: 1, to: 30, url: /etudes/trad-s32-bloc1/ }
+s33:
+  - { from: 1, to: 20, url: /etudes/trad-s33-bloc1/ }
+  - { from: 21, to: 48, url: /etudes/trad-s33-bloc2/ }
+  - { from: 49, to: 73, url: /etudes/trad-s33-bloc3/ }
+s34:
+  - { from: 1, to: 27, url: /etudes/trad-s34-bloc1/ }
+  - { from: 28, to: 54, url: /etudes/trad-s34-bloc2/ }
 s35:
-  - { from: 1,  to: 23, url: /etudes/trad-s35-bloc1/ }
+  - { from: 1, to: 23, url: /etudes/trad-s35-bloc1/ }
   - { from: 24, to: 45, url: /etudes/trad-s35-bloc2/ }
+s36:
+  - { from: 1, to: 32, url: /etudes/trad-s36-bloc1/ }
+  - { from: 33, to: 54, url: /etudes/trad-s36-bloc2/ }
+  - { from: 55, to: 83, url: /etudes/trad-s36-bloc3/ }
+s37:
+  - { from: 1, to: 34, url: /etudes/trad-s37-bloc1/ }
+  - { from: 35, to: 74, url: /etudes/trad-s37-bloc2/ }
+  - { from: 75, to: 113, url: /etudes/trad-s37-bloc3/ }
+  - { from: 114, to: 148, url: /etudes/trad-s37-bloc4/ }
+  - { from: 149, to: 182, url: /etudes/trad-s37-bloc5/ }
+s38:
+  - { from: 1, to: 30, url: /etudes/trad-s38-bloc1/ }
+  - { from: 31, to: 54, url: /etudes/trad-s38-bloc2/ }
+  - { from: 55, to: 88, url: /etudes/trad-s38-bloc3/ }
+s39:
+  - { from: 1, to: 31, url: /etudes/trad-s39-bloc1/ }
+  - { from: 32, to: 52, url: /etudes/trad-s39-bloc2/ }
+  - { from: 53, to: 75, url: /etudes/trad-s39-bloc3/ }
+s40:
+  - { from: 1, to: 35, url: /etudes/trad-s40-bloc1/ }
+  - { from: 36, to: 60, url: /etudes/trad-s40-bloc2/ }
+  - { from: 61, to: 85, url: /etudes/trad-s40-bloc3/ }
+s41:
+  - { from: 1, to: 32, url: /etudes/trad-s41-bloc1/ }
+  - { from: 33, to: 54, url: /etudes/trad-s41-bloc2/ }
+s42:
+  - { from: 1, to: 26, url: /etudes/trad-s42-bloc1/ }
+  - { from: 27, to: 53, url: /etudes/trad-s42-bloc2/ }
+s43:
+  - { from: 1, to: 35, url: /etudes/trad-s43-bloc1/ }
+  - { from: 36, to: 65, url: /etudes/trad-s43-bloc2/ }
+  - { from: 66, to: 89, url: /etudes/trad-s43-bloc3/ }
+s44:
+  - { from: 1, to: 33, url: /etudes/trad-s44-bloc1/ }
+  - { from: 34, to: 59, url: /etudes/trad-s44-bloc2/ }
+s45:
+  - { from: 1, to: 37, url: /etudes/trad-s45-bloc1/ }
+s46:
+  - { from: 1, to: 35, url: /etudes/trad-s46-bloc1/ }
+s47:
+  - { from: 1, to: 38, url: /etudes/trad-s47-bloc1/ }
+s48:
+  - { from: 1, to: 29, url: /etudes/trad-s48-bloc1/ }
+s49:
+  - { from: 1, to: 18, url: /etudes/trad-s49-bloc1/ }
+s50:
+  - { from: 1, to: 23, url: /etudes/trad-s50-bloc1/ }
+  - { from: 24, to: 45, url: /etudes/trad-s50-bloc2/ }
+s51:
+  - { from: 1, to: 30, url: /etudes/trad-s51-bloc1/ }
+  - { from: 31, to: 60, url: /etudes/trad-s51-bloc2/ }
+s52:
+  - { from: 1, to: 28, url: /etudes/trad-s52-bloc1/ }
+  - { from: 29, to: 49, url: /etudes/trad-s52-bloc2/ }
+s53:
+  - { from: 1, to: 30, url: /etudes/trad-s53-bloc1/ }
+  - { from: 31, to: 62, url: /etudes/trad-s53-bloc2/ }
+s54:
+  - { from: 1, to: 32, url: /etudes/trad-s54-bloc1/ }
+  - { from: 33, to: 55, url: /etudes/trad-s54-bloc2/ }
+s55:
+  - { from: 1, to: 30, url: /etudes/trad-s55-bloc1/ }
+  - { from: 31, to: 45, url: /etudes/trad-s55-bloc2/ }
+  - { from: 46, to: 78, url: /etudes/trad-s55-bloc3/ }
+s56:
+  - { from: 1, to: 26, url: /etudes/trad-s56-bloc1/ }
+  - { from: 27, to: 56, url: /etudes/trad-s56-bloc2/ }
+  - { from: 57, to: 96, url: /etudes/trad-s56-bloc3/ }
+s57:
+  - { from: 1, to: 29, url: /etudes/trad-s57-bloc1/ }
+s58:
+  - { from: 1, to: 22, url: /etudes/trad-s58-bloc1/ }
+s59:
+  - { from: 1, to: 24, url: /etudes/trad-s59-bloc1/ }
+s60:
+  - { from: 1, to: 13, url: /etudes/trad-s60-bloc1/ }
+s61:
+  - { from: 1, to: 14, url: /etudes/trad-s61-bloc1/ }
+s62:
+  - { from: 1, to: 11, url: /etudes/trad-s62-bloc1/ }
+s63:
+  - { from: 1, to: 11, url: /etudes/trad-s63-bloc1/ }
+s64:
+  - { from: 1, to: 18, url: /etudes/trad-s64-bloc1/ }
+s65:
+  - { from: 1, to: 12, url: /etudes/trad-s65-bloc1/ }
+s66:
+  - { from: 1, to: 12, url: /etudes/trad-s66-bloc1/ }
+s67:
+  - { from: 1, to: 30, url: /etudes/trad-s67-bloc1/ }
+s68:
+  - { from: 1, to: 33, url: /etudes/trad-s68-bloc1/ }
+  - { from: 34, to: 52, url: /etudes/trad-s68-bloc2/ }
+s69:
+  - { from: 1, to: 37, url: /etudes/trad-s69-bloc1/ }
+  - { from: 38, to: 52, url: /etudes/trad-s69-bloc2/ }
+s70:
+  - { from: 1, to: 18, url: /etudes/trad-s70-bloc1/ }
+  - { from: 19, to: 44, url: /etudes/trad-s70-bloc2/ }
+s71:
+  - { from: 1, to: 28, url: /etudes/trad-s71-bloc1/ }
+s72:
+  - { from: 1, to: 28, url: /etudes/trad-s72-bloc1/ }
+s73:
+  - { from: 1, to: 20, url: /etudes/trad-s73-bloc1/ }
+s74:
+  - { from: 1, to: 31, url: /etudes/trad-s74-bloc1/ }
+  - { from: 32, to: 56, url: /etudes/trad-s74-bloc2/ }
+s75:
+  - { from: 1, to: 40, url: /etudes/trad-s75-bloc1/ }
+s76:
+  - { from: 1, to: 31, url: /etudes/trad-s76-bloc1/ }
+s77:
+  - { from: 1, to: 28, url: /etudes/trad-s77-bloc1/ }
+  - { from: 29, to: 50, url: /etudes/trad-s77-bloc2/ }
+s78:
+  - { from: 1, to: 40, url: /etudes/trad-s78-bloc1/ }
+s79:
+  - { from: 1, to: 26, url: /etudes/trad-s79-bloc1/ }
+  - { from: 27, to: 46, url: /etudes/trad-s79-bloc2/ }
+s80:
+  - { from: 1, to: 23, url: /etudes/trad-s80-bloc1/ }
+  - { from: 24, to: 42, url: /etudes/trad-s80-bloc2/ }
+s81:
+  - { from: 1, to: 29, url: /etudes/trad-s81-bloc1/ }
+s82:
+  - { from: 1, to: 19, url: /etudes/trad-s82-bloc1/ }
+s83:
+  - { from: 1, to: 36, url: /etudes/trad-s83-bloc1/ }
+s84:
+  - { from: 1, to: 25, url: /etudes/trad-s84-bloc1/ }
+s85:
+  - { from: 1, to: 22, url: /etudes/trad-s85-bloc1/ }
+s86:
+  - { from: 1, to: 17, url: /etudes/trad-s86-bloc1/ }
+s87:
+  - { from: 1, to: 19, url: /etudes/trad-s87-bloc1/ }
+s88:
+  - { from: 1, to: 26, url: /etudes/trad-s88-bloc1/ }
+s89:
+  - { from: 1, to: 30, url: /etudes/trad-s89-bloc1/ }
+s90:
+  - { from: 1, to: 20, url: /etudes/trad-s90-bloc1/ }
+s91:
+  - { from: 1, to: 15, url: /etudes/trad-s91-bloc1/ }
+s92:
+  - { from: 1, to: 21, url: /etudes/trad-s92-bloc1/ }
+s93:
+  - { from: 1, to: 11, url: /etudes/trad-s93-bloc1/ }
+s94:
+  - { from: 1, to: 8, url: /etudes/trad-s94-bloc1/ }
+s95:
+  - { from: 1, to: 8, url: /etudes/trad-s95-bloc1/ }
+s96:
+  - { from: 1, to: 19, url: /etudes/trad-s96-bloc1/ }
+s97:
+  - { from: 1, to: 5, url: /etudes/trad-s97-bloc1/ }
+s98:
+  - { from: 1, to: 8, url: /etudes/trad-s98-bloc1/ }
+s99:
+  - { from: 1, to: 8, url: /etudes/trad-s99-bloc1/ }
+s100:
+  - { from: 1, to: 11, url: /etudes/trad-s100-bloc1/ }
+s101:
+  - { from: 1, to: 11, url: /etudes/trad-s101-bloc1/ }
+s102:
+  - { from: 1, to: 8, url: /etudes/trad-s102-bloc1/ }
+s103:
+  - { from: 1, to: 3, url: /etudes/trad-s103-bloc1/ }
+s104:
+  - { from: 1, to: 9, url: /etudes/trad-s104-bloc1/ }
+s105:
+  - { from: 1, to: 5, url: /etudes/trad-s105-bloc1/ }
+s106:
+  - { from: 1, to: 4, url: /etudes/trad-s106-bloc1/ }
+s107:
+  - { from: 1, to: 7, url: /etudes/trad-s107-bloc1/ }
+s108:
+  - { from: 1, to: 3, url: /etudes/trad-s108-bloc1/ }
+s109:
+  - { from: 1, to: 6, url: /etudes/trad-s109-bloc1/ }
+s110:
+  - { from: 1, to: 3, url: /etudes/trad-s110-bloc1/ }
+s111:
+  - { from: 1, to: 5, url: /etudes/trad-s111-bloc1/ }
+s112:
+  - { from: 1, to: 4, url: /etudes/trad-s112-bloc1/ }
+s113:
+  - { from: 1, to: 5, url: /etudes/trad-s113-bloc1/ }
+s114:
+  - { from: 1, to: 6, url: /etudes/trad-s114-bloc1/ }
