@@ -897,6 +897,9 @@ permalink: /traduction/
     <optgroup label="Sourate 113 · Al-Falaq — S113:1–5 (complète)">
       <option value="/etudes/trad-s113-bloc1/">↓ Bloc I · S113:1–5 — Refuge · al-Falaq · ghāsiq · naffāthāt · ḥāsid</option>
     </optgroup>
+    <optgroup label="Sourate 114 · An-Nās — S114:1–6 (complète)">
+      <option value="/etudes/trad-s114-bloc1/">↓ Bloc unique · S114:1–6 — Refuge · Rabb/Malik/Ilāh des gens · al-waswās al-khannās · ṣudūr · min al-jinnati wa-n-nās</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -1021,6 +1024,7 @@ permalink: /traduction/
     <option value="/sourate/111/">↓ Sourate 111 · Al-Masad — S111:1–5 (complète)</option>
     <option value="/sourate/112/">↓ Sourate 112 · Al-Ikhlāṣ — S112:1–4 (complète)</option>
     <option value="/sourate/113/">↓ Sourate 113 · Al-Falaq — S113:1–5 (complète)</option>
+    <option value="/sourate/114/">↓ Sourate 114 · An-Nās — S114:1–6 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
