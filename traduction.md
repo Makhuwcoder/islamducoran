@@ -770,6 +770,9 @@ permalink: /traduction/
     <optgroup label="Sourate 72 · Al-Jinn — S72:1–28 (complète)">
       <option value="/etudes/trad-s72-bloc1/">↓ Bloc I · S72:1–28 — mission des jinn auditeurs · tawḥīd et refus du shirk · chemins divergents · l'eau abondante comme épreuve · masājid exclusifs à Allaah · le serviteur d'Allaah entouré · gardiens de la révélation</option>
     </optgroup>
+    <optgroup label="Sourate 73 · Al-Muzzammil — S73:1–20 (complète)">
+      <option value="/etudes/trad-s73-bloc1/">↓ Bloc I · S73:1–20 — veille nocturne graduée · parole lourde · rasūl témoin comme envoyé à Firʿawn · Jour qui blanchit les enfants · allègement final et mesure du temps</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -853,6 +856,7 @@ permalink: /traduction/
     <option value="/sourate/70/">↓ Sourate 70 · Al-Maʿārij — S70:1–44 (complète)</option>
     <option value="/sourate/71/">↓ Sourate 71 · Nūḥ — S71:1–28 (complète)</option>
     <option value="/sourate/72/">↓ Sourate 72 · Al-Jinn — S72:1–28 (complète)</option>
+    <option value="/sourate/73/">↓ Sourate 73 · Al-Muzzammil — S73:1–20 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
