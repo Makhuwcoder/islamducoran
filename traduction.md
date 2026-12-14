@@ -837,6 +837,9 @@ permalink: /traduction/
     <optgroup label="Sourate 93 · Aḑ-Ḑuḥā — S93:1–11 (complète)">
       <option value="/etudes/trad-s93-bloc1/">↓ Bloc unique · S93:1–11 — clarté montante du jour · consolation du nabī · orphelin, égaré, démuni · trois exhortations en miroir</option>
     </optgroup>
+    <optgroup label="Sourate 94 · Ash-Sharḥ — S94:1–8 (complète)">
+      <option value="/etudes/trad-s94-bloc1/">↓ Bloc unique · S94:1–8 — sharḥ ṣadr · wizr · anqaḑa ẕahr · maʿa l-ʿusri yusrā · fa-rghab</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -941,6 +944,7 @@ permalink: /traduction/
     <option value="/sourate/91/">↓ Sourate 91 · Ash-Shams — S91:1–15 (complète)</option>
     <option value="/sourate/92/">↓ Sourate 92 · Al-Layl — S92:1–21 (complète)</option>
     <option value="/sourate/93/">↓ Sourate 93 · Aḑ-Ḑuḥā — S93:1–11 (complète)</option>
+    <option value="/sourate/94/">↓ Sourate 94 · Ash-Sharḥ — S94:1–8 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
