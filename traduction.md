@@ -737,6 +737,9 @@ permalink: /traduction/
     <optgroup label="Sourate 62 · Al-Jumuʿa — S62:1–11 (complète)">
       <option value="/etudes/trad-s62-bloc1/">↓ Bloc unique · S62:1–11 — al-ummiyyīn · mathal al-ḥimār · yawm al-jumuʿa · hādū et le souhait de mort</option>
     </optgroup>
+    <optgroup label="Sourate 63 · Al-Munāfiqūn — S63:1–11 (complète)">
+      <option value="/etudes/trad-s63-bloc1/">↓ Bloc unique · S63:1–11 — nifāq · aymān comme junna · ṭabʿ des cœurs · al-ʿizza</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -810,6 +813,7 @@ permalink: /traduction/
     <option value="/sourate/60/">↓ Sourate 60 · Al-Mumtaḥana — S60:1–13 (complète)</option>
     <option value="/sourate/61/">↓ Sourate 61 · Aṣ-Ṣaff — S61:1–14 (complète)</option>
     <option value="/sourate/62/">↓ Sourate 62 · Al-Jumuʿa — S62:1–11 (complète)</option>
+    <option value="/sourate/63/">↓ Sourate 63 · Al-Munāfiqūn — S63:1–11 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
