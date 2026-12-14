@@ -63,9 +63,9 @@
   trl: Quli llāhumma mālika l-mulki tuʾti l-mulka man tashāʾu wa-tanziʿu l-mulka mimman tashāʾu wa-tuʿizzu man tashāʾu wa-tudhillu man tashāʾ — bi-yadika l-khayr — innaka ʿalā kulli shayʾin qadīr — tūliju l-layla fi l-nahāri wa-tūliju l-nahāra fi l-layl — wa-tukhriju l-ḥayya mina l-mayyiti wa-tukhriju l-mayyita mina l-ḥayy — wa-tarzuqu man tashāʾu bi-ghayri ḥisāb
   trad: 'Dis : « Ô Allaah, Mālik al-Mulk, Tu donnes le mulk à qui Tu veux et Tu arraches le mulk à qui Tu veux ; Tu honores qui Tu veux et Tu abaisses qui Tu veux — dans Ta Yad est le bien — Tu es capable de toute chose. Tu fais pénétrer la nuit dans le jour et le jour dans la nuit ; Tu fais sortir le vivant du mort et le mort du vivant ; et Tu pourvois qui Tu veux sans compte. »'
   notes:
-    - bloc: bloc1
-      anchor: yad-s3-27
-      label: "« Yad » conservé en translittération — note de méthode"
+  - bloc: bloc1
+    anchor: yad-s3-27
+    label: « Yad » conservé en translittération — note de méthode
 - ref: S.3:28–29
   ar: لَّا يَتَّخِذِ الْمُؤْمِنُونَ الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ ۖ وَمَن يَفْعَلْ ذَٰلِكَ فَلَيْسَ مِنَ اللَّهِ فِي شَيْءٍ إِلَّا أَن تَتَّقُوا مِنْهُمْ تُقَاةً ۗ وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ ۗ وَإِلَى اللَّهِ الْمَصِيرُ ۝ قُلْ إِن تُخْفُوا مَا فِي صُدُورِكُمْ أَوْ تُبْدُوهُ يَعْلَمْهُ اللَّهُ ۗ وَيَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
   trl: Lā yattakhidhi l-muʾminūna l-kāfirīna awliyāʾa min dūni l-muʾminīn — wa-man yafʿal dhālika fa-laysa mina llāhi fī shayʾin illā an tattaqū minhum tuqāh — wa-yuḥadhdhirukumu llāhu nafsah — wa-ila llāhi l-maṣīr — qul in tukhfū mā fī ṣudūrikum aw tubdūhu yaʿlamhu llāh — wa-yaʿlamu mā fi l-samāwāti wa-mā fi l-arḍ — wa-llāhu ʿalā kulli shayʾin qadīr
@@ -191,9 +191,9 @@
   trl: Wa-lā tuʾminū illā li-man tabiʿa dīnakum qul inna l-hudā hudā llāhi an yuʾtā aḥadun mithla mā ūtītum aw yuḥājjūkum ʿinda rabbikum — qul inna l-faḍla bi-yadi llāhi yuʾtīhi man yashāʾ — wa-llāhu wāsiʿun ʿalīm — yakhtaṣṣu bi-raḥmatihi man yashāʾ — wa-llāhu dhū l-faḍli l-ʿaẓīm
   trad: '« Et ne croyez qu''en celui qui suit votre dīn » — dis : « Le guide est le guide d''Allaah » — [ils redoutent] qu''un autre reçoive comme ce que vous avez reçu, ou qu''ils argumentent contre vous auprès de votre Rabb. Dis : « Le faḍl est dans la Yad d''Allaah, Il le donne à qui Il veut — Allaah est Wāsiʿ, ʿAlīm. » Il réserve Sa raḥma à qui Il veut — Allaah est doté d''un faḍl immense.'
   notes:
-    - bloc: bloc3
-      anchor: yad-s3-73
-      label: "« Yad » conservé en translittération — note de méthode"
+  - bloc: bloc3
+    anchor: yad-s3-73
+    label: « Yad » conservé en translittération — note de méthode
 - ref: S.3:75
   ar: وَمِنْ أَهْلِ ٱلْكِتَـٰبِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍ يُؤَدِّهِۦٓ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍ لَّا يُؤَدِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِمًا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَيْسَ عَلَيْنَا فِى ٱلْأُمِّيِّـۧنَ سَبِيلٌ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ
   trl: Wa-min ahli l-kitābi man in taʾmanhu bi-qinṭārin yuʾaddihi ilayka wa-minhum man in taʾmanhu bi-dīnārin lā yuʾaddihi ilayka illā mā dumta ʿalayhi qāʾiman — dhālika bi-annahum qālū laysa ʿalaynā fi l-ummiyyīna sabīlun wa-yaqūlūna ʿala llāhi l-kadhiba wa-hum yaʿlamūn
@@ -497,7 +497,7 @@
 - ref: S.3:195
   ar: فَٱسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّى لَآ أُضِيعُ عَمَلَ عَـٰمِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ ۖ بَعْضُكُم مِّنۢ بَعْضٍ ۖ فَٱلَّذِينَ هَاجَرُوا۟ وَأُخْرِجُوا۟ مِن دِيَـٰرِهِمْ وَأُوذُوا۟ فِى سَبِيلِى وَقَـٰتَلُوا۟ وَقُتِلُوا۟ لَأُكَفِّرَنَّ عَنْهُمْ سَيِّـَٔاتِهِمْ وَلَأُدْخِلَنَّهُمْ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ثَوَابًا مِّنْ عِندِ ٱللَّهِ ۗ وَٱللَّهُ عِندَهُۥ حُسْنُ ٱلثَّوَابِ
   trl: Fa-stajāba lahum rabbuhum annī lā uḍīʿu ʿamala ʿāmilin minkum min dhakarin aw unthā — baʿḍukum min baʿḍ — fa-lladhīna hājarū wa-ukhrijū min diyārihim wa-ūdhū fī sabīlī wa-qātalū wa-qutilū la-ukaffiranna ʿanhum sayyiʾātihim wa-la-udkhilannahum jannātin tajrī min taḥtihā l-anhāru thawāban min ʿindi llāh — wa-llāhu ʿindahu ḥusnu l-thawāb
-  trad: 'Leur Rabb leur a répondu : « Je ne laisse se perdre l''œuvre d''aucun agissant parmi vous, homme ou femme — vous relevez les uns des autres. Ceux qui ont émigré, qui ont été expulsés de leurs demeures, qui ont subi un tort sur Mon chemin, qui ont combattu et ont été tués, J''effacerai certainement leurs mauvaises actions, et Je les ferai certainement entrer dans des jardins sous lesquels coulent les rivières, en rétribution venant d''Allaah — auprès d''Allaah se trouve la plus belle des rétributions. »'
+  trad: 'Leur Rabb les a exaucés : « Je ne laisse se perdre l''œuvre d''aucun agissant parmi vous, homme ou femme — vous relevez les uns des autres. Ceux qui ont émigré, qui ont été expulsés de leurs demeures, qui ont subi un tort sur Mon chemin, qui ont combattu et ont été tués, J''effacerai certainement leurs mauvaises actions, et Je les ferai certainement entrer dans des jardins sous lesquels coulent les rivières, en rétribution venant d''Allaah — auprès d''Allaah se trouve la plus belle des rétributions. »'
 - ref: S.3:196–198
   ar: لَا يَغُرَّنَّكَ تَقَلُّبُ ٱلَّذِينَ كَفَرُوا۟ فِى ٱلْبِلَـٰدِ ۝ مَتَـٰعٌ قَلِيلٌ ثُمَّ مَأْوَىٰهُمْ جَهَنَّمُ ۚ وَبِئْسَ ٱلْمِهَادُ ۝ لَـٰكِنِ ٱلَّذِينَ ٱتَّقَوْا۟ رَبَّهُمْ لَهُمْ جَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا نُزُلًا مِّنْ عِندِ ٱللَّهِ ۗ وَمَا عِندَ ٱللَّهِ خَيْرٌ لِّلْأَبْرَارِ
   trl: Lā yaghurrannaka taqallubu lladhīna kafarū fi l-bilād — matāʿun qalīlun thumma maʾwāhum jahannam — wa-biʾsa l-mihād — lākini lladhīna ttaqaw rabbahum lahum jannātun tajrī min taḥtihā l-anhāru khālidīna fīhā nuzulan min ʿindi llāh — wa-mā ʿinda llāhi khayrun li-l-abrār

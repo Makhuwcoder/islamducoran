@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.27:59 | « Dis : la ḥamd est à Allaah, et paix sur Ses ʿibād élus » |
 | S.27:60 | Qui a créé les cieux et la terre, et fait germer les jardins ? |
 | S.27:61 | Qui a fait de la terre une assise, et placé une barrière entre les mers ? |
-| S.27:62 | Qui répond à la détresse, et vous établit successeurs de la terre ? |
+| S.27:62 | Qui exauce la détresse, et vous établit successeurs de la terre ? |
 | S.27:63 | Qui guide dans les ténèbres, et envoie les vents en annonce ? |
 | S.27:64 | Qui fait exister la création puis la refait ? — « Apportez votre preuve » |
 | S.27:65 | Le ghayb, exclusif à Allaah |
@@ -142,13 +142,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.27:62 · Qui répond à la détresse, et vous établit successeurs de la terre ?
+### S.27:62 · Qui exauce la détresse, et vous établit successeurs de la terre ?
 
 {% include verset.html
    ref="S.27:62"
    ar="أَمَّنْ يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ السُّوءَ وَيَجْعَلُكُمْ خُلَفَاءَ الْأَرْضِ ۗ أَإِلَٰهٌ مَعَ اللَّهِ ۚ قَلِيلًا مَا تَذَكَّرُونَ"
    trl="Amman yujību l-muḍṭarra idhā daʿāhu wa-yakshifu s-sūʾa wa-yajʿalukum khulafāʾa l-arḍi a-ilāhun maʿa llāhi qalīlan mā tadhakkarūn"
-   trad="Ou bien, qui répond à celui que l'extrême détresse contraint (al-muḍṭarr), quand il L'invoque, qui lève le mal (yakshifu s-sūʾa), et qui vous établit comme successeurs de la terre (khulafāʾa l-arḍ) ? Y a-t-il un ilāh avec Allaah ? Combien peu vous vous rappelez (tadhakkarūn) !"
+   trad="Ou bien, qui exauce celui que l'extrême détresse contraint (al-muḍṭarr), quand il L'invoque, qui lève le mal (yakshifu s-sūʾa), et qui vous établit comme successeurs de la terre (khulafāʾa l-arḍ) ? Y a-t-il un ilāh avec Allaah ? Combien peu vous vous rappelez (tadhakkarūn) !"
 %}
 
 <div class="notes-lexicales">

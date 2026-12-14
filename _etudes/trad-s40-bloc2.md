@@ -407,7 +407,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:59"
    ar="إِنَّ السَّاعَةَ لَآتِيَةٌ لَا رَيْبَ فِيهَا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ"
    trl="Inna s-sāʿata la-ātiyatun lā rayba fīhā wa-lākinna akthara n-nāsi lā yuʾminūn"
-   trad="L'Heure vient (āti) assurément — nul doute (rayb) à son sujet — mais la plupart des hommes ne croient pas."
+   trad="L'Heure vient (āti) assurément — nul doute (rayb) à son sujet — mais la plupart des humains ne croient pas."
 %}
 
 <div class="notes-lexicales">

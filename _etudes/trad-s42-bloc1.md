@@ -43,7 +43,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.42:22 | Les injustes effrayés, les croyants dans les jardins fleuris |
 | S.42:23 | *Al-mawadda fī l-qurbā* — crux majeur, trois lectures |
 | S.42:24 | « Il a inventé un mensonge » — Allaah efface le faux |
-| S.42:25–26 | Allaah accepte le retour, répond, et ajoute de Sa grâce |
+| S.42:25–26 | Allaah accepte le retour, exauce, et ajoute de Sa grâce |
 
 ---
 
@@ -595,7 +595,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Allaah accepte le retour, répond, et ajoute de Sa grâce · S42:25–26
+## Allaah accepte le retour, exauce, et ajoute de Sa grâce · S42:25–26
 
 {% include verset.html
    ref="S.42:25"
@@ -620,7 +620,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.42:26"
    ar="وَيَسْتَجِيبُ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَيَزِيدُهُمْ مِنْ فَضْلِهِ ۚ وَالْكَافِرُونَ لَهُمْ عَذَابٌ شَدِيدٌ"
    trl="Wa yastajību lladhīna āmanū wa ʿamilu ṣ-ṣāliḥāti wa yazīduhum min faḑlih. Wa l-kāfirūna lahum ʿadhābun shadīd."
-   trad="Et Il répond à ceux qui ont cru et accompli les œuvres conformes au bien, et Il leur ajoute de Sa grâce. Et les dénégateurs (kāfirūn) ont un châtiment sévère."
+   trad="Et Il exauce ceux qui ont cru et accompli les œuvres conformes au bien, et Il leur ajoute de Sa grâce. Et les dénégateurs (kāfirūn) ont un châtiment sévère."
 %}
 
 <div class="notes-lexicales">

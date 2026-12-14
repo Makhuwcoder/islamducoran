@@ -175,7 +175,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.8:9"
    ar="إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُمْ بِأَلْفٍ مِنَ الْمَلَائِكَةِ مُرْدِفِينَ"
    trl="Idh tastaghīthūna rabbakum fa-stajāba lakum annī mumiddukum bi-alfin mina l-malāʾikati murdifīn"
-   trad="Quand vous imploriez le secours de votre Rabb, et qu'Il vous répondit : « Je vous assisterai d'un millier de *malāʾika* se succédant les uns aux autres. »"
+   trad="Quand vous imploriez le secours de votre Rabb, et qu'Il vous exauça : « Je vous assisterai d'un millier de *malāʾika* se succédant les uns aux autres. »"
 %}
 
 <div class="notes-lexicales">
@@ -183,7 +183,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tastaghīthūna / istajāba</span></dt>
-<dd>*istaghātha*, racine *gh-w-th* : appeler au secours dans une détresse. *Istajāba*, racine *j-w-b* : répondre favorablement, faire droit à un appel. Les deux verbes forment, dans ce verset, une paire question/réponse explicite.</dd>
+<dd>*istaghātha*, racine *gh-w-th* : appeler au secours dans une détresse. *Istajāba*, racine *j-w-b* : exaucer, répondre favorablement, faire droit à un appel. Les deux verbes forment, dans ce verset, une paire question/réponse explicite.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mumiddukum bi-alfin mina l-malāʾikati murdifīn</span></dt>

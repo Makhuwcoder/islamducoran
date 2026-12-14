@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:61"
    ar="۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا ۚ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ هُوَ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَاسْتَعْمَرَكُمْ فِيهَا فَاسْتَغْفِرُوهُ ثُمَّ تُوبُوا إِلَيْهِ ۚ إِنَّ رَبِّي قَرِيبٌ مُجِيبٌ"
    trl="Wa-ilā thamūda akhāhum ṣāliḥan qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu huwa anshaʾakum mina l-arḍi wa-staʿmarakum fīhā fa-staghfirūhu thumma tūbū ilayhi inna rabbī qarībun mujīb"
-   trad="Et vers Thamūd, leur frère Ṣāliḥ — il dit : « Ô mon peuple, servez Allaah : vous n'avez pas d'ilāh en dehors de Lui. C'est Lui qui vous a fait naître (anshaʾakum) de la terre et vous y a établis pour la faire fructifier (istaʿmarakum) — demandez-Lui donc pardon, puis revenez à Lui : mon Rabb est certes qarīb, Ce qui répond (mujīb). »"
+   trad="Et vers Thamūd, leur frère Ṣāliḥ — il dit : « Ô mon peuple, servez Allaah : vous n'avez pas d'ilāh en dehors de Lui. C'est Lui qui vous a fait naître (anshaʾakum) de la terre et vous y a établis pour la faire fructifier (istaʿmarakum) — demandez-Lui donc pardon, puis revenez à Lui : mon Rabb est certes qarīb, Ce qui exauce (mujīb). »"
 %}
 
 <div class="notes-lexicales">
@@ -285,7 +285,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">anshaʾakum</span></dt><dd>racine *n-sh-ʾ* (faire naître, faire croître depuis une origine) ; distincte de *khalaqa* et de *faṭara* (S11:51) : *nashʾ* insiste sur le développement graduel depuis une origine, non sur l'acte d'origination lui-même.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">istaʿmarakum</span></dt><dd>racine *ʿ-m-r* (peupler, faire fructifier, cultiver un lieu). <strong>Non-dit</strong> : la forme exacte de cette charge (culture agricole, peuplement, ou charge morale de faire fleurir la terre) n'est pas précisée par ce seul verset.</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">qarībun mujīb</span></dt><dd>ce que l'on peut dire d'Allaah. *Qarīb* (racine *q-r-b*) est d'abord un mot de proximité spatiale : pour ne pas introduire une notion de lieu, il est conservé en translittération ; il se comprend ici comme l'absence d'obstacle entre l'appel et la réponse, ce que précise *mujīb*. *Mujīb*, racine *j-w-b* (répondre), est rendu par « Ce qui répond ».</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">qarībun mujīb</span></dt><dd>ce que l'on peut dire d'Allaah. *Qarīb* (racine *q-r-b*) est d'abord un mot de proximité spatiale : pour ne pas introduire une notion de lieu, il est conservé en translittération ; il se comprend ici comme l'absence d'obstacle entre l'appel et l'exaucement, ce que précise *mujīb*. *Mujīb*, racine *j-w-b* (exaucer), est rendu par « Ce qui exauce ».</dd></div>
 </dl>
 </div>
 

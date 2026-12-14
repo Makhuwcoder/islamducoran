@@ -29,7 +29,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.2:183 | La prescription du *ṣiyām* et sa finalité |
 | S.2:184 | Les jours comptés et la dispense du *ṣiyām* |
 | S.2:185 | Le mois de Ramaḍān et la descente du Qurʾān |
-| S.2:186 | La proximité d'Allaah et la réponse à l'appel |
+| S.2:186 | La proximité d'Allaah et l'exaucement de l'appel |
 | S.2:187 | Les bornes du *ṣiyām* et les *ḥudūd* d'Allaah |
 | S.2:188 | L'interdiction de consommer les biens d'autrui |
 | S.2:189 | Les *ahilla* et le *birr* comme *taqwā* |
@@ -229,13 +229,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.2:186 · La proximité et la réponse à l'appel
+### S.2:186 · La proximité et l'exaucement de l'appel
 
 {% include verset.html
    ref="S.2:186"
    ar="وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا لِي وَلْيُؤْمِنُوا بِي لَعَلَّهُمْ يَرْشُدُونَ"
    trl="Wa-idhā saʾalaka ʿibādī ʿannī fa-innī qarīb — ujību daʿwata l-dāʿi idhā daʿān — fa-l-yastajībū lī wa-l-yuʾminū bī laʿallahum yarshudūn"
-   trad="Et quand Mes serviteurs t'interrogent à Mon sujet — Je suis proche : Je réponds à l'appel de celui qui appelle quand il M'appelle. Qu'ils Me répondent donc et croient en Moi — afin qu'ils atteignent le rushd."
+   trad="Et quand Mes serviteurs t'interrogent à Mon sujet — Je suis proche : J'exauce l'appel de celui qui appelle quand il M'appelle. Qu'ils Me répondent donc et croient en Moi — afin qu'ils atteignent le rushd."
 %}
 
 <div class="notes-lexicales">
@@ -243,11 +243,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-ar">قَرِيب</span><span class="lex-trl">qarīb</span></dt>
-<dd>racine q-r-b : la proximité, sans intermédiaire. Ce que l'on peut dire lorsqu'on parle d'Allaah comme *qarīb* dans ce verset précis : Ce qui répond directement à l'appel — une proximité fonctionnelle (Il répond), non spatiale. La méthode de ce site écarte toute lecture qui ferait de cette proximité un rapprochement de lieu, incompatible avec *laysa ka-mithlihi shayʾ* (S.42:11).</dd>
+<dd>racine q-r-b : la proximité, sans intermédiaire. Ce que l'on peut dire lorsqu'on parle d'Allaah comme *qarīb* dans ce verset précis : Ce qui exauce directement l'appel — une proximité fonctionnelle (Il exauce), non spatiale. La méthode de ce site écarte toute lecture qui ferait de cette proximité un rapprochement de lieu, incompatible avec *laysa ka-mithlihi shayʾ* (S.42:11).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">دَعَا / دُعَاء</span><span class="lex-trl">daʿā / duʿāʾ</span></dt>
-<dd>racine d-ʿ-w : appeler, invoquer. Le texte pose une réponse conditionnée à l'appel lui-même (*idhā daʿān* — quand il M'appelle), sans intermédiaire nommé.</dd>
+<dd>racine d-ʿ-w : appeler, invoquer. Le texte pose un exaucement conditionné à l'appel lui-même (*idhā daʿān* — quand il M'appelle), sans intermédiaire nommé.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">رُشْد</span><span class="lex-trl">rushd</span></dt>

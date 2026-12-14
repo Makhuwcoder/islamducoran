@@ -413,7 +413,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:34"
    ar="فَاسْتَجَابَ لَهُ رَبُّهُ فَصَرَفَ عَنْهُ كَيْدَهُنَّ ۚ إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ"
    trl="Fa-staǰāba lahu rabbuhu fa-ṣarafa ʿanhu kaydahunna innahu huwa s-samīʿu l-ʿalīm"
-   trad="Son Rabb lui répondit alors, et détourna de lui leur manœuvre — Il est, Lui, as-Samīʿ, al-ʿAlīm."
+   trad="Son Rabb l'exauça alors, et détourna de lui leur manœuvre — Il est, Lui, as-Samīʿ, al-ʿAlīm."
 %}
 
 <div class="notes-lexicales">
@@ -421,7 +421,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-staǰāba lahu</span></dt>
-<dd>racine *j-w-b* (répondre), forme X : la réponse d'Allaah à l'invocation qui précède immédiatement.</dd>
+<dd>racine *j-w-b* (exaucer), forme X : l'exaucement par Allaah à l'invocation qui précède immédiatement.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ṣarafa ʿanhu kaydahunna</span></dt>

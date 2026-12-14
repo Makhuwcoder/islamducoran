@@ -20,7 +20,7 @@ methode: "Dit / Non-dit / Inférence"
 
 | Réf. | Titre thématique |
 |------|-------------------|
-| S.37:75 | Nūḥ a appelé — « combien excellents sont ceux qui répondent » |
+| S.37:75 | Nūḥ a appelé — « combien excellents sont ceux qui exaucent » |
 | S.37:76–77 | Sauvé de la détresse immense, secouru contre le peuple démenteur |
 | S.37:78–81 | Premier refrain : mémoire laissée, paix, rétribution, serviteur croyant |
 | S.37:82 | Les autres, noyés |
@@ -48,13 +48,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Nūḥ, secouru de la détresse immense · S37:75–82
 
-### S.37:75 · Nūḥ a appelé — « combien excellents sont ceux qui répondent »
+### S.37:75 · Nūḥ a appelé — « combien excellents sont ceux qui exaucent »
 
 {% include verset.html
    ref="S.37:75"
    ar="وَلَقَدْ نَادَانَا نُوحٌ فَلَنِعْمَ الْمُجِيبُونَ"
    trl="Wa-la-qad nādānā nūḥun fa-la-niʿma l-mujībūn"
-   trad="Et Nūḥ Nous a certes appelés (nādānā) — et combien excellents sont ceux qui répondent (al-mujībūn) !"
+   trad="Et Nūḥ Nous a certes appelés (nādānā) — et combien excellents sont ceux qui exaucent (al-mujībūn) !"
 %}
 
 <div class="notes-lexicales">
@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">nādānā … al-mujībūn</span></dt>
-<dd>*nādā*, racine *n-d-w/n-d-y* : appeler à voix portée, interpeller de loin. *Al-mujībūn*, racine *j-w-b* (répondre), au pluriel d'emphase dans une formule d'éloge (*fa-niʿma*, « combien excellent est ») — première occurrence de cette construction d'éloge. **Non-dit** : ce seul verset ne détaille pas le contenu de cet appel ; le verset suivant en nomme l'issue (le sauvetage), non la teneur exacte des mots de Nūḥ.</dd>
+<dd>*nādā*, racine *n-d-w/n-d-y* : appeler à voix portée, interpeller de loin. *Al-mujībūn*, racine *j-w-b* (exaucer), au pluriel d'emphase dans une formule d'éloge (*fa-niʿma*, « combien excellent est ») — première occurrence de cette construction d'éloge. **Non-dit** : ce seul verset ne détaille pas le contenu de cet appel ; le verset suivant en nomme l'issue (le sauvetage), non la teneur exacte des mots de Nūḥ.</dd>
 </div>
 </dl>
 </div>

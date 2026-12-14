@@ -27,7 +27,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.3:188 | Se réjouir d'être loué pour ce qu'on n'a pas fait |
 | S.3:189–191 | Les signes de la création pour les *ūlū l-albāb* |
 | S.3:192–194 | L'invocation des *ūlū l-albāb* (suite) |
-| S.3:195 | La réponse d'Allaah à l'invocation |
+| S.3:195 | L'exaucement de l'invocation par Allaah |
 | S.3:196–198 | L'aisance passagère des *kāfirūn*, les jardins des *muttaqīn* |
 | S.3:199 | Ceux des Gens du Livre qui croient |
 | S.3:200 | Clôture — *ṣabr*, *muṣābara*, *ribāṭ*, *taqwā* |
@@ -247,13 +247,13 @@ methode: "Dit / Non-dit / Inférence"
 <a href="#top-fiche" class="callout-back">↑ Haut de fiche</a>
 </div>
 
-<h2 id="s3-195">La réponse d'Allaah à leur invocation · S3:195</h2>
+<h2 id="s3-195">L'exaucement de leur invocation par Allaah · S3:195</h2>
 
 {% include verset.html
    ref="S.3:195"
    ar="فَٱسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّى لَآ أُضِيعُ عَمَلَ عَـٰمِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ ۖ بَعْضُكُم مِّنۢ بَعْضٍ ۖ فَٱلَّذِينَ هَاجَرُوا۟ وَأُخْرِجُوا۟ مِن دِيَـٰرِهِمْ وَأُوذُوا۟ فِى سَبِيلِى وَقَـٰتَلُوا۟ وَقُتِلُوا۟ لَأُكَفِّرَنَّ عَنْهُمْ سَيِّـَٔاتِهِمْ وَلَأُدْخِلَنَّهُمْ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ثَوَابًا مِّنْ عِندِ ٱللَّهِ ۗ وَٱللَّهُ عِندَهُۥ حُسْنُ ٱلثَّوَابِ"
    trl="Fa-stajāba lahum rabbuhum annī lā uḍīʿu ʿamala ʿāmilin minkum min dhakarin aw unthā — baʿḍukum min baʿḍ — fa-lladhīna hājarū wa-ukhrijū min diyārihim wa-ūdhū fī sabīlī wa-qātalū wa-qutilū la-ukaffiranna ʿanhum sayyiʾātihim wa-la-udkhilannahum jannātin tajrī min taḥtihā l-anhāru thawāban min ʿindi llāh — wa-llāhu ʿindahu ḥusnu l-thawāb"
-   trad="Leur Rabb leur a répondu : « Je ne laisse se perdre l'œuvre d'aucun agissant parmi vous, homme ou femme — vous relevez les uns des autres. Ceux qui ont émigré, qui ont été expulsés de leurs demeures, qui ont subi un tort sur Mon chemin, qui ont combattu et ont été tués, J'effacerai certainement leurs mauvaises actions, et Je les ferai certainement entrer dans des jardins sous lesquels coulent les rivières, en rétribution venant d'Allaah — auprès d'Allaah se trouve la plus belle des rétributions. »"
+   trad="Leur Rabb les a exaucés : « Je ne laisse se perdre l'œuvre d'aucun agissant parmi vous, homme ou femme — vous relevez les uns des autres. Ceux qui ont émigré, qui ont été expulsés de leurs demeures, qui ont subi un tort sur Mon chemin, qui ont combattu et ont été tués, J'effacerai certainement leurs mauvaises actions, et Je les ferai certainement entrer dans des jardins sous lesquels coulent les rivières, en rétribution venant d'Allaah — auprès d'Allaah se trouve la plus belle des rétributions. »"
 %}
 
 <div class="notes-lexicales">
@@ -261,7 +261,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-ar">ٱسْتَجَابَ</span><span class="lex-trl">istajāba</span></dt>
-<dd>même racine j-w-b que S3:172 et le titre de la Sourate 2, <em>Al-Ijāba</em> : réponse directe d'Allaah à l'invocation qui précède.</dd>
+<dd>même racine j-w-b que S3:172 et le titre de la Sourate 2, <em>Al-Ijāba</em> : exaucement direct, par Allaah, de l'invocation qui précède.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">بَعْضُكُم مِّنۢ بَعْضٍ</span><span class="lex-trl">baʿḍukum min baʿḍ</span></dt>
