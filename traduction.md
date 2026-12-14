@@ -816,6 +816,9 @@ permalink: /traduction/
     <optgroup label="Sourate 86 · Aṭ-Ṭāriq — S86:1–17 (complète)">
       <option value="/etudes/trad-s86-bloc1/">↓ Bloc unique · S86:1–17 — ṭāriq · najm thāqib · nafs/ḥāfiẕ · māʾ dāfiq · ṣulb/tarāʾib · rajʿ (écho intra-sourate) · qawl faṣl · kayd</option>
     </optgroup>
+    <optgroup label="Sourate 87 · Al-Aʿlā — S87:1–19 (complète)">
+      <option value="/etudes/trad-s87-bloc1/">↓ Bloc unique · S87:1–19 — al-Aʿlā · khalaqa/sawwā/qaddara/hadā · récitation sans oubli · facilité · purification/ṣalāt · ici-bas et l'Ākhira · feuillets d'Ibrāhīm et Mūsā</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -913,6 +916,7 @@ permalink: /traduction/
     <option value="/sourate/84/">↓ Sourate 84 · Al-Inshiqāq — S84:1–25 (complète)</option>
     <option value="/sourate/85/">↓ Sourate 85 · Al-Burūj — S85:1–22 (complète)</option>
     <option value="/sourate/86/">↓ Sourate 86 · Aṭ-Ṭāriq — S86:1–17 (complète)</option>
+    <option value="/sourate/87/">↓ Sourate 87 · Al-Aʿlā — S87:1–19 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
