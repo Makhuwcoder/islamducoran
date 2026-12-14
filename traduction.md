@@ -825,6 +825,12 @@ permalink: /traduction/
     <optgroup label="Sourate 89 · Al-Fajr — S89:1–30 (complète)">
       <option value="/etudes/trad-s89-bloc1/">↓ Bloc unique · S89:1–30 — fajr · qasam (shafʿ/watr) · ʿĀd/Iram/Thamūd/Firʿawn · mirṣād · jāʾa rabbuka (crux majeur) · nafs muṭmaʾinna</option>
     </optgroup>
+    <optgroup label="Sourate 90 · Al-Balad — S90:1–20 (complète)">
+      <option value="/etudes/trad-s90-bloc1/">↓ Bloc unique · S90:1–20 — serment par la cité · insān créé dans le kabad · al-ʿaqaba · fakku raqaba · aṣḥāb al-maymana/al-mashʾama</option>
+    </optgroup>
+    <optgroup label="Sourate 90 · Al-Balad — S90:1–20 (complète)">
+      <option value="/etudes/trad-s90-bloc1/">↓ Bloc unique · S90:1–20 — serment par la cité · insān créé dans le kabad · al-ʿaqaba · fakku raqaba · aṣḥāb al-maymana/al-mashʾama</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -925,6 +931,8 @@ permalink: /traduction/
     <option value="/sourate/87/">↓ Sourate 87 · Al-Aʿlā — S87:1–19 (complète)</option>
     <option value="/sourate/88/">↓ Sourate 88 · Al-Ghāshiya — S88:1–26 (complète)</option>
     <option value="/sourate/89/">↓ Sourate 89 · Al-Fajr — S89:1–30 (complète)</option>
+    <option value="/sourate/90/">↓ Sourate 90 · Al-Balad — S90:1–20 (complète)</option>
+    <option value="/sourate/90/">↓ Sourate 90 · Al-Balad — S90:1–20 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
