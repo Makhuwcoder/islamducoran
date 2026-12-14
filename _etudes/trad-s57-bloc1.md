@@ -611,7 +611,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.57:25"
    ar="لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنْزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنْزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ وَلِيَعْلَمَ اللَّهُ مَنْ يَنْصُرُهُ وَرُسُلَهُ بِالْغَيْبِ ۚ إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ"
    trl="La-qad arsalnā rusulanā bi-l-bayyināti wa-anzalnā maʿahumu l-kitāba wa-l-mīzāna li-yaqūma n-nāsu bi-l-qisṭi wa-anzalnā l-ḥadīda fīhi baʾsun shadīdun wa-manāfiʿu li-n-nāsi wa-li-yaʿlama llāhu man yanṣuruhu wa-rusulahu bi-l-ghaybi inna llāha qawiyyun ʿazīz."
-   trad="Nous avons assurément envoyé Nos rusul avec des preuves manifestes (al-bayyināt), et avons fait descendre avec eux le Kitāb et al-mīzān (la balance, la juste mesure), afin que les gens se tiennent dans l'équité (al-qisṭ). Et Nous avons fait descendre al-ḥadīd (le fer) — il s'y trouve une force redoutable, et des utilités pour les gens — et afin qu'Allaah distingue qui Le soutient, Lui et Ses rusul, sans [L']avoir vu (bi-l-ghayb). Allaah est assurément Qawiyy (pleinement fort), al-ʿAzīz."
+   trad="Nous avons assurément envoyé Nos rusul avec des preuves manifestes (al-bayyināt), et avons fait descendre avec eux le Kitāb et al-mīzān (la balance, la juste mesure), afin que les humains se tiennent dans l'équité (al-qisṭ). Et Nous avons fait descendre al-ḥadīd (le fer) — il s'y trouve une force redoutable, et des utilités pour les humains — et afin qu'Allaah distingue qui Le soutient, Lui et Ses rusul, sans [L']avoir vu (bi-l-ghayb). Allaah est assurément Qawiyy (pleinement fort), al-ʿAzīz."
 %}
 
 <div class="notes-lexicales">

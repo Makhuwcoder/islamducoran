@@ -547,7 +547,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.35:45"
    ar="وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِمَا كَسَبُوا مَا تَرَكَ عَلَىٰ ظَهْرِهَا مِنْ دَابَّةٍ وَلَٰكِنْ يُؤَخِّرُهُمْ إِلَىٰ أَجَلٍ مُسَمًّى ۖ فَإِذَا جَاءَ أَجَلُهُمْ فَإِنَّ اللَّهَ كَانَ بِعِبَادِهِ بَصِيرًا"
    trl="Wa-law yuʾākhidhu llāhu n-nāsa bimā kasabū mā taraka ʿalā ẕahrihā min dābbatin wa-lākin yuʾakhkhiruhum ilā ajalin musamman fa-idhā jāʾa ajaluhum fa-inna llāha kāna bi-ʿibādihi baṣīrā"
-   trad="Et si Allaah saisissait (yuʾākhidh) les gens pour ce qu'ils ont acquis (kasabū), Il ne laisserait, sur son dos [celui de la terre], aucune dābba — mais Il les diffère (yuʾakhkhiruhum) jusqu'à un terme fixé (ajal musamma). Puis, quand leur terme vient, Allaah est certes, de Ses ʿibād, Baṣīr."
+   trad="Et si Allaah saisissait (yuʾākhidh) les humains pour ce qu'ils ont acquis (kasabū), Il ne laisserait, sur son dos [celui de la terre], aucune dābba — mais Il les diffère (yuʾakhkhiruhum) jusqu'à un terme fixé (ajal musamma). Puis, quand leur terme vient, Allaah est certes, de Ses ʿibād, Baṣīr."
 %}
 
 <div class="notes-lexicales">

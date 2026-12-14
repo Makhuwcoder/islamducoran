@@ -112,7 +112,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:38"
    ar="وَاتَّبَعْتُ مِلَّةَ آبَائِي إِبْرَاهِيمَ وَإِسْحَاقَ وَيَعْقُوبَ ۚ مَا كَانَ لَنَا أَنْ نُشْرِكَ بِاللَّهِ مِنْ شَيْءٍ ۚ ذَٰلِكَ مِنْ فَضْلِ اللَّهِ عَلَيْنَا وَعَلَى النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ"
    trl="Wa-ttabaʿtu millata ābāʾī ibrāhīma wa-isḥāqa wa-yaʿqūba mā kāna lanā an nushrika bi-llāhi min shayʾin dhālika min faḍli llāhi ʿalaynā wa-ʿalā n-nāsi wa-lākinna akthara n-nāsi lā yashkurūn"
-   trad="« Et j'ai suivi la voie de mes pères (*ābāʾī*), Ibrāhīm, Isḥāq et Yaʿqūb — il ne nous convenait pas d'associer (*nushrika*) quoi que ce soit à Allaah : cela relève de la faveur (*faḍl*) d'Allaah sur nous et sur les gens, mais la plupart des gens ne sont pas reconnaissants (*lā yashkurūn*). »"
+   trad="« Et j'ai suivi la voie de mes pères (*ābāʾī*), Ibrāhīm, Isḥāq et Yaʿqūb — il ne nous convenait pas d'associer (*nushrika*) quoi que ce soit à Allaah : cela relève de la faveur (*faḍl*) d'Allaah sur nous et sur les humains, mais la plupart des humains ne sont pas reconnaissants (*lā yashkurūn*). »"
 %}
 
 <div class="notes-lexicales">
@@ -175,7 +175,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:40"
    ar="مَا تَعْبُدُونَ مِنْ دُونِهِ إِلَّا أَسْمَاءً سَمَّيْتُمُوهَا أَنْتُمْ وَآبَاؤُكُمْ مَا أَنْزَلَ اللَّهُ بِهَا مِنْ سُلْطَانٍ ۚ إِنِ الْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Mā taʿbudūna min dūnihi illā asmāʾan sammaytumūhā antum wa-ābāʾukum mā anzala llāhu bihā min sulṭānin ini l-ḥukmu illā li-llāhi amara allā taʿbudū illā iyyāhu dhālika d-dīnu l-qayyimu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="« Vous ne servez, en dehors de Lui, que des noms que vous avez nommés (*asmāʾan sammaytumūhā*), vous et vos pères — Allaah n'a fait descendre là-dessus aucun *sulṭān*. Le *ḥukm* n'appartient qu'à Allaah : Il a ordonné que vous ne serviez que Lui — tel est le *dīn qayyim*. Mais la plupart des gens ne savent pas. »"
+   trad="« Vous ne servez, en dehors de Lui, que des noms que vous avez nommés (*asmāʾan sammaytumūhā*), vous et vos pères — Allaah n'a fait descendre là-dessus aucun *sulṭān*. Le *ḥukm* n'appartient qu'à Allaah : Il a ordonné que vous ne serviez que Lui — tel est le *dīn qayyim*. Mais la plupart des humains ne savent pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -354,7 +354,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:46"
    ar="يُوسُفُ أَيُّهَا الصِّدِّيقُ أَفْتِنَا فِي سَبْعِ بَقَرَاتٍ سِمَانٍ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌ وَسَبْعِ سُنْبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ لَعَلِّي أَرْجِعُ إِلَى النَّاسِ لَعَلَّهُمْ يَعْلَمُونَ"
    trl="Yūsufu ayyuha ṣ-ṣiddīqu aftinā fī sabʿi baqarātin simānin yaʾkuluhunna sabʿun ʿijāfun wa-sabʿi sunbulātin khuḍrin wa-ukhara yābisātin laʿallī arjiʿu ilā n-nāsi laʿallahum yaʿlamūn"
-   trad="« Yūsuf, ô toi le véridique (*aṣ-ṣiddīq*), éclaire-nous (*aftinā*) sur sept vaches grasses que dévorent sept maigres, et sept épis verts et d'autres desséchés, afin que je retourne vers les gens, afin qu'ils sachent. »"
+   trad="« Yūsuf, ô toi le véridique (*aṣ-ṣiddīq*), éclaire-nous (*aftinā*) sur sept vaches grasses que dévorent sept maigres, et sept épis verts et d'autres desséchés, afin que je retourne vers les humains, afin qu'ils sachent. »"
 %}
 
 <div class="notes-lexicales">

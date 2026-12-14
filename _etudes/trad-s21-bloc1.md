@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.21:1"
    ar="اقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ وَهُمْ فِي غَفْلَةٍ مُعْرِضُونَ"
    trl="Iqtaraba li-n-nāsi ḥisābuhum wa-hum fī ghaflatin muʿriḍūn"
-   trad="Le Compte (*ḥisāb*) des gens s'est approché (*iqtaraba*), tandis qu'ils demeurent dans l'insouciance (*ghafla*), s'en détournant."
+   trad="Le Compte (*ḥisāb*) des humains s'est approché (*iqtaraba*), tandis qu'ils demeurent dans l'insouciance (*ghafla*), s'en détournant."
 %}
 
 <div class="notes-lexicales">

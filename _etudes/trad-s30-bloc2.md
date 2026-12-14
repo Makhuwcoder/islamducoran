@@ -326,7 +326,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:30"
    ar="فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Fa-aqim wajhaka lid-dīni ḥanīfan fiṭrata llāhi llatī faṭara n-nāsa ʿalayhā lā tabdīla li-khalqi llāhi dhālika d-dīnu l-qayyimu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Oriente donc ton visage résolument (wajhaka … ḥanīfan) vers le dīn — [c'est] la fiṭra d'Allaah, celle selon laquelle Il a fait exister les gens (fiṭrata llāhi … faṭara n-nāsa ʿalayhā). Nulle substitution (tabdīl) au khalq d'Allaah. Voilà le dīn al-qayyim (fermement établi) — mais la plupart des gens ne savent pas."
+   trad="Oriente donc ton visage résolument (wajhaka … ḥanīfan) vers le dīn — [c'est] la fiṭra d'Allaah, celle selon laquelle Il a fait exister les humains (fiṭrata llāhi … faṭara n-nāsa ʿalayhā). Nulle substitution (tabdīl) au khalq d'Allaah. Voilà le dīn al-qayyim (fermement établi) — mais la plupart des humains ne savent pas."
 %}
 
 <div class="notes-lexicales">
@@ -390,7 +390,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:33"
    ar="وَإِذَا مَسَّ النَّاسَ ضُرٌّ دَعَوْا رَبَّهُمْ مُنِيبِينَ إِلَيْهِ ثُمَّ إِذَا أَذَاقَهُمْ مِنْهُ رَحْمَةً إِذَا فَرِيقٌ مِنْهُمْ بِرَبِّهِمْ يُشْرِكُونَ"
    trl="Wa-idhā massa n-nāsa ḑurrun daʿaw rabbahum munībīna ilayhi thumma idhā adhāqahum minhu raḥmatan idhā farīqun minhum bi-rabbihim yushrikūn"
-   trad="Et quand un dommage (ḑurr) touche les gens, ils invoquent leur Rabb, munībīna vers Lui — puis, quand Il leur fait goûter une raḥma venue de Lui, voici qu'un groupe d'entre eux associe des partenaires à leur Rabb (yushrikūn)."
+   trad="Et quand un dommage (ḑurr) touche les humains, ils invoquent leur Rabb, munībīna vers Lui — puis, quand Il leur fait goûter une raḥma venue de Lui, voici qu'un groupe d'entre eux associe des partenaires à leur Rabb (yushrikūn)."
 %}
 
 <div class="notes-lexicales">
@@ -459,7 +459,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:36"
    ar="وَإِذَا أَذَقْنَا النَّاسَ رَحْمَةً فَرِحُوا بِهَا ۖ وَإِنْ تُصِبْهُمْ سَيِّئَةٌ بِمَا قَدَّمَتْ أَيْدِيهِمْ إِذَا هُمْ يَقْنَطُونَ"
    trl="Wa-idhā adhaqnā n-nāsa raḥmatan fariḥū bihā wa-in tuṣibhum sayyiʾatun bimā qaddamat aydīhim idhā hum yaqnaṭūn"
-   trad="Et quand Nous faisons goûter aux gens une raḥma, ils s'en réjouissent (fariḥū) — et si un mal (sayyiʾa) les atteint, pour ce que leurs mains ont avancé (qaddamat aydīhim), voici qu'ils sombrent dans le désespoir (yaqnaṭūn)."
+   trad="Et quand Nous faisons goûter aux humains une raḥma, ils s'en réjouissent (fariḥū) — et si un mal (sayyiʾa) les atteint, pour ce que leurs mains ont avancé (qaddamat aydīhim), voici qu'ils sombrent dans le désespoir (yaqnaṭūn)."
 %}
 
 <div class="notes-lexicales">
@@ -535,7 +535,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:39"
    ar="وَمَا آتَيْتُمْ مِنْ رِبًا لِيَرْبُوَ فِي أَمْوَالِ النَّاسِ فَلَا يَرْبُو عِنْدَ اللَّهِ ۖ وَمَا آتَيْتُمْ مِنْ زَكَاةٍ تُرِيدُونَ وَجْهَ اللَّهِ فَأُولَٰئِكَ هُمُ الْمُضْعِفُونَ"
    trl="Wa-mā ātaytum min riban li-yarbuwa fī amwāli n-nāsi fa-lā yarbū ʿinda llāhi wa-mā ātaytum min zakātin turīdūna wajha llāhi fa-ulāʾika humu l-muḑʿifūn"
-   trad="Et ce que vous donnez en ribā pour qu'il croisse (li-yarbuwa) dans les biens des gens — cela ne croît pas ʿinda llāh (auprès d'Allaah, dans Son registre). Et ce que vous donnez en zakāt, visant le wajh d'Allaah — ceux-là sont les muḑʿifūn (ceux dont le bien est réellement multiplié)."
+   trad="Et ce que vous donnez en ribā pour qu'il croisse (li-yarbuwa) dans les biens des humains — cela ne croît pas ʿinda llāh (auprès d'Allaah, dans Son registre). Et ce que vous donnez en zakāt, visant le wajh d'Allaah — ceux-là sont les muḑʿifūn (ceux dont le bien est réellement multiplié)."
 %}
 
 <div class="notes-lexicales">

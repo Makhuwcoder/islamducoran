@@ -410,7 +410,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:17"
    ar="أَفَمَنْ كَانَ عَلَىٰ بَيِّنَةٍ مِنْ رَبِّهِ وَيَتْلُوهُ شَاهِدٌ مِنْهُ وَمِنْ قَبْلِهِ كِتَابُ مُوسَىٰ إِمَامًا وَرَحْمَةً ۚ أُولَٰئِكَ يُؤْمِنُونَ بِهِ ۚ وَمَنْ يَكْفُرْ بِهِ مِنَ الْأَحْزَابِ فَالنَّارُ مَوْعِدُهُ ۚ فَلَا تَكُ فِي مِرْيَةٍ مِنْهُ ۚ إِنَّهُ الْحَقُّ مِنْ رَبِّكَ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ"
    trl="Afa-man kāna ʿalā bayyinatin min rabbihi wa-yatlūhu shāhidun minhu wa-min qablihi kitābu mūsā imāman wa-raḥmatan ulāʾika yuʾminūna bihi wa-man yakfur bihi mina l-aḥzābi fa-n-nāru mawʿiduhu fa-lā taku fī miryatin minhu innahu l-ḥaqqu min rabbika wa-lākinna akthara n-nāsi lā yuʾminūn"
-   trad="Celui qui se tient sur une preuve manifeste (bayyina) venue de son Rabb, que suit un témoin (shāhid) émanant de Lui, et devant qui il y a déjà le Kitāb de Mūsā, guide (imām) et raḥma — [en irait-il de lui comme de celui qui n'a rien de tout cela] ? Ceux-là y croient. Et quiconque, parmi les factions (aḥzāb), en commet le kufr, le Feu est son rendez-vous (mawʿid). Ne sois donc pas dans le doute (mirya) à son sujet : il est le ḥaqq venu de ton Rabb — mais la plupart des gens ne croient pas."
+   trad="Celui qui se tient sur une preuve manifeste (bayyina) venue de son Rabb, que suit un témoin (shāhid) émanant de Lui, et devant qui il y a déjà le Kitāb de Mūsā, guide (imām) et raḥma — [en irait-il de lui comme de celui qui n'a rien de tout cela] ? Ceux-là y croient. Et quiconque, parmi les factions (aḥzāb), en commet le kufr, le Feu est son rendez-vous (mawʿid). Ne sois donc pas dans le doute (mirya) à son sujet : il est le ḥaqq venu de ton Rabb — mais la plupart des humains ne croient pas."
 %}
 
 <div class="notes-lexicales">

@@ -413,7 +413,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:16"
    ar="وَوَرِثَ سُلَيْمَانُ دَاوُودَ ۖ وَقَالَ يَا أَيُّهَا النَّاسُ عُلِّمْنَا مَنْطِقَ الطَّيْرِ وَأُوتِينَا مِنْ كُلِّ شَيْءٍ ۖ إِنَّ هَٰذَا لَهُوَ الْفَضْلُ الْمُبِينُ"
    trl="Wa-waritha sulaymānu dāwūda wa-qāla yā ayyuhā n-nāsu ʿullimnā manṭiqa ṭ-ṭayri wa-ūtīnā min kulli shayʾin inna hādhā la-huwa l-faḍlu l-mubīn"
-   trad="Et Sulaymān hérita de (waritha) Dāwūd, et dit : « Ô vous, les gens (an-nās) ! On nous a enseigné le langage des oiseaux (manṭiqa ṭ-ṭayr), et on nous a donné de toute chose — ceci est assurément la faveur manifeste (al-faḍlu l-mubīn). »"
+   trad="Et Sulaymān hérita de (waritha) Dāwūd, et dit : « Ô vous, les humains (an-nās) ! On nous a enseigné le langage des oiseaux (manṭiqa ṭ-ṭayr), et on nous a donné de toute chose — ceci est assurément la faveur manifeste (al-faḍlu l-mubīn). »"
 %}
 
 <div class="notes-lexicales">

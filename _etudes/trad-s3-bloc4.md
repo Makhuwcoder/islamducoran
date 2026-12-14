@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:110"
    ar="كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِٱلْمَعْرُوفِ وَتَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَتُؤْمِنُونَ بِٱللَّهِ ۗ وَلَوْ ءَامَنَ أَهْلُ ٱلْكِتَـٰبِ لَكَانَ خَيْرًا لَّهُم ۚ مِّنْهُمُ ٱلْمُؤْمِنُونَ وَأَكْثَرُهُمُ ٱلْفَـٰسِقُونَ"
    trl="Kuntum khayra ummatin ukhrijat li-l-nāsi taʾmurūna bi-l-maʿrūfi wa-tanhawna ʿani l-munkari wa-tuʾminūna billāh — wa-law āmana ahlu l-kitābi la-kāna khayran lahum — minhumu l-muʾminūna wa-aktharuhumu l-fāsiqūn"
-   trad="Vous êtes la meilleure umma jamais fait sortir pour les gens : vous ordonnez le maʿrūf, interdisez le munkar, et croyez en Allaah — et si les Ahl al-Kitāb avaient cru, cela aurait certes été meilleur pour eux ; parmi eux il y a des muʾminūn, mais la plupart d'entre eux sont fāsiqūn."
+   trad="Vous êtes la meilleure umma jamais fait sortir pour les humains : vous ordonnez le maʿrūf, interdisez le munkar, et croyez en Allaah — et si les Ahl al-Kitāb avaient cru, cela aurait certes été meilleur pour eux ; parmi eux il y a des muʾminūn, mais la plupart d'entre eux sont fāsiqūn."
 %}
 
 <div class="callout callout--avertissement">

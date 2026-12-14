@@ -282,7 +282,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:144"
    ar="وَمِنَ الْإِبِلِ اثْنَيْنِ وَمِنَ الْبَقَرِ اثْنَيْنِ ۗ قُلْ آلذَّكَرَيْنِ حَرَّمَ أَمِ الْأُنْثَيَيْنِ أَمَّا اشْتَمَلَتْ عَلَيْهِ أَرْحَامُ الْأُنْثَيَيْنِ ۖ أَمْ كُنْتُمْ شُهَدَاءَ إِذْ وَصَّاكُمُ اللَّهُ بِهَٰذَا ۚ فَمَنْ أَظْلَمُ مِمَّنِ افْتَرَىٰ عَلَى اللَّهِ كَذِبًا لِيُضِلَّ النَّاسَ بِغَيْرِ عِلْمٍ ۗ إِنَّ اللَّهَ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ"
    trl="Wa-mina l-ibili thnayni wa-mina l-baqari thnayni qul ā-dh-dhakarayni ḥarrama ami l-unthayayni amma shtamalat ʿalayhi arḥāmu l-unthayayni am kuntum shuhadāʾa idh waṣṣākumu llāhu bihādhā fa-man aẓlamu mimmani ftarā ʿalā llāhi kadhiban li-yuḍilla n-nāsa bi-ghayri ʿilmin inna llāha lā yahdi l-qawma ẓ-ẓālimīn"
-   trad="Et du chameau (*ibil*), deux ; et du bœuf (*baqar*), deux. Dis : « Est-ce les deux mâles qu'Il a interdits, ou les deux femelles, ou ce que renferment les matrices des deux femelles ? Ou étiez-vous témoins (*shuhadāʾ*) quand Allaah vous a enjoint (*waṣṣākumu*) cela ? » Qui est plus injuste que celui qui invente (*iftarā*) un mensonge contre Allaah, pour égarer les gens sans savoir ? Allaah ne guide certes pas le peuple des injustes (*aẓ-ẓālimīn*)."
+   trad="Et du chameau (*ibil*), deux ; et du bœuf (*baqar*), deux. Dis : « Est-ce les deux mâles qu'Il a interdits, ou les deux femelles, ou ce que renferment les matrices des deux femelles ? Ou étiez-vous témoins (*shuhadāʾ*) quand Allaah vous a enjoint (*waṣṣākumu*) cela ? » Qui est plus injuste que celui qui invente (*iftarā*) un mensonge contre Allaah, pour égarer les humains sans savoir ? Allaah ne guide certes pas le peuple des injustes (*aẓ-ẓālimīn*)."
 %}
 
 <div class="notes-lexicales">

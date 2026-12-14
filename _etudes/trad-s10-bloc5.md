@@ -40,7 +40,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:104"
    ar="قُلْ يَا أَيُّهَا النَّاسُ إِنْ كُنْتُمْ فِي شَكٍّ مِنْ دِينِي فَلَا أَعْبُدُ الَّذِينَ تَعْبُدُونَ مِنْ دُونِ اللَّهِ وَلَٰكِنْ أَعْبُدُ اللَّهَ الَّذِي يَتَوَفَّاكُمْ ۖ وَأُمِرْتُ أَنْ أَكُونَ مِنَ الْمُؤْمِنِينَ"
    trl="Qul yā ayyuhā n-nāsu in kuntum fī shakkin min dīnī fa-lā aʿbudu lladhīna taʿbudūna min dūni llāhi wa-lākin aʿbudu llāha lladhī yatawaffākum wa-umirtu an akūna mina l-muʾminīn"
-   trad="Dis : « Ô les gens, si vous êtes dans le doute (*shakk*) au sujet de mon *dīn*, alors je ne sers pas ce que vous servez en dehors d'Allaah — mais je sers Allaah, Ce qui vous reprend (*yatawaffākum*) — et il m'a été ordonné d'être du nombre des *muʾminūn*. »"
+   trad="Dis : « Ô les humains, si vous êtes dans le doute (*shakk*) au sujet de mon *dīn*, alors je ne sers pas ce que vous servez en dehors d'Allaah — mais je sers Allaah, Ce qui vous reprend (*yatawaffākum*) — et il m'a été ordonné d'être du nombre des *muʾminūn*. »"
 %}
 
 <div class="notes-lexicales">
@@ -154,7 +154,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:108"
    ar="قُلْ يَا أَيُّهَا النَّاسُ قَدْ جَاءَكُمُ الْحَقُّ مِنْ رَبِّكُمْ ۖ فَمَنِ اهْتَدَىٰ فَإِنَّمَا يَهْتَدِي لِنَفْسِهِ ۖ وَمَنْ ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۖ وَمَا أَنَا عَلَيْكُمْ بِوَكِيلٍ"
    trl="Qul yā ayyuhā n-nāsu qad jāʾakumu l-ḥaqqu min rabbikum fa-mani htadā fa-innamā yahtadī li-nafsihi wa-man ḍalla fa-innamā yaḍillu ʿalayhā wa-mā anā ʿalaykum bi-wakīl"
-   trad="Dis : « Ô les gens, le *ḥaqq* vous est certes venu de votre Rabb — quiconque se laisse guider (*ihtadā*) ne se guide que pour son propre *nafs*, et quiconque s'égare (*ḍalla*) ne s'égare qu'à ses propres dépens — et je ne suis pas, sur vous, un *wakīl*. »"
+   trad="Dis : « Ô les humains, le *ḥaqq* vous est certes venu de votre Rabb — quiconque se laisse guider (*ihtadā*) ne se guide que pour son propre *nafs*, et quiconque s'égare (*ḍalla*) ne s'égare qu'à ses propres dépens — et je ne suis pas, sur vous, un *wakīl*. »"
 %}
 
 <div class="notes-lexicales">

@@ -338,7 +338,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.45:20"
    ar="هَٰذَا بَصَائِرُ لِلنَّاسِ وَهُدًى وَرَحْمَةٌ لِقَوْمٍ يُوقِنُونَ"
    trl="Hādhā baṣāʾiru li-n-nāsi wa-hudan wa-raḥmatun li-qawmin yūqinūn."
-   trad="Ceci est, pour les gens, des baṣāʾir (clartés de perception) — et hudā et raḥma pour un peuple qui sait avec pleine certitude."
+   trad="Ceci est, pour les humains, des baṣāʾir (clartés de perception) — et hudā et raḥma pour un peuple qui sait avec pleine certitude."
 %}
 
 <div class="notes-lexicales">
@@ -465,7 +465,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.45:25-27"
    ar="وَإِذَا تُتْلَىٰ عَلَيْهِمْ آيَاتُنَا بَيِّنَاتٍ مَا كَانَ حُجَّتَهُمْ إِلَّا أَنْ قَالُوا ائْتُوا بِآبَائِنَا إِنْ كُنْتُمْ صَادِقِينَ ۝ قُلِ اللَّهُ يُحْيِيكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يَجْمَعُكُمْ إِلَىٰ يَوْمِ الْقِيَامَةِ لَا رَيْبَ فِيهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ ۝ وَلِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۚ وَيَوْمَ تَقُومُ السَّاعَةُ يَوْمَئِذٍ يَخْسَرُ الْمُبْطِلُونَ"
    trl="Wa-idhā tutlā ʿalayhim āyātunā bayyinātin mā kāna ḥujjatahum illā an qālū ītū bi-ābāʾinā in kuntum ṣādiqīn. Quli llāhu yuḥyīkum thumma yumītukum thumma yajmaʿukum ilā yawmi l-qiyāmati lā rayba fīhi wa-lākinna akthara n-nāsi lā yaʿlamūn. Wa-li-llāhi mulku s-samāwāti wa-l-arḑi wa-yawma taqūmu s-sāʿatu yawmaʾidhin yakhsaru l-mubṭilūn."
-   trad="Et quand on leur récite Nos āyāt manifestes (bayyināt), leur seul argument (ḥujja) est de dire : « Faites venir nos pères, si vous êtes véridiques ! » Dis : « Allaah vous donne la vie, puis vous donne la mort, puis vous rassemble vers le Jour de la Résurrection, sans aucun doute (rayb) possible à son sujet » — mais la plupart des gens ne savent pas. Et à Allaah [appartient] la royauté (mulk) des cieux et de la terre. Et le jour où l'Heure se lèvera, ce jour-là, ceux qui s'attachent au bāṭil (al-mubṭilūn) seront en perte."
+   trad="Et quand on leur récite Nos āyāt manifestes (bayyināt), leur seul argument (ḥujja) est de dire : « Faites venir nos pères, si vous êtes véridiques ! » Dis : « Allaah vous donne la vie, puis vous donne la mort, puis vous rassemble vers le Jour de la Résurrection, sans aucun doute (rayb) possible à son sujet » — mais la plupart des humains ne savent pas. Et à Allaah [appartient] la royauté (mulk) des cieux et de la terre. Et le jour où l'Heure se lèvera, ce jour-là, ceux qui s'attachent au bāṭil (al-mubṭilūn) seront en perte."
 %}
 
 <div class="notes-lexicales">

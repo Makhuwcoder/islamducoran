@@ -307,7 +307,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.5:97"
    ar="۞ جَعَلَ اللَّهُ الْكَعْبَةَ الْبَيْتَ الْحَرَامَ قِيَامًا لِلنَّاسِ وَالشَّهْرَ الْحَرَامَ وَالْهَدْيَ وَالْقَلَائِدَ ۚ ذَٰلِكَ لِتَعْلَمُوا أَنَّ اللَّهَ يَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَأَنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ"
    trl="Jaʿala llāhu l-Kaʿbata l-bayta l-ḥarāma qiyāman li-n-nāsi wa-sh-shahra l-ḥarāma wa-l-hadya wa-l-qalāʾida — dhālika li-taʿlamū anna llāha yaʿlamu mā fi s-samāwāti wa-mā fi l-arḍi wa-anna llāha bi-kulli shayʾin ʿalīm"
-   trad="Allaah a fait de la Kaʿba, la Maison sacrée, un point d'appui stable (*qiyāman*) pour les gens, ainsi que du mois sacré, de l'offrande (*al-hady*) et des guirlandes qui la signalent (*al-qalāʾid*) — cela, afin que vous sachiez qu'Allaah sait ce qui est dans les cieux et ce qui est sur la terre, et qu'Allaah est, de toute chose, connaissant (*ʿalīm*)."
+   trad="Allaah a fait de la Kaʿba, la Maison sacrée, un point d'appui stable (*qiyāman*) pour les humains, ainsi que du mois sacré, de l'offrande (*al-hady*) et des guirlandes qui la signalent (*al-qalāʾid*) — cela, afin que vous sachiez qu'Allaah sait ce qui est dans les cieux et ce qui est sur la terre, et qu'Allaah est, de toute chose, connaissant (*ʿalīm*)."
 %}
 
 <div class="notes-lexicales">

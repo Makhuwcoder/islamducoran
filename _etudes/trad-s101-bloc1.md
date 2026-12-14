@@ -70,7 +70,7 @@ Sourate mecquoise. Trois mouvements resserrés : triple nomination d'*al-Qāriʿ
    ref="S.101:4-5"
    ar="يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ ۝ وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ"
    trl="Yawma yakūnu n-nāsu ka-l-farāshi l-mabthūth — wa takūnu l-jibālu ka-l-ʿihni l-manfūsh."
-   trad="Le jour où les gens seront comme des papillons dispersés (ka-l-farāshi l-mabthūth) — et où les montagnes seront comme de la laine cardée (ka-l-ʿihni l-manfūsh)."
+   trad="Le jour où les humains seront comme des papillons dispersés (ka-l-farāshi l-mabthūth) — et où les montagnes seront comme de la laine cardée (ka-l-ʿihni l-manfūsh)."
 %}
 
 <div class="notes-lexicales">

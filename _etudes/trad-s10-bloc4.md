@@ -587,7 +587,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:99"
    ar="وَلَوْ شَاءَ رَبُّكَ لَآمَنَ مَنْ فِي الْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنْتَ تُكْرِهُ النَّاسَ حَتَّىٰ يَكُونُوا مُؤْمِنِينَ"
    trl="Wa-law shāʾa rabbuka la-āmana man fi l-arḑi kulluhum jamīʿan — a-fa-anta tukrihu n-nāsa ḥattā yakūnū muʾminīn"
-   trad="Et si ton Rabb l'avait voulu (*law shāʾa*), tous ceux qui sont sur la terre auraient cru, absolument tous — est-ce donc toi qui contraindrais (*tukrihu*) les gens jusqu'à ce qu'ils soient croyants ?"
+   trad="Et si ton Rabb l'avait voulu (*law shāʾa*), tous ceux qui sont sur la terre auraient cru, absolument tous — est-ce donc toi qui contraindrais (*tukrihu*) les humains jusqu'à ce qu'ils soient croyants ?"
 %}
 
 {% include verset.html

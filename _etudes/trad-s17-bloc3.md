@@ -554,7 +554,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:60"
    ar="وَإِذْ قُلْنَا لَكَ إِنَّ رَبَّكَ أَحَاطَ بِالنَّاسِ ۚ وَمَا جَعَلْنَا الرُّؤْيَا الَّتِي أَرَيْنَاكَ إِلَّا فِتْنَةً لِلنَّاسِ وَالشَّجَرَةَ الْمَلْعُونَةَ فِي الْقُرْآنِ ۚ وَنُخَوِّفُهُمْ فَمَا يَزِيدُهُمْ إِلَّا طُغْيَانًا كَبِيرًا"
    trl="Wa-idh qulnā laka inna rabbaka aḥāṭa bi-n-nāsi wa-mā jaʿalnā r-ruʾyā llatī araynāka illā fitnatan li-n-nāsi wa-sh-shajarata l-malʿūnata fi l-qurʾāni wa-nukhawwifuhum fa-mā yazīduhum illā ṭughyānan kabīrā"
-   trad="Et [souviens-toi] quand Nous t'avons dit : « Ton Rabb embrasse (aḥāṭa) [par Sa science] les gens » — et Nous n'avons fait de la vision (ar-ruʾyā) que Nous t'avons montrée qu'une épreuve (fitna) pour les gens, tout comme l'arbre maudit (ash-shajaratu l-malʿūna) mentionné dans ce Qurʾān — et Nous les mettons en garde (nukhawwifuhum), mais cela ne fait qu'accroître en eux une transgression immense (ṭughyānan kabīrā)."
+   trad="Et [souviens-toi] quand Nous t'avons dit : « Ton Rabb embrasse (aḥāṭa) [par Sa science] les humains » — et Nous n'avons fait de la vision (ar-ruʾyā) que Nous t'avons montrée qu'une épreuve (fitna) pour les humains, tout comme l'arbre maudit (ash-shajaratu l-malʿūna) mentionné dans ce Qurʾān — et Nous les mettons en garde (nukhawwifuhum), mais cela ne fait qu'accroître en eux une transgression immense (ṭughyānan kabīrā)."
 %}
 
 <div class="notes-lexicales">

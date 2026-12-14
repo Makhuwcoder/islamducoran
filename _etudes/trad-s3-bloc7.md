@@ -135,7 +135,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:187"
    ar="وَإِذْ أَخَذَ ٱللَّهُ مِيثَـٰقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ فَنَبَذُوهُ وَرَآءَ ظُهُورِهِمْ وَٱشْتَرَوْا۟ بِهِۦ ثَمَنًا قَلِيلًا ۖ فَبِئْسَ مَا يَشْتَرُونَ"
    trl="Wa-idh akhadha llāhu mīthāqa lladhīna ūtu l-kitāba la-tubayyinunnahu li-l-nāsi wa-lā taktumūnahu fa-nabadhūhu warāʾa ẓuhūrihim wa-shtaraw bihi thamanan qalīlan — fa-biʾsa mā yashtarūn"
-   trad="Et lorsqu'Allaah a pris l'engagement de ceux à qui le Kitāb a été donné : « Vous le rendrez certainement manifeste aux gens, et vous ne le dissimulerez pas » — ils l'ont alors jeté derrière leur dos, et l'ont échangé contre un prix dérisoire : quel détestable échange."
+   trad="Et lorsqu'Allaah a pris l'engagement de ceux à qui le Kitāb a été donné : « Vous le rendrez certainement manifeste aux humains, et vous ne le dissimulerez pas » — ils l'ont alors jeté derrière leur dos, et l'ont échangé contre un prix dérisoire : quel détestable échange."
 %}
 
 <div class="notes-lexicales">

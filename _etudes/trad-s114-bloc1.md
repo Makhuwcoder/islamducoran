@@ -40,7 +40,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.114:1"
    ar="قُلْ أَعُوذُ بِرَبِّ النَّاسِ"
    trl="Qul aʿūdhu bi-rabbi n-nās."
-   trad="Dis : « Je cherche refuge (aʿūdhu) auprès du Rabb des gens (an-nās) —"
+   trad="Dis : « Je cherche refuge (aʿūdhu) auprès du Rabb des humains (an-nās) —"
 %}
 
 <div class="notes-lexicales">
@@ -68,7 +68,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.114:2"
    ar="مَلِكِ النَّاسِ"
    trl="Maliki n-nās."
-   trad="— Malik des gens —"
+   trad="— Malik des humains —"
 %}
 
 <div class="notes-lexicales">
@@ -92,7 +92,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.114:3"
    ar="إِلَٰهِ النَّاسِ"
    trl="Ilāhi n-nās."
-   trad="— Ilāh des gens."
+   trad="— Ilāh des humains."
 %}
 
 <div class="notes-lexicales">
@@ -137,7 +137,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.114:5"
    ar="الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ"
    trl="Alladhī yuwaswisu fī ṣudūri n-nās."
-   trad="— ce qui insinue (yuwaswisu) dans les poitrines (ṣudūr) des gens —"
+   trad="— ce qui insinue (yuwaswisu) dans les poitrines (ṣudūr) des humains —"
 %}
 
 <div class="notes-lexicales">
@@ -165,7 +165,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.114:6"
    ar="مِنَ الْجِنَّةِ وَالنَّاسِ"
    trl="Mina l-jinnati wa-n-nās."
-   trad="— qu'il vienne du jinn ou des gens. »"
+   trad="— qu'il vienne du jinn ou des humains. »"
 %}
 
 <div class="notes-lexicales">

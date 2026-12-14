@@ -542,7 +542,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:103"
    ar="إِنَّ فِي ذَٰلِكَ لَآيَةً لِمَنْ خَافَ عَذَابَ الْآخِرَةِ ۚ ذَٰلِكَ يَوْمٌ مَجْمُوعٌ لَهُ النَّاسُ وَذَٰلِكَ يَوْمٌ مَشْهُودٌ"
    trl="Inna fī dhālika la-āyatan li-man khāfa ʿadhāba l-ākhirati dhālika yawmun majmūʿun lahu n-nāsu wa-dhālika yawmun mashhūd"
-   trad="En cela, il y a certes un signe pour qui craint le châtiment de l'Ākhira — ce jour-là est un jour où les hommes seront rassemblés (*majmūʿun lahu n-nās*), et ce jour-là est un jour attesté (*mashhūd*)."
+   trad="En cela, il y a certes un signe pour qui craint le châtiment de l'Ākhira — ce jour-là est un jour où les humains seront rassemblés (*majmūʿun lahu n-nās*), et ce jour-là est un jour attesté (*mashhūd*)."
 %}
 
 <div class="notes-lexicales">

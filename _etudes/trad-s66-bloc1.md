@@ -189,7 +189,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.66:6"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنْفُسَكُمْ وَأَهْلِيكُمْ نَارًا وَقُودُهَا النَّاسُ وَالْحِجَارَةُ عَلَيْهَا مَلَائِكَةٌ غِلَاظٌ شِدَادٌ لَا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ"
    trl="Yā ayyuhā lladhīna āmanū qū anfusakum wa-ahlīkum nāran waqūduhā n-nāsu wa-l-ḥijāratu ʿalayhā malāʾikatun ghilāẕun shidādun lā yaʿṣūna llāha mā amarahum wa-yafʿalūna mā yuʾmarūn."
-   trad="Ô vous qui avez cru ! Protégez (qū) vous-mêmes et les vôtres (ahlīkum) d'un Feu dont le combustible (waqūduhā) est les gens et les pierres, sur lequel [veillent] des malāʾika rudes (ghilāẕ) et fermes (shidād), qui ne désobéissent pas à Allaah en ce qu'Il leur a ordonné, et qui font ce qui leur est ordonné."
+   trad="Ô vous qui avez cru ! Protégez (qū) vous-mêmes et les vôtres (ahlīkum) d'un Feu dont le combustible (waqūduhā) est les humains et les pierres, sur lequel [veillent] des malāʾika rudes (ghilāẕ) et fermes (shidād), qui ne désobéissent pas à Allaah en ce qu'Il leur a ordonné, et qui font ce qui leur est ordonné."
 %}
 
 <div class="notes-lexicales">

@@ -386,7 +386,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:124"
    ar="وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِي ۖ قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ"
    trl="*Wa-idhi btalā Ibrāhīma rabbuhu bi-kalimātin fa-atammahunna qāla innī jāʿiluka li-n-nāsi imāman qāla wa-min dhurriyyatī qāla lā yanālu ʿahdī ẓ-ẓālimīn*"
-   trad="Et quand son *Rabb* éprouva Ibrāhīm par des *[kalimāt](#kalimat)* et qu'il les accomplit toutes — Il dit : « Je vais faire de toi un *[imām](#imam)* pour les gens. » — Il dit : « Et parmi ma descendance ? » — Il dit : « Mon *[ʿahd](/etudes/trad-s2-bloc3/#ahd)* n'atteint pas les *ẓālimīn*. »"
+   trad="Et quand son *Rabb* éprouva Ibrāhīm par des *[kalimāt](#kalimat)* et qu'il les accomplit toutes — Il dit : « Je vais faire de toi un *[imām](#imam)* pour les humains. » — Il dit : « Et parmi ma descendance ? » — Il dit : « Mon *[ʿahd](/etudes/trad-s2-bloc3/#ahd)* n'atteint pas les *ẓālimīn*. »"
 %}
 
 <div class="notes-lexicales">
@@ -414,7 +414,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:125"
    ar="وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ۖ وَعَهِدْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ أَن طَهِّرَا بَيْتِيَ لِلطَّائِفِينَ وَالْعَاكِفِينَ وَالرُّكَّعِ السُّجُودِ"
    trl="*Wa-idh jaʿalnā l-bayta mathābatan li-n-nāsi wa-amnan wa-ttakhidhū min maqāmi Ibrāhīma muṣallan wa-ʿahidnā ilā Ibrāhīma wa-Ismāʿīla an ṭahhirā baytiya li-ṭ-ṭāʾifīna wa-l-ʿākifīna wa-r-rukkaʿi s-sujūd*"
-   trad="Et quand Nous avons fait de la Maison une *mathāba* pour les gens et un espace de sécurité — et prenez le *[maqām](#maqam)* d'Ibrāhīm comme *muṣallā* — et Nous avons chargé Ibrāhīm et Ismāʿīl de purifier Ma Maison pour les *[ṭāʾifīn](#taifin)*, les *[ʿākifīn](#akifin)*, et ceux qui font les *[rukūʿ](#rukuu)* et les *[sujūd](#sujud)*."
+   trad="Et quand Nous avons fait de la Maison une *mathāba* pour les humains et un espace de sécurité — et prenez le *[maqām](#maqam)* d'Ibrāhīm comme *muṣallā* — et Nous avons chargé Ibrāhīm et Ismāʿīl de purifier Ma Maison pour les *[ṭāʾifīn](#taifin)*, les *[ʿākifīn](#akifin)*, et ceux qui font les *[rukūʿ](#rukuu)* et les *[sujūd](#sujud)*."
 %}
 
 <div class="notes-lexicales">

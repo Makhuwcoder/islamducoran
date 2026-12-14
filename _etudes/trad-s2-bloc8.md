@@ -367,7 +367,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:213"
    ar="كَانَ النَّاسُ أُمَّةً وَاحِدَةً فَبَعَثَ اللَّهُ النَّبِيِّينَ مُبَشِّرِينَ وَمُنذِرِينَ وَأَنزَلَ مَعَهُمُ الْكِتَابَ بِالْحَقِّ لِيَحْكُمَ بَيْنَ النَّاسِ فِيمَا اخْتَلَفُوا فِيهِ ۚ وَمَا اخْتَلَفَ فِيهِ إِلَّا الَّذِينَ أُوتُوهُ مِن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَاتُ بَغْيًا بَيْنَهُمْ ۖ فَهَدَى اللَّهُ الَّذِينَ آمَنُوا لِمَا اخْتَلَفُوا فِيهِ مِنَ الْحَقِّ بِإِذْنِهِ ۗ وَاللَّهُ يَهْدِي مَن يَشَاءُ إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ"
    trl="Kāna l-nāsu ummatan wāḥidah — fa-baʿatha llāhu l-nabiyyīna mubashshirīna wa-mundhirīn — wa-anzala maʿahumu l-kitāba bi-l-ḥaqqi li-yaḥkuma bayna l-nāsi fīmā khtalafū fīh — wa-mā khtalafa fīhi illā lladhīna ūtūhu min baʿdi mā jāʾathumu l-bayyināt baghyan baynahum — fa-hadā llāhu lladhīna āmanū li-mā khtalafū fīhi mina l-ḥaqqi bi-idhnih — wa-llāhu yahdī man yashāʾu ilā ṣirāṭin mustaqīm"
-   trad="Les gens formaient une ummah unique. Puis Allaah a suscité les nabī-s, porteurs de bonne annonce et avertisseurs, et Il a fait descendre avec eux le Kitāb, porteur du ḥaqq, pour trancher entre les gens ce en quoi ils divergeaient. Or ne divergèrent à ce sujet que ceux à qui il avait été donné, après que les bayyināt leur furent venues — par convoitise rivale entre eux. Alors Allaah a guidé ceux qui ont cru vers ce dont ils divergeaient, du ḥaqq, par Sa permission. Et Allaah guide qui Il veut vers un ṣirāṭ droit."
+   trad="Les humains formaient une ummah unique. Puis Allaah a suscité les nabī-s, porteurs de bonne annonce et avertisseurs, et Il a fait descendre avec eux le Kitāb, porteur du ḥaqq, pour trancher entre les humains ce en quoi ils divergeaient. Or ne divergèrent à ce sujet que ceux à qui il avait été donné, après que les bayyināt leur furent venues — par convoitise rivale entre eux. Alors Allaah a guidé ceux qui ont cru vers ce dont ils divergeaient, du ḥaqq, par Sa permission. Et Allaah guide qui Il veut vers un ṣirāṭ droit."
 %}
 
 {% include verset.html
@@ -567,7 +567,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:219"
    ar="يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ ۖ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ وَإِثْمُهُمَا أَكْبَرُ مِن نَّفْعِهِمَا ۗ وَيَسْأَلُونَكَ مَاذَا يُنفِقُونَ قُلِ الْعَفْوَ ۗ كَذَٰلِكَ يُبَيِّنُ اللَّهُ لَكُمُ الْآيَاتِ لَعَلَّكُمْ تَتَفَكَّرُونَ"
    trl="Yasʾalūnaka ʿani l-khamri wa-l-maysir — qul fīhimā ithmun kabīrun wa-manāfiʿu li-l-nāsi wa-ithmuhumā akbaru min nafʿihimā — wa-yasʾalūnaka mādhā yunfiqūn — qul al-ʿafw — ka-dhālika yubayyinu llāhu lakumu l-āyāti laʿallakum tatafakkarūn"
-   trad="Ils t'interrogent sur le khamr et le maysir. Dis : en eux deux, il y a une faute grave et des bénéfices pour les gens, mais leur faute est plus grave que leur bénéfice. Et ils t'interrogent : que faut-il dépenser ? Dis : le surplus. Ainsi Allaah vous explicite les āyāt, afin que vous réfléchissiez."
+   trad="Ils t'interrogent sur le khamr et le maysir. Dis : en eux deux, il y a une faute grave et des bénéfices pour les humains, mais leur faute est plus grave que leur bénéfice. Et ils t'interrogent : que faut-il dépenser ? Dis : le surplus. Ainsi Allaah vous explicite les āyāt, afin que vous réfléchissiez."
 %}
 
 {% include verset.html

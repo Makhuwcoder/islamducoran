@@ -385,7 +385,7 @@ Répétition exacte de S.2:134. La double occurrence encadre les versets S.2:134
    ref="S.2:143"
    ar="وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ وَيَكُونَ الرَّسُولُ عَلَيْكُمْ شَهِيدًا ۗ وَمَا جَعَلْنَا الْقِبْلَةَ الَّتِي كُنْتَ عَلَيْهَا إِلَّا لِنَعْلَمَ مَنْ يَتَّبِعُ الرَّسُولَ مِمَّنْ يَنْقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِنْ كَانَتْ لَكَبِيرَةً إِلَّا عَلَى الَّذِينَ هَدَى اللَّهُ ۗ وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ ۚ إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَحِيمٌ"
    trl="Wa-ka-dhālika jaʿalnākum ummatan wasaṭan li-takūnū shuhadāʾa ʿalā n-nāsi wa-yakūna r-rasūlu ʿalaykum shahīdan wa-mā jaʿalnā l-qiblata llatī kunta ʿalayhā illā li-naʿlama man yattabiʿu r-rasūla mimman yanqalibu ʿalā ʿaqibayhi wa-in kānat la-kabīratan illā ʿalā lladhīna hadā llāhu wa-mā kāna llāhu li-yuḍīʿa īmānakum inna llāha bi-n-nāsi la-raʾūfun raḥīm"
-   trad="C'est ainsi que Nous vous avons établis communauté wasaṭ, pour que vous soyez shuhadāʾ sur les gens et que le rasūl soit shahīd sur vous. Nous n'avons établi la qibla sur laquelle tu étais que pour savoir qui suit le rasūl et qui retourne sur ses talons. Elle était certes pesante, sauf pour ceux qu'Allaah a guidés. Allaah n'était pas pour laisser se perdre votre īmān. Allaah est, envers les gens, Raʾūf, Raḥīm."
+   trad="C'est ainsi que Nous vous avons établis communauté wasaṭ, pour que vous soyez shuhadāʾ sur les humains et que le rasūl soit shahīd sur vous. Nous n'avons établi la qibla sur laquelle tu étais que pour savoir qui suit le rasūl et qui retourne sur ses talons. Elle était certes pesante, sauf pour ceux qu'Allaah a guidés. Allaah n'était pas pour laisser se perdre votre īmān. Allaah est, envers les humains, Raʾūf, Raḥīm."
 %}
 
 <div class="notes-lexicales">

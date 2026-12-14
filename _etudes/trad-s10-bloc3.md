@@ -97,7 +97,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:44"
    ar="إِنَّ اللَّهَ لَا يَظْلِمُ النَّاسَ شَيْئًا وَلَٰكِنَّ النَّاسَ أَنْفُسَهُمْ يَظْلِمُونَ"
    trl="Inna llāha lā yaẕlimu n-nāsa shayʾan wa-lākinna n-nāsa anfusahum yaẕlimūn"
-   trad="Allaah ne lèse (*yaẕlimu*) en rien les hommes — mais ce sont les hommes qui se lèsent eux-mêmes."
+   trad="Allaah ne lèse (*yaẕlimu*) en rien les humains — mais ce sont les humains qui se lèsent eux-mêmes."
 %}
 
 <div class="notes-lexicales">
@@ -358,7 +358,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:57"
    ar="يَا أَيُّهَا النَّاسُ قَدْ جَاءَتْكُمْ مَوْعِظَةٌ مِنْ رَبِّكُمْ وَشِفَاءٌ لِمَا فِي الصُّدُورِ وَهُدًى وَرَحْمَةٌ لِلْمُؤْمِنِينَ"
    trl="Yā ayyuhā n-nāsu qad jāʾatkum mawʿiẓatun min rabbikum wa-shifāʾun li-mā fī ṣ-ṣudūri wa-hudan wa-raḥmatun li-l-muʾminīn"
-   trad="Ô hommes, un rappel (*mawʿiẓa*) vous est certes venu de votre Rabb, une guérison (*shifāʾ*) pour ce qui est dans les poitrines, une guidance (*hudā*) et une miséricorde (*raḥma*) pour les croyants."
+   trad="Ô humains, un rappel (*mawʿiẓa*) vous est certes venu de votre Rabb, une guérison (*shifāʾ*) pour ce qui est dans les poitrines, une guidance (*hudā*) et une miséricorde (*raḥma*) pour les croyants."
 %}
 
 {% include verset.html
@@ -398,7 +398,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:60"
    ar="وَمَا ظَنُّ الَّذِينَ يَفْتَرُونَ عَلَى اللَّهِ الْكَذِبَ يَوْمَ الْقِيَامَةِ ۗ إِنَّ اللَّهَ لَذُو فَضْلٍ عَلَى النَّاسِ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَشْكُرُونَ"
    trl="Wa-mā ẓannu lladhīna yaftarūna ʿalā llāhi l-kadhiba yawma l-qiyāmati — inna llāha la-dhū faḍlin ʿalā n-nāsi wa-lākinna aktharahum lā yashkurūn"
-   trad="Et quelle est donc la pensée (*ẕann*) de ceux qui forgent le mensonge contre Allaah, au Jour de la Résurrection (*yawm al-qiyāma*) ? — Allaah est certes détenteur de *faḑl* envers les hommes, mais la plupart d'entre eux ne sont pas reconnaissants (*yashkurūn*)."
+   trad="Et quelle est donc la pensée (*ẕann*) de ceux qui forgent le mensonge contre Allaah, au Jour de la Résurrection (*yawm al-qiyāma*) ? — Allaah est certes détenteur de *faḑl* envers les humains, mais la plupart d'entre eux ne sont pas reconnaissants (*yashkurūn*)."
 %}
 
 <div class="notes-lexicales">

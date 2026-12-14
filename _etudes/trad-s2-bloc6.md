@@ -143,7 +143,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:161"
    ar="إِنَّ ٱلَّذِينَ كَفَرُوا۟ وَمَاتُوا۟ وَهُمْ كُفَّارٌ أُو۟لَٰٓئِكَ عَلَيْهِمْ لَعْنَةُ ٱللَّهِ وَٱلْمَلَٰٓئِكَةِ وَٱلنَّاسِ أَجْمَعِينَ"
    trl="Inna lladhīna kafarū wa-mātū wa-hum kuffārun — ulāʾika ʿalayhim laʿnatu llāhi wa-l-malāʾikati wa-l-nāsi ajmaʿīn"
-   trad="Ceux qui ont fait kufr et sont morts en état de kuffār — sur ceux-là repose la laʿna d'Allaah, des malāʾika et des gens, tous ensemble."
+   trad="Ceux qui ont fait kufr et sont morts en état de kuffār — sur ceux-là repose la laʿna d'Allaah, des malāʾika et des humains, tous ensemble."
 %}
 
 <div class="notes-lexicales">
@@ -229,7 +229,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:164"
    ar="إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَٱلْفُلْكِ ٱلَّتِى تَجْرِى فِى ٱلْبَحْرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٍ فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٍ وَتَصْرِيفِ ٱلرِّيَٰحِ وَٱلسَّحَابِ ٱلْمُسَخَّرِ بَيْنَ ٱلسَّمَآءِ وَٱلْأَرْضِ لَءَايَٰتٍ لِّقَوْمٍ يَعْقِلُونَ"
    trl="Inna fī khalqi l-samāwāti wa-l-arḍi wa-khtilāfi l-layli wa-l-nahāri wa-l-fulki llatī tajrī fī l-baḥri bi-mā yanfaʿu l-nāsa wa-mā anzala llāhu mina l-samāʾi min māʾin fa-aḥyā bihi l-arḍa baʿda mawtihā wa-baththa fīhā min kulli dābbatin wa-taṣrīfi l-riyāḥi wa-l-saḥābi l-musakhkhari bayna l-samāʾi wa-l-arḍi la-āyātin li-qawmin yaʿqilūn"
-   trad="Dans la création des cieux et de la terre, l'alternance de la nuit et du jour, les embarcations qui voguent sur la mer avec ce qui profite aux gens, ce qu'Allaah a fait descendre du ciel comme eau — par laquelle Il fait revivre la terre après sa mort et y répand toute espèce de dābba — et la circulation des vents et les nuages assujettis entre le ciel et la terre : assurément des āyāt pour un peuple qui raisonne."
+   trad="Dans la création des cieux et de la terre, l'alternance de la nuit et du jour, les embarcations qui voguent sur la mer avec ce qui profite aux humains, ce qu'Allaah a fait descendre du ciel comme eau — par laquelle Il fait revivre la terre après sa mort et y répand toute espèce de dābba — et la circulation des vents et les nuages assujettis entre le ciel et la terre : assurément des āyāt pour un peuple qui raisonne."
 %}
 
 <div class="notes-lexicales">

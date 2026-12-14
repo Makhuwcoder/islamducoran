@@ -49,7 +49,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:94"
    ar="وَمَا مَنَعَ النَّاسَ أَنْ يُؤْمِنُوا إِذْ جَاءَهُمُ الْهُدَىٰ إِلَّا أَنْ قَالُوا أَبَعَثَ اللَّهُ بَشَرًا رَسُولًا"
    trl="Wa-mā manaʿa n-nāsa an yuʾminū idh jāʾahumu l-hudā illā an qālū a-baʿatha llāhu basharan rasūlā"
-   trad="Et rien n'a empêché les gens de croire, quand la guidance (al-hudā) leur est venue, sinon qu'ils dirent : « Allaah aurait-Il envoyé un être humain (bashar), un rasūl ? »"
+   trad="Et rien n'a empêché les humains de croire, quand la guidance (al-hudā) leur est venue, sinon qu'ils dirent : « Allaah aurait-Il envoyé un être humain (bashar), un rasūl ? »"
 %}
 
 <div class="notes-lexicales">
@@ -365,7 +365,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:106"
    ar="وَقُرْآنًا فَرَقْنَاهُ لِتَقْرَأَهُ عَلَى النَّاسِ عَلَىٰ مُكْثٍ وَنَزَّلْنَاهُ تَنْزِيلًا"
    trl="Wa-qurʾānan faraqnāhu li-taqraʾahu ʿalā n-nāsi ʿalā mukthin wa-nazzalnāhu tanzīlā"
-   trad="Et [c'est] un Qurʾān que Nous avons fractionné (faraqnāhu), pour que tu le récites aux gens avec une progression mesurée (ʿalā mukth) — et Nous l'avons fait descendre par étapes successives (tanzīlā)."
+   trad="Et [c'est] un Qurʾān que Nous avons fractionné (faraqnāhu), pour que tu le récites aux humains avec une progression mesurée (ʿalā mukth) — et Nous l'avons fait descendre par étapes successives (tanzīlā)."
 %}
 
 <div class="notes-lexicales">

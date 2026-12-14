@@ -48,7 +48,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:21"
    ar="وَإِذَا أَذَقْنَا النَّاسَ رَحْمَةً مِنْ بَعْدِ ضَرَّاءَ مَسَّتْهُمْ إِذَا لَهُمْ مَكْرٌ فِي آيَاتِنَا ۚ قُلِ اللَّهُ أَسْرَعُ مَكْرًا ۚ إِنَّ رُسُلَنَا يَكْتُبُونَ مَا تَمْكُرُونَ"
    trl="Wa-idhā adhaqnā n-nāsa raḥmatan min baʿdi ḍarrāʾa massathum idhā lahum makrun fī āyātinā — quli llāhu asraʿu makran — inna rusulanā yaktubūna mā tamkurūn"
-   trad="Et quand Nous faisons goûter aux hommes une miséricorde après une affliction (*ḍarrāʾ*) qui les avait touchés, voici qu’ils usent d’une manœuvre (*makr*) à l’égard de Nos *āyāt*. Dis : « Allaah est plus prompt en manœuvre. » Nos mandatés (*rusulunā*) consignent par écrit ce que vous manœuvrez."
+   trad="Et quand Nous faisons goûter aux humains une miséricorde après une affliction (*ḍarrāʾ*) qui les avait touchés, voici qu’ils usent d’une manœuvre (*makr*) à l’égard de Nos *āyāt*. Dis : « Allaah est plus prompt en manœuvre. » Nos mandatés (*rusulunā*) consignent par écrit ce que vous manœuvrez."
 %}
 
 <div class="notes-lexicales">
@@ -108,7 +108,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:23"
    ar="فَلَمَّا أَنْجَاهُمْ إِذَا هُمْ يَبْغُونَ فِي الْأَرْضِ بِغَيْرِ الْحَقِّ ۗ يَا أَيُّهَا النَّاسُ إِنَّمَا بَغْيُكُمْ عَلَىٰ أَنْفُسِكُمْ ۖ مَتَاعَ الْحَيَاةِ الدُّنْيَا ۖ ثُمَّ إِلَيْنَا مَرْجِعُكُمْ فَنُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُونَ"
    trl="Fa-lammā anjāhum idhā hum yabghūna fi l-arḍi bi-ghayri l-ḥaqqi — yā ayyuhā n-nāsu innamā baghyukum ʿalā anfusikum — matāʿa l-ḥayāti d-dunyā — thumma ilaynā marjiʿukum fa-nunabbiʾukum bi-mā kuntum taʿmalūn"
-   trad="Puis, quand Il les a sauvés, voici qu’ils commettent l’excès (*baghy*) sur la terre, sans droit. Ô hommes, votre excès ne retombe que sur vous-mêmes — jouissance (*matāʿ*) de la vie d’ici-bas — puis c’est vers Nous votre retour, et Nous vous informerons de ce que vous faisiez."
+   trad="Puis, quand Il les a sauvés, voici qu’ils commettent l’excès (*baghy*) sur la terre, sans droit. Ô humains, votre excès ne retombe que sur vous-mêmes — jouissance (*matāʿ*) de la vie d’ici-bas — puis c’est vers Nous votre retour, et Nous vous informerons de ce que vous faisiez."
 %}
 
 <div class="notes-lexicales">
@@ -135,7 +135,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:24"
    ar="إِنَّمَا مَثَلُ الْحَيَاةِ الدُّنْيَا كَمَاءٍ أَنْزَلْنَاهُ مِنَ السَّمَاءِ فَاخْتَلَطَ بِهِ نَبَاتُ الْأَرْضِ مِمَّا يَأْكُلُ النَّاسُ وَالْأَنْعَامُ حَتَّىٰ إِذَا أَخَذَتِ الْأَرْضُ زُخْرُفَهَا وَازَّيَّنَتْ وَظَنَّ أَهْلُهَا أَنَّهُمْ قَادِرُونَ عَلَيْهَا أَتَاهَا أَمْرُنَا لَيْلًا أَوْ نَهَارًا فَجَعَلْنَاهَا حَصِيدًا كَأَنْ لَمْ تَغْنَ بِالْأَمْسِ ۚ كَذَٰلِكَ نُفَصِّلُ الْآيَاتِ لِقَوْمٍ يَتَفَكَّرُونَ"
    trl="Innamā mathalu l-ḥayāti d-dunyā ka-māʾin anzalnāhu mina s-samāʾi fa-khtalaṭa bihi nabātu l-arḍi mimmā yaʾkulu n-nāsu wa-l-anʿām ḥattā idhā akhadhati l-arḍu zukhrufahā wa-zzayyanat wa-ẓanna ahluhā annahum qādirūna ʿalayhā atāhā amrunā laylan aw nahāran fa-jaʿalnāhā ḥaṣīdan ka-an lam taghna bi-l-amsi — kadhālika nufaṣṣilu l-āyāti li-qawmin yatafakkarūn"
-   trad="L’exemple (*mathal*) de la vie d’ici-bas n’est que comme une eau que Nous faisons descendre du ciel, à laquelle se mêle la végétation de la terre dont mangent les hommes et le bétail — jusqu’à ce que, quand la terre a revêtu sa parure (*zukhruf*) et s’est embellie, et que ses habitants pensent qu’ils en ont pleine maîtrise (*qādirūna*), Notre ordre lui vienne, de nuit ou de jour, et que Nous en fassions une moisson fauchée, comme si elle n’avait pas été florissante la veille. C’est ainsi que Nous détaillons les *āyāt* pour un peuple qui réfléchit (*yatafakkarūn*)."
+   trad="L’exemple (*mathal*) de la vie d’ici-bas n’est que comme une eau que Nous faisons descendre du ciel, à laquelle se mêle la végétation de la terre dont mangent les humains et le bétail — jusqu’à ce que, quand la terre a revêtu sa parure (*zukhruf*) et s’est embellie, et que ses habitants pensent qu’ils en ont pleine maîtrise (*qādirūna*), Notre ordre lui vienne, de nuit ou de jour, et que Nous en fassions une moisson fauchée, comme si elle n’avait pas été florissante la veille. C’est ainsi que Nous détaillons les *āyāt* pour un peuple qui réfléchit (*yatafakkarūn*)."
 %}
 
 <div class="notes-lexicales">

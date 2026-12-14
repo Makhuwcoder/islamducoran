@@ -184,7 +184,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:6"
    ar="وَعْدَ اللَّهِ ۖ لَا يُخْلِفُ اللَّهُ وَعْدَهُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Waʿda llāhi lā yukhlifu llāhu waʿdahu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="C'est la promesse (waʿd) d'Allaah — Allaah ne manque jamais à Sa promesse (lā yukhlifu) — mais la plupart des gens ne savent pas."
+   trad="C'est la promesse (waʿd) d'Allaah — Allaah ne manque jamais à Sa promesse (lā yukhlifu) — mais la plupart des humains ne savent pas."
 %}
 
 <div class="notes-lexicales">
@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:8"
    ar="أَوَلَمْ يَتَفَكَّرُوا فِي أَنْفُسِهِمْ ۗ مَا خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا إِلَّا بِالْحَقِّ وَأَجَلٍ مُسَمًّى ۗ وَإِنَّ كَثِيرًا مِنَ النَّاسِ بِلِقَاءِ رَبِّهِمْ لَكَافِرُونَ"
    trl="A-wa-lam yatafakkarū fī anfusihim mā khalaqa llāhu s-samāwāti wa-l-arḑa wa-mā baynahumā illā bi-l-ḥaqqi wa-ajalin musamman wa-inna kathīran mina n-nāsi bi-liqāʾi rabbihim la-kāfirūn"
-   trad="N'ont-ils donc pas réfléchi en eux-mêmes ? Allaah n'a créé les cieux et la terre, et ce qui est entre les deux, qu'avec le ḥaqq et un terme fixé (ajalin musamman) — et beaucoup de gens, de la rencontre (liqāʾ) de leur Rabb, sont certes dans le kufr (kāfirūn)."
+   trad="N'ont-ils donc pas réfléchi en eux-mêmes ? Allaah n'a créé les cieux et la terre, et ce qui est entre les deux, qu'avec le ḥaqq et un terme fixé (ajalin musamman) — et beaucoup d'humains, de la rencontre (liqāʾ) de leur Rabb, sont certes dans le kufr (kāfirūn)."
 %}
 
 <div class="notes-lexicales">

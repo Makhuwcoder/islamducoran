@@ -107,7 +107,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:3"
    ar="وَأَذَانٌ مِنَ اللَّهِ وَرَسُولِهِ إِلَى النَّاسِ يَوْمَ الْحَجِّ الْأَكْبَرِ أَنَّ اللَّهَ بَرِيءٌ مِنَ الْمُشْرِكِينَ ۙ وَرَسُولُهُ ۚ فَإِنْ تُبْتُمْ فَهُوَ خَيْرٌ لَكُمْ ۖ وَإِنْ تَوَلَّيْتُمْ فَاعْلَمُوا أَنَّكُمْ غَيْرُ مُعْجِزِي اللَّهِ ۗ وَبَشِّرِ الَّذِينَ كَفَرُوا بِعَذَابٍ أَلِيمٍ"
    trl="Wa-adhānun mina llāhi wa-rasūlihi ilā n-nāsi yawma l-ḥajji l-akbari anna llāha barīʾun mina l-mushrikīna wa-rasūluhu — fa-in tubtum fa-huwa khayrun lakum wa-in tawallaytum fa-ʿlamū annakum ghayru muʿjizī llāhi — wa-bashshiri lladhīna kafarū bi-ʿadhābin alīm"
-   trad="Et une proclamation (adhān), d'Allaah et de Son rasūl, à l'adresse des hommes, au jour du Ḥajj al-Akbar : Allaah est dégagé (barīʾ) des mushrikūn, et Son rasūl aussi. Si donc vous vous repentez, c'est meilleur pour vous ; et si vous vous détournez, sachez que vous ne pouvez réduire Allaah à l'impuissance. Annonce à ceux qui sont kāfirūn un châtiment douloureux."
+   trad="Et une proclamation (adhān), d'Allaah et de Son rasūl, à l'adresse des humains, au jour du Ḥajj al-Akbar : Allaah est dégagé (barīʾ) des mushrikūn, et Son rasūl aussi. Si donc vous vous repentez, c'est meilleur pour vous ; et si vous vous détournez, sachez que vous ne pouvez réduire Allaah à l'impuissance. Annonce à ceux qui sont kāfirūn un châtiment douloureux."
 %}
 
 <div class="notes-lexicales">

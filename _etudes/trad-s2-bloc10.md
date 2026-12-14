@@ -40,7 +40,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:243"
    ar="أَلَمْ تَرَ إِلَى الَّذِينَ خَرَجُوا مِن دِيَارِهِمْ وَهُمْ أُلُوفٌ حَذَرَ الْمَوْتِ فَقَالَ لَهُمُ اللَّهُ مُوتُوا ثُمَّ أَحْيَاهُمْ ۚ إِنَّ اللَّهَ لَذُو فَضْلٍ عَلَى النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ"
    trl="A-lam tara ilā lladhīna kharajū min diyārihim wa-hum ulūfun ḥadhara l-mawti fa-qāla lahumu llāhu mūtū thumma aḥyāhum — inna llāha la-dhū faḍlin ʿalā l-nāsi wa-lākinna akthara l-nāsi lā yashkurūn"
-   trad="N'as-tu pas considéré ceux qui sont sortis de leurs demeures — ils étaient des milliers — par crainte de la mort ? Allaah leur dit : « Mourez » — puis Il les a fait revivre. Allaah est certes pourvu de faḍl envers les gens, mais la plupart des gens ne reconnaissent pas le bienfait."
+   trad="N'as-tu pas considéré ceux qui sont sortis de leurs demeures — ils étaient des milliers — par crainte de la mort ? Allaah leur dit : « Mourez » — puis Il les a fait revivre. Allaah est certes pourvu de faḍl envers les humains, mais la plupart des humains ne reconnaissent pas le bienfait."
 %}
 
 {% include verset.html
@@ -154,7 +154,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:251"
    ar="فَهَزَمُوهُم بِإِذْنِ اللَّهِ وَقَتَلَ دَاوُودُ جَالُوتَ وَآتَاهُ اللَّهُ الْمُلْكَ وَالْحِكْمَةَ وَعَلَّمَهُ مِمَّا يَشَاءُ ۗ وَلَوْلَا دَفْعُ اللَّهِ النَّاسَ بَعْضَهُم بِبَعْضٍ لَّفَسَدَتِ الْأَرْضُ وَلَٰكِنَّ اللَّهَ ذُو فَضْلٍ عَلَى الْعَالَمِينَ"
    trl="Fa-hazamūhum bi-idhni llāhi wa-qatala dāwūdu jālūta wa-ātāhu llāhu l-mulka wa-l-ḥikmata wa-ʿallamahu mimmā yashāʾ — wa-lawlā dafʿu llāhi l-nāsa baʿḍahum bi-baʿḍin la-fasadati l-arḍu wa-lākinna llāha dhū faḍlin ʿalā l-ʿālamīn"
-   trad="Ils les mirent en déroute par la permission d'Allaah, et Dāwūd tua Jālūt. Allaah lui donna la royauté et la ḥikma, et lui enseigna de ce qu'Il voulut. Et si Allaah ne repoussait pas les gens les uns par les autres, la terre se serait dérèglée — mais Allaah est pourvu de faḍl envers les mondes."
+   trad="Ils les mirent en déroute par la permission d'Allaah, et Dāwūd tua Jālūt. Allaah lui donna la royauté et la ḥikma, et lui enseigna de ce qu'Il voulut. Et si Allaah ne repoussait pas les humains les uns par les autres, la terre se serait dérèglée — mais Allaah est pourvu de faḍl envers les mondes."
 %}
 
 <div class="notes-lexicales">

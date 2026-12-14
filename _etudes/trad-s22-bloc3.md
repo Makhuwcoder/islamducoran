@@ -305,7 +305,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:65"
    ar="أَلَمْ تَرَ أَنَّ اللَّهَ سَخَّرَ لَكُمْ مَا فِي الْأَرْضِ وَالْفُلْكَ تَجْرِي فِي الْبَحْرِ بِأَمْرِهِ وَيُمْسِكُ السَّمَاءَ أَنْ تَقَعَ عَلَى الْأَرْضِ إِلَّا بِإِذْنِهِ ۗ إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَحِيمٌ"
    trl="A-lam tara anna llāha sakhkhara lakum mā fi l-arḍi wa-l-fulka tajrī fi l-baḥri bi-amrihi wa-yumsiku s-samāʾa an taqaʿa ʿalā l-arḍi illā bi-idhnihi inna llāha bi-n-nāsi la-raʾūfun raḥīm"
-   trad="N'as-tu pas vu qu'Allaah vous a assujetti (*sakhkhara*) ce qui est sur la terre, et le navire (*al-fulk*), qui vogue en mer par Son ordre (*bi-amrihi*) ? Et Il retient (*yumsiku*) le ciel pour qu'il ne s'abatte pas sur la terre, si ce n'est par Sa permission (*illā bi-idhnihi*) — Allaah est certes, envers les gens, *Raʾūf*, *Raḥīm*."
+   trad="N'as-tu pas vu qu'Allaah vous a assujetti (*sakhkhara*) ce qui est sur la terre, et le navire (*al-fulk*), qui vogue en mer par Son ordre (*bi-amrihi*) ? Et Il retient (*yumsiku*) le ciel pour qu'il ne s'abatte pas sur la terre, si ce n'est par Sa permission (*illā bi-idhnihi*) — Allaah est certes, envers les humains, *Raʾūf*, *Raḥīm*."
 %}
 
 <div class="notes-lexicales">
@@ -648,7 +648,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:78"
    ar="وَجَاهِدُوا فِي اللَّهِ حَقَّ جِهَادِهِ ۚ هُوَ اجْتَبَاكُمْ وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ ۚ مِلَّةَ أَبِيكُمْ إِبْرَاهِيمَ ۚ هُوَ سَمَّاكُمُ الْمُسْلِمِينَ مِنْ قَبْلُ وَفِي هَٰذَا لِيَكُونَ الرَّسُولُ شَهِيدًا عَلَيْكُمْ وَتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ۚ فَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَاعْتَصِمُوا بِاللَّهِ هُوَ مَوْلَاكُمْ ۖ فَنِعْمَ الْمَوْلَىٰ وَنِعْمَ النَّصِيرُ"
    trl="Wa-jāhidū fi llāhi ḥaqqa jihādihi huwa jtabākum wa-mā jaʿala ʿalaykum fi d-dīni min ḥarajin millata abīkum ibrāhīma huwa sammākumu l-muslimīna min qablu wa-fī hādhā li-yakūna r-rasūlu shahīdan ʿalaykum wa-takūnū shuhadāʾa ʿalā n-nāsi fa-aqīmu ṣ-ṣalāta wa-ātu z-zakāta wa-ʿtaṣimū bi-llāhi huwa mawlākum fa-niʿma l-mawlā wa-niʿma n-naṣīr"
-   trad="Et évertuez-vous (*jāhidū*) pour Allaah (*fi llāhi*) de la juste mesure de cet effort (*ḥaqqa jihādihi*) — c'est Lui qui vous a élus (*huwa jtabākum*), et Il n'a placé sur vous, dans le *dīn*, nulle gêne (*ḥaraj*) — la *milla* de votre père Ibrāhīm. C'est Lui qui vous a nommés *muslimūn*, auparavant (*min qablu*) et dans ceci [le Qurʾān] — afin que le *rasūl* soit témoin sur vous, et que vous soyez témoins sur les gens. Accomplissez donc la *ṣalāt*, acquittez-vous de la *zakāt*, et attachez-vous fermement à Allaah (*wa-ʿtaṣimū bi-llāhi*) : c'est Lui votre *mawlā* — quel excellent *mawlā*, et quel excellent secours (*fa-niʿma l-mawlā wa-niʿma n-naṣīr*) !"
+   trad="Et évertuez-vous (*jāhidū*) pour Allaah (*fi llāhi*) de la juste mesure de cet effort (*ḥaqqa jihādihi*) — c'est Lui qui vous a élus (*huwa jtabākum*), et Il n'a placé sur vous, dans le *dīn*, nulle gêne (*ḥaraj*) — la *milla* de votre père Ibrāhīm. C'est Lui qui vous a nommés *muslimūn*, auparavant (*min qablu*) et dans ceci [le Qurʾān] — afin que le *rasūl* soit témoin sur vous, et que vous soyez témoins sur les humains. Accomplissez donc la *ṣalāt*, acquittez-vous de la *zakāt*, et attachez-vous fermement à Allaah (*wa-ʿtaṣimū bi-llāhi*) : c'est Lui votre *mawlā* — quel excellent *mawlā*, et quel excellent secours (*fa-niʿma l-mawlā wa-niʿma n-naṣīr*) !"
 %}
 
 <div class="notes-lexicales">

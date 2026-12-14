@@ -129,7 +129,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.26:38–39"
    ar="فَجُمِعَ السَّحَرَةُ لِمِيقَاتِ يَوْمٍ مَعْلُومٍ ۝ وَقِيلَ لِلنَّاسِ هَلْ أَنْتُمْ مُجْتَمِعُونَ"
    trl="Fa-jumiʿa s-saḥaratu li-mīqāti yawmin maʿlūm — wa-qīla li-n-nāsi hal antum mujtamiʿūn"
-   trad="Les *saḥara* furent donc rassemblés pour le rendez-vous (*mīqāt*) d'un jour fixé (*maʿlūm*) — et il fut dit aux gens (*an-nās*) : « Vous rassemblerez-vous ? »"
+   trad="Les *saḥara* furent donc rassemblés pour le rendez-vous (*mīqāt*) d'un jour fixé (*maʿlūm*) — et il fut dit aux humains (*an-nās*) : « Vous rassemblerez-vous ? »"
 %}
 
 <div class="notes-lexicales">

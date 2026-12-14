@@ -690,7 +690,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:27-28"
    ar="وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِي هَٰذَا الْقُرْآنِ مِنْ كُلِّ مَثَلٍ لَعَلَّهُمْ يَتَذَكَّرُونَ ۝ قُرْآنًا عَرَبِيًّا غَيْرَ ذِي عِوَجٍ لَعَلَّهُمْ يَتَّقُونَ"
    trl="Wa-la-qad ḑarabnā li-n-nāsi fī hādhā l-qurʾāni min kulli mathalin laʿallahum yatadhakkarūn qurʾānan ʿarabiyyan ghayra dhī ʿiwajin laʿallahum yattaqūn"
-   trad="Et Nous avons certes posé (ḑarabnā), pour les gens, dans ce Qurʾān, toute sorte de parabole (mathal) — peut-être se rappelleront-ils — un Qurʾān arabe, sans aucun détour (ghayra dhī ʿiwaj) — peut-être se prémuniront-ils."
+   trad="Et Nous avons certes posé (ḑarabnā), pour les humains, dans ce Qurʾān, toute sorte de parabole (mathal) — peut-être se rappelleront-ils — un Qurʾān arabe, sans aucun détour (ghayra dhī ʿiwaj) — peut-être se prémuniront-ils."
 %}
 
 <div class="notes-lexicales">

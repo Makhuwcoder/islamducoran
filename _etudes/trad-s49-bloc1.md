@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.49:13"
    ar="يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ"
    trl="Yā ayyuhā n-nāsu innā khalaqnākum min dhakarin wa-unthā wa-jaʿalnākum shuʿūban wa-qabāʾila li-taʿārafū inna akramakum ʿinda llāhi atqākum inna llāha ʿalīmun khabīr."
-   trad="Ô les gens, Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des shuʿūb (peuples) et des qabāʾil (tribus), afin que vous vous reconnaissiez mutuellement (li-taʿārafū). Le plus noble (akram) d'entre vous, ʿinda Allaah, est le plus taqwā (atqā) d'entre vous. Allaah est, assurément, ʿAlīm, Khabīr."
+   trad="Ô les humains, Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des shuʿūb (peuples) et des qabāʾil (tribus), afin que vous vous reconnaissiez mutuellement (li-taʿārafū). Le plus noble (akram) d'entre vous, ʿinda Allaah, est le plus taqwā (atqā) d'entre vous. Allaah est, assurément, ʿAlīm, Khabīr."
 %}
 
 <div class="notes-lexicales">

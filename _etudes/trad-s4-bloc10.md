@@ -282,7 +282,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:164–165"
    ar="وَرُسُلًا قَدْ قَصَصْنَاهُمْ عَلَيْكَ مِنْ قَبْلُ وَرُسُلًا لَمْ نَقْصُصْهُمْ عَلَيْكَ ۚ وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا * رُسُلًا مُبَشِّرِينَ وَمُنْذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى اللَّهِ حُجَّةٌ بَعْدَ الرُّسُلِ ۚ وَكَانَ اللَّهُ عَزِيزًا حَكِيمًا"
    trl="Wa-rusulan qad qaṣaṣnāhum ʿalayka min qablu wa-rusulan lam naqṣuṣhum ʿalayka — wa-kallama llāhu mūsā taklīmā * Rusulan mubashshirīna wa-mundhirīna li-allā yakūna li-n-nāsi ʿalā llāhi ḥujjatun baʿda r-rusuli — wa-kāna llāhu ʿazīzan ḥakīmā"
-   trad="Et des *rusul* dont Nous t'avons déjà fait le récit auparavant, et des *rusul* dont Nous ne t'avons pas fait le récit — et Allaah a parlé (*kallama*) à Mūsā d'une parole directe (*taklīmā*). Des *rusul* *[annonciateurs](/etudes/trad-s2-bloc8/#mubashshirin)* (*mubashshirīn*) et avertisseurs (*mundhirīn*), afin qu'il n'y ait pas, pour les gens, d'argument (*ḥujja*) contre Allaah après les *rusul* — Allaah est *ʿAzīz*, *Ḥakīm*."
+   trad="Et des *rusul* dont Nous t'avons déjà fait le récit auparavant, et des *rusul* dont Nous ne t'avons pas fait le récit — et Allaah a parlé (*kallama*) à Mūsā d'une parole directe (*taklīmā*). Des *rusul* *[annonciateurs](/etudes/trad-s2-bloc8/#mubashshirin)* (*mubashshirīn*) et avertisseurs (*mundhirīn*), afin qu'il n'y ait pas, pour les humains, d'argument (*ḥujja*) contre Allaah après les *rusul* — Allaah est *ʿAzīz*, *Ḥakīm*."
 %}
 
 <div class="notes-lexicales">

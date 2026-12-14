@@ -44,7 +44,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:21"
    ar="وَقَالَ الَّذِي اشْتَرَاهُ مِنْ مِصْرَ لِامْرَأَتِهِ أَكْرِمِي مَثْوَاهُ عَسَىٰ أَنْ يَنْفَعَنَا أَوْ نَتَّخِذَهُ وَلَدًا ۚ وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِي الْأَرْضِ وَلِنُعَلِّمَهُ مِنْ تَأْوِيلِ الْأَحَادِيثِ ۚ وَاللَّهُ غَالِبٌ عَلَىٰ أَمْرِهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-qāla lladhī shtarāhu min miṣra li-mraʾatihi akrimī mathwāhu ʿasā an yanfaʿanā aw nattakhidhahu waladan wa-kadhālika makkannā li-yūsufa fi l-arḍi wa-li-nuʿallimahu min taʾwīli l-aḥādīthi wa-llāhu ghālibun ʿalā amrihi wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et celui qui l'acheta, d'Égypte (*miṣra*), dit à sa femme : « Réserve-lui un séjour digne (*akrimī mathwāhu*) — peut-être nous sera-t-il utile, ou le prendrons-nous pour enfant (*waladan*). » Ainsi avons-Nous affermi (*makkannā*) Yūsuf sur cette terre, et pour lui enseigner une part de l'aboutissement des récits — Allaah a pleine maîtrise de Son dessein (*ghālibun ʿalā amrihi*), mais la plupart des gens ne savent pas."
+   trad="Et celui qui l'acheta, d'Égypte (*miṣra*), dit à sa femme : « Réserve-lui un séjour digne (*akrimī mathwāhu*) — peut-être nous sera-t-il utile, ou le prendrons-nous pour enfant (*waladan*). » Ainsi avons-Nous affermi (*makkannā*) Yūsuf sur cette terre, et pour lui enseigner une part de l'aboutissement des récits — Allaah a pleine maîtrise de Son dessein (*ghālibun ʿalā amrihi*), mais la plupart des humains ne savent pas."
 %}
 
 <div class="notes-lexicales">

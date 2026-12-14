@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.14:1"
    ar="الر ۚ كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ إِلَى النُّورِ بِإِذْنِ رَبِّهِمْ إِلَىٰ صِرَاطِ الْعَزِيزِ الْحَمِيدِ"
    trl="Alif · Lām · Rāʾ — kitābun anzalnāhu ilayka li-tukhrija n-nāsa mina ẓ-ẓulumāti ilā n-nūri bi-idhni rabbihim ilā ṣirāṭi l-ʿazīzi l-ḥamīd"
-   trad="Alif, Lām, Rāʾ. Un Kitāb que Nous avons fait descendre vers toi, pour que tu fasses sortir les gens des ẓulumāt vers le nūr, avec la permission de leur Rabb (bi-idhni rabbihim), vers le chemin d'al-ʿAzīz, al-Ḥamīd."
+   trad="Alif, Lām, Rāʾ. Un Kitāb que Nous avons fait descendre vers toi, pour que tu fasses sortir les humains des ẓulumāt vers le nūr, avec la permission de leur Rabb (bi-idhni rabbihim), vers le chemin d'al-ʿAzīz, al-Ḥamīd."
 %}
 
 <div class="notes-lexicales">

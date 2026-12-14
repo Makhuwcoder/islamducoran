@@ -316,7 +316,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:68"
    ar="وَلَمَّا دَخَلُوا مِنْ حَيْثُ أَمَرَهُمْ أَبُوهُمْ مَا كَانَ يُغْنِي عَنْهُمْ مِنَ اللَّهِ مِنْ شَيْءٍ إِلَّا حَاجَةً فِي نَفْسِ يَعْقُوبَ قَضَاهَا ۚ وَإِنَّهُ لَذُو عِلْمٍ لِمَا عَلَّمْنَاهُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-lammā dakhalū min ḥaythu amarahum abūhum mā kāna yughnī ʿanhum mina llāhi min shayʾin illā ḥājatan fī nafsi yaʿqūba qaḍāhā wa-innahu la-dhū ʿilmin li-mā ʿallamnāhu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et lorsqu'ils furent entrés comme leur père le leur avait ordonné, cela ne leur servait en rien (*mā kāna yughnī ʿanhum*) face à Allaah — si ce n'est un besoin dans l'âme de Yaʿqūb, qu'il satisfit ainsi (*ḥājatan fī nafsihi qaḍāhā*) ; et il était certes détenteur d'une science pour ce que Nous lui avions enseigné — mais la plupart des gens ne savent pas."
+   trad="Et lorsqu'ils furent entrés comme leur père le leur avait ordonné, cela ne leur servait en rien (*mā kāna yughnī ʿanhum*) face à Allaah — si ce n'est un besoin dans l'âme de Yaʿqūb, qu'il satisfit ainsi (*ḥājatan fī nafsihi qaḍāhā*) ; et il était certes détenteur d'une science pour ce que Nous lui avions enseigné — mais la plupart des humains ne savent pas."
 %}
 
 <div class="notes-lexicales">

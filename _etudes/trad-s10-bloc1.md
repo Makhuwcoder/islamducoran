@@ -73,7 +73,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:2"
    ar="أَكَانَ لِلنَّاسِ عَجَبًا أَنْ أَوْحَيْنَا إِلَىٰ رَجُلٍ مِنْهُمْ أَنْ أَنْذِرِ النَّاسَ وَبَشِّرِ الَّذِينَ آمَنُوا أَنَّ لَهُمْ قَدَمَ صِدْقٍ عِنْدَ رَبِّهِمْ ۗ قَالَ الْكَافِرُونَ إِنَّ هَٰذَا لَسَاحِرٌ مُبِينٌ"
    trl="A-kāna li-n-nāsi ʿajaban an awḥaynā ilā rajulin minhum an andhiri n-nāsa wa-bashshiri lladhīna āmanū anna lahum qadama ṣidqin ʿinda rabbihim — qāla l-kāfirūna inna hādhā la-sāḥirun mubīn"
-   trad="Était-ce, pour les hommes, un étonnement que Nous ayons révélé à un homme parmi eux : « Avertis les hommes, et annonce à ceux qui ont cru qu'ils ont, auprès de leur Rabb, un acquis de sincérité » ? Ceux qui sont *kāfirūn* dirent : « Celui-ci est certainement un sorcier manifeste. »"
+   trad="Était-ce, pour les humains, un étonnement que Nous ayons révélé à un homme parmi eux : « Avertis les humains, et annonce à ceux qui ont cru qu'ils ont, auprès de leur Rabb, un acquis de sincérité » ? Ceux qui sont *kāfirūn* dirent : « Celui-ci est certainement un sorcier manifeste. »"
 %}
 
 <div class="notes-lexicales">
@@ -295,7 +295,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:11"
    ar="۞ وَلَوْ يُعَجِّلُ اللَّهُ لِلنَّاسِ الشَّرَّ اسْتِعْجَالَهُمْ بِالْخَيْرِ لَقُضِيَ إِلَيْهِمْ أَجَلُهُمْ ۖ فَنَذَرُ الَّذِينَ لَا يَرْجُونَ لِقَاءَنَا فِي طُغْيَانِهِمْ يَعْمَهُونَ"
    trl="Wa-law yuʿajjilu llāhu li-n-nāsi sh-sharra stiʿjālahum bi-l-khayri la-quḍiya ilayhim ajaluhum — fa-nadharu lladhīna lā yarjūna liqāʾanā fī ṭughyānihim yaʿmahūn"
-   trad="Et si Allaah hâtait pour les hommes le mal comme ils hâtent [la venue] du bien, leur terme aurait déjà été décidé pour eux — mais Nous laissons ceux qui ne comptent pas sur Notre Rencontre errer aveuglément (*yaʿmahūn*) dans leur *ṭughyān*."
+   trad="Et si Allaah hâtait pour les humains le mal comme ils hâtent [la venue] du bien, leur terme aurait déjà été décidé pour eux — mais Nous laissons ceux qui ne comptent pas sur Notre Rencontre errer aveuglément (*yaʿmahūn*) dans leur *ṭughyān*."
 %}
 
 <div class="notes-lexicales">
@@ -495,7 +495,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:19"
    ar="وَمَا كَانَ النَّاسُ إِلَّا أُمَّةً وَاحِدَةً فَاخْتَلَفُوا ۚ وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِنْ رَبِّكَ لَقُضِيَ بَيْنَهُمْ فِيمَا فِيهِ يَخْتَلِفُونَ"
    trl="Wa-mā kāna n-nāsu illā ummatan wāḥidatan fa-khtalafū — wa-lawlā kalimatun sabaqat min rabbika la-quḍiya baynahum fīmā fīhi yakhtalifūn"
-   trad="Les hommes n'étaient qu'une seule *umma*, puis ils se sont mis en désaccord. Et sans une parole (*kalima*) déjà arrêtée de ton Rabb, il aurait déjà été tranché entre eux sur ce en quoi ils sont en désaccord."
+   trad="Les humains n'étaient qu'une seule *umma*, puis ils se sont mis en désaccord. Et sans une parole (*kalima*) déjà arrêtée de ton Rabb, il aurait déjà été tranché entre eux sur ce en quoi ils sont en désaccord."
 %}
 
 {% include verset.html

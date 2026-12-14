@@ -438,7 +438,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:144"
    ar="قَالَ يَا مُوسَىٰ إِنِّي اصْطَفَيْتُكَ عَلَى النَّاسِ بِرِسَالَاتِي وَبِكَلَامِي فَخُذْ مَا آتَيْتُكَ وَكُنْ مِنَ الشَّاكِرِينَ"
    trl="Qāla yā mūsā innī ṣṭafaytuka ʿala n-nāsi bi-risālātī wa-bi-kalāmī fa-khudh mā ātaytuka wa-kun mina sh-shākirīn"
-   trad="Il dit : « Ô Mūsā, Je t'ai élu (*iṣṭafaytuka*) sur les gens, par Mes messages (*risālāt*) et par Ma parole (*kalāmī*) — prends donc ce que Je t'ai donné, et sois du nombre des reconnaissants (*shākirīn*). »"
+   trad="Il dit : « Ô Mūsā, Je t'ai élu (*iṣṭafaytuka*) sur les humains, par Mes messages (*risālāt*) et par Ma parole (*kalāmī*) — prends donc ce que Je t'ai donné, et sois du nombre des reconnaissants (*shākirīn*). »"
 %}
 
 <div class="notes-lexicales">

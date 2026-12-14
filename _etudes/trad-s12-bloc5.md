@@ -625,7 +625,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:102–103"
    ar="ذَٰلِكَ مِنْ أَنْبَاءِ الْغَيْبِ نُوحِيهِ إِلَيْكَ ۖ وَمَا كُنْتَ لَدَيْهِمْ إِذْ أَجْمَعُوا أَمْرَهُمْ وَهُمْ يَمْكُرُونَ ۝ وَمَا أَكْثَرُ النَّاسِ وَلَوْ حَرَصْتَ بِمُؤْمِنِينَ"
    trl="Dhālika min anbāʾi l-ghaybi nūḥīhi ilayka wa-mā kunta ladayhim idh ajmaʿū amrahum wa-hum yamkurūn — wa-mā aktharu n-nāsi wa-law ḥaraṣta bi-muʾminīn"
-   trad="Cela fait partie des annonces du *ghayb* (*anbāʾ al-ghayb*) que Nous te révélons — tu n'étais pas auprès d'eux quand ils arrêtèrent leur affaire (*ajmaʿū amrahum*), en train de manœuvrer (*yamkurūn*). Et la plupart des gens, même si tu le désirais ardemment (*ḥaraṣta*), ne sont pas croyants."
+   trad="Cela fait partie des annonces du *ghayb* (*anbāʾ al-ghayb*) que Nous te révélons — tu n'étais pas auprès d'eux quand ils arrêtèrent leur affaire (*ajmaʿū amrahum*), en train de manœuvrer (*yamkurūn*). Et la plupart des humains, même si tu le désirais ardemment (*ḥaraṣta*), ne sont pas croyants."
 %}
 
 <div class="notes-lexicales">

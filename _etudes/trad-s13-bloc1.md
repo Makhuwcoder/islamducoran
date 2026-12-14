@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.13:1"
    ar="المر ۚ تِلْكَ آيَاتُ الْكِتَابِ ۗ وَالَّذِي أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ الْحَقُّ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ"
    trl="Alif · Lām · Mīm · Rāʾ — tilka āyātu l-kitābi wa-lladhī unzila ilayka min rabbika l-ḥaqqu wa-lākinna akthara n-nāsi lā yuʾminūn"
-   trad="Alif, Lām, Mīm, Rāʾ. Voilà les āyāt du Kitāb — et ce qui a été fait descendre vers toi de la part de ton Rabb est al-Ḥaqq ; mais la plupart des gens ne croient pas."
+   trad="Alif, Lām, Mīm, Rāʾ. Voilà les āyāt du Kitāb — et ce qui a été fait descendre vers toi de la part de ton Rabb est al-Ḥaqq ; mais la plupart des humains ne croient pas."
 %}
 
 <div class="notes-lexicales">
@@ -211,7 +211,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.13:6"
    ar="وَيَسْتَعْجِلُونَكَ بِالسَّيِّئَةِ قَبْلَ الْحَسَنَةِ وَقَدْ خَلَتْ مِنْ قَبْلِهِمُ الْمَثُلَاتُ ۗ وَإِنَّ رَبَّكَ لَذُو مَغْفِرَةٍ لِلنَّاسِ عَلَىٰ ظُلْمِهِمْ ۖ وَإِنَّ رَبَّكَ لَشَدِيدُ الْعِقَابِ"
    trl="Wa-yastaʿjilūnaka bi-s-sayyiʾati qabla l-ḥasanati wa-qad khalat min qablihimu l-mathulātu wa-inna rabbaka la-dhū maghfiratin li-n-nāsi ʿalā ẓulmihim wa-inna rabbaka la-shadīdu l-ʿiqāb"
-   trad="Et ils te réclament de hâter (yastaʿjilūnaka) le mal (as-sayyiʾa) avant le bien (al-ḥasana), alors que les exemples de châtiment (al-mathulāt) sont déjà passés avant eux. Ton Rabb est certes détenteur d'un pardon (maghfira) pour les gens malgré leur ẓulm — et ton Rabb est certes sévère en rétribution (shadīdu l-ʿiqāb)."
+   trad="Et ils te réclament de hâter (yastaʿjilūnaka) le mal (as-sayyiʾa) avant le bien (al-ḥasana), alors que les exemples de châtiment (al-mathulāt) sont déjà passés avant eux. Ton Rabb est certes détenteur d'un pardon (maghfira) pour les humains malgré leur ẓulm — et ton Rabb est certes sévère en rétribution (shadīdu l-ʿiqāb)."
 %}
 
 <div class="notes-lexicales">
@@ -531,7 +531,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.13:17"
    ar="أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَسَالَتْ أَوْدِيَةٌ بِقَدَرِهَا فَاحْتَمَلَ السَّيْلُ زَبَدًا رَابِيًا ۚ وَمِمَّا يُوقِدُونَ عَلَيْهِ فِي النَّارِ ابْتِغَاءَ حِلْيَةٍ أَوْ مَتَاعٍ زَبَدٌ مِثْلُهُ ۚ كَذَٰلِكَ يَضْرِبُ اللَّهُ الْحَقَّ وَالْبَاطِلَ ۚ فَأَمَّا الزَّبَدُ فَيَذْهَبُ جُفَاءً ۖ وَأَمَّا مَا يَنْفَعُ النَّاسَ فَيَمْكُثُ فِي الْأَرْضِ ۚ كَذَٰلِكَ يَضْرِبُ اللَّهُ الْأَمْثَالَ"
    trl="Anzala mina s-samāʾi māʾan fa-sālat awdiyatun bi-qadarihā fa-ḥtamala s-saylu zabadan rābiyan wa-mimmā yūqidūna ʿalayhi fi n-nāri btighāʾa ḥilyatin aw matāʿin zabadun mithluhu kadhālika yaḍribu llāhu l-ḥaqqa wa-l-bāṭila fa-ammā z-zabadu fa-yadhhabu jufāʾan wa-ammā mā yanfaʿu n-nāsa fa-yamkuthu fi l-arḍi kadhālika yaḍribu llāhu l-amthāl"
-   trad="Il fait descendre du ciel une eau, et des vallées se mettent à couler selon leur mesure (bi-qadarihā) — le flot (as-sayl) charrie alors une écume (zabad) qui s'enfle (rābiyan). Et de ce que l'on chauffe au feu, en quête d'une parure (ḥilya) ou d'un objet utile (matāʿ), sort de même une écume semblable (zabadun mithluhu). C'est ainsi qu'Allaah frappe l'exemple (yaḍribu) du ḥaqq et du bāṭil : quant à l'écume, elle s'en va, rejetée (jufāʾan) ; quant à ce qui profite (yanfaʿu) aux gens, cela demeure (yamkuthu) sur la terre. C'est ainsi qu'Allaah frappe les exemples (al-amthāl)."
+   trad="Il fait descendre du ciel une eau, et des vallées se mettent à couler selon leur mesure (bi-qadarihā) — le flot (as-sayl) charrie alors une écume (zabad) qui s'enfle (rābiyan). Et de ce que l'on chauffe au feu, en quête d'une parure (ḥilya) ou d'un objet utile (matāʿ), sort de même une écume semblable (zabadun mithluhu). C'est ainsi qu'Allaah frappe l'exemple (yaḍribu) du ḥaqq et du bāṭil : quant à l'écume, elle s'en va, rejetée (jufāʾan) ; quant à ce qui profite (yanfaʿu) aux humains, cela demeure (yamkuthu) sur la terre. C'est ainsi qu'Allaah frappe les exemples (al-amthāl)."
 %}
 
 <div class="notes-lexicales">

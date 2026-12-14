@@ -81,7 +81,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:41"
    ar="ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ"
    trl="Ẕahara l-fasādu fi l-barri wa-l-baḥri bimā kasabat aydi n-nāsi li-yudhīqahum baʿḑa lladhī ʿamilū laʿallahum yarjiʿūn"
-   trad="Le fasād (corruption, dérèglement) est apparu (ẕahara) sur la terre et la mer, pour ce que les mains des gens ont accompli (bimā kasabat aydi n-nāsi) — afin qu'Il leur fasse goûter une part de ce qu'ils ont fait, dans l'espoir qu'ils reviennent (yarjiʿūn)."
+   trad="Le fasād (corruption, dérèglement) est apparu (ẕahara) sur la terre et la mer, pour ce que les mains des humains ont accompli (bimā kasabat aydi n-nāsi) — afin qu'Il leur fasse goûter une part de ce qu'ils ont fait, dans l'espoir qu'ils reviennent (yarjiʿūn)."
 %}
 
 <div class="notes-lexicales">
@@ -500,7 +500,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:58"
    ar="وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِي هَٰذَا الْقُرْآنِ مِنْ كُلِّ مَثَلٍ ۚ وَلَئِنْ جِئْتَهُمْ بِآيَةٍ لَيَقُولَنَّ الَّذِينَ كَفَرُوا إِنْ أَنْتُمْ إِلَّا مُبْطِلُونَ"
    trl="Wa-la-qad ḑarabnā li-n-nāsi fī hādhā l-qurʾāni min kulli mathalin wa-la-in jiʾtahum bi-āyatin la-yaqūlanna lladhīna kafarū in antum illā mubṭilūn"
-   trad="Et Nous avons certes frappé (ḑarabnā), pour les gens, dans ce Qurʾān, toute sorte d'image (mathal) — et si tu leur apportais une āya, ceux qui rejettent (kafarū) diraient assurément : « Vous n'êtes que des mubṭilūn (ceux qui tiennent le faux). »"
+   trad="Et Nous avons certes frappé (ḑarabnā), pour les humains, dans ce Qurʾān, toute sorte d'image (mathal) — et si tu leur apportais une āya, ceux qui rejettent (kafarū) diraient assurément : « Vous n'êtes que des mubṭilūn (ceux qui tiennent le faux). »"
 %}
 
 <div class="notes-lexicales">

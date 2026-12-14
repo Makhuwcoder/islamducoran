@@ -605,7 +605,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.28:43"
    ar="وَلَقَدْ آتَيْنَا مُوسَى الْكِتَابَ مِنْ بَعْدِ مَا أَهْلَكْنَا الْقُرُونَ الْأُولَىٰ بَصَائِرَ لِلنَّاسِ وَهُدًى وَرَحْمَةً لَعَلَّهُمْ يَتَذَكَّرُونَ"
    trl="Wa-la-qad ātaynā mūsa l-kitāba min baʿdi mā ahlaknā l-qurūna l-ūlā baṣāʾira li-n-nāsi wa-hudan wa-raḥmatan laʿallahum yatadhakkarūn"
-   trad="Et Nous avons certes donné à Mūsā le Kitāb, après avoir anéanti les générations antérieures (al-qurūna l-ūlā) — comme moyens de discernement (baṣāʾira) pour les gens, comme guidance et comme raḥma, afin qu'ils se rappellent (yatadhakkarūn)."
+   trad="Et Nous avons certes donné à Mūsā le Kitāb, après avoir anéanti les générations antérieures (al-qurūna l-ūlā) — comme moyens de discernement (baṣāʾira) pour les humains, comme guidance et comme raḥma, afin qu'ils se rappellent (yatadhakkarūn)."
 %}
 
 <div class="notes-lexicales">

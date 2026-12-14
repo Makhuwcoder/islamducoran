@@ -91,7 +91,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.35:2"
    ar="مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلَا مُمْسِكَ لَهَا ۖ وَمَا يُمْسِكْ فَلَا مُرْسِلَ لَهُ مِنْ بَعْدِهِ ۚ وَهُوَ الْعَزِيزُ الْحَكِيمُ"
    trl="Mā yaftaḥi llāhu li-n-nāsi min raḥmatin fa-lā mumsika lahā wa-mā yumsik fa-lā mursila lahu min baʿdihi wa-huwa l-ʿazīzu l-ḥakīm"
-   trad="Ce qu'Allaah ouvre (yaftaḥ) pour les gens, de raḥma, nul ne peut le retenir. Et ce qu'Il retient (yumsik), nul ne peut le relâcher après Lui. Et Il est al-ʿAzīz, al-Ḥakīm."
+   trad="Ce qu'Allaah ouvre (yaftaḥ) pour les humains, de raḥma, nul ne peut le retenir. Et ce qu'Il retient (yumsik), nul ne peut le relâcher après Lui. Et Il est al-ʿAzīz, al-Ḥakīm."
 %}
 
 <div class="notes-lexicales">
@@ -116,7 +116,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.35:3"
    ar="يَا أَيُّهَا النَّاسُ اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ ۚ هَلْ مِنْ خَالِقٍ غَيْرُ اللَّهِ يَرْزُقُكُمْ مِنَ السَّمَاءِ وَالْأَرْضِ ۚ لَا إِلَٰهَ إِلَّا هُوَ ۖ فَأَنَّىٰ تُؤْفَكُونَ"
    trl="Yā ayyuhā n-nāsu udhkurū niʿmata llāhi ʿalaykum hal min khāliqin ghayru llāhi yarzuqukum mina s-samāʾi wa-l-arḑi lā ilāha illā huwa fa-annā tuʾfakūn"
-   trad="Ô les gens, rappelez-vous le bienfait (niʿma) d'Allaah envers vous. Y a-t-il un créateur (khāliq), autre qu'Allaah, qui vous pourvoie (yarzuqukum) depuis le ciel et la terre ? Nul ilāh si ce n'est Lui — comment donc êtes-vous détournés (tuʾfakūn) ?"
+   trad="Ô les humains, rappelez-vous le bienfait (niʿma) d'Allaah envers vous. Y a-t-il un créateur (khāliq), autre qu'Allaah, qui vous pourvoie (yarzuqukum) depuis le ciel et la terre ? Nul ilāh si ce n'est Lui — comment donc êtes-vous détournés (tuʾfakūn) ?"
 %}
 
 <div class="notes-lexicales">
@@ -168,7 +168,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.35:5"
    ar="يَا أَيُّهَا النَّاسُ إِنَّ وَعْدَ اللَّهِ حَقٌّ ۖ فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا ۖ وَلَا يَغُرَّنَّكُمْ بِاللَّهِ الْغَرُورُ"
    trl="Yā ayyuhā n-nāsu inna waʿda llāhi ḥaqqun fa-lā taghurrannakumu l-ḥayātu d-dunyā wa-lā yaghurrannakum billāhi l-gharūr"
-   trad="Ô les gens, la promesse (waʿd) d'Allaah est certes vérité (ḥaqq) — que la vie d'ici-bas (al-ḥayāt ad-dunyā) ne vous trompe donc pas (lā taghurrannakum), et qu'al-Gharūr ne vous trompe pas au sujet d'Allaah."
+   trad="Ô les humains, la promesse (waʿd) d'Allaah est certes vérité (ḥaqq) — que la vie d'ici-bas (al-ḥayāt ad-dunyā) ne vous trompe donc pas (lā taghurrannakum), et qu'al-Gharūr ne vous trompe pas au sujet d'Allaah."
 %}
 
 <div class="notes-lexicales">
@@ -442,7 +442,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.35:15"
    ar="۞ يَا أَيُّهَا النَّاسُ أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ ۖ وَاللَّهُ هُوَ الْغَنِيُّ الْحَمِيدُ"
    trl="Yā ayyuhā n-nāsu antumu l-fuqarāʾu ila llāhi wa-llāhu huwa l-ghaniyyu l-ḥamīd"
-   trad="Ô les gens, vous êtes les démunis (al-fuqarāʾ) envers Allaah — et Allaah est, Lui, al-Ghaniyy, al-Ḥamīd."
+   trad="Ô les humains, vous êtes les démunis (al-fuqarāʾ) envers Allaah — et Allaah est, Lui, al-Ghaniyy, al-Ḥamīd."
 %}
 
 <div class="notes-lexicales">

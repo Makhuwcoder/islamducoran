@@ -353,7 +353,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:56-57"
    ar="إِنَّ الَّذِينَ يُجَادِلُونَ فِي آيَاتِ اللَّهِ بِغَيْرِ سُلْطَانٍ أَتَاهُمْ ۙ إِنْ فِي صُدُورِهِمْ إِلَّا كِبْرٌ مَا هُمْ بِبَالِغِيهِ ۚ فَاسْتَعِذْ بِاللَّهِ ۖ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ لَخَلْقُ السَّمَاوَاتِ وَالْأَرْضِ أَكْبَرُ مِنْ خَلْقِ النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Inna lladhīna yujādilūna fī āyāti llāhi bi-ghayri sulṭānin atāhum in fī ṣudūrihim illā kibrun mā hum bi-bālighīhi — fa-staʿidh billāhi innahu huwa s-samīʿu l-baṣīr — la-khalqu s-samāwāti wa-l-arḑi akbaru min khalqi n-nāsi wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Ceux qui disputent au sujet des āyāt d'Allaah, sans aucune autorité (sulṭān) qui leur soit venue — il n'y a dans leurs poitrines qu'un orgueil (kibr) qu'ils n'atteindront jamais (mā hum bi-bālighīhi) — cherche donc refuge (fa-staʿidh) en Allaah ; c'est Lui, certes, as-Samīʿ, al-Baṣīr. La création des cieux et de la terre est assurément plus grande (akbar) que la création des hommes — mais la plupart des hommes ne savent pas."
+   trad="Ceux qui disputent au sujet des āyāt d'Allaah, sans aucune autorité (sulṭān) qui leur soit venue — il n'y a dans leurs poitrines qu'un orgueil (kibr) qu'ils n'atteindront jamais (mā hum bi-bālighīhi) — cherche donc refuge (fa-staʿidh) en Allaah ; c'est Lui, certes, as-Samīʿ, al-Baṣīr. La création des cieux et de la terre est assurément plus grande (akbar) que la création des humains — mais la plupart des humains ne savent pas."
 %}
 
 <div class="notes-lexicales">

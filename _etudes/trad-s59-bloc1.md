@@ -433,7 +433,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.59:21"
    ar="لَوْ أَنْزَلْنَا هَٰذَا الْقُرْآنَ عَلَىٰ جَبَلٍ لَرَأَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللَّهِ ۚ وَتِلْكَ الْأَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ"
    trl="Law anzalnā hādhā l-qurʾāna ʿalā jabalin la-raʾaytahu khāshiʿan mutaṣaddiʿan min khashyati llāhi wa-tilka l-amthālu naḑribuhā li-n-nāsi laʿallahum yatafakkarūn."
-   trad="Si Nous avions fait descendre ce Qurʾān sur une montagne, tu l'aurais vue s'abaisser (khāshiʿan), se fendre en éclats (mutaṣaddiʿan) par crainte (khashya) d'Allaah — et voilà les paraboles (al-amthāl) que Nous frappons pour les gens, afin qu'ils réfléchissent (yatafakkarūn)."
+   trad="Si Nous avions fait descendre ce Qurʾān sur une montagne, tu l'aurais vue s'abaisser (khāshiʿan), se fendre en éclats (mutaṣaddiʿan) par crainte (khashya) d'Allaah — et voilà les paraboles (al-amthāl) que Nous frappons pour les humains, afin qu'ils réfléchissent (yatafakkarūn)."
 %}
 
 <div class="notes-lexicales">

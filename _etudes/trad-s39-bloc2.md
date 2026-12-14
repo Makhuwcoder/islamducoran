@@ -212,7 +212,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:41"
    ar="إِنَّا أَنْزَلْنَا عَلَيْكَ الْكِتَابَ لِلنَّاسِ بِالْحَقِّ ۖ فَمَنِ اهْتَدَىٰ فَلِنَفْسِهِ ۖ وَمَنْ ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۖ وَمَا أَنْتَ عَلَيْهِمْ بِوَكِيلٍ"
    trl="Innā anzalnā ʿalayka l-kitāba li-n-nāsi bi-l-ḥaqqi fa-mani htadā fa-li-nafsihi wa-man ḑalla fa-innamā yaḑillu ʿalayhā wa-mā anta ʿalayhim bi-wakīl"
-   trad="Nous avons certes fait descendre sur toi le Kitāb, pour les gens, par le vrai (bi-l-ḥaqq) — qui se guide (ihtadā), c'est pour lui-même (fa-li-nafsihi) ; et qui s'égare (ḑalla), ne s'égare que contre lui-même (ʿalayhā) ; et tu n'es pas, sur eux, wakīl."
+   trad="Nous avons certes fait descendre sur toi le Kitāb, pour les humains, par le vrai (bi-l-ḥaqq) — qui se guide (ihtadā), c'est pour lui-même (fa-li-nafsihi) ; et qui s'égare (ḑalla), ne s'égare que contre lui-même (ʿalayhā) ; et tu n'es pas, sur eux, wakīl."
 %}
 
 <div class="notes-lexicales">

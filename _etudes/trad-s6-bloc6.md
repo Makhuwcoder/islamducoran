@@ -392,7 +392,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:122"
    ar="أَوَمَنْ كَانَ مَيْتًا فَأَحْيَيْنَاهُ وَجَعَلْنَا لَهُ نُورًا يَمْشِي بِهِ فِي النَّاسِ كَمَنْ مَثَلُهُ فِي الظُّلُمَاتِ لَيْسَ بِخَارِجٍ مِنْهَا ۚ كَذَٰلِكَ زُيِّنَ لِلْكَافِرِينَ مَا كَانُوا يَعْمَلُونَ"
    trl="A-wa-man kāna maytan fa-aḥyaynāhu wa-jaʿalnā lahu nūran yamshī bihi fi n-nāsi ka-man mathaluhu fi ẓ-ẓulumāti laysa bi-khārijin minhā ka-dhālika zuyyina li-l-kāfirīna mā kānū yaʿmalūn"
-   trad="Celui qui était mort (*mayt*), et à qui Nous avons donné la vie (*aḥyaynāhu*), et à qui Nous avons donné une lumière (*nūr*) pour marcher parmi les gens, est-il comme celui dont l'exemple (*mathal*) est dans les ténèbres (*ẓulumāt*), sans en sortir ? Ainsi a été rendu beau (*zuyyina*) pour les *kāfirūn* ce qu'ils faisaient."
+   trad="Celui qui était mort (*mayt*), et à qui Nous avons donné la vie (*aḥyaynāhu*), et à qui Nous avons donné une lumière (*nūr*) pour marcher parmi les humains, est-il comme celui dont l'exemple (*mathal*) est dans les ténèbres (*ẓulumāt*), sans en sortir ? Ainsi a été rendu beau (*zuyyina*) pour les *kāfirūn* ce qu'ils faisaient."
 %}
 
 <div class="notes-lexicales">

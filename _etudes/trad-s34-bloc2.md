@@ -61,7 +61,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.34:28"
    ar="وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-mā arsalnāka illā kāffatan li-n-nāsi bashīran wa-nadhīran wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et Nous ne t'avons envoyé qu'à l'adresse de l'ensemble des gens (kāffatan li-n-nās), en annonciateur (bashīr) et en avertisseur (nadhīr) — mais la plupart des gens ne savent pas."
+   trad="Et Nous ne t'avons envoyé qu'à l'adresse de l'ensemble des humains (kāffatan li-n-nās), en annonciateur (bashīr) et en avertisseur (nadhīr) — mais la plupart des humains ne savent pas."
 %}
 
 <div class="notes-lexicales">
@@ -265,7 +265,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.34:36"
    ar="قُلْ إِنَّ رَبِّي يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ وَيَقْدِرُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Qul inna rabbī yabsuṭu r-rizqa li-man yashāʾu wa-yaqdiru wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Dis : « Mon Rabb étend (yabsuṭu) le rizq à qui Il veut, et Il le mesure strictement (yaqdiru) — mais la plupart des gens ne savent pas. »"
+   trad="Dis : « Mon Rabb étend (yabsuṭu) le rizq à qui Il veut, et Il le mesure strictement (yaqdiru) — mais la plupart des humains ne savent pas. »"
 %}
 
 <div class="notes-lexicales">

@@ -47,7 +47,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:61"
    ar="اللَّهُ الَّذِي جَعَلَ لَكُمُ اللَّيْلَ لِتَسْكُنُوا فِيهِ وَالنَّهَارَ مُبْصِرًا ۚ إِنَّ اللَّهَ لَذُو فَضْلٍ عَلَى النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ"
    trl="Allāhu lladhī jaʿala lakumu l-layla li-taskunū fīhi wa-n-nahāra mubṣirā — inna llāha la-dhū faḑlin ʿala n-nāsi wa-lākinna akthara n-nāsi lā yashkurūn"
-   trad="Allaah, Ce qui a fait pour vous la nuit afin que vous vous y établissiez dans le repos (li-taskunū), et le jour, [source de] clarté (mubṣirā) — Allaah est certes pourvu d'une abondance (la-dhū faḑl) [de faveur] envers les hommes, mais la plupart des hommes ne sont pas reconnaissants (lā yashkurūn)."
+   trad="Allaah, Ce qui a fait pour vous la nuit afin que vous vous y établissiez dans le repos (li-taskunū), et le jour, [source de] clarté (mubṣirā) — Allaah est certes pourvu d'une abondance (la-dhū faḑl) [de faveur] envers les humains, mais la plupart des humains ne sont pas reconnaissants (lā yashkurūn)."
 %}
 
 <div class="notes-lexicales">

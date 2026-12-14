@@ -234,7 +234,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.14:25"
    ar="تُؤْتِي أُكُلَهَا كُلَّ حِينٍ بِإِذْنِ رَبِّهَا ۗ وَيَضْرِبُ اللَّهُ الْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ"
    trl="Tuʾtī ukulahā kulla ḥīnin bi-idhni rabbihā wa-yaḍribu llāhu l-amthāla li-n-nāsi laʿallahum yatadhakkarūn"
-   trad="Il donne son fruit (ukulahā) à tout moment (kulla ḥīnin), avec la permission de son Rabb (bi-idhni rabbihā) — et Allaah propose les exemples aux gens, peut-être se rappelleront-ils."
+   trad="Il donne son fruit (ukulahā) à tout moment (kulla ḥīnin), avec la permission de son Rabb (bi-idhni rabbihā) — et Allaah propose les exemples aux humains, peut-être se rappelleront-ils."
 %}
 
 <div class="notes-lexicales">
@@ -513,7 +513,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.14:36"
    ar="رَبِّ إِنَّهُنَّ أَضْلَلْنَ كَثِيرًا مِنَ النَّاسِ ۖ فَمَنْ تَبِعَنِي فَإِنَّهُ مِنِّي ۖ وَمَنْ عَصَانِي فَإِنَّكَ غَفُورٌ رَحِيمٌ"
    trl="Rabbi innahunna aḍlalna kathīran mina n-nāsi fa-man tabiʿanī fa-innahu minnī wa-man ʿaṣānī fa-innaka ghafūrun raḥīm"
-   trad="« Mon Rabb, elles ont égaré (aḍlalna) beaucoup de gens — quiconque me suit (tabiʿanī) est certes des miens (minnī) ; et quiconque me désobéit (ʿaṣānī) — Toi, Tu es certes Ghafūr, Raḥīm. »"
+   trad="« Mon Rabb, elles ont égaré (aḍlalna) beaucoup d'humains — quiconque me suit (tabiʿanī) est certes des miens (minnī) ; et quiconque me désobéit (ʿaṣānī) — Toi, Tu es certes Ghafūr, Raḥīm. »"
 %}
 
 <div class="notes-lexicales">
@@ -713,7 +713,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.14:44"
    ar="وَأَنْذِرِ النَّاسَ يَوْمَ يَأْتِيهِمُ الْعَذَابُ فَيَقُولُ الَّذِينَ ظَلَمُوا رَبَّنَا أَخِّرْنَا إِلَىٰ أَجَلٍ قَرِيبٍ نُجِبْ دَعْوَتَكَ وَنَتَّبِعِ الرُّسُلَ ۗ أَوَلَمْ تَكُونُوا أَقْسَمْتُمْ مِنْ قَبْلُ مَا لَكُمْ مِنْ زَوَالٍ"
    trl="Wa-andhiri n-nāsa yawma yaʾtīhimu l-ʿadhābu fa-yaqūlu lladhīna ẓalamū rabbanā akhkhirnā ilā ajalin qarībin nujib daʿwataka wa-nattabiʿi r-rusula a-wa-lam takūnū aqsamtum min qablu mā lakum min zawāl"
-   trad="Et avertis les gens du jour où le châtiment leur viendra — ceux qui ont commis l'injustice (ẓalamū) diront : « Notre Rabb, accorde-nous un délai (akhkhirnā) jusqu'à un terme proche — nous répondrons à Ton appel (nujib daʿwataka) et nous suivrons les rusul. » — N'aviez-vous donc pas juré (aqsamtum), auparavant, que vous n'auriez aucun déclin (mā lakum min zawāl) ?"
+   trad="Et avertis les humains du jour où le châtiment leur viendra — ceux qui ont commis l'injustice (ẓalamū) diront : « Notre Rabb, accorde-nous un délai (akhkhirnā) jusqu'à un terme proche — nous répondrons à Ton appel (nujib daʿwataka) et nous suivrons les rusul. » — N'aviez-vous donc pas juré (aqsamtum), auparavant, que vous n'auriez aucun déclin (mā lakum min zawāl) ?"
 %}
 
 <div class="notes-lexicales">
@@ -912,7 +912,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.14:52"
    ar="هَٰذَا بَلَاغٌ لِلنَّاسِ وَلِيُنْذَرُوا بِهِ وَلِيَعْلَمُوا أَنَّمَا هُوَ إِلَٰهٌ وَاحِدٌ وَلِيَذَّكَّرَ أُولُو الْأَلْبَابِ"
    trl="Hādhā balāghun li-n-nāsi wa-li-yundharū bihi wa-li-yaʿlamū annamā huwa ilāhun wāḥidun wa-li-yadhdhakkara ulū l-albāb"
-   trad="Ceci est une communication (balāgh) pour les gens — afin qu'ils en soient avertis, qu'ils sachent qu'Il n'est qu'un ilāh unique (ilāhun wāḥidun), et que se rappellent ceux qui sont dotés d'un noyau d'entendement (ulū l-albāb)."
+   trad="Ceci est une communication (balāgh) pour les humains — afin qu'ils en soient avertis, qu'ils sachent qu'Il n'est qu'un ilāh unique (ilāhun wāḥidun), et que se rappellent ceux qui sont dotés d'un noyau d'entendement (ulū l-albāb)."
 %}
 
 <div class="notes-lexicales">

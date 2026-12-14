@@ -189,7 +189,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.25:50"
    ar="وَلَقَدْ صَرَّفْنَاهُ بَيْنَهُمْ لِيَذَّكَّرُوا فَأَبَىٰ أَكْثَرُ النَّاسِ إِلَّا كُفُورًا"
    trl="Wa-la-qad ṣarrafnāhu baynahum li-yadhdhakkarū fa-abā aktharu n-nāsi illā kufūrā"
-   trad="Et Nous l'avons certes diversifié (ṣarrafnāhu) parmi eux, afin qu'ils se rappellent — mais la plupart des gens n'ont rien voulu d'autre qu'un déni obstiné (kufūrā)."
+   trad="Et Nous l'avons certes diversifié (ṣarrafnāhu) parmi eux, afin qu'ils se rappellent — mais la plupart des humains n'ont rien voulu d'autre qu'un déni obstiné (kufūrā)."
 %}
 
 <div class="notes-lexicales">

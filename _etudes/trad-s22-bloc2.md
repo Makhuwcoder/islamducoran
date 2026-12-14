@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:25"
    ar="إِنَّ الَّذِينَ كَفَرُوا وَيَصُدُّونَ عَنْ سَبِيلِ اللَّهِ وَالْمَسْجِدِ الْحَرَامِ الَّذِي جَعَلْنَاهُ لِلنَّاسِ سَوَاءً الْعَاكِفُ فِيهِ وَالْبَادِ ۚ وَمَنْ يُرِدْ فِيهِ بِإِلْحَادٍ بِظُلْمٍ نُذِقْهُ مِنْ عَذَابٍ أَلِيمٍ"
    trl="Inna lladhīna kafarū wa-yaṣuddūna ʿan sabīli llāhi wa-l-masjidi l-ḥarāmi lladhī jaʿalnāhu li-n-nāsi sawāʾan al-ʿākifu fīhi wa-l-bādi wa-man yurid fīhi bi-ilḥādin bi-ẓulmin nudhiqhu min ʿadhābin alīm"
-   trad="Ceux qui ont commis le *kufr*, et qui détournent du chemin d'Allaah et du Masjid al-Ḥarām — que Nous avons établi pour les gens à égalité (sawāʾ), aussi bien celui qui y réside (al-ʿākif) que celui qui y vient de l'extérieur (al-bādi) — et quiconque y vise une déviation (ilḥād) par *ẓulm*, Nous lui ferons goûter un *ʿadhāb* douloureux."
+   trad="Ceux qui ont commis le *kufr*, et qui détournent du chemin d'Allaah et du Masjid al-Ḥarām — que Nous avons établi pour les humains à égalité (sawāʾ), aussi bien celui qui y réside (al-ʿākif) que celui qui y vient de l'extérieur (al-bādi) — et quiconque y vise une déviation (ilḥād) par *ẓulm*, Nous lui ferons goûter un *ʿadhāb* douloureux."
 %}
 
 <div class="notes-lexicales">
@@ -118,7 +118,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:27"
    ar="وَأَذِّنْ فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِنْ كُلِّ فَجٍّ عَمِيقٍ"
    trl="Wa-adhdhin fi n-nāsi bi-l-ḥajji yaʾtūka rijālan wa-ʿalā kulli ḍāmirin yaʾtīna min kulli fajjin ʿamīq"
-   trad="Et appelle (adhdhin) les gens au Ḥajj : ils viendront à toi à pied (rijālan), et sur toute monture amaigrie [par la route] (ḍāmir), venant de tout chemin de montagne profondément encaissé (fajj ʿamīq)."
+   trad="Et appelle (adhdhin) les humains au Ḥajj : ils viendront à toi à pied (rijālan), et sur toute monture amaigrie [par la route] (ḍāmir), venant de tout chemin de montagne profondément encaissé (fajj ʿamīq)."
 %}
 
 <div class="notes-lexicales">
@@ -482,7 +482,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:40"
    ar="الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ بِغَيْرِ حَقٍّ إِلَّا أَنْ يَقُولُوا رَبُّنَا اللَّهُ ۗ وَلَوْلَا دَفْعُ اللَّهِ النَّاسَ بَعْضَهُمْ بِبَعْضٍ لَهُدِّمَتْ صَوَامِعُ وَبِيَعٌ وَصَلَوَاتٌ وَمَسَاجِدُ يُذْكَرُ فِيهَا اسْمُ اللَّهِ كَثِيرًا ۗ وَلَيَنْصُرَنَّ اللَّهُ مَنْ يَنْصُرُهُ ۗ إِنَّ اللَّهَ لَقَوِيٌّ عَزِيزٌ"
    trl="Alladhīna ukhrijū min diyārihim bi-ghayri ḥaqqin illā an yaqūlū rabbunā llāhu wa-lawlā dafʿu llāhi n-nāsa baʿḍahum bi-baʿḍin la-huddimat ṣawāmiʿu wa-biyaʿun wa-ṣalawātun wa-masājidu yudhkaru fīhā smu llāhi kathīran wa-la-yanṣuranna llāhu man yanṣuruhu inna llāha la-qawiyyun ʿazīz"
-   trad="— ceux qui ont été chassés de leurs demeures sans droit (bi-ghayri ḥaqq), seulement parce qu'ils disaient : « Notre Rabb est Allaah. » Et si Allaah ne repoussait pas les gens (dafʿu llāhi n-nāsa) les uns par les autres, auraient été démolis des ermitages (ṣawāmiʿ), des églises (biyaʿ), des lieux de prière (ṣalawāt), et des mosquées (masājid) où le Nom d'Allaah est invoqué abondamment. Et Allaah secourt certes (la-yanṣuranna) qui Le secourt (man yanṣuruhu) — Allaah est certes Qawiyy, ʿAzīz."
+   trad="— ceux qui ont été chassés de leurs demeures sans droit (bi-ghayri ḥaqq), seulement parce qu'ils disaient : « Notre Rabb est Allaah. » Et si Allaah ne repoussait pas les humains (dafʿu llāhi n-nāsa) les uns par les autres, auraient été démolis des ermitages (ṣawāmiʿ), des églises (biyaʿ), des lieux de prière (ṣalawāt), et des mosquées (masājid) où le Nom d'Allaah est invoqué abondamment. Et Allaah secourt certes (la-yanṣuranna) qui Le secourt (man yanṣuruhu) — Allaah est certes Qawiyy, ʿAzīz."
 %}
 
 <div class="notes-lexicales">

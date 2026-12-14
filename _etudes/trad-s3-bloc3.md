@@ -313,7 +313,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:96–97"
    ar="إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِى بِبَكَّةَ مُبَارَكًا وَهُدًى لِّلْعَـٰلَمِينَ ۝ فِيهِ ءَايَـٰتٌۢ بَيِّنَـٰتٌ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَـٰلَمِينَ"
    trl="Inna awwala baytin wuḍiʿa li-l-nāsi la-lladhī bi-Bakkata mubārakan wa-hudan li-l-ʿālamīn — fīhi āyātun bayyinātun maqāmu Ibrāhīma — wa-man dakhalahu kāna āminan — wa-lillāhi ʿala l-nāsi ḥijju l-bayti mani staṭāʿa ilayhi sabīlan — wa-man kafara fa-inna llāha Ghaniyyun ʿani l-ʿālamīn"
-   trad="La première Maison établie pour les gens est certes celle qui est à Bakka, bénie et hudā pour les mondes. S'y trouvent des āyāt bayyināt, le Maqām d'Ibrāhīm — quiconque y entre est en sécurité — et il incombe aux gens, envers Allaah, le ḥajj de la Maison, pour quiconque en a les moyens sur le chemin — et quiconque est kāfir, Allaah Se suffit à Lui-même à l'égard des mondes."
+   trad="La première Maison établie pour les humains est certes celle qui est à Bakka, bénie et hudā pour les mondes. S'y trouvent des āyāt bayyināt, le Maqām d'Ibrāhīm — quiconque y entre est en sécurité — et il incombe aux humains, envers Allaah, le ḥajj de la Maison, pour quiconque en a les moyens sur le chemin — et quiconque est kāfir, Allaah Se suffit à Lui-même à l'égard des mondes."
 %}
 
 {% include verset.html

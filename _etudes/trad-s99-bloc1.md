@@ -113,7 +113,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.99:6"
    ar="يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا لِيُرَوْا أَعْمَالَهُمْ"
    trl="Yawma'idhin yaṣduru n-nāsu ashtātan li-yuraw aʿmālahum."
-   trad="Ce jour-là, les gens ressortiront, dispersés en groupes séparés (ashtātan), pour que leurs œuvres leur soient montrées."
+   trad="Ce jour-là, les humains ressortiront, dispersés en groupes séparés (ashtātan), pour que leurs œuvres leur soient montrées."
 %}
 
 <div class="notes-lexicales">

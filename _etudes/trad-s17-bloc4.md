@@ -504,7 +504,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:89"
    ar="وَلَقَدْ صَرَّفْنَا لِلنَّاسِ فِي هَٰذَا الْقُرْآنِ مِنْ كُلِّ مَثَلٍ فَأَبَىٰ أَكْثَرُ النَّاسِ إِلَّا كُفُورًا"
    trl="Wa-la-qad ṣarrafnā li-n-nāsi fī hādhā l-qurʾāni min kulli mathalin fa-abā aktharu n-nāsi illā kufūrā"
-   trad="Et Nous avons certes exposé (ṣarrafnā), pour les gens, dans ce Qurʾān, toute sorte de mathal — mais la plupart des gens n'ont persisté que dans le kufūr (le refus obstiné)."
+   trad="Et Nous avons certes exposé (ṣarrafnā), pour les humains, dans ce Qurʾān, toute sorte de mathal — mais la plupart des humains n'ont persisté que dans le kufūr (le refus obstiné)."
 %}
 
 <div class="notes-lexicales">

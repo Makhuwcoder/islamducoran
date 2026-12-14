@@ -448,7 +448,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.25:37"
    ar="وَقَوْمَ نُوحٍ لَمَّا كَذَّبُوا الرُّسُلَ أَغْرَقْنَاهُمْ وَجَعَلْنَاهُمْ لِلنَّاسِ آيَةً ۖ وَأَعْتَدْنَا لِلظَّالِمِينَ عَذَابًا أَلِيمًا"
    trl="Wa-qawma nūḥin lammā kadhdhabū r-rusula aghraqnāhum wa-jaʿalnāhum li-n-nāsi āyatan wa-aʿtadnā li-ẓ-ẓālimīna ʿadhāban alīmā"
-   trad="Et le peuple de Nūḥ — lorsqu'ils eurent démenti les rusul, Nous les avons engloutis (aghraqnāhum), et Nous avons fait d'eux un signe (āya) pour les gens — et Nous avons préparé, pour les ẓālimūn, un châtiment douloureux (ʿadhāban alīmā)."
+   trad="Et le peuple de Nūḥ — lorsqu'ils eurent démenti les rusul, Nous les avons engloutis (aghraqnāhum), et Nous avons fait d'eux un signe (āya) pour les humains — et Nous avons préparé, pour les ẓālimūn, un châtiment douloureux (ʿadhāban alīmā)."
 %}
 
 <div class="notes-lexicales">

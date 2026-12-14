@@ -103,7 +103,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:137–138"
    ar="قَدْ خَلَتْ مِن قَبْلِكُمْ سُنَنٌ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُكَذِّبِينَ ۝ هَـٰذَا بَيَانٌ لِّلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِّلْمُتَّقِينَ"
    trl="Qad khalat min qablikum sunanun fa-sīrū fi l-arḍi fa-nẓurū kayfa kāna ʿāqibatu l-mukadhdhibīn — hādhā bayānun li-l-nāsi wa-hudan wa-mawʿiẓatun li-l-muttaqīn"
-   trad="Des sunan vous ont précédés — parcourez donc la terre et observez quelle a été l'issue de ceux qui ont démenti. Ceci est un bayān pour les gens, un hudā et une exhortation pour les muttaqūn."
+   trad="Des sunan vous ont précédés — parcourez donc la terre et observez quelle a été l'issue de ceux qui ont démenti. Ceci est un bayān pour les humains, un hudā et une exhortation pour les muttaqūn."
 %}
 
 {% include verset.html
