@@ -135,7 +135,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.72:6"
    ar="وَأَنَّهُ كَانَ رِجَالٌ مِنَ الْإِنْسِ يَعُوذُونَ بِرِجَالٍ مِنَ الْجِنِّ فَزَادُوهُمْ رَهَقًا"
    trl="Wa-annahu kāna rijālun mina l-insi yaʿūdhūna bi-rijālin mina l-jinni fa-zādūhum rahaqā."
-   trad="— et qu'il y avait des hommes, parmi l'ins, qui cherchaient refuge (yaʿūdhūna) auprès d'hommes du jinn — et cela ne fit que les accroître en charge accablante (rahaqā)."
+   trad="— et qu'il y avait des hommes, parmi les humains, qui cherchaient refuge (yaʿūdhūna) auprès de mâles parmi les jinn — et cela ne fit que les accroître en charge accablante (rahaqā)."
 %}
 
 <div class="notes-lexicales">

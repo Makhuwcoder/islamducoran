@@ -1,7 +1,7 @@
 ---
 layout: etude
 title: "Sourate 68 · Al-Qalam · Bloc II — S68:34–52"
-subtitle: "muttaqīn et mujrimīn · le défi des serments · le jour du shin dévoilé · clôture sur Yūnus et le dhikr"
+subtitle: "muttaqīn et mujrimīn · le défi des serments · le jour où sāq est dévoilé · clôture sur Yūnus et le dhikr"
 categorie: "Traduction Linguistique"
 categorie_slug: "traduction"
 categorie_url: "/traduction/"
@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-Suite et clôture de la sourate 68 (Al-Qalam). Ce second bloc couvre la série de défis rhétoriques adressés aux dénégateurs qui prétendent échapper au jugement, le jour où survient la mise à nu totale désignée par « le shin dévoilé », l'istidrāj (la saisie progressive, insensible), puis la clôture par le rappel de Yūnus/le compagnon de la baleine et la reprise finale de l'accusation de *majnūn* ouverte au début de la sourate. Un point de prudence majeur est signalé au v.42–43 (« yawma yukshafu ʿan sāqin ») : aucun possessif n'est attaché au mot *sāq* dans ce verset, et ce corpus n'importe aucune lecture issue d'un ḥadīth qui rattacherait un tel membre à Allaah — l'expression est traitée comme un idiome de gravité extrême, sans trancher sa référence exacte. Sourate 68 complète à l'issue de ce bloc.
+Suite et clôture de la sourate 68 (Al-Qalam). Ce second bloc couvre la série de défis rhétoriques adressés aux dénégateurs qui prétendent échapper au jugement, le jour où survient la mise à nu totale désignée par « sāq dévoilé », l'istidrāj (la saisie progressive, insensible), puis la clôture par le rappel de Yūnus/le compagnon de la baleine et la reprise finale de l'accusation de *majnūn* ouverte au début de la sourate. Un point de prudence majeur est signalé au v.42–43 (« yawma yukshafu ʿan sāqin ») : aucun possessif n'est attaché au mot *sāq* dans ce verset, et ce corpus n'importe aucune lecture issue d'un ḥadīth qui rattacherait un tel membre à Allaah — l'expression est traitée comme un idiome de gravité extrême, sans trancher sa référence exacte. Sourate 68 complète à l'issue de ce bloc.
 
 ### Sommaire du bloc
 
@@ -24,8 +24,8 @@ Suite et clôture de la sourate 68 (Al-Qalam). Ce second bloc couvre la série d
 | 35–36 | « Traiterons-Nous les soumis comme les coupables ? » — rebuke |
 | 37–39 | Défi : un Livre où ils liraient ce qu'ils choisissent ? des serments qui le garantiraient ? |
 | 40–41 | Défi : qui s'en porte garant ? ont-ils des associés ? |
-| 42–43 | Le jour où le shin est dévoilé — appel à la prostration, incapacité |
-| 44–45 | Istidrāj — la saisie progressive, le délai, la kayd ferme |
+| 42–43 | Le jour où sāq est dévoilé — appel à la prosternation, incapacité |
+| 44–45 | Istidrāj — la saisie progressive, le délai, la riposte (kayd) ferme |
 | 46–47 | Rebuke : une récompense demandée ? le ghayb en leur possession ? |
 | 48 | Patience commandée, mise en garde par le compagnon de la baleine |
 | 49–50 | Rattrapé par une faveur, élu, placé parmi les ṣāliḥīn |
@@ -128,31 +128,31 @@ Suite et clôture de la sourate 68 (Al-Qalam). Ce second bloc couvre la série d
 
 ---
 
-### S68:42–43 · Le jour où le shin est dévoilé
+### S68:42–43 · Le jour où sāq est dévoilé
 
 {% include verset.html
    ref="S.68:42"
    ar="يَوْمَ يُكْشَفُ عَنْ سَاقٍ وَيُدْعَوْنَ إِلَى السُّجُودِ فَلَا يَسْتَطِيعُونَ"
    trl="Yawma yukshafu ʿan sāqin wa-yudʿawna ilā s-sujūdi fa-lā yastaṭīʿūn."
-   trad="Le jour où le shin sera dévoilé, et où ils seront appelés à la prostration, et ils ne [le] pourront pas,"
+   trad="Le jour où sāq sera dévoilé, et où ils seront appelés à la prosternation, et ils ne [le] pourront pas,"
 %}
 
 {% include verset.html
    ref="S.68:43"
    ar="خَاشِعَةً أَبْصَارُهُمْ تَرْهَقُهُمْ ذِلَّةٌ ۖ وَقَدْ كَانُوا يُدْعَوْنَ إِلَى السُّجُودِ وَهُمْ سَالِمُونَ"
    trl="Khāshiʿatan abṣāruhum tarhaquhum dhillah, wa-qad kānū yudʿawna ilā s-sujūdi wa-hum sālimūn."
-   trad="leurs regards abaissés, l'humiliation les recouvrant — alors qu'ils étaient déjà appelés à la prostration quand ils étaient indemnes [et s'y refusaient]."
+   trad="leurs regards abaissés, l'humiliation les recouvrant — alors qu'ils étaient déjà appelés à la prosternation quand ils étaient en pleine capacité [et s'y refusaient]."
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
-<div class="lex-entree"><dt><span class="lex-trl">yukshafu ʿan sāqin</span></dt><dd><strong>Point de prudence majeur signalé, non tranché.</strong> Racine <em>k-sh-f</em> (dévoiler/mettre à découvert) et racine <em>s-w-q</em> (<em>sāq</em>, le shin/la jambe). Observation de méthode essentielle : ce verset n'attache aucun possessif au mot <em>sāq</em> — le texte coranique dit littéralement « le jour où un/le shin sera dévoilé », sans dire « Son shin » ni le rattacher explicitement à Allaah ; la forme verbale est de surcroît passive et impersonnelle. Les dictionnaires anciens rapportent, pour l'expression <em>kashafa ʿan sāqihi</em>, un emploi idiomatique courant et ancien signifiant « se mettre en état d'extrême sérieux/de pleine détermination devant une affaire grave » (image du vêtement relevé pour l'effort). Ce corpus retient cette lecture idiomatique — le jour d'une gravité et d'une mise à nu totales — et n'importe aucune lecture anthropomorphique rattachant ce membre à Allaah, une telle lecture provenant exclusivement d'une tradition extérieure à ce seul verset et à sa grammaire propre. Aucune kayfiyya n'est, de toute façon, recherchée ni discutée ici.</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">yudʿawna ilā s-sujūdi fa-lā yastaṭīʿūn</span></dt><dd>racine <em>d-ʿ-w</em> (appeler) et <em>ṭ-w-ʿ</em> (être capable) — l'incapacité soudaine de se prosterner ce jour-là est mise en regard direct, au verset suivant, avec le refus antérieur d'y répondre quand ils en avaient pleinement la capacité (<em>sālimūn</em>, indemnes).</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">yukshafu ʿan sāqin</span></dt><dd><strong>Point de prudence majeur signalé, non tranché.</strong> Racine <em>k-sh-f</em> (dévoiler/mettre à découvert) et racine <em>s-w-q</em> (<em>sāq</em>, littéralement la jambe, conservé en translittération). Observation de méthode essentielle : ce verset n'attache aucun possessif au mot <em>sāq</em> — le texte coranique dit littéralement « le jour où sāq sera dévoilé », sans dire « Sa jambe » ni le rattacher explicitement à Allaah ; la forme verbale est de surcroît passive et impersonnelle. Les dictionnaires anciens rapportent, pour l'expression <em>kashafa ʿan sāqihi</em>, un emploi idiomatique courant et ancien signifiant « se mettre en état d'extrême sérieux/de pleine détermination devant une affaire grave » (image du vêtement relevé pour l'effort). Ce corpus retient cette lecture idiomatique — le jour d'une gravité et d'une mise à nu totales — et n'importe aucune lecture anthropomorphique rattachant ce membre à Allaah, une telle lecture provenant exclusivement d'une tradition extérieure à ce seul verset et à sa grammaire propre. Aucune kayfiyya n'est, de toute façon, recherchée ni discutée ici.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">yudʿawna ilā s-sujūdi fa-lā yastaṭīʿūn</span></dt><dd>racine <em>d-ʿ-w</em> (appeler) et <em>ṭ-w-ʿ</em> (être capable) — l'incapacité soudaine de se prosterner ce jour-là est mise en regard direct, au verset suivant, avec le refus antérieur d'y répondre quand ils en avaient pleinement la capacité (<em>sālimūn</em>, en pleine possession de leurs moyens).</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">khāshiʿatan ... dhillah</span></dt><dd>racine <em>kh-sh-ʿ</em> (l'abaissement/l'humilité contrainte) et <em>dh-l-l</em> (l'humiliation) — description de l'état de ceux qui, ce jour-là, voudraient se prosterner sans en avoir plus la possibilité.</dd></div>
 </dl></div>
 
 ---
 
-### S68:44–45 · L'istidrāj, la kayd ferme
+### S68:44–45 · L'istidrāj, la riposte (kayd) ferme
 
 {% include verset.html
    ref="S.68:44"
@@ -165,14 +165,14 @@ Suite et clôture de la sourate 68 (Al-Qalam). Ce second bloc couvre la série d
    ref="S.68:45"
    ar="وَأُمْلِي لَهُمْ ۚ إِنَّ كَيْدِي مَتِينٌ"
    trl="Wa-umlī lahum, inna kaydī matīn."
-   trad="Et Je leur accorde un délai ; Ma kayd est certes ferme."
+   trad="Et Je leur accorde un délai ; Ma riposte (kayd) est certes ferme."
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">hādhā l-ḥadīth</span></dt><dd>racine <em>ḥ-d-th</em>, la parole/le propos rapporté — ici, désigne la révélation elle-même, en écho avec son emploi comparable ailleurs dans ce corpus pour désigner le Qurʾān comme discours transmis.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">sanastadrijuhum</span></dt><dd>racine <em>d-r-j</em>, avancer par degrés/par étapes — l'<em>istidrāj</em> : saisir quelqu'un progressivement, sans qu'il perçoive la provenance ni l'approche de ce qui le rattrape, par opposition à une saisie brutale et immédiate. Note de première occurrence dans ce corpus : aucun précédent exact relevé par recherche interne au corpus déjà rédigé ; lecture fondée sur la seule racine et le contexte immédiat.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">umlī lahum</span></dt><dd>racine <em>m-l-w</em> (accorder un délai/un répit) — le délai accordé n'est pas un relâchement mais, selon le verset suivant, la condition même de la kayd.</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">kaydī matīn</span></dt><dd>racine <em>k-y-d</em> (la contre-stratégie/le stratagème en réponse à un autre) et <em>m-t-n</em> (la fermeté/la solidité) — <strong>point de méthode signalé :</strong> le mot <em>kayd</em>, habituellement employé dans ce corpus pour désigner la ruse ou le complot des adversaires, est ici attribué sans détour à Allaah Lui-même, au sens d'une riposte ferme et inéluctable à la dénégation — non d'une tromperie, le terme n'ayant de valeur péjorative que lorsqu'il est dirigé contre le bien ; ce corpus ne traduit donc pas <em>kaydī</em> par un équivalent français univoque (« ma ruse », « mon stratagème ») qui importerait une connotation absente, et conserve la translittération accompagnée de cette précision.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">kaydī matīn</span></dt><dd>racine <em>k-y-d</em> (la contre-stratégie en réponse à un autre) et <em>m-t-n</em> (la fermeté/la solidité) — <strong>point de méthode signalé :</strong> le mot <em>kayd</em>, habituellement employé dans ce corpus pour désigner la ruse ou le complot des adversaires, est ici attribué à Allaah au sens d'une riposte ferme et inéluctable à la dénégation. Il est rendu par « riposte », qui garde ce sens de réponse sans importer la connotation de tromperie, et la translittération <em>kayd</em> est conservée entre parenthèses.</dd></div>
 </dl></div>
 
 ---
