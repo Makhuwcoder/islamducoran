@@ -867,6 +867,9 @@ permalink: /traduction/
     <optgroup label="Sourate 103 · Al-ʿAṣr — S103:1–3 (complète)">
       <option value="/etudes/trad-s103-bloc1/">↓ Bloc unique · S103:1–3 — al-ʿaṣr · khusr · tawāṣaw bi-l-ḥaqq · tawāṣaw bi-ṣ-ṣabr</option>
     </optgroup>
+    <optgroup label="Sourate 104 · Al-Humaza — S104:1–9 (complète)">
+      <option value="/etudes/trad-s104-bloc1/">↓ Bloc unique · S104:1–9 — humazatin lumazatin · al-Ḥuṭama · nāru llāh al-mūqadah · muʾṣada · ʿamad mumaddadah</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -981,6 +984,7 @@ permalink: /traduction/
     <option value="/sourate/101/">↓ Sourate 101 · Al-Qāriʿa — S101:1–11 (complète)</option>
     <option value="/sourate/102/">↓ Sourate 102 · At-Takāthur — S102:1–8 (complète)</option>
     <option value="/sourate/103/">↓ Sourate 103 · Al-ʿAṣr — S103:1–3 (complète)</option>
+    <option value="/sourate/104/">↓ Sourate 104 · Al-Humaza — S104:1–9 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
