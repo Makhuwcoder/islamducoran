@@ -3,12 +3,13 @@ layout: default
 ---
 {% assign table = site.data.verse_bridge[page.sourate_key] %}
 <article class="site-main sourate-lecture blocs-continu">
+  {% include print-cover.html %}
   <nav class="breadcrumb" aria-label="Fil d'Ariane">
     <a href="{{ '/' | relative_url }}">Accueil</a><span class="breadcrumb__sep">›</span>
     <a href="{{ '/kitab/' | relative_url }}">Lire le Kitāb</a><span class="breadcrumb__sep">›</span>
     <span class="breadcrumb__current">{{ page.title }}</span>
   </nav>
-  <header class="page-header">
+  <header class="page-header" id="top-of-blocs">
     <div class="page-header__categorie">Affichage continu des blocs · Étude détaillée</div>
     <h1 class="page-header__title">{{ page.title }}</h1>
     <p class="page-header__subtitle">Tous les blocs de la sourate, enchaînés, avec notes lexicales et dit/non-dit</p>
@@ -17,12 +18,20 @@ layout: default
       <a class="tag" href="{{ '/telechargements/' | relative_url }}#s{{ page.sourate_num }}">▸ Télécharger en PDF</a>
     </div>
   </header>
+  {% if table.size > 1 %}
+  <nav class="bloc-chips no-print" aria-label="Aller au bloc">
+    {% for b in table %}{% assign d2 = site.etudes | where: "url", b.url | first %}
+    <a class="bloc-chip" href="#bloc-{{ forloop.index }}"><span class="bloc-chip__n">{{ forloop.index }}</span><span class="bloc-chip__t">S{{ page.sourate_num }}:{{ b.from }}–{{ b.to }}</span></a>
+    {% endfor %}
+  </nav>
+  {% endif %}
   {% for b in table %}
     {% assign doc = site.etudes | where: "url", b.url | first %}
     {% if doc %}
   <section class="bloc-continu" id="bloc-{{ forloop.index }}">
-    <h2 class="bloc-continu__titre">{{ doc.title }}</h2>
+    <h2 class="bloc-continu__titre"><span class="bloc-continu__num">Bloc {{ forloop.index }} / {{ table.size }}</span>{{ doc.title }}</h2>
     <div class="etude-corps">{{ doc.content }}</div>
+    <a class="bloc-continu__haut no-print" href="#top-of-blocs">↑ Haut</a>
   </section>
     {% endif %}
   {% endfor %}

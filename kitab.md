@@ -13,6 +13,7 @@ description: "Le Kitāb traduit selon la méthode islamducoran.fr : lecture cont
 <div class="page-body kitab-hub">
 
 <div class="kitab-intro">
+  <img class="kitab-intro__logo" src="{{ '/assets/img/logo-kitab-site.jpg' | relative_url }}" alt="Islam du Coran — Un Coran complet, claire et suffisant">
   <div class="kitab-intro__ar" dir="rtl" lang="ar">الْكِتَاب</div>
   <p>Ce Kitāb réunit la traduction française des 114 sourates, conduite selon la méthode islamducoran.fr : racines arabes classiques, dit / non-dit, sans tafsīr et sans ḥadīth. Il se lit de quatre façons, selon l'usage que tu en as.</p>
 </div>
@@ -26,18 +27,22 @@ description: "Le Kitāb traduit selon la méthode islamducoran.fr : lecture cont
 <h2 id="ebook">Ebook</h2>
 <p><a class="kitab-btn" href="{{ '/downloads/kitab.epub' | relative_url }}" download>⬇ Télécharger l'EPUB</a></p>
 <p>Lecture en ligne, sourate par sourate (arabe, translittération, traduction) :</p>
-<ul class="kitab-list">
-{% for n in (1..114) %}{% assign sk = 's' | append: n %}{% assign sp = site.pages | where: "sourate_key", sk | where: "layout", "sourate" | first %}
-  <li><a href="{{ '/sourate/' | append: n | append: '/' | relative_url }}">{% if sp %}{{ sp.title }}{% else %}Sourate {{ n }}{% endif %}</a></li>
+<div class="kitab-search no-print"><input type="search" id="kitab-filter" placeholder="Filtrer : numéro ou nom de sourate…" aria-label="Filtrer les sourates"></div>
+<ol class="sourate-grid" data-filter-list>
+{% for n in (1..114) %}{% assign sk = 's' | append: n %}{% assign sp = site.pages | where: "sourate_key", sk | where: "layout", "sourate" | first %}{% assign tt = sp.title | split: ' · ' | last | split: ' — ' %}
+  <li><a class="sourate-card" href="{{ '/sourate/' | append: n | append: '/' | relative_url }}"><span class="sourate-card__n">{{ n }}</span><span class="sourate-card__txt"><span class="sourate-card__nom">{% if sp %}{{ tt[0] }}{% else %}Sourate {{ n }}{% endif %}</span>{% if tt[1] %}<span class="sourate-card__sub">{{ tt[1] }}</span>{% endif %}</span></a></li>
 {% endfor %}
-</ul>
+</ol>
 
 <h2 id="blocs">Affichage continu des blocs</h2>
 <p>Une page par sourate : tous ses blocs d'étude à la suite, avec notes lexicales.</p>
-<ul class="kitab-list">
-{% for n in (1..114) %}{% assign sk = 's' | append: n %}{% assign sp = site.pages | where: "sourate_key", sk | where: "layout", "sourate" | first %}
-  <li><a href="{{ '/blocs/' | append: n | append: '/' | relative_url }}">{% if sp %}{{ sp.title }}{% else %}Sourate {{ n }}{% endif %}</a></li>
+<ol class="sourate-grid" data-filter-list>
+{% for n in (1..114) %}{% assign sk = 's' | append: n %}{% assign sp = site.pages | where: "sourate_key", sk | where: "layout", "sourate" | first %}{% assign tt = sp.title | split: ' · ' | last | split: ' — ' %}
+  <li><a class="sourate-card" href="{{ '/blocs/' | append: n | append: '/' | relative_url }}"><span class="sourate-card__n">{{ n }}</span><span class="sourate-card__txt"><span class="sourate-card__nom">{% if sp %}{{ tt[0] }}{% else %}Sourate {{ n }}{% endif %}</span>{% if tt[1] %}<span class="sourate-card__sub">{{ tt[1] }}</span>{% endif %}</span></a></li>
 {% endfor %}
-</ul>
+</ol>
 </div>
 </div>
+<script>
+(function(){var i=document.getElementById("kitab-filter");if(!i)return;i.addEventListener("input",function(){var q=i.value.trim().toLowerCase();document.querySelectorAll("[data-filter-list] li").forEach(function(li){li.hidden=!!q&&li.textContent.toLowerCase().indexOf(q)<0;});});})();
+</script>
