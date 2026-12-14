@@ -767,6 +767,9 @@ permalink: /traduction/
     <optgroup label="Sourate 71 · Nūḥ — S71:1–28 (complète)">
       <option value="/etudes/trad-s71-bloc1/">↓ Bloc I · S71:1–28 — mission de Nūḥ · plainte nocturne et diurne · istighfār et pluie abondante · sept cieux superposés · Wadd, Suwāʿ, Yaghūth, Yaʿūq, Nasr · prière finale</option>
     </optgroup>
+    <optgroup label="Sourate 72 · Al-Jinn — S72:1–28 (complète)">
+      <option value="/etudes/trad-s72-bloc1/">↓ Bloc I · S72:1–28 — mission des jinn auditeurs · tawḥīd et refus du shirk · chemins divergents · l'eau abondante comme épreuve · masājid exclusifs à Allaah · le serviteur d'Allaah entouré · gardiens de la révélation</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -849,6 +852,7 @@ permalink: /traduction/
     <option value="/sourate/69/">↓ Sourate 69 · Al-Ḥāqqa — S69:1–52 (complète)</option>
     <option value="/sourate/70/">↓ Sourate 70 · Al-Maʿārij — S70:1–44 (complète)</option>
     <option value="/sourate/71/">↓ Sourate 71 · Nūḥ — S71:1–28 (complète)</option>
+    <option value="/sourate/72/">↓ Sourate 72 · Al-Jinn — S72:1–28 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
