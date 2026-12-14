@@ -846,6 +846,9 @@ permalink: /traduction/
     <optgroup label="Sourate 96 · Al-ʿAlaq — S96:1–19 (complète)">
       <option value="/etudes/trad-s96-bloc1/">↓ Bloc unique · S96:1–19 — iqraʾ · al-Akram · le calame · la saisie par le toupet · les zabāniya</option>
     </optgroup>
+    <optgroup label="Sourate 97 · Al-Qadr — S97:1–5 (complète)">
+      <option value="/etudes/trad-s97-bloc1/">↓ Bloc unique · S97:1–5 — laylat al-qadr · mesure et valeur · descente des anges et d'ar-Rūḥ · paix jusqu'à l'aube</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -953,6 +956,7 @@ permalink: /traduction/
     <option value="/sourate/94/">↓ Sourate 94 · Ash-Sharḥ — S94:1–8 (complète)</option>
     <option value="/sourate/95/">↓ Sourate 95 · At-Tīn — S95:1–8 (complète)</option>
     <option value="/sourate/96/">↓ Sourate 96 · Al-ʿAlaq — S96:1–19 (complète)</option>
+    <option value="/sourate/97/">↓ Sourate 97 · Al-Qadr — S97:1–5 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
