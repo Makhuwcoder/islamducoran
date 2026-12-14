@@ -1,0 +1,24 @@
+s1:
+  texte: s1-texte.pdf
+  etude: s1-etude.pdf
+  blocs:
+  - file: trad-s1-al-talab.pdf
+    label: Bloc I
+    url: /etudes/trad-s1-al-talab/
+s35:
+  texte: s35-texte.pdf
+  etude: s35-etude.pdf
+  blocs:
+  - file: trad-s35-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s35-bloc1/
+  - file: trad-s35-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s35-bloc2/
+s114:
+  texte: s114-texte.pdf
+  etude: s114-etude.pdf
+  blocs:
+  - file: trad-s114-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s114-bloc1/

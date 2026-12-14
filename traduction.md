@@ -360,6 +360,10 @@ permalink: /traduction/
     <span class="trad-mode-tab__titre">▸ Naviguer par sourate</span>
     <span class="trad-mode-tab__desc">Lecture continue — sourate entière, sans séparation</span>
   </div>
+  <div class="trad-mode-tab" id="tab-lire" onclick="tradShowMode('lire')">
+    <span class="trad-mode-tab__titre">▸ Lire le Kitāb</span>
+    <span class="trad-mode-tab__desc">Ebook · blocs en continu · PDF téléchargeables</span>
+  </div>
 </div>
 
 <div class="trad-nav trad-mode-panel is-active" id="panel-blocs">
@@ -907,6 +911,15 @@ permalink: /traduction/
   </div>
 </div>
 
+<div class="trad-nav trad-mode-panel" id="panel-lire">
+  <span class="trad-nav__label">▸ Lire, parcourir ou emporter le Kitāb</span>
+  <div class="kitab-cards">
+    <a class="kitab-card" href="/kitab/#ebook"><span class="kitab-card__titre">▸ Ebook</span><span class="kitab-card__desc">Présentation du Kitāb, lecture en ligne, EPUB à télécharger</span></a>
+    <a class="kitab-card" href="/kitab/#blocs"><span class="kitab-card__titre">▸ Blocs en continu</span><span class="kitab-card__desc">Les blocs d'une sourate enchaînés, avec notes lexicales</span></a>
+    <a class="kitab-card" href="/telechargements/"><span class="kitab-card__titre">▸ PDF téléchargeables</span><span class="kitab-card__desc">Par sourate (texte seul ou étude) et bloc par bloc</span></a>
+  </div>
+</div>
+
 <div class="trad-nav trad-mode-panel" id="panel-sourate">
   <span class="trad-nav__label">▸ Choisir une sourate — lecture continue, sans découpage</span>
   <select class="trad-nav__select" id="sourate-select" onchange="sourateSetVal(this.value)">
@@ -1061,6 +1074,8 @@ function tradShowMode(mode) {
   document.getElementById('tab-sourate').classList.toggle('is-active', mode === 'sourate');
   document.getElementById('panel-blocs').classList.toggle('is-active', mode === 'blocs');
   document.getElementById('panel-sourate').classList.toggle('is-active', mode === 'sourate');
+  document.getElementById('tab-lire').classList.toggle('is-active', mode === 'lire');
+  document.getElementById('panel-lire').classList.toggle('is-active', mode === 'lire');
 }
 </script>
 
