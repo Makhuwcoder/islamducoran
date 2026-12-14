@@ -801,6 +801,9 @@ permalink: /traduction/
     <optgroup label="Sourate 81 · At-Takwīr — S81:1–29 (complète)">
       <option value="/etudes/trad-s81-bloc1/">↓ Bloc unique · S81:1–29 — kuwwirat · al-khunnas al-jawāri l-kunnas · rasūl karīm ʿinda dhī l-ʿarsh · crux wa mā tashāʾūna</option>
     </optgroup>
+    <optgroup label="Sourate 82 · Al-Infiṭār — S82:1–19 (complète)">
+      <option value="/etudes/trad-s82-bloc1/">↓ Bloc I · S82:1–19 — ciel fendu · mers jaillies · âme instruite · création en juste proportion · gardiens nobles · Jour du dīn</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -893,6 +896,7 @@ permalink: /traduction/
     <option value="/sourate/79/">↓ Sourate 79 · An-Nāziʿāt — S79:1–46 (complète)</option>
     <option value="/sourate/80/">↓ Sourate 80 · ʿAbasa — S80:1–42 (complète)</option>
     <option value="/sourate/81/">↓ Sourate 81 · At-Takwīr — S81:1–29 (complète)</option>
+    <option value="/sourate/82/">↓ Sourate 82 · Al-Infiṭār — S82:1–19 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
