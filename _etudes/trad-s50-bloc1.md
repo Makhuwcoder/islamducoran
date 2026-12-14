@@ -45,9 +45,9 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.50:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ق ۚ وَالْقُرْآنِ الْمَجِيدِ"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Qāf. Wa-l-Qurʾāni l-majīd."
-   trad="Au nom d'Allaah, ar-Raḥmān, ar-Raḥīm. Qāf. Par le Qur'ān plein de noblesse (al-majīd)."
+   ar="ق ۚ وَالْقُرْآنِ الْمَجِيدِ"
+   trl="Qāf. Wa-l-Qurʾāni l-majīd."
+   trad="Qāf. Par le Qur'ān plein de noblesse (al-majīd)."
 %}
 
 <div class="notes-lexicales">

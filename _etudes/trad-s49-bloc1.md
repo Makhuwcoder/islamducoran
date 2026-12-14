@@ -47,9 +47,9 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.49:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ وَرَسُولِهِ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Yā ayyuhā lladhīna āmanū lā tuqaddimū bayna yadayi llāhi wa-rasūlihi wa-ttaqū llāha inna llāha samīʿun ʿalīm."
-   trad="Au nom d'Allaah, ar-Raḥmān, ar-Raḥīm. Ô vous qui avez cru, ne devancez pas (lā tuqaddimū) Allaah et Son rasūl, et prémunissez-vous (wa-ttaqū) d'Allaah — Allaah est, assurément, Samīʿ, ʿAlīm."
+   ar="يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ وَرَسُولِهِ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ"
+   trl="Yā ayyuhā lladhīna āmanū lā tuqaddimū bayna yadayi llāhi wa-rasūlihi wa-ttaqū llāha inna llāha samīʿun ʿalīm."
+   trad="Ô vous qui avez cru, ne devancez pas (lā tuqaddimū) Allaah et Son rasūl, et prémunissez-vous (wa-ttaqū) d'Allaah — Allaah est, assurément, Samīʿ, ʿAlīm."
 %}
 
 <div class="notes-lexicales">

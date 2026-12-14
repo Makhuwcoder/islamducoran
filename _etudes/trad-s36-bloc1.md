@@ -67,7 +67,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Yā-Sīn</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante, aucun sens n'est attribué à ces deux lettres d'ouverture, qui donnent aussi son nom traditionnel à cette sourate. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
+<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante, aucun sens n'est attribué à ces deux lettres d'ouverture, qui donnent aussi son nom traditionnel à cette sourate. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
 </div>
 </dl>
 </div>
@@ -91,7 +91,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-l-Qurʾāni l-Ḥakīm</span></dt>
-<dd>serment introductif (*qasam*) par le Qurʾān lui-même — voir l'étude déjà citée [Qassam — « Je ne jure pas »](/etudes/qassam-la-uqsimu/). *Al-Ḥakīm*, racine *ḥ-k-m*, déjà établie comme ce que l'on peut dire lorsqu'on parle d'Allaah (la pleine rectitude de disposition et de jugement) — ici appliqué non à Allaah mais au Qurʾān lui-même, qualifié par le même terme. **Point de méthode** : ce Bloc ne développe pas de doctrine sur la nature ou la portée exacte du serment coranique au-delà de ce que ce seul verset affirme.</dd>
+<dd>serment introductif (*qasam*) par le Qurʾān lui-même — voir l'étude déjà citée <a href="/etudes/qassam-la-uqsimu/">Qassam — « Je ne jure pas »</a>. *Al-Ḥakīm*, racine *ḥ-k-m*, déjà établie comme ce que l'on peut dire lorsqu'on parle d'Allaah (la pleine rectitude de disposition et de jugement) — ici appliqué non à Allaah mais au Qurʾān lui-même, qualifié par le même terme. **Point de méthode** : ce Bloc ne développe pas de doctrine sur la nature ou la portée exacte du serment coranique au-delà de ce que ce seul verset affirme.</dd>
 </div>
 </dl>
 </div>
@@ -442,7 +442,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">illā l-balāghu l-mubīn</span></dt>
-<dd>*balāgh*, racine *b-l-gh* : ce qui parvient à destination, la transmission menée à son terme — précédent de méthode déjà rencontré, étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/) : la charge du *mursal* se limite à la communication du message, non à l'obtention de son adhésion.</dd>
+<dd>*balāgh*, racine *b-l-gh* : ce qui parvient à destination, la transmission menée à son terme — précédent de méthode déjà rencontré, étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a> : la charge du *mursal* se limite à la communication du message, non à l'obtention de son adhésion.</dd>
 </div>
 </dl>
 </div>

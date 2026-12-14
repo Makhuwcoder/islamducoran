@@ -45,9 +45,9 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.60:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا عَدُوِّي وَعَدُوَّكُمْ أَوْلِيَاءَ تُلْقُونَ إِلَيْهِمْ بِالْمَوَدَّةِ وَقَدْ كَفَرُوا بِمَا جَاءَكُمْ مِنَ الْحَقِّ يُخْرِجُونَ الرَّسُولَ وَإِيَّاكُمْ ۙ أَنْ تُؤْمِنُوا بِاللَّهِ رَبِّكُمْ إِنْ كُنْتُمْ خَرَجْتُمْ جِهَادًا فِي سَبِيلِي وَابْتِغَاءَ مَرْضَاتِي ۚ تُسِرُّونَ إِلَيْهِمْ بِالْمَوَدَّةِ وَأَنَا أَعْلَمُ بِمَا أَخْفَيْتُمْ وَمَا أَعْلَنْتُمْ ۚ وَمَنْ يَفْعَلْهُ مِنْكُمْ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Yā ayyuha lladhīna āmanū lā tattakhidhū ʿaduwwī wa-ʿaduwwakum awliyāʾa tulqūna ilayhim bi-l-mawaddati wa-qad kafarū bimā jāʾakum mina l-ḥaqqi yukhrijūna r-rasūla wa-iyyākum an tuʾminū bi-llāhi rabbikum in kuntum kharajtum jihādan fī sabīlī wa-btighāʾa marḑātī tusirrūna ilayhim bi-l-mawaddati wa-anā aʿlamu bimā akhfaytum wa-mā aʿlantum wa-man yafʿalhu minkum fa-qad ḑalla sawāʾa s-sabīl."
-   trad="Au nom d'Allaah, Ce qui déploie la miséricorde à l'infini (ar-Raḥmān), Ce qui est empreint de pleine miséricorde (ar-Raḥīm). Ô vous qui avez cru, ne prenez pas pour *walī* Mon ennemi et votre ennemi — vous leur transmettez [des nouvelles] par affection (*mawadda*), alors qu'ils ont rejeté ce qui vous est venu du *ḥaqq* : ils expulsent le *rasūl* et vous-mêmes, [cela] parce que vous croyez en Allaah, votre Rabb. Si vous êtes sortis en effort (*jihādan*) dans Mon *sabīl* et en quête de Mon agrément (*marḑātī*) — [ne faites pas ainsi, alors que] vous leur confiez en secret [ce que vous savez] par affection, tandis que Moi, Je sais pleinement ce que vous cachez et ce que vous divulguez. Et quiconque le fait parmi vous s'est égaré de l'axe médian du chemin (*sawāʾa s-sabīl*)."
+   ar="يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا عَدُوِّي وَعَدُوَّكُمْ أَوْلِيَاءَ تُلْقُونَ إِلَيْهِمْ بِالْمَوَدَّةِ وَقَدْ كَفَرُوا بِمَا جَاءَكُمْ مِنَ الْحَقِّ يُخْرِجُونَ الرَّسُولَ وَإِيَّاكُمْ ۙ أَنْ تُؤْمِنُوا بِاللَّهِ رَبِّكُمْ إِنْ كُنْتُمْ خَرَجْتُمْ جِهَادًا فِي سَبِيلِي وَابْتِغَاءَ مَرْضَاتِي ۚ تُسِرُّونَ إِلَيْهِمْ بِالْمَوَدَّةِ وَأَنَا أَعْلَمُ بِمَا أَخْفَيْتُمْ وَمَا أَعْلَنْتُمْ ۚ وَمَنْ يَفْعَلْهُ مِنْكُمْ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ"
+   trl="Yā ayyuha lladhīna āmanū lā tattakhidhū ʿaduwwī wa-ʿaduwwakum awliyāʾa tulqūna ilayhim bi-l-mawaddati wa-qad kafarū bimā jāʾakum mina l-ḥaqqi yukhrijūna r-rasūla wa-iyyākum an tuʾminū bi-llāhi rabbikum in kuntum kharajtum jihādan fī sabīlī wa-btighāʾa marḑātī tusirrūna ilayhim bi-l-mawaddati wa-anā aʿlamu bimā akhfaytum wa-mā aʿlantum wa-man yafʿalhu minkum fa-qad ḑalla sawāʾa s-sabīl."
+   trad="Ô vous qui avez cru, ne prenez pas pour *walī* Mon ennemi et votre ennemi — vous leur transmettez [des nouvelles] par affection (*mawadda*), alors qu'ils ont rejeté ce qui vous est venu du *ḥaqq* : ils expulsent le *rasūl* et vous-mêmes, [cela] parce que vous croyez en Allaah, votre Rabb. Si vous êtes sortis en effort (*jihādan*) dans Mon *sabīl* et en quête de Mon agrément (*marḑātī*) — [ne faites pas ainsi, alors que] vous leur confiez en secret [ce que vous savez] par affection, tandis que Moi, Je sais pleinement ce que vous cachez et ce que vous divulguez. Et quiconque le fait parmi vous s'est égaré de l'axe médian du chemin (*sawāʾa s-sabīl*)."
 %}
 
 <div class="notes-lexicales">
@@ -328,7 +328,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">dhālikum ḥukmu llāhi yaḥkumu baynakum</span></dt>
-<dd>racine *ḥ-k-m*, déjà traitée extensivement dans ce corpus en lien avec l'étude [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/). **Point de méthode, sans ambiguïté ici** : ce *ḥukm* est, dans ce seul verset, explicitement attribué à Allaah Lui-même, au sein même du texte révélé — à la différence de S59:7, où la question posée concernait un ordre prêté au *rasūl* lui-même ; ce verset-ci ne pose donc pas la même difficulté méthodologique.</dd>
+<dd>racine *ḥ-k-m*, déjà traitée extensivement dans ce corpus en lien avec l'étude <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>. **Point de méthode, sans ambiguïté ici** : ce *ḥukm* est, dans ce seul verset, explicitement attribué à Allaah Lui-même, au sein même du texte révélé — à la différence de S59:7, où la question posée concernait un ordre prêté au *rasūl* lui-même ; ce verset-ci ne pose donc pas la même difficulté méthodologique.</dd>
 </div>
 </dl>
 </div>
@@ -393,7 +393,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yaʿṣīnaka fī maʿrūfin</span></dt>
-<dd>racine *ʿ-ṣ-y* ; *maʿrūf*, déjà établi dans ce corpus : ce qui est reconnu comme convenable. **Point de méthode, en lien avec l'étude [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/)** : l'obéissance exigée ici est elle-même explicitement bornée par le texte à ce qui relève du *maʿrūf* — une limite posée par le verset lui-même, non une inférence de ce corpus.</dd>
+<dd>racine *ʿ-ṣ-y* ; *maʿrūf*, déjà établi dans ce corpus : ce qui est reconnu comme convenable. **Point de méthode, en lien avec l'étude <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>** : l'obéissance exigée ici est elle-même explicitement bornée par le texte à ce qui relève du *maʿrūf* — une limite posée par le verset lui-même, non une inférence de ce corpus.</dd>
 </div>
 </dl>
 </div>

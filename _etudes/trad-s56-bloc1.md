@@ -44,9 +44,9 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.56:1-3"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ إِذَا وَقَعَتِ الْوَاقِعَةُ ۝ لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ ۝ خَافِضَةٌ رَافِعَةٌ"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Idhā waqaʿati l-wāqiʿah — laysa li-waqʿatihā kādhibah — khāfiḑatun rāfiʿah."
-   trad="Au nom d'Allaah, ar-Raḥmān, ar-Raḥīm. Quand l'Événement (al-wāqiʿa) survient (waqaʿat) — il n'est, à sa survenue (waqʿatihā), aucun démenti (kādhibah) — abaissante (khāfiḑa), élevante (rāfiʿa)."
+   ar="إِذَا وَقَعَتِ الْوَاقِعَةُ ۝ لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ ۝ خَافِضَةٌ رَافِعَةٌ"
+   trl="Idhā waqaʿati l-wāqiʿah — laysa li-waqʿatihā kādhibah — khāfiḑatun rāfiʿah."
+   trad="Quand l'Événement (al-wāqiʿa) survient (waqaʿat) — il n'est, à sa survenue (waqʿatihā), aucun démenti (kādhibah) — abaissante (khāfiḑa), élevante (rāfiʿa)."
 %}
 
 <div class="notes-lexicales">

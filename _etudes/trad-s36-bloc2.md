@@ -61,7 +61,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ayatun-lahumu-l-ard-s36-33">
 <dt><span class="lex-trl">āyatun lahumu l-arḑu l-maytatu aḥyaynāhā</span></dt>
-<dd>racines *ḥ-y-y*/*m-w-t*, étudiées en détail dans l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/). Ce verset ouvre, dans ce Bloc, une série de neuf *āyāt* consécutives (S36:33–41, ce Bloc), reprenant le terme même qui structure déjà le Bloc I de cette sourate — nulle énumération close n'est ici fixée au-delà de ce que le texte développe lui-même.</dd>
+<dd>racines *ḥ-y-y*/*m-w-t*, étudiées en détail dans l'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a>. Ce verset ouvre, dans ce Bloc, une série de neuf *āyāt* consécutives (S36:33–41, ce Bloc), reprenant le terme même qui structure déjà le Bloc I de cette sourate — nulle énumération close n'est ici fixée au-delà de ce que le texte développe lui-même.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥabban fa-minhu yaʾkulūn</span></dt>

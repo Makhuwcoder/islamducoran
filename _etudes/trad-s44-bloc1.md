@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ḥā-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante retenue, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 44 en est la cinquième. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
+<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante retenue, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 44 en est la cinquième. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
 </div>
 </dl>
 </div>
@@ -338,7 +338,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿudhtu bi-rabbī wa rabbikum an tarjumūn</span></dt>
-<dd>racine *r-j-m* — Ibn Fāris (*Maqāyīs al-Lugha*), al-Khalīl (*Kitāb al-ʿAyn*) : lancer, projeter des pierres ; par extension, chasser avec opprobre, maudire. Ce verset fait partie des douze occurrences coraniques de cette racine déjà recensées dans l'étude dédiée [La Lapidation](/etudes/lapidation/) de ce site, laquelle relève que, sur l'ensemble du corpus, chaque occurrence du verbe *rajama* à la forme active désigne une menace ou un acte proféré **par des opposants contre un rasūl** — jamais une prescription attribuée à Allaah. *ʿUdhtu* (racine *ʿ-w-dh*, chercher refuge) : précédent de structure déjà établi (S19:18, S40:27, et passim) pour ce geste de refuge pris auprès d'Allaah devant une menace.</dd>
+<dd>racine *r-j-m* — Ibn Fāris (*Maqāyīs al-Lugha*), al-Khalīl (*Kitāb al-ʿAyn*) : lancer, projeter des pierres ; par extension, chasser avec opprobre, maudire. Ce verset fait partie des douze occurrences coraniques de cette racine déjà recensées dans l'étude dédiée <a href="/etudes/lapidation/">La Lapidation</a> de ce site, laquelle relève que, sur l'ensemble du corpus, chaque occurrence du verbe *rajama* à la forme active désigne une menace ou un acte proféré **par des opposants contre un rasūl** — jamais une prescription attribuée à Allaah. *ʿUdhtu* (racine *ʿ-w-dh*, chercher refuge) : précédent de structure déjà établi (S19:18, S40:27, et passim) pour ce geste de refuge pris auprès d'Allaah devant une menace.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ʿtazilūn</span></dt>

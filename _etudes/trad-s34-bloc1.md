@@ -539,7 +539,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bāraknā fīhā</span></dt>
-<dd>voir l'étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/), déjà établie (S21:71/81) : Allaah comme source qui place la *baraka*, le lieu la reçoit.</dd>
+<dd>voir l'étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>, déjà établie (S21:71/81) : Allaah comme source qui place la *baraka*, le lieu la reçoit.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">quran ẕāhiratan</span></dt>

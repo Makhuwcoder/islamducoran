@@ -51,18 +51,14 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.42:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ حم"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Ḥā-Mīm."
-   trad="Au nom d'Allaah, Ce qui déploie la miséricorde à l'infini (ar-Raḥmān), Ce qui est empreint de pleine miséricorde (ar-Raḥīm). Ḥā-Mīm."
+   ar="حم"
+   trl="Ḥā-Mīm."
+   trad="Ḥā-Mīm."
 %}
 
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
-<div class="lex-entree" id="basmala-s42-1">
-<dt><span class="lex-trl">bismi llāhi r-raḥmāni r-raḥīm</span></dt>
-<dd>formule d'ouverture déjà établie.</dd>
-</div>
 <div class="lex-entree" id="ha-mim-s42-1">
 <dt><span class="lex-trl">Ḥā-Mīm</span></dt>
 <dd>lettres isolées (*al-ḥurūf al-muqaṭṭaʿa*), déjà rencontrées en tête des sourates 40 et 41. **Non-dit strict** : aucun verset du Qurʾān ne donne le sens de ces lettres ; aucune lecture symbolique ou numérique n'est importée.</dd>

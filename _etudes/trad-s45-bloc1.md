@@ -60,7 +60,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ḥā-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante retenue, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 45 en est la sixième. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
+<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante retenue, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 45 en est la sixième. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tanzīlu l-kitābi mina llāhi l-ʿazīzi l-ḥakīm</span></dt>
@@ -114,7 +114,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-bi-ayyi ḥadīthin baʿda llāhi wa-āyātihi yuʾminūn</span></dt>
-<dd>racine *ḥ-d-th* : un récit, une parole rapportée — ici au sens générique, non le sens technique ultérieur de *ḥadīth* comme corpus de transmission distinct du Qurʾān (voir l'étude dédiée [Rapporteurs : Coran et Hadith](/etudes/rapporteurs-coran-hadith/)). Question rhétorique, de réponse négative implicite : aucun autre récit ne saurait valoir, pour qui rejette déjà Allaah et Ses āyāt.</dd>
+<dd>racine *ḥ-d-th* : un récit, une parole rapportée — ici au sens générique, non le sens technique ultérieur de *ḥadīth* comme corpus de transmission distinct du Qurʾān (voir l'étude dédiée <a href="/etudes/rapporteurs-coran-hadith/">Rapporteurs : Coran et Hadith</a>). Question rhétorique, de réponse négative implicite : aucun autre récit ne saurait valoir, pour qui rejette déjà Allaah et Ses āyāt.</dd>
 </div>
 </dl>
 </div>

@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ḥā-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante adoptée ici, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent ici la troisième des sept sourates commençant par *Ḥā-Mīm* (S40 à S46). Le texte arabe de ce verset est donné sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée.</dd>
+<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante adoptée ici, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent ici la troisième des sept sourates commençant par *Ḥā-Mīm* (S40 à S46). Le texte arabe de ce verset est donné sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée.</dd>
 </div>
 </dl>
 </div>
@@ -163,7 +163,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yuʾtūna z-zakāta</span></dt>
-<dd>*zakāt*, précédent extensivement établi (S9:5/11) — conservé en translittération ; voir l'étude dédiée [La simplicité de la Zakāt](/etudes/zakat/). **Dit** : l'omission de la *zakāt* est associée ici, dans la même proposition, au rejet de l'Ultime — non présentée comme deux fautes indépendantes.</dd>
+<dd>*zakāt*, précédent extensivement établi (S9:5/11) — conservé en translittération ; voir l'étude dédiée <a href="/etudes/zakat/">La simplicité de la Zakāt</a>. **Dit** : l'omission de la *zakāt* est associée ici, dans la même proposition, au rejet de l'Ultime — non présentée comme deux fautes indépendantes.</dd>
 </div>
 <div class="lex-entree" id="akhira-s41">
 <dt><span class="lex-trl">al-ākhira</span></dt>
@@ -237,7 +237,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="baraka-s41">
 <dt><span class="lex-trl">bāraka fīhā</span></dt>
-<dd>racine *b-r-k* — voir l'étude dédiée [Baraka et Tabarruk](/etudes/baraka-tabarruk/). **Point de distinction nécessaire** : ce verset emploie le verbe à la forme simple augmentée (forme III, *bāraka*, « a répandu la *baraka* dans »), appliqué à la terre comme objet qui *reçoit* la *baraka* — à distinguer de *tabāraka* (forme VI, réservée par l'usage classique à Allaah comme source intrinsèque de la *baraka*, non comme destinataire ; voir l'étude citée). *Baraka* elle-même est conservée en translittération.</dd>
+<dd>racine *b-r-k* — voir l'étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et Tabarruk</a>. **Point de distinction nécessaire** : ce verset emploie le verbe à la forme simple augmentée (forme III, *bāraka*, « a répandu la *baraka* dans »), appliqué à la terre comme objet qui *reçoit* la *baraka* — à distinguer de *tabāraka* (forme VI, réservée par l'usage classique à Allaah comme source intrinsèque de la *baraka*, non comme destinataire ; voir l'étude citée). *Baraka* elle-même est conservée en translittération.</dd>
 </div>
 <div class="lex-entree" id="aqwat-s41">
 <dt><span class="lex-trl">qaddara fīhā aqwātahā</span></dt>

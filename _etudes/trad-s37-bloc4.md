@@ -238,7 +238,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ahsan-khaliqin-s37-125">
 <dt><span class="lex-trl">aḥsana l-khāliqīn</span></dt>
-<dd>**Point de méthode déjà établi** (S23:14, voir l'étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/)) : cette forme comparative ne pose pas une pluralité de créateurs réels aux côtés d'Allaah. La racine *kh-l-q* s'applique, dans l'usage courant de la langue, à toute action de façonner, fabriquer, donner forme (un sculpteur, un potier, et jusqu'aux idoles « taillées » de S37:95, Bloc III) — c'est ce sens large qui permet la forme comparative « le meilleur des créateurs/façonneurs », sans ouvrir la possibilité que Baʿl soit lui-même un créateur véritable. Le verset suivant (126) le confirme explicitement en nommant Allaah seul comme ce que ce comparatif désigne : « votre Rabb, et le Rabb de vos tout premiers pères ».</dd>
+<dd>**Point de méthode déjà établi** (S23:14, voir l'étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>) : cette forme comparative ne pose pas une pluralité de créateurs réels aux côtés d'Allaah. La racine *kh-l-q* s'applique, dans l'usage courant de la langue, à toute action de façonner, fabriquer, donner forme (un sculpteur, un potier, et jusqu'aux idoles « taillées » de S37:95, Bloc III) — c'est ce sens large qui permet la forme comparative « le meilleur des créateurs/façonneurs », sans ouvrir la possibilité que Baʿl soit lui-même un créateur véritable. Le verset suivant (126) le confirme explicitement en nommant Allaah seul comme ce que ce comparatif désigne : « votre Rabb, et le Rabb de vos tout premiers pères ».</dd>
 </div>
 </dl>
 </div>

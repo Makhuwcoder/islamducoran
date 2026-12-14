@@ -52,9 +52,9 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.54:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ اقْتَرَبَتِ السَّاعَةُ وَانْشَقَّ الْقَمَرُ"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Iqtarabati s-sāʿatu wa-nshaqqa l-qamar."
-   trad="Au nom d'Allaah, ar-Raḥmān, ar-Raḥīm. L'Heure s'est approchée (iqtarabat), et la lune s'est fendue (inshaqqa l-qamar)."
+   ar="اقْتَرَبَتِ السَّاعَةُ وَانْشَقَّ الْقَمَرُ"
+   trl="Iqtarabati s-sāʿatu wa-nshaqqa l-qamar."
+   trad="L'Heure s'est approchée (iqtarabat), et la lune s'est fendue (inshaqqa l-qamar)."
 %}
 
 <div class="notes-lexicales">

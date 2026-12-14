@@ -45,7 +45,7 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.46:1-2"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ حم ۝ تَنْزِيلُ الْكِتَابِ مِنَ اللَّهِ الْعَزِيزِ الْحَكِيمِ"
+   ar="حم ۝ تَنْزِيلُ الْكِتَابِ مِنَ اللَّهِ الْعَزِيزِ الْحَكِيمِ"
    trl="Ḥā-Mīm. Tanzīlu l-kitābi mina llāhi l-ʿazīzi l-ḥakīm."
    trad="Ḥā. Mīm. La descente (tanzīl) du Kitāb vient d'Allaah, al-ʿAzīz, al-Ḥakīm."
 %}
@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ḥā-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante retenue, aucun sens n'est attribué à ces deux lettres d'ouverture, qui closent ici la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 46 en est la septième et dernière. Le texte arabe de ce verset est donné ici tel que le support consulté (API *quran-api*, édition *ara-quransimple*) l'a fait figurer — la *basmala* précédant les deux lettres dans ce même verset — convention déjà rencontrée ; translittération et traduction reprennent directement à *Ḥā-Mīm*, sans redoublement de la *basmala*.</dd>
+<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante retenue, aucun sens n'est attribué à ces deux lettres d'ouverture, qui closent ici la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 46 en est la septième et dernière. Le texte arabe de ce verset est donné ici tel que le support consulté (API *quran-api*, édition *ara-quransimple*) l'a fait figurer — la *basmala* précédant les deux lettres dans ce même verset — convention déjà rencontrée ; translittération et traduction reprennent directement à *Ḥā-Mīm*, sans redoublement de la *basmala*.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tanzīlu l-kitābi mina llāhi l-ʿazīzi l-ḥakīm</span></dt>
@@ -294,7 +294,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">waṣṣaynā l-insāna bi-wālidayhi iḥsānan</span></dt>
-<dd>précédent extensivement établi (S17:23, S29:8, S31:14) pour l'injonction d'*iḥsān* envers les parents ; voir l'étude [Les rapports aux parents](/etudes/rapports-parents/).</dd>
+<dd>précédent extensivement établi (S17:23, S29:8, S31:14) pour l'injonction d'*iḥsān* envers les parents ; voir l'étude <a href="/etudes/rapports-parents/">Les rapports aux parents</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥamalathu ummuhu kurhan wa-waḑaʿathu kurhan — wa-ḥamluhu wa-fiṣāluhu thalāthūna shahran</span></dt>
@@ -613,7 +613,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">balāghun</span></dt>
-<dd>racine *b-l-gh* : ce qui parvient pleinement à son destinataire, une transmission accomplie — voir l'étude [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/) pour le rôle du nabī ramené à *al-balāgh* (déjà établi, S42:48).</dd>
+<dd>racine *b-l-gh* : ce qui parvient pleinement à son destinataire, une transmission accomplie — voir l'étude <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a> pour le rôle du nabī ramené à *al-balāgh* (déjà établi, S42:48).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-hal yuhlaku illā l-qawmu l-fāsiqūn</span></dt>

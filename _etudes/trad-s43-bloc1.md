@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ḥā-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 43 en est la quatrième. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
+<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante, aucun sens n'est attribué à ces deux lettres d'ouverture, qui introduisent la série des sept sourates commençant par *Ḥā-Mīm* (S40 à S46) ; Sourate 43 en est la quatrième. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*), convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
 </div>
 </dl>
 </div>

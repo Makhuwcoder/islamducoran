@@ -48,7 +48,7 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.59:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَزِيزُ الْحَكِيمُ"
+   ar="سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَزِيزُ الْحَكِيمُ"
    trl="Sabbaḥa lillāhi mā fi s-samāwāti wa-mā fi l-arḑi wa-huwa l-ʿazīzu l-ḥakīm."
    trad="Glorifie Allaah (sabbaḥa) tout ce qui est dans les cieux et tout ce qui est sur la terre — et Il est al-ʿAzīz [Ce qui est inattaquable dans sa pleine maîtrise], al-Ḥakīm [empreint de pleine sagesse]."
 %}

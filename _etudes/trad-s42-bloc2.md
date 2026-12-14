@@ -446,7 +446,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hafiz-balagh-s42-48">
 <dt><span class="lex-trl">fa-mā arsalnāka ʿalayhim ḥafīẕā … in ʿalayka illa l-balāgh</span></dt>
-<dd>*Ḥafīẕ* : reprise exacte du rôle déjà écarté pour le rasūl en S42:6 (Bloc I), ici retiré explicitement. *Al-balāgh* : la transmission menée à son terme, précédent établi (S36:17, Bloc I ; étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/)) : la charge du rasūl se limite à la communication du message, non à l'obtention de son adhésion.</dd>
+<dd>*Ḥafīẕ* : reprise exacte du rôle déjà écarté pour le rasūl en S42:6 (Bloc I), ici retiré explicitement. *Al-balāgh* : la transmission menée à son terme, précédent établi (S36:17, Bloc I ; étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>) : la charge du rasūl se limite à la communication du message, non à l'obtention de son adhésion.</dd>
 </div>
 <div class="lex-entree" id="kafur-s42-48">
 <dt><span class="lex-trl">fa-inna l-insāna kafūr</span></dt>

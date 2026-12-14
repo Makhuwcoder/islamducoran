@@ -47,9 +47,9 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html
    ref="S.58:1"
-   ar="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْتَكِي إِلَى اللَّهِ وَاللَّهُ يَسْمَعُ تَحَاوُرَكُمَا ۚ إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ"
-   trl="Bismi llāhi r-raḥmāni r-raḥīm. Qad samiʿa llāhu qawla llatī tujādiluka fī zawjihā wa-tashtakī ila llāhi wa-llāhu yasmaʿu taḥāwurakumā inna llāha samīʿun baṣīr."
-   trad="Au nom d'Allaah, Ce qui déploie la miséricorde à l'infini (ar-Raḥmān), Ce qui est empreint de pleine miséricorde (ar-Raḥīm). Allaah a assurément entendu (qad samiʿa) la parole de celle qui dispute avec toi (tujādiluka) au sujet de son époux (zawjihā), et se plaint (tashtakī) à Allaah — et Allaah entend votre échange (taḥāwurakumā) à tous deux. Allaah est assurément Samīʿ, Baṣīr."
+   ar="قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْتَكِي إِلَى اللَّهِ وَاللَّهُ يَسْمَعُ تَحَاوُرَكُمَا ۚ إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ"
+   trl="Qad samiʿa llāhu qawla llatī tujādiluka fī zawjihā wa-tashtakī ila llāhi wa-llāhu yasmaʿu taḥāwurakumā inna llāha samīʿun baṣīr."
+   trad="Allaah a assurément entendu (qad samiʿa) la parole de celle qui dispute avec toi (tujādiluka) au sujet de son époux (zawjihā), et se plaint (tashtakī) à Allaah — et Allaah entend votre échange (taḥāwurakumā) à tous deux. Allaah est assurément Samīʿ, Baṣīr."
 %}
 
 <div class="notes-lexicales">

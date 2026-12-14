@@ -360,7 +360,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-khāshiʿīna wa-l-khāshiʿāti</span></dt>
-<dd>racine *kh-sh-ʿ*, précédent établi (S23:2 ; étude dédiée [Le rituel de la Ṣalāt dans le Coran](/etudes/salat-rituel/)) : l'abaissement conjoint du corps et du cœur.</dd>
+<dd>racine *kh-sh-ʿ*, précédent établi (S23:2 ; étude dédiée <a href="/etudes/salat-rituel/">Le rituel de la Ṣalāt dans le Coran</a>) : l'abaissement conjoint du corps et du cœur.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-mutaṣaddiqīna wa-l-mutaṣaddiqāti</span></dt>
