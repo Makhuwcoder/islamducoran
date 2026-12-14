@@ -731,6 +731,9 @@ permalink: /traduction/
     <optgroup label="Sourate 60 · Al-Mumtaḥana — S60:1–13 (complète)">
       <option value="/etudes/trad-s60-bloc1/">↓ Bloc unique · S60:1–13 — al-mumtaḥana (hapax) · lā tattakhidhū ʿaduwwī wa-ʿaduwwakum awliyāʾ · le modèle d'Ibrāhīm, exception textuelle · portée circonscrite de l'interdit (S60:8–9) · l'épreuve des croyantes migrantes · la bayʿa des femmes</option>
     </optgroup>
+    <optgroup label="Sourate 61 · Aṣ-Ṣaff — S61:1–14 (complète)">
+      <option value="/etudes/trad-s61-bloc1/">↓ Bloc unique · S61:1–14 — rangs serrés · bunyān marṣūṣ · annonce d'Aḥmad · ḥawāriyyūn ʿĪsā</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -802,6 +805,7 @@ permalink: /traduction/
     <option value="/sourate/58/">↓ Sourate 58 · Al-Mujādila — S58:1–22 (complète)</option>
     <option value="/sourate/59/">↓ Sourate 59 · Al-Ḥashr — S59:1–24 (complète)</option>
     <option value="/sourate/60/">↓ Sourate 60 · Al-Mumtaḥana — S60:1–13 (complète)</option>
+    <option value="/sourate/61/">↓ Sourate 61 · Aṣ-Ṣaff — S61:1–14 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
