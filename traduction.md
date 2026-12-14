@@ -891,6 +891,9 @@ permalink: /traduction/
     <optgroup label="Sourate 111 · Al-Masad — S111:1–5 (complète)">
       <option value="/etudes/trad-s111-bloc1/">↓ Bloc unique · S111:1–5 — tabba (perte totale) · abū lahab · ḥammālat al-ḥaṭab · masad</option>
     </optgroup>
+    <optgroup label="Sourate 112 · Al-Ikhlāṣ — S112:1–4 (complète)">
+      <option value="/etudes/trad-s112-bloc1/">↓ Bloc unique · S112:1–4 — aḥad · aṣ-ṣamad · lam yalid wa-lam yūlad · kufuwan</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -1013,6 +1016,7 @@ permalink: /traduction/
     <option value="/sourate/109/">↓ Sourate 109 · Al-Kāfirūn — S109:1–6 (complète)</option>
     <option value="/sourate/110/">↓ Sourate 110 · An-Naṣr — S110:1–3 (complète)</option>
     <option value="/sourate/111/">↓ Sourate 111 · Al-Masad — S111:1–5 (complète)</option>
+    <option value="/sourate/112/">↓ Sourate 112 · Al-Ikhlāṣ — S112:1–4 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
