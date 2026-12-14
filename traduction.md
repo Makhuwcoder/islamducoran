@@ -773,6 +773,10 @@ permalink: /traduction/
     <optgroup label="Sourate 73 · Al-Muzzammil — S73:1–20 (complète)">
       <option value="/etudes/trad-s73-bloc1/">↓ Bloc I · S73:1–20 — veille nocturne graduée · parole lourde · rasūl témoin comme envoyé à Firʿawn · Jour qui blanchit les enfants · allègement final et mesure du temps</option>
     </optgroup>
+    <optgroup label="Sourate 74 · Al-Muddaththir — S74:1–56 (complète)">
+      <option value="/etudes/trad-s74-bloc1/">↓ Bloc I · S74:1–31 — adresse initiale et ordres gradués · le rujz à fuir · l'homme obstiné et Saqar · les dix-neuf, épreuve et certitude</option>
+      <option value="/etudes/trad-s74-bloc2/">↓ Bloc II · S74:32–56 — serment lune/nuit/aube · compagnons de la droite · dialogue des criminels dans Saqar · ânes effarouchés et qaswara · clôture ahl at-taqwā/al-maghfira</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -857,6 +861,7 @@ permalink: /traduction/
     <option value="/sourate/71/">↓ Sourate 71 · Nūḥ — S71:1–28 (complète)</option>
     <option value="/sourate/72/">↓ Sourate 72 · Al-Jinn — S72:1–28 (complète)</option>
     <option value="/sourate/73/">↓ Sourate 73 · Al-Muzzammil — S73:1–20 (complète)</option>
+    <option value="/sourate/74/">↓ Sourate 74 · Al-Muddaththir — S74:1–56 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
