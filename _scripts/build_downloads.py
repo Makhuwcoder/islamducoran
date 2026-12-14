@@ -16,8 +16,8 @@ def pdf(path, fname):
     dst = f'{OUT}/{fname}'
     cmd = [chrome, '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
            '--virtual-time-budget=10000', f'--print-to-pdf={dst}', f'http://127.0.0.1:{PORT}{path}']
-    for _ in range(2):
-        r = subprocess.run(cmd, capture_output=True, timeout=180)
+    for _ in range(3):
+        r = subprocess.run(cmd, capture_output=True, timeout=420)
         if os.path.exists(dst) and os.path.getsize(dst) > 2000: return True
     print('ECHEC PDF', path, r.stderr[-200:]); return False
 jobs = []
@@ -26,7 +26,7 @@ for k, d in dl.items():
     jobs += [(f'/sourate/{n}/', d['texte']), (f'/blocs/{n}/', d['etude'])]
     jobs += [(b['url'], b['file']) for b in d['blocs']]
 t = time.time()
-with ThreadPoolExecutor(3) as ex: res = list(ex.map(lambda j: pdf(*j), jobs))
+with ThreadPoolExecutor(4) as ex: res = list(ex.map(lambda j: pdf(*j), jobs))
 print(f'{sum(res)}/{len(jobs)} PDF en {time.time()-t:.0f}s')
 srv.shutdown()
 if not all(res): sys.exit('PDF manquants : build en échec volontaire')
@@ -53,7 +53,7 @@ for k in dl:
     parts.append(f'<h1 id="s{n}" class="sourate">{title}</h1>' + body.decode_contents())
 open('/tmp/kitab.html', 'w', encoding='utf-8').write('<html lang="fr"><body>' + '\n'.join(parts) + '</body></html>')
 shutil.copy(LOGO, '/tmp/logo.jpg')
-fonts = glob.glob('/usr/share/fonts/**/NotoNaskhArabic-Regular.ttf', recursive=True)
+fonts = glob.glob('/usr/share/fonts/**/Amiri-Regular.ttf', recursive=True)
 ff = ''; embed = []
 if fonts:
     shutil.copy(fonts[0], '/tmp/arabic.ttf'); embed = ['--epub-embed-font=/tmp/arabic.ttf']
@@ -71,7 +71,7 @@ p.meta{font-size:.85em;color:#555;margin:.2em 0}
 p.barae{font-style:italic;text-align:center;margin-top:2em;color:#6b4e0f}
 .verset{margin:0 0 1.5em;padding-bottom:1em;border-bottom:1px solid #d8cdb0;page-break-inside:avoid}
 .verset__ref{display:block;font-size:.72em;letter-spacing:.08em;color:#6b4e0f;font-weight:bold;margin-bottom:.3em}
-.verset__arabe{direction:rtl;text-align:right;font-family:'KitabArabe','Amiri','Noto Naskh Arabic',serif;font-size:1.55em;line-height:2;margin:.2em 0 .3em}
+.verset__arabe{direction:rtl;text-align:right;font-family:'KitabArabe','Amiri',serif;font-size:1.55em;line-height:2;margin:.2em 0 .3em}
 .verset__trl{display:block;font-style:italic;font-size:.92em;color:#444;margin-bottom:.3em}
 .verset__trad{display:block;font-size:1em}
 """)

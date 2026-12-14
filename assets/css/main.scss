@@ -2547,8 +2547,15 @@ tr:nth-child(even) td { background: var(--bg2); }
 .dl-pill:hover { background: var(--or2); color: #fff; }
 .dl-pill--bloc { background: transparent; }
 .dl-soon { font-size: .85rem; color: var(--texte-2); }
+.kitab-bar { position: sticky; top: calc(var(--nav-h, 60px) + .2rem); z-index: 18; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding: .55rem .8rem; margin: 0 0 1.4rem; background: var(--bg3); border: 1px solid var(--or3); border-radius: 6px; }
+.kitab-bar a { font-family: var(--font-titre); font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--or2); }
+.kitab-bar__retour { color: #fff !important; background: var(--or2); border-radius: 4px; padding: .45rem .8rem; }
+.kitab-bar__retour:hover { background: var(--or3); }
+.kitab-bar__liens { display: flex; flex-wrap: wrap; gap: .9rem; }
+.kitab-bar__liens a:hover, .kitab-bar__liens a.is-here { border-bottom: 1px solid var(--or2); }
+.kitab-retour-bas { margin: 2.4rem 0 1rem; text-align: center; }
 /* Blocs en continu */
-.bloc-chips { position: sticky; top: calc(var(--nav-h, 60px) + .2rem); z-index: 15; display: flex; flex-wrap: wrap; gap: .4rem; padding: .6rem .8rem; margin: 0 0 1.6rem; background: var(--bg3); border: 1px solid var(--or3); border-radius: 6px; }
+.bloc-chips { position: sticky; top: calc(var(--nav-h, 60px) + 3.6rem); z-index: 15; display: flex; flex-wrap: wrap; gap: .4rem; padding: .6rem .8rem; margin: 0 0 1.6rem; background: var(--bg3); border: 1px solid var(--or3); border-radius: 6px; }
 .bloc-chip { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; font-size: .8rem; color: var(--texte); background: var(--bg2); border: 1px solid var(--bg5); border-radius: 20px; padding: .22rem .7rem .22rem .3rem; }
 .bloc-chip:hover { border-color: var(--or2); }
 .bloc-chip__n { width: 1.4rem; height: 1.4rem; display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-titre); font-size: .62rem; color: #fff; background: var(--or2); border-radius: 50%; }

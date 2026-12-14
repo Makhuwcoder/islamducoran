@@ -1,0 +1,8 @@
+<nav class="kitab-bar no-print" aria-label="Navigation Lire le Kitāb">
+  <a class="kitab-bar__retour" href="{{ '/traduction/' | relative_url }}">← Traduction linguistique</a>
+  <span class="kitab-bar__liens">
+    <a href="{{ '/kitab/#ebook' | relative_url }}"{% if page.url == '/kitab/' %} class="is-here"{% endif %}>Ebook</a>
+    <a href="{{ '/kitab/#blocs' | relative_url }}">Blocs en continu</a>
+    <a href="{{ '/telechargements/' | relative_url }}"{% if page.url == '/telechargements/' %} class="is-here"{% endif %}>PDF</a>
+  </span>
+</nav>

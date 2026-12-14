@@ -5,6 +5,624 @@ s1:
   - file: trad-s1-al-talab.pdf
     label: Bloc I
     url: /etudes/trad-s1-al-talab/
+s2:
+  texte: s2-texte.pdf
+  etude: s2-etude.pdf
+  blocs:
+  - file: trad-s2-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s2-bloc1/
+  - file: trad-s2-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s2-bloc2/
+  - file: trad-s2-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s2-bloc3/
+  - file: trad-s2-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s2-bloc4/
+  - file: trad-s2-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s2-bloc5/
+  - file: trad-s2-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s2-bloc6/
+  - file: trad-s2-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s2-bloc7/
+  - file: trad-s2-bloc8.pdf
+    label: Bloc VIII
+    url: /etudes/trad-s2-bloc8/
+  - file: trad-s2-bloc9.pdf
+    label: Bloc IX
+    url: /etudes/trad-s2-bloc9/
+  - file: trad-s2-bloc10.pdf
+    label: Bloc X
+    url: /etudes/trad-s2-bloc10/
+  - file: trad-s2-bloc11.pdf
+    label: Bloc XI
+    url: /etudes/trad-s2-bloc11/
+  - file: trad-s2-bloc12.pdf
+    label: Bloc XII
+    url: /etudes/trad-s2-bloc12/
+  - file: trad-s2-bloc13.pdf
+    label: Bloc XIII
+    url: /etudes/trad-s2-bloc13/
+s3:
+  texte: s3-texte.pdf
+  etude: s3-etude.pdf
+  blocs:
+  - file: trad-s3-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s3-bloc1/
+  - file: trad-s3-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s3-bloc2/
+  - file: trad-s3-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s3-bloc3/
+  - file: trad-s3-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s3-bloc4/
+  - file: trad-s3-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s3-bloc5/
+  - file: trad-s3-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s3-bloc6/
+  - file: trad-s3-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s3-bloc7/
+s4:
+  texte: s4-texte.pdf
+  etude: s4-etude.pdf
+  blocs:
+  - file: trad-s4-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s4-bloc1/
+  - file: trad-s4-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s4-bloc2/
+  - file: trad-s4-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s4-bloc3/
+  - file: trad-s4-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s4-bloc4/
+  - file: trad-s4-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s4-bloc5/
+  - file: trad-s4-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s4-bloc6/
+  - file: trad-s4-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s4-bloc7/
+  - file: trad-s4-bloc8.pdf
+    label: Bloc VIII
+    url: /etudes/trad-s4-bloc8/
+  - file: trad-s4-bloc9.pdf
+    label: Bloc IX
+    url: /etudes/trad-s4-bloc9/
+  - file: trad-s4-bloc10.pdf
+    label: Bloc X
+    url: /etudes/trad-s4-bloc10/
+s5:
+  texte: s5-texte.pdf
+  etude: s5-etude.pdf
+  blocs:
+  - file: trad-s5-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s5-bloc1/
+  - file: trad-s5-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s5-bloc2/
+  - file: trad-s5-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s5-bloc3/
+  - file: trad-s5-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s5-bloc4/
+  - file: trad-s5-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s5-bloc5/
+  - file: trad-s5-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s5-bloc6/
+  - file: trad-s5-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s5-bloc7/
+  - file: trad-s5-bloc8.pdf
+    label: Bloc VIII
+    url: /etudes/trad-s5-bloc8/
+  - file: trad-s5-bloc9.pdf
+    label: Bloc IX
+    url: /etudes/trad-s5-bloc9/
+  - file: trad-s5-bloc10.pdf
+    label: Bloc X
+    url: /etudes/trad-s5-bloc10/
+  - file: trad-s5-bloc11.pdf
+    label: Bloc XI
+    url: /etudes/trad-s5-bloc11/
+s6:
+  texte: s6-texte.pdf
+  etude: s6-etude.pdf
+  blocs:
+  - file: trad-s6-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s6-bloc1/
+  - file: trad-s6-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s6-bloc2/
+  - file: trad-s6-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s6-bloc3/
+  - file: trad-s6-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s6-bloc4/
+  - file: trad-s6-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s6-bloc5/
+  - file: trad-s6-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s6-bloc6/
+  - file: trad-s6-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s6-bloc7/
+s7:
+  texte: s7-texte.pdf
+  etude: s7-etude.pdf
+  blocs:
+  - file: trad-s7-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s7-bloc1/
+  - file: trad-s7-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s7-bloc2/
+  - file: trad-s7-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s7-bloc3/
+  - file: trad-s7-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s7-bloc4/
+  - file: trad-s7-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s7-bloc5/
+  - file: trad-s7-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s7-bloc6/
+  - file: trad-s7-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s7-bloc7/
+s8:
+  texte: s8-texte.pdf
+  etude: s8-etude.pdf
+  blocs:
+  - file: trad-s8-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s8-bloc1/
+  - file: trad-s8-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s8-bloc2/
+  - file: trad-s8-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s8-bloc3/
+s9:
+  texte: s9-texte.pdf
+  etude: s9-etude.pdf
+  blocs:
+  - file: trad-s9-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s9-bloc1/
+  - file: trad-s9-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s9-bloc2/
+  - file: trad-s9-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s9-bloc3/
+  - file: trad-s9-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s9-bloc4/
+  - file: trad-s9-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s9-bloc5/
+s10:
+  texte: s10-texte.pdf
+  etude: s10-etude.pdf
+  blocs:
+  - file: trad-s10-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s10-bloc1/
+  - file: trad-s10-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s10-bloc2/
+  - file: trad-s10-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s10-bloc3/
+  - file: trad-s10-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s10-bloc4/
+  - file: trad-s10-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s10-bloc5/
+s11:
+  texte: s11-texte.pdf
+  etude: s11-etude.pdf
+  blocs:
+  - file: trad-s11-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s11-bloc1/
+  - file: trad-s11-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s11-bloc2/
+  - file: trad-s11-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s11-bloc3/
+  - file: trad-s11-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s11-bloc4/
+  - file: trad-s11-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s11-bloc5/
+s12:
+  texte: s12-texte.pdf
+  etude: s12-etude.pdf
+  blocs:
+  - file: trad-s12-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s12-bloc1/
+  - file: trad-s12-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s12-bloc2/
+  - file: trad-s12-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s12-bloc3/
+  - file: trad-s12-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s12-bloc4/
+  - file: trad-s12-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s12-bloc5/
+s13:
+  texte: s13-texte.pdf
+  etude: s13-etude.pdf
+  blocs:
+  - file: trad-s13-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s13-bloc1/
+  - file: trad-s13-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s13-bloc2/
+s14:
+  texte: s14-texte.pdf
+  etude: s14-etude.pdf
+  blocs:
+  - file: trad-s14-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s14-bloc1/
+  - file: trad-s14-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s14-bloc2/
+s15:
+  texte: s15-texte.pdf
+  etude: s15-etude.pdf
+  blocs:
+  - file: trad-s15-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s15-bloc1/
+  - file: trad-s15-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s15-bloc2/
+  - file: trad-s15-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s15-bloc3/
+  - file: trad-s15-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s15-bloc4/
+s16:
+  texte: s16-texte.pdf
+  etude: s16-etude.pdf
+  blocs:
+  - file: trad-s16-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s16-bloc1/
+  - file: trad-s16-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s16-bloc2/
+  - file: trad-s16-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s16-bloc3/
+  - file: trad-s16-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s16-bloc4/
+s17:
+  texte: s17-texte.pdf
+  etude: s17-etude.pdf
+  blocs:
+  - file: trad-s17-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s17-bloc1/
+  - file: trad-s17-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s17-bloc2/
+  - file: trad-s17-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s17-bloc3/
+  - file: trad-s17-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s17-bloc4/
+  - file: trad-s17-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s17-bloc5/
+s18:
+  texte: s18-texte.pdf
+  etude: s18-etude.pdf
+  blocs:
+  - file: trad-s18-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s18-bloc1/
+  - file: trad-s18-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s18-bloc2/
+  - file: trad-s18-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s18-bloc3/
+  - file: trad-s18-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s18-bloc4/
+s19:
+  texte: s19-texte.pdf
+  etude: s19-etude.pdf
+  blocs:
+  - file: trad-s19-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s19-bloc1/
+  - file: trad-s19-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s19-bloc2/
+  - file: trad-s19-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s19-bloc3/
+s20:
+  texte: s20-texte.pdf
+  etude: s20-etude.pdf
+  blocs:
+  - file: trad-s20-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s20-bloc1/
+  - file: trad-s20-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s20-bloc2/
+  - file: trad-s20-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s20-bloc3/
+  - file: trad-s20-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s20-bloc4/
+  - file: trad-s20-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s20-bloc5/
+  - file: trad-s20-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s20-bloc6/
+s21:
+  texte: s21-texte.pdf
+  etude: s21-etude.pdf
+  blocs:
+  - file: trad-s21-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s21-bloc1/
+  - file: trad-s21-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s21-bloc2/
+  - file: trad-s21-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s21-bloc3/
+  - file: trad-s21-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s21-bloc4/
+  - file: trad-s21-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s21-bloc5/
+s22:
+  texte: s22-texte.pdf
+  etude: s22-etude.pdf
+  blocs:
+  - file: trad-s22-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s22-bloc1/
+  - file: trad-s22-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s22-bloc2/
+  - file: trad-s22-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s22-bloc3/
+s23:
+  texte: s23-texte.pdf
+  etude: s23-etude.pdf
+  blocs:
+  - file: trad-s23-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s23-bloc1/
+  - file: trad-s23-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s23-bloc2/
+  - file: trad-s23-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s23-bloc3/
+  - file: trad-s23-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s23-bloc4/
+  - file: trad-s23-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s23-bloc5/
+s24:
+  texte: s24-texte.pdf
+  etude: s24-etude.pdf
+  blocs:
+  - file: trad-s24-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s24-bloc1/
+  - file: trad-s24-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s24-bloc2/
+  - file: trad-s24-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s24-bloc3/
+  - file: trad-s24-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s24-bloc4/
+  - file: trad-s24-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s24-bloc5/
+s25:
+  texte: s25-texte.pdf
+  etude: s25-etude.pdf
+  blocs:
+  - file: trad-s25-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s25-bloc1/
+  - file: trad-s25-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s25-bloc2/
+  - file: trad-s25-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s25-bloc3/
+  - file: trad-s25-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s25-bloc4/
+s26:
+  texte: s26-texte.pdf
+  etude: s26-etude.pdf
+  blocs:
+  - file: trad-s26-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s26-bloc1/
+  - file: trad-s26-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s26-bloc2/
+  - file: trad-s26-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s26-bloc3/
+  - file: trad-s26-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s26-bloc4/
+  - file: trad-s26-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s26-bloc5/
+  - file: trad-s26-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s26-bloc6/
+  - file: trad-s26-bloc7.pdf
+    label: Bloc VII
+    url: /etudes/trad-s26-bloc7/
+s27:
+  texte: s27-texte.pdf
+  etude: s27-etude.pdf
+  blocs:
+  - file: trad-s27-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s27-bloc1/
+  - file: trad-s27-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s27-bloc2/
+  - file: trad-s27-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s27-bloc3/
+  - file: trad-s27-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s27-bloc4/
+  - file: trad-s27-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s27-bloc5/
+s28:
+  texte: s28-texte.pdf
+  etude: s28-etude.pdf
+  blocs:
+  - file: trad-s28-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s28-bloc1/
+  - file: trad-s28-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s28-bloc2/
+  - file: trad-s28-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s28-bloc3/
+  - file: trad-s28-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s28-bloc4/
+  - file: trad-s28-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s28-bloc5/
+  - file: trad-s28-bloc6.pdf
+    label: Bloc VI
+    url: /etudes/trad-s28-bloc6/
+s29:
+  texte: s29-texte.pdf
+  etude: s29-etude.pdf
+  blocs:
+  - file: trad-s29-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s29-bloc1/
+  - file: trad-s29-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s29-bloc2/
+  - file: trad-s29-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s29-bloc3/
+  - file: trad-s29-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s29-bloc4/
+s30:
+  texte: s30-texte.pdf
+  etude: s30-etude.pdf
+  blocs:
+  - file: trad-s30-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s30-bloc1/
+  - file: trad-s30-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s30-bloc2/
+  - file: trad-s30-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s30-bloc3/
+s31:
+  texte: s31-texte.pdf
+  etude: s31-etude.pdf
+  blocs:
+  - file: trad-s31-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s31-bloc1/
+s32:
+  texte: s32-texte.pdf
+  etude: s32-etude.pdf
+  blocs:
+  - file: trad-s32-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s32-bloc1/
+s33:
+  texte: s33-texte.pdf
+  etude: s33-etude.pdf
+  blocs:
+  - file: trad-s33-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s33-bloc1/
+  - file: trad-s33-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s33-bloc2/
+  - file: trad-s33-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s33-bloc3/
+s34:
+  texte: s34-texte.pdf
+  etude: s34-etude.pdf
+  blocs:
+  - file: trad-s34-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s34-bloc1/
+  - file: trad-s34-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s34-bloc2/
 s35:
   texte: s35-texte.pdf
   etude: s35-etude.pdf
@@ -15,6 +633,651 @@ s35:
   - file: trad-s35-bloc2.pdf
     label: Bloc II
     url: /etudes/trad-s35-bloc2/
+s36:
+  texte: s36-texte.pdf
+  etude: s36-etude.pdf
+  blocs:
+  - file: trad-s36-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s36-bloc1/
+  - file: trad-s36-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s36-bloc2/
+  - file: trad-s36-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s36-bloc3/
+s37:
+  texte: s37-texte.pdf
+  etude: s37-etude.pdf
+  blocs:
+  - file: trad-s37-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s37-bloc1/
+  - file: trad-s37-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s37-bloc2/
+  - file: trad-s37-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s37-bloc3/
+  - file: trad-s37-bloc4.pdf
+    label: Bloc IV
+    url: /etudes/trad-s37-bloc4/
+  - file: trad-s37-bloc5.pdf
+    label: Bloc V
+    url: /etudes/trad-s37-bloc5/
+s38:
+  texte: s38-texte.pdf
+  etude: s38-etude.pdf
+  blocs:
+  - file: trad-s38-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s38-bloc1/
+  - file: trad-s38-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s38-bloc2/
+  - file: trad-s38-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s38-bloc3/
+s39:
+  texte: s39-texte.pdf
+  etude: s39-etude.pdf
+  blocs:
+  - file: trad-s39-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s39-bloc1/
+  - file: trad-s39-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s39-bloc2/
+  - file: trad-s39-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s39-bloc3/
+s40:
+  texte: s40-texte.pdf
+  etude: s40-etude.pdf
+  blocs:
+  - file: trad-s40-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s40-bloc1/
+  - file: trad-s40-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s40-bloc2/
+  - file: trad-s40-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s40-bloc3/
+s41:
+  texte: s41-texte.pdf
+  etude: s41-etude.pdf
+  blocs:
+  - file: trad-s41-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s41-bloc1/
+  - file: trad-s41-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s41-bloc2/
+s42:
+  texte: s42-texte.pdf
+  etude: s42-etude.pdf
+  blocs:
+  - file: trad-s42-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s42-bloc1/
+  - file: trad-s42-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s42-bloc2/
+s43:
+  texte: s43-texte.pdf
+  etude: s43-etude.pdf
+  blocs:
+  - file: trad-s43-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s43-bloc1/
+  - file: trad-s43-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s43-bloc2/
+  - file: trad-s43-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s43-bloc3/
+s44:
+  texte: s44-texte.pdf
+  etude: s44-etude.pdf
+  blocs:
+  - file: trad-s44-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s44-bloc1/
+  - file: trad-s44-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s44-bloc2/
+s45:
+  texte: s45-texte.pdf
+  etude: s45-etude.pdf
+  blocs:
+  - file: trad-s45-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s45-bloc1/
+s46:
+  texte: s46-texte.pdf
+  etude: s46-etude.pdf
+  blocs:
+  - file: trad-s46-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s46-bloc1/
+s47:
+  texte: s47-texte.pdf
+  etude: s47-etude.pdf
+  blocs:
+  - file: trad-s47-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s47-bloc1/
+s48:
+  texte: s48-texte.pdf
+  etude: s48-etude.pdf
+  blocs:
+  - file: trad-s48-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s48-bloc1/
+s49:
+  texte: s49-texte.pdf
+  etude: s49-etude.pdf
+  blocs:
+  - file: trad-s49-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s49-bloc1/
+s50:
+  texte: s50-texte.pdf
+  etude: s50-etude.pdf
+  blocs:
+  - file: trad-s50-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s50-bloc1/
+  - file: trad-s50-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s50-bloc2/
+s51:
+  texte: s51-texte.pdf
+  etude: s51-etude.pdf
+  blocs:
+  - file: trad-s51-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s51-bloc1/
+  - file: trad-s51-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s51-bloc2/
+s52:
+  texte: s52-texte.pdf
+  etude: s52-etude.pdf
+  blocs:
+  - file: trad-s52-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s52-bloc1/
+  - file: trad-s52-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s52-bloc2/
+s53:
+  texte: s53-texte.pdf
+  etude: s53-etude.pdf
+  blocs:
+  - file: trad-s53-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s53-bloc1/
+  - file: trad-s53-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s53-bloc2/
+s54:
+  texte: s54-texte.pdf
+  etude: s54-etude.pdf
+  blocs:
+  - file: trad-s54-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s54-bloc1/
+  - file: trad-s54-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s54-bloc2/
+s55:
+  texte: s55-texte.pdf
+  etude: s55-etude.pdf
+  blocs:
+  - file: trad-s55-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s55-bloc1/
+  - file: trad-s55-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s55-bloc2/
+  - file: trad-s55-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s55-bloc3/
+s56:
+  texte: s56-texte.pdf
+  etude: s56-etude.pdf
+  blocs:
+  - file: trad-s56-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s56-bloc1/
+  - file: trad-s56-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s56-bloc2/
+  - file: trad-s56-bloc3.pdf
+    label: Bloc III
+    url: /etudes/trad-s56-bloc3/
+s57:
+  texte: s57-texte.pdf
+  etude: s57-etude.pdf
+  blocs:
+  - file: trad-s57-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s57-bloc1/
+s58:
+  texte: s58-texte.pdf
+  etude: s58-etude.pdf
+  blocs:
+  - file: trad-s58-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s58-bloc1/
+s59:
+  texte: s59-texte.pdf
+  etude: s59-etude.pdf
+  blocs:
+  - file: trad-s59-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s59-bloc1/
+s60:
+  texte: s60-texte.pdf
+  etude: s60-etude.pdf
+  blocs:
+  - file: trad-s60-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s60-bloc1/
+s61:
+  texte: s61-texte.pdf
+  etude: s61-etude.pdf
+  blocs:
+  - file: trad-s61-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s61-bloc1/
+s62:
+  texte: s62-texte.pdf
+  etude: s62-etude.pdf
+  blocs:
+  - file: trad-s62-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s62-bloc1/
+s63:
+  texte: s63-texte.pdf
+  etude: s63-etude.pdf
+  blocs:
+  - file: trad-s63-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s63-bloc1/
+s64:
+  texte: s64-texte.pdf
+  etude: s64-etude.pdf
+  blocs:
+  - file: trad-s64-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s64-bloc1/
+s65:
+  texte: s65-texte.pdf
+  etude: s65-etude.pdf
+  blocs:
+  - file: trad-s65-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s65-bloc1/
+s66:
+  texte: s66-texte.pdf
+  etude: s66-etude.pdf
+  blocs:
+  - file: trad-s66-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s66-bloc1/
+s67:
+  texte: s67-texte.pdf
+  etude: s67-etude.pdf
+  blocs:
+  - file: trad-s67-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s67-bloc1/
+s68:
+  texte: s68-texte.pdf
+  etude: s68-etude.pdf
+  blocs:
+  - file: trad-s68-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s68-bloc1/
+  - file: trad-s68-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s68-bloc2/
+s69:
+  texte: s69-texte.pdf
+  etude: s69-etude.pdf
+  blocs:
+  - file: trad-s69-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s69-bloc1/
+  - file: trad-s69-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s69-bloc2/
+s70:
+  texte: s70-texte.pdf
+  etude: s70-etude.pdf
+  blocs:
+  - file: trad-s70-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s70-bloc1/
+  - file: trad-s70-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s70-bloc2/
+s71:
+  texte: s71-texte.pdf
+  etude: s71-etude.pdf
+  blocs:
+  - file: trad-s71-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s71-bloc1/
+s72:
+  texte: s72-texte.pdf
+  etude: s72-etude.pdf
+  blocs:
+  - file: trad-s72-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s72-bloc1/
+s73:
+  texte: s73-texte.pdf
+  etude: s73-etude.pdf
+  blocs:
+  - file: trad-s73-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s73-bloc1/
+s74:
+  texte: s74-texte.pdf
+  etude: s74-etude.pdf
+  blocs:
+  - file: trad-s74-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s74-bloc1/
+  - file: trad-s74-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s74-bloc2/
+s75:
+  texte: s75-texte.pdf
+  etude: s75-etude.pdf
+  blocs:
+  - file: trad-s75-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s75-bloc1/
+s76:
+  texte: s76-texte.pdf
+  etude: s76-etude.pdf
+  blocs:
+  - file: trad-s76-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s76-bloc1/
+s77:
+  texte: s77-texte.pdf
+  etude: s77-etude.pdf
+  blocs:
+  - file: trad-s77-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s77-bloc1/
+  - file: trad-s77-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s77-bloc2/
+s78:
+  texte: s78-texte.pdf
+  etude: s78-etude.pdf
+  blocs:
+  - file: trad-s78-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s78-bloc1/
+s79:
+  texte: s79-texte.pdf
+  etude: s79-etude.pdf
+  blocs:
+  - file: trad-s79-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s79-bloc1/
+  - file: trad-s79-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s79-bloc2/
+s80:
+  texte: s80-texte.pdf
+  etude: s80-etude.pdf
+  blocs:
+  - file: trad-s80-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s80-bloc1/
+  - file: trad-s80-bloc2.pdf
+    label: Bloc II
+    url: /etudes/trad-s80-bloc2/
+s81:
+  texte: s81-texte.pdf
+  etude: s81-etude.pdf
+  blocs:
+  - file: trad-s81-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s81-bloc1/
+s82:
+  texte: s82-texte.pdf
+  etude: s82-etude.pdf
+  blocs:
+  - file: trad-s82-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s82-bloc1/
+s83:
+  texte: s83-texte.pdf
+  etude: s83-etude.pdf
+  blocs:
+  - file: trad-s83-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s83-bloc1/
+s84:
+  texte: s84-texte.pdf
+  etude: s84-etude.pdf
+  blocs:
+  - file: trad-s84-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s84-bloc1/
+s85:
+  texte: s85-texte.pdf
+  etude: s85-etude.pdf
+  blocs:
+  - file: trad-s85-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s85-bloc1/
+s86:
+  texte: s86-texte.pdf
+  etude: s86-etude.pdf
+  blocs:
+  - file: trad-s86-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s86-bloc1/
+s87:
+  texte: s87-texte.pdf
+  etude: s87-etude.pdf
+  blocs:
+  - file: trad-s87-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s87-bloc1/
+s88:
+  texte: s88-texte.pdf
+  etude: s88-etude.pdf
+  blocs:
+  - file: trad-s88-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s88-bloc1/
+s89:
+  texte: s89-texte.pdf
+  etude: s89-etude.pdf
+  blocs:
+  - file: trad-s89-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s89-bloc1/
+s90:
+  texte: s90-texte.pdf
+  etude: s90-etude.pdf
+  blocs:
+  - file: trad-s90-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s90-bloc1/
+s91:
+  texte: s91-texte.pdf
+  etude: s91-etude.pdf
+  blocs:
+  - file: trad-s91-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s91-bloc1/
+s92:
+  texte: s92-texte.pdf
+  etude: s92-etude.pdf
+  blocs:
+  - file: trad-s92-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s92-bloc1/
+s93:
+  texte: s93-texte.pdf
+  etude: s93-etude.pdf
+  blocs:
+  - file: trad-s93-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s93-bloc1/
+s94:
+  texte: s94-texte.pdf
+  etude: s94-etude.pdf
+  blocs:
+  - file: trad-s94-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s94-bloc1/
+s95:
+  texte: s95-texte.pdf
+  etude: s95-etude.pdf
+  blocs:
+  - file: trad-s95-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s95-bloc1/
+s96:
+  texte: s96-texte.pdf
+  etude: s96-etude.pdf
+  blocs:
+  - file: trad-s96-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s96-bloc1/
+s97:
+  texte: s97-texte.pdf
+  etude: s97-etude.pdf
+  blocs:
+  - file: trad-s97-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s97-bloc1/
+s98:
+  texte: s98-texte.pdf
+  etude: s98-etude.pdf
+  blocs:
+  - file: trad-s98-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s98-bloc1/
+s99:
+  texte: s99-texte.pdf
+  etude: s99-etude.pdf
+  blocs:
+  - file: trad-s99-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s99-bloc1/
+s100:
+  texte: s100-texte.pdf
+  etude: s100-etude.pdf
+  blocs:
+  - file: trad-s100-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s100-bloc1/
+s101:
+  texte: s101-texte.pdf
+  etude: s101-etude.pdf
+  blocs:
+  - file: trad-s101-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s101-bloc1/
+s102:
+  texte: s102-texte.pdf
+  etude: s102-etude.pdf
+  blocs:
+  - file: trad-s102-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s102-bloc1/
+s103:
+  texte: s103-texte.pdf
+  etude: s103-etude.pdf
+  blocs:
+  - file: trad-s103-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s103-bloc1/
+s104:
+  texte: s104-texte.pdf
+  etude: s104-etude.pdf
+  blocs:
+  - file: trad-s104-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s104-bloc1/
+s105:
+  texte: s105-texte.pdf
+  etude: s105-etude.pdf
+  blocs:
+  - file: trad-s105-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s105-bloc1/
+s106:
+  texte: s106-texte.pdf
+  etude: s106-etude.pdf
+  blocs:
+  - file: trad-s106-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s106-bloc1/
+s107:
+  texte: s107-texte.pdf
+  etude: s107-etude.pdf
+  blocs:
+  - file: trad-s107-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s107-bloc1/
+s108:
+  texte: s108-texte.pdf
+  etude: s108-etude.pdf
+  blocs:
+  - file: trad-s108-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s108-bloc1/
+s109:
+  texte: s109-texte.pdf
+  etude: s109-etude.pdf
+  blocs:
+  - file: trad-s109-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s109-bloc1/
+s110:
+  texte: s110-texte.pdf
+  etude: s110-etude.pdf
+  blocs:
+  - file: trad-s110-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s110-bloc1/
+s111:
+  texte: s111-texte.pdf
+  etude: s111-etude.pdf
+  blocs:
+  - file: trad-s111-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s111-bloc1/
+s112:
+  texte: s112-texte.pdf
+  etude: s112-etude.pdf
+  blocs:
+  - file: trad-s112-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s112-bloc1/
+s113:
+  texte: s113-texte.pdf
+  etude: s113-etude.pdf
+  blocs:
+  - file: trad-s113-bloc1.pdf
+    label: Bloc I
+    url: /etudes/trad-s113-bloc1/
 s114:
   texte: s114-texte.pdf
   etude: s114-etude.pdf

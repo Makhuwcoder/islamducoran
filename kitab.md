@@ -11,6 +11,7 @@ description: "Le Kitāb traduit selon la méthode islamducoran.fr : lecture cont
   <p class="page-header__subtitle">Présentation, ebook, affichage continu des blocs et téléchargements</p>
 </header>
 <div class="page-body kitab-hub">
+{% include kitab-bar.html %}
 
 <div class="kitab-intro">
   <img class="kitab-intro__logo" src="{{ '/assets/img/logo-kitab-site.jpg' | relative_url }}" alt="Islam du Coran — Un Coran complet, claire et suffisant">
@@ -41,6 +42,7 @@ description: "Le Kitāb traduit selon la méthode islamducoran.fr : lecture cont
   <li><a class="sourate-card" href="{{ '/blocs/' | append: n | append: '/' | relative_url }}"><span class="sourate-card__n">{{ n }}</span><span class="sourate-card__txt"><span class="sourate-card__nom">{% if sp %}{{ tt[0] }}{% else %}Sourate {{ n }}{% endif %}</span>{% if tt[1] %}<span class="sourate-card__sub">{{ tt[1] }}</span>{% endif %}</span></a></li>
 {% endfor %}
 </ol>
+<p class="kitab-retour-bas no-print"><a class="kitab-btn" href="{{ '/traduction/' | relative_url }}">← Retour à la Traduction linguistique du Coran</a></p>
 </div>
 </div>
 <script>

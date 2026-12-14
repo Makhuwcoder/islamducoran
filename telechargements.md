@@ -11,6 +11,7 @@ description: "PDF téléchargeables du Kitāb : par sourate (texte seul ou étud
   <p class="page-header__subtitle">Par sourate — texte seul ou étude complète — et bloc par bloc</p>
 </header>
 <div class="page-body kitab-hub">
+{% include kitab-bar.html %}
 <p><a class="kitab-btn" href="{{ '/downloads/kitab.epub' | relative_url }}" download>⬇ Ebook EPUB complet</a></p>
 {% assign dl = site.data.downloads %}
 <div class="kitab-search no-print"><input type="search" id="kitab-filter" placeholder="Filtrer : numéro ou nom de sourate…" aria-label="Filtrer les sourates"></div>
@@ -28,6 +29,7 @@ description: "PDF téléchargeables du Kitāb : par sourate (texte seul ou étud
 </div>
 {% endfor %}
 </div>
+<p class="kitab-retour-bas no-print"><a class="kitab-btn" href="{{ '/traduction/' | relative_url }}">← Retour à la Traduction linguistique du Coran</a></p>
 <script>
 (function(){var i=document.getElementById("kitab-filter");if(!i)return;i.addEventListener("input",function(){var q=i.value.trim().toLowerCase();document.querySelectorAll(".dl-row").forEach(function(r){r.hidden=!!q&&r.textContent.toLowerCase().indexOf(q)<0;});});})();
 </script>

@@ -9,6 +9,7 @@ layout: default
     <a href="{{ '/kitab/' | relative_url }}">Lire le Kitāb</a><span class="breadcrumb__sep">›</span>
     <span class="breadcrumb__current">{{ page.title }}</span>
   </nav>
+  {% include kitab-bar.html %}
   <header class="page-header" id="top-of-blocs">
     <div class="page-header__categorie">Affichage continu des blocs · Étude détaillée</div>
     <h1 class="page-header__title">{{ page.title }}</h1>
@@ -35,4 +36,5 @@ layout: default
   </section>
     {% endif %}
   {% endfor %}
+  <p class="kitab-retour-bas no-print"><a class="kitab-btn" href="{{ '/traduction/' | relative_url }}">← Retour à la Traduction linguistique du Coran</a></p>
 </article>
