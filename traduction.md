@@ -743,6 +743,9 @@ permalink: /traduction/
     <optgroup label="Sourate 64 · At-Taghābun — S64:1–18 (complète)">
       <option value="/etudes/trad-s64-bloc1/">↓ Bloc unique · S64:1–18 — tasbīḥ · création kāfir/muʾmin · yawm at-taghābun · qarḑ ḥasan</option>
     </optgroup>
+    <optgroup label="Sourate 65 · Aṭ-Ṭalāq — S65:1–12 (complète)">
+      <option value="/etudes/trad-s65-bloc1/">↓ Bloc I · S65:1–12 — Ṭalāq et ʿidda · ḥudūd Allaah · tawakkul et taqwā · sept cieux</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -818,6 +821,7 @@ permalink: /traduction/
     <option value="/sourate/62/">↓ Sourate 62 · Al-Jumuʿa — S62:1–11 (complète)</option>
     <option value="/sourate/63/">↓ Sourate 63 · Al-Munāfiqūn — S63:1–11 (complète)</option>
     <option value="/sourate/64/">↓ Sourate 64 · At-Taghābun — S64:1–18 (complète)</option>
+    <option value="/sourate/65/">↓ Sourate 65 · Aṭ-Ṭalāq — S65:1–12 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
