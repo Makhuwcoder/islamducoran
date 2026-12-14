@@ -813,6 +813,9 @@ permalink: /traduction/
     <optgroup label="Sourate 85 · Al-Burūj — S85:1–22 (complète)">
       <option value="/etudes/trad-s85-bloc1/">↓ Bloc unique · S85:1–22 — burūj · aṣḥāb al-ukhdūd · al-ʿAzīz al-Ḥamīd · baṭsh · al-Ghafūr al-Wadūd · dhū l-ʿArsh al-Majīd · lawḥ maḥfūẕ</option>
     </optgroup>
+    <optgroup label="Sourate 86 · Aṭ-Ṭāriq — S86:1–17 (complète)">
+      <option value="/etudes/trad-s86-bloc1/">↓ Bloc unique · S86:1–17 — ṭāriq · najm thāqib · nafs/ḥāfiẕ · māʾ dāfiq · ṣulb/tarāʾib · rajʿ (écho intra-sourate) · qawl faṣl · kayd</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -909,6 +912,7 @@ permalink: /traduction/
     <option value="/sourate/83/">↓ Sourate 83 · Al-Muṭaffifīn — S83:1–36 (complète)</option>
     <option value="/sourate/84/">↓ Sourate 84 · Al-Inshiqāq — S84:1–25 (complète)</option>
     <option value="/sourate/85/">↓ Sourate 85 · Al-Burūj — S85:1–22 (complète)</option>
+    <option value="/sourate/86/">↓ Sourate 86 · Aṭ-Ṭāriq — S86:1–17 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
