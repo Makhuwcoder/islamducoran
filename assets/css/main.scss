@@ -825,6 +825,8 @@ tr:nth-child(even) td { background: var(--bg2); }
 
 /* ═══════════ PRINT ═══════════ */
 @media print {
+  body::before, body::after, *::before { background-image: none !important; }
+  body::before { display: none !important; }
   :root { --bg: #fff; --bg2: #fff; --bg3: #fff; --bg4: #f4f1ea; --bg5: #ccc; --texte: #111; --texte-2: #333; --or2: #6b4e0f; --or3: #8a6a2a; }
   html, body { background: #fff !important; color: #111 !important; }
   .site-sidebar, #site-sidebar, #sidebar-toggle, .sourate-toolbar, .sourate-mode-switch, .verset__bridge, .verset__audio, .audio-block, .no-print, .breadcrumb, .page-header__meta { display: none !important; }
