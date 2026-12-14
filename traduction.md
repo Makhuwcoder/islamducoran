@@ -740,6 +740,9 @@ permalink: /traduction/
     <optgroup label="Sourate 63 · Al-Munāfiqūn — S63:1–11 (complète)">
       <option value="/etudes/trad-s63-bloc1/">↓ Bloc unique · S63:1–11 — nifāq · aymān comme junna · ṭabʿ des cœurs · al-ʿizza</option>
     </optgroup>
+    <optgroup label="Sourate 64 · At-Taghābun — S64:1–18 (complète)">
+      <option value="/etudes/trad-s64-bloc1/">↓ Bloc unique · S64:1–18 — tasbīḥ · création kāfir/muʾmin · yawm at-taghābun · qarḑ ḥasan</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -814,6 +817,7 @@ permalink: /traduction/
     <option value="/sourate/61/">↓ Sourate 61 · Aṣ-Ṣaff — S61:1–14 (complète)</option>
     <option value="/sourate/62/">↓ Sourate 62 · Al-Jumuʿa — S62:1–11 (complète)</option>
     <option value="/sourate/63/">↓ Sourate 63 · Al-Munāfiqūn — S63:1–11 (complète)</option>
+    <option value="/sourate/64/">↓ Sourate 64 · At-Taghābun — S64:1–18 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
