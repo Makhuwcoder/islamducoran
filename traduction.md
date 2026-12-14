@@ -734,6 +734,9 @@ permalink: /traduction/
     <optgroup label="Sourate 61 · Aṣ-Ṣaff — S61:1–14 (complète)">
       <option value="/etudes/trad-s61-bloc1/">↓ Bloc unique · S61:1–14 — rangs serrés · bunyān marṣūṣ · annonce d'Aḥmad · ḥawāriyyūn ʿĪsā</option>
     </optgroup>
+    <optgroup label="Sourate 62 · Al-Jumuʿa — S62:1–11 (complète)">
+      <option value="/etudes/trad-s62-bloc1/">↓ Bloc unique · S62:1–11 — al-ummiyyīn · mathal al-ḥimār · yawm al-jumuʿa · hādū et le souhait de mort</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -806,6 +809,7 @@ permalink: /traduction/
     <option value="/sourate/59/">↓ Sourate 59 · Al-Ḥashr — S59:1–24 (complète)</option>
     <option value="/sourate/60/">↓ Sourate 60 · Al-Mumtaḥana — S60:1–13 (complète)</option>
     <option value="/sourate/61/">↓ Sourate 61 · Aṣ-Ṣaff — S61:1–14 (complète)</option>
+    <option value="/sourate/62/">↓ Sourate 62 · Al-Jumuʿa — S62:1–11 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
