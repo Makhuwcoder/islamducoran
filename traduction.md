@@ -787,6 +787,9 @@ permalink: /traduction/
       <option value="/etudes/trad-s77-bloc1/">↓ Bloc I · S77:1–28 — cinq serments non identifiés · ʿurfā · yawm al-faṣl · refrain wayl · qadar concret (gestation) · kifātan</option>
       <option value="/etudes/trad-s77-bloc2/">↓ Bloc II · S77:29–50 — ombre à trois branches · jimālatun ṣufr · ẕilāl des muttaqīn · rukūʿ refusé · clôture ḥadīth</option>
     </optgroup>
+    <optgroup label="Sourate 78 · An-Nabaʾ — S78:1–40 (complète)">
+      <option value="/etudes/trad-s78-bloc1/">↓ Bloc I · S78:1–40 — la grande Nouvelle · terre en support, montagnes en pieux · Jour du faṣl · Jahannam en guet · triomphe des muttaqīn</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -875,6 +878,7 @@ permalink: /traduction/
     <option value="/sourate/75/">↓ Sourate 75 · Al-Qiyāma — S75:1–40 (complète)</option>
     <option value="/sourate/76/">↓ Sourate 76 · Al-Insān (Ad-Dahr) — S76:1–31 (complète)</option>
     <option value="/sourate/77/">↓ Sourate 77 · Al-Mursalāt — S77:1–50 (complète)</option>
+    <option value="/sourate/78/">↓ Sourate 78 · An-Nabaʾ — S78:1–40 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
