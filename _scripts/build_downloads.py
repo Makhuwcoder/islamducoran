@@ -29,6 +29,7 @@ t = time.time()
 with ThreadPoolExecutor(3) as ex: res = list(ex.map(lambda j: pdf(*j), jobs))
 print(f'{sum(res)}/{len(jobs)} PDF en {time.time()-t:.0f}s')
 srv.shutdown()
+if not all(res): sys.exit('PDF manquants : build en échec volontaire')
 # ---- EPUB ----
 parts = ['<h1>Le Kitāb</h1><p>Traduction française selon la méthode islamducoran.fr — racines arabes classiques, dit / non-dit, sans tafsīr et sans ḥadīth.</p>']
 for k in dl:
@@ -47,3 +48,4 @@ open('/tmp/kitab.css', 'w').write('body{font-family:serif;line-height:1.5}.verse
 subprocess.run(['pandoc', '/tmp/kitab.html', '-f', 'html', '-o', f'{OUT}/kitab.epub', '--toc', '--toc-depth=1', '--css=/tmp/kitab.css',
                 '--metadata', 'title=Le Kitāb — traduction linguistique', '--metadata', 'author=islamducoran.fr', '--metadata', 'lang=fr'], check=True)
 print('EPUB', os.path.getsize(f'{OUT}/kitab.epub'))
+for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f'{OUT}/{f}'))
