@@ -798,6 +798,9 @@ permalink: /traduction/
       <option value="/etudes/trad-s80-bloc1/">↓ Bloc I · S80:1–23 — ʿabasa/tawallā · tadhkira · ṣuḥuf · nuṭfa/qaddarahu/ansharahu</option>
       <option value="/etudes/trad-s80-bloc2/">↓ Bloc II · S80:24–42 — ṭaʿām · aṣ-ṣākhkha · fuite des proches · visages musfira/ghabarah</option>
     </optgroup>
+    <optgroup label="Sourate 81 · At-Takwīr — S81:1–29 (complète)">
+      <option value="/etudes/trad-s81-bloc1/">↓ Bloc unique · S81:1–29 — kuwwirat · al-khunnas al-jawāri l-kunnas · rasūl karīm ʿinda dhī l-ʿarsh · crux wa mā tashāʾūna</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -889,6 +892,7 @@ permalink: /traduction/
     <option value="/sourate/78/">↓ Sourate 78 · An-Nabaʾ — S78:1–40 (complète)</option>
     <option value="/sourate/79/">↓ Sourate 79 · An-Nāziʿāt — S79:1–46 (complète)</option>
     <option value="/sourate/80/">↓ Sourate 80 · ʿAbasa — S80:1–42 (complète)</option>
+    <option value="/sourate/81/">↓ Sourate 81 · At-Takwīr — S81:1–29 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
