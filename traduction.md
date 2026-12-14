@@ -873,6 +873,9 @@ permalink: /traduction/
     <optgroup label="Sourate 105 · Al-Fīl — S105:1–5 (complète)">
       <option value="/etudes/trad-s105-bloc1/">↓ Bloc unique · S105:1–5 — aṣḥāb al-fīl · kayd/taḑlīl · ṭayran abābīl · ḥijāratin min sijjīl · ʿaṣf maʾkūl</option>
     </optgroup>
+    <optgroup label="Sourate 106 · Quraysh — S106:1–4 (complète)">
+      <option value="/etudes/trad-s106-bloc1/">↓ Bloc unique · S106:1–4 — īlāf · riḥlat ash-shitāʾ wa-ṣ-ṣayf · Rabb hādhā l-bayt · jūʿ/khawf</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -989,6 +992,7 @@ permalink: /traduction/
     <option value="/sourate/103/">↓ Sourate 103 · Al-ʿAṣr — S103:1–3 (complète)</option>
     <option value="/sourate/104/">↓ Sourate 104 · Al-Humaza — S104:1–9 (complète)</option>
     <option value="/sourate/105/">↓ Sourate 105 · Al-Fīl — S105:1–5 (complète)</option>
+    <option value="/sourate/106/">↓ Sourate 106 · Quraysh — S106:1–4 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
