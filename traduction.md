@@ -764,6 +764,9 @@ permalink: /traduction/
       <option value="/etudes/trad-s70-bloc1/">↓ Bloc I · S70:1–18 — dhī l-Maʿārij · ascension des anges et du Rūḥ · cinquante mille années · Laẕā · le criminel prêt à tout racheter</option>
       <option value="/etudes/trad-s70-bloc2/">↓ Bloc II · S70:19–44 — halūʿ, jazūʿ, manūʿ · le portrait des muṣallīn · ḥaqqun maʿlūm · Rabb des mashāriq et des maghārib · clôture de la sourate</option>
     </optgroup>
+    <optgroup label="Sourate 71 · Nūḥ — S71:1–28 (complète)">
+      <option value="/etudes/trad-s71-bloc1/">↓ Bloc I · S71:1–28 — mission de Nūḥ · plainte nocturne et diurne · istighfār et pluie abondante · sept cieux superposés · Wadd, Suwāʿ, Yaghūth, Yaʿūq, Nasr · prière finale</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -845,6 +848,7 @@ permalink: /traduction/
     <option value="/sourate/68/">↓ Sourate 68 · Al-Qalam — S68:1–52 (complète)</option>
     <option value="/sourate/69/">↓ Sourate 69 · Al-Ḥāqqa — S69:1–52 (complète)</option>
     <option value="/sourate/70/">↓ Sourate 70 · Al-Maʿārij — S70:1–44 (complète)</option>
+    <option value="/sourate/71/">↓ Sourate 71 · Nūḥ — S71:1–28 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
