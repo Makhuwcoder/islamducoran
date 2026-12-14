@@ -122,7 +122,7 @@ Suite et clôture de la sourate 68 (Al-Qalam). Ce second bloc couvre la série d
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
-<div class="lex-entree"><dt><span class="lex-trl">zaʿīm</span></dt><dd>racine <em>z-ʿ-m</em>, celui qui se porte garant/caution d'une affaire — **point de vigilance signalé : cette racine recouvre aussi, dans d'autres emplois de ce corpus, le sens de « prétendre/affirmer sans fondement » (<em>zaʿama</em>, S64:7) ; les deux valeurs ne sont pas fusionnées — ici, le sens technique de garant est seul retenu, confirmé par le contexte (« s'en porte garant »).</strong></dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">zaʿīm</span></dt><dd>racine <em>z-ʿ-m</em>, celui qui se porte garant/caution d'une affaire — <strong>point de vigilance signalé : cette racine recouvre aussi, dans d'autres emplois de ce corpus, le sens de « prétendre/affirmer sans fondement » (<em>zaʿama</em>, S64:7) ; les deux valeurs ne sont pas fusionnées — ici, le sens technique de garant est seul retenu, confirmé par le contexte (« s'en porte garant »).</strong></dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">shurakāʾ</span></dt><dd>racine <em>sh-r-k</em>, les associés — défi déjà rencontré sous une forme proche à plusieurs reprises dans ce corpus pour les entités que les dénégateurs associeraient à Allaah ; non-dit maintenu sur la nature exacte de ces « associés » évoqués ici, le verset se limitant au défi de les faire venir.</dd></div>
 </dl></div>
 
