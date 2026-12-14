@@ -876,6 +876,9 @@ permalink: /traduction/
     <optgroup label="Sourate 106 · Quraysh — S106:1–4 (complète)">
       <option value="/etudes/trad-s106-bloc1/">↓ Bloc unique · S106:1–4 — īlāf · riḥlat ash-shitāʾ wa-ṣ-ṣayf · Rabb hādhā l-bayt · jūʿ/khawf</option>
     </optgroup>
+    <optgroup label="Sourate 107 · Al-Māʿūn — S107:1–7 (complète)">
+      <option value="/etudes/trad-s107-bloc1/">↓ Bloc unique · S107:1–7 — a-raʾayta · yaduʿʿu l-yatīm · ṭaʿām al-miskīn · al-muṣallīn sāhūn · yurāʾūn · al-māʿūn</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -993,6 +996,7 @@ permalink: /traduction/
     <option value="/sourate/104/">↓ Sourate 104 · Al-Humaza — S104:1–9 (complète)</option>
     <option value="/sourate/105/">↓ Sourate 105 · Al-Fīl — S105:1–5 (complète)</option>
     <option value="/sourate/106/">↓ Sourate 106 · Quraysh — S106:1–4 (complète)</option>
+    <option value="/sourate/107/">↓ Sourate 107 · Al-Māʿūn — S107:1–7 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
