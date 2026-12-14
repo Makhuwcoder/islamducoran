@@ -725,6 +725,9 @@ permalink: /traduction/
     <optgroup label="Sourate 58 · Al-Mujādila — S58:1–22 (complète)">
       <option value="/etudes/trad-s58-bloc1/">↓ Bloc unique · S58:1–22 — la femme qui dispute · le ẕihār détaillé · najwā et bayna yaday najwākum · huwa rābiʿuhum/sādisuhum · ḥizb Allaah/ḥizb ash-shayṭān</option>
     </optgroup>
+    <optgroup label="Sourate 59 · Al-Ḥashr — S59:1–24 (complète)">
+      <option value="/etudes/trad-s59-bloc1/">↓ Bloc I · S59:1–24 — al-ḥashr · fayʾ, dūlatan et l'ordre du rasūl · munāfiqūn et ahl al-kitāb · les Noms d'Allaah (S59:22–24)</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -794,6 +797,7 @@ permalink: /traduction/
     <option value="/sourate/56/">↓ Sourate 56 · Al-Wāqiʿa — S56:1–96 (complète)</option>
     <option value="/sourate/57/">↓ Sourate 57 · Al-Ḥadīd — S57:1–29 (complète)</option>
     <option value="/sourate/58/">↓ Sourate 58 · Al-Mujādila — S58:1–22 (complète)</option>
+    <option value="/sourate/59/">↓ Sourate 59 · Al-Ḥashr — S59:1–24 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
