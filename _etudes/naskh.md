@@ -128,7 +128,7 @@ Les trois textes sont dans le Coran. Mais 2:219 constate un *ithmun kabīr* sans
 
 {% include verset.html ref="Sourate 73 · Al-Muzzammil · v. 2–4" ar="قُمِ اللَّيْلَ إِلَّا قَلِيلًا ۝ نِّصْفَهُ أَوِ انقُصْ مِنْهُ قَلِيلًا ۝ أَوْ زِدْ عَلَيْهِ" trl="*Qumi l-layla illā qalīlan · niṣfahu awi nquṣ minhu qalīlan · aw zid ʿalayh*" trad="Lève-toi la nuit — hormis peu — la moitié ou un peu moins, ou ajoutes-y." %}
 
-{% include verset.html ref="Sourate 73 · Al-Muzzammil · v. 20" ar="عَلِمَ أَن لَّن تُحْصُوهُ فَتَابَ عَلَيْكُمْ فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ" trl="***ʿAlima** an lan tuḥṣūhu **fa-tāba ʿalaykum** fa-qraʾū mā tayassara mina l-Qurʾāni*" trad="**Il a su** que vous ne pouviez le compter — **Il s'est donc retourné vers vous** : récitez ce qui vous est aisé du Coran." %}
+{% include verset.html ref="Sourate 73 · Al-Muzzammil · v. 20" ar="عَلِمَ أَن لَّن تُحْصُوهُ فَتَابَ عَلَيْكُمْ فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ" trl="***ʿAlima** an lan tuḥṣūhu **fa-tāba ʿalaykum** fa-qraʾū mā tayassara mina l-Qurʾāni*" trad="**Il a su** que vous ne sauriez en tenir le compte exact — **Il a accueilli votre retour** : récitez ce qui vous est aisé du Coran." %}
 
 {% include callout.html type="inf" label="Statut : Ajustement intra-textuel" content="C'est le seul cas parmi les exemples classiques qui repose sur un ajustement lisible dans le texte lui-même, dans la même sourate. Le texte originel (73:2–4) reste dans le Coran — il est éclairé par 73:20 qui en redéfinit l'application. C'est **Allaah qui allège**, explicitement nommé. Ce n'est pas un naskh au sens d'un effacement : c'est une précision apportée dans le même texte par le même auteur." %}
 
