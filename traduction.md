@@ -760,6 +760,10 @@ permalink: /traduction/
       <option value="/etudes/trad-s69-bloc1/">↓ Bloc I · S69:1–37 — al-Ḥāqqa · Thamūd et ʿĀd · déluge de Nūḥ · trompette unique · livre en main droite/gauche · le damné saisi</option>
       <option value="/etudes/trad-s69-bloc2/">↓ Bloc II · S69:38–52 — serment par le visible et l'invisible · parole d'un rasūl noble · l'aorte tranchée · tadhkira pour les muttaqīn · ḥaqqu l-yaqīn</option>
     </optgroup>
+    <optgroup label="Sourate 70 · Al-Maʿārij — S70:1–44 (complète)">
+      <option value="/etudes/trad-s70-bloc1/">↓ Bloc I · S70:1–18 — dhī l-Maʿārij · ascension des anges et du Rūḥ · cinquante mille années · Laẕā · le criminel prêt à tout racheter</option>
+      <option value="/etudes/trad-s70-bloc2/">↓ Bloc II · S70:19–44 — halūʿ, jazūʿ, manūʿ · le portrait des muṣallīn · ḥaqqun maʿlūm · Rabb des mashāriq et des maghārib · clôture de la sourate</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -840,6 +844,7 @@ permalink: /traduction/
     <option value="/sourate/67/">↓ Sourate 67 · Al-Mulk — S67:1–30 (complète)</option>
     <option value="/sourate/68/">↓ Sourate 68 · Al-Qalam — S68:1–52 (complète)</option>
     <option value="/sourate/69/">↓ Sourate 69 · Al-Ḥāqqa — S69:1–52 (complète)</option>
+    <option value="/sourate/70/">↓ Sourate 70 · Al-Maʿārij — S70:1–44 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
