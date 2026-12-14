@@ -359,7 +359,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">niʿmatun tamunnuhā ʿalayya … an ʿabbadta banī isrāʾīl</span></dt>
-<dd>racine *m-n-n* (faire grief d'un bienfait rendu, le rappeler comme une dette) et racine *ʿ-b-d*, ici à la forme II (*ʿabbada*, asservir, réduire en servitude — distincte de l'adoration, *ʿibāda*, rendue à Allaah). **Dit, par contraste direct voulu par le texte** : Mūsā retourne le reproche de Firʿawn en une question — le bienfait allégué (l'avoir élevé, enfant, dans son palais) est mis en balance, dans la même phrase, avec l'asservissement de tout un peuple ; le texte ne tranche pas explicitement laquelle des deux pèse davantage, laissant la question ouverte par sa seule construction.</dd>
+<dd>racine *m-n-n* (faire grief d'un bienfait rendu, le rappeler comme une dette) et racine *ʿ-b-d*, ici à la forme II (*ʿabbada*, asservir, réduire en servitude — distincte du service (*ʿibāda*) rendu à Allaah). **Dit, par contraste direct voulu par le texte** : Mūsā retourne le reproche de Firʿawn en une question — le bienfait allégué (l'avoir élevé, enfant, dans son palais) est mis en balance, dans la même phrase, avec l'asservissement de tout un peuple ; le texte ne tranche pas explicitement laquelle des deux pèse davantage, laissant la question ouverte par sa seule construction.</dd>
 </div>
 </dl>
 </div>

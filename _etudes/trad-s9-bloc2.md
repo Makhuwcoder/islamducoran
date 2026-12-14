@@ -125,7 +125,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:31"
    ar="اتَّخَذُوا أَحْبَارَهُمْ وَرُهْبَانَهُمْ أَرْبَابًا مِنْ دُونِ اللَّهِ وَالْمَسِيحَ ابْنَ مَرْيَمَ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا إِلَٰهًا وَاحِدًا ۖ لَا إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَانَهُ عَمَّا يُشْرِكُونَ"
    trl="Ittakhadhū aḥbārahum wa-ruhbānahum arbāban min dūni llāhi wa-l-masīḥa bna maryama wa-mā umirū illā li-yaʿbudū ilāhan wāḥidan — lā ilāha illā huwa — subḥānahu ʿammā yushrikūn"
-   trad="Ils ont pris leurs aḥbār et leurs ruhbān comme arbāb en dehors d'Allaah, et al-Masīḥ fils de Maryam — alors qu'il ne leur avait été commandé que d'adorer un ilāh unique. Il n'y a d'ilāh que Lui. Gloire à Lui : Il est exempt de ce qu'ils Lui associent (yushrikūn)."
+   trad="Ils ont pris leurs aḥbār et leurs ruhbān comme arbāb en dehors d'Allaah, et al-Masīḥ fils de Maryam — alors qu'il ne leur avait été commandé que de servir un ilāh unique. Il n'y a d'ilāh que Lui. Gloire à Lui : Il est exempt de ce qu'ils Lui associent (yushrikūn)."
 %}
 
 <div class="notes-lexicales">
@@ -137,7 +137,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā umirū illā li-yaʿbudū ilāhan wāḥidan</span></dt>
-<dd><strong>Dit</strong> : le texte pose ici, par contraste direct, ce qui leur avait été commandé — l'adoration exclusive d'un *ilāh* unique — comme la norme dont ce qui précède constitue l'écart.</dd>
+<dd><strong>Dit</strong> : le texte pose ici, par contraste direct, ce qui leur avait été commandé — le service exclusif d'un *ilāh* unique — comme la norme dont ce qui précède constitue l'écart.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">subḥānahu ʿammā yushrikūn</span></dt>

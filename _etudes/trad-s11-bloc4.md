@@ -56,7 +56,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:84"
    ar="۞ وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا ۚ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ وَلَا تَنْقُصُوا الْمِكْيَالَ وَالْمِيزَانَ ۚ إِنِّي أَرَاكُمْ بِخَيْرٍ وَإِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ مُحِيطٍ"
    trl="Wa-ilā madyana akhāhum shuʿayban qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu wa-lā tanquṣū l-mikyāla wa-l-mīzāna innī arākum bi-khayrin wa-innī akhāfu ʿalaykum ʿadhāba yawmin muḥīṭ"
-   trad="Et vers Madyan, leur frère Shuʿayb — il dit : « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Et ne diminuez pas (*lā tanquṣū*) la mesure (*al-mikyāl*) et la pesée (*al-mīzān*) — je vous vois certes dans un état favorable (*bi-khayrin*), et je crains pour vous le châtiment d'un jour qui enveloppe tout (*muḥīṭ*). »"
+   trad="Et vers Madyan, leur frère Shuʿayb — il dit : « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Et ne diminuez pas (*lā tanquṣū*) la mesure (*al-mikyāl*) et la pesée (*al-mīzān*) — je vous vois certes dans un état favorable (*bi-khayrin*), et je crains pour vous le châtiment d'un jour qui enveloppe tout (*muḥīṭ*). »"
 %}
 
 <div class="notes-lexicales">

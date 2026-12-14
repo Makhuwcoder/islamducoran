@@ -323,13 +323,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Appel universel et *taḥaddī* · S2:21–29
 
-### S.2:21–22 · Appel à l'adoration et création
+### S.2:21–22 · Appel au service et création
 
 {% include verset.html
    ref="S.2:21"
    ar="يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ"
    trl="*Yā ayyuhā n-nāsu ʿbudū rabbakumu lladhī khalaqakum wa-lladhīna min qablikum laʿallakum tattaqūn*"
-   trad="Ô *al-nās* ! Adorez votre *Rabb*, Ce qui vous a créés, vous et ceux d'avant vous — afin que vous atteigniez la *taqwā*."
+   trad="Ô *al-nās* ! Servez votre *Rabb*, Ce qui vous a créés, vous et ceux d'avant vous — afin que vous atteigniez la *taqwā*."
 %}
 
 <div class="notes-lexicales">

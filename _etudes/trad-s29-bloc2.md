@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II.** Quatre récits enchaînés, tous rattachés au même principe déjà posé au Bloc I : l'épreuve qui distingue le véridique du menteur. D'abord Nūḥ, envoyé vers son peuple, demeuré parmi eux neuf cent cinquante ans, puis le *ṭūfān* qui saisit les *ẕālimūn* — Nūḥ et les occupants du bateau sauvés, le bateau lui-même devenu un signe pour les *ʿālamīn* (S29:14–15). Puis Ibrāhīm appelant son peuple à l'adoration exclusive d'Allaah, dénonçant les idoles — incapables de fournir le moindre *rizq* — et la fabrication d'un *ifk*, avant d'avertir que d'autres nations ont déjà démenti, et que la seule charge du *rasūl* est la transmission manifeste (S29:16–18). Puis un développement sur la création : l'invitation à observer comment Allaah commence la création puis la répète, l'ordre donné de parcourir la terre pour le constater, l'annonce d'une seconde mise en existence, le pouvoir absolu d'Allaah sur toute chose, le châtiment et la miséricorde distribués selon Sa volonté, l'impossibilité d'échapper où que ce soit, et le sort de qui rejette les *āyāt* et la rencontre d'Allaah (S29:19–23). Enfin le retour au récit d'Ibrāhīm : la réponse de son peuple — le tuer ou le brûler —, le sauvetage du feu, son constat que les idoles ne tiennent qu'une affection passagère vouée à se retourner en reniement et en malédiction mutuelle au Jour de la Résurrection, la foi de Lūṭ, la déclaration d'Ibrāhīm sur sa propre *hijra* vers son *Rabb*, et la clôture sur le don d'Isḥāq et de Yaʿqūb, la *nubuwwa* et le Kitāb placés dans sa descendance (S29:24–27).
+**Structure du Bloc II.** Quatre récits enchaînés, tous rattachés au même principe déjà posé au Bloc I : l'épreuve qui distingue le véridique du menteur. D'abord Nūḥ, envoyé vers son peuple, demeuré parmi eux neuf cent cinquante ans, puis le *ṭūfān* qui saisit les *ẕālimūn* — Nūḥ et les occupants du bateau sauvés, le bateau lui-même devenu un signe pour les *ʿālamīn* (S29:14–15). Puis Ibrāhīm appelant son peuple au service exclusif d'Allaah, dénonçant les idoles — incapables de fournir le moindre *rizq* — et la fabrication d'un *ifk*, avant d'avertir que d'autres nations ont déjà démenti, et que la seule charge du *rasūl* est la transmission manifeste (S29:16–18). Puis un développement sur la création : l'invitation à observer comment Allaah commence la création puis la répète, l'ordre donné de parcourir la terre pour le constater, l'annonce d'une seconde mise en existence, le pouvoir absolu d'Allaah sur toute chose, le châtiment et la miséricorde distribués selon Sa volonté, l'impossibilité d'échapper où que ce soit, et le sort de qui rejette les *āyāt* et la rencontre d'Allaah (S29:19–23). Enfin le retour au récit d'Ibrāhīm : la réponse de son peuple — le tuer ou le brûler —, le sauvetage du feu, son constat que les idoles ne tiennent qu'une affection passagère vouée à se retourner en reniement et en malédiction mutuelle au Jour de la Résurrection, la foi de Lūṭ, la déclaration d'Ibrāhīm sur sa propre *hijra* vers son *Rabb*, et la clôture sur le don d'Isḥāq et de Yaʿqūb, la *nubuwwa* et le Kitāb placés dans sa descendance (S29:24–27).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode.** (1) *S29:24* : la scène du sauvetage d'Ibrāhīm hors du feu est ici seulement résumée (*fa-anjāhu llāhu mina n-nāri*) ; son détail (le feu rendu sans nuisance) appartient à un autre passage, déjà traduit et publié — voir la note dédiée, qui ne l'importe pas dans la lecture de ce seul verset. (2) *S29:26*, *fa-āmana lahu Lūṭun* : construction grammaticale précise (*āmana* suivi de *lahu*, non de *bihi*), analysée pour elle-même sans emprunt à la tradition narrative extra-coranique sur l'identité ou la parenté de Lūṭ, que ce texte ne mentionne pas. (3) *S29:19–20* : le passage de la racine *kh-l-q* (S29:19) à la racine *n-sh-ʾ* (S29:20) pour désigner la création seconde est signalé comme un fait de vocabulaire propre au texte, sans qu'aucune doctrine ne soit tranchée au-delà de ce que ce changement de mot permet d'observer.
@@ -25,7 +25,7 @@ methode: "Dit / Non-dit / Inférence"
 |------|-------------------|
 | S.29:14 | Nūḥ envoyé — neuf cent cinquante ans — le *ṭūfān* saisit les *ẕālimūn* |
 | S.29:15 | Nūḥ et les occupants du bateau sauvés — un signe pour les *ʿālamīn* |
-| S.29:16 | Ibrāhīm à son peuple : « Adorez Allaah, prémunissez-vous de Lui » |
+| S.29:16 | Ibrāhīm à son peuple : « Servez Allaah, prémunissez-vous de Lui » |
 | S.29:17 | Les idoles sans *rizq* — un *ifk* fabriqué — chercher le *rizq* auprès d'Allaah |
 | S.29:18 | Si vous démentez — d'autres l'ont fait avant vous — la seule charge du *rasūl* |
 | S.29:19–20 | Voir comment Allaah commence la création, puis la répète — l'autre genèse |
@@ -97,7 +97,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Ibrāhīm appelle son peuple — les idoles sans *rizq*, le *balāgh* du *rasūl* · S29:16–18
 
-### S.29:16 · « Adorez Allaah, prémunissez-vous de Lui »
+### S.29:16 · « Servez Allaah, prémunissez-vous de Lui »
 
 {:.callout .callout--pivot}
 **Point de grammaire — une construction elliptique.** *Wa-Ibrāhīma*, à l'accusatif, n'est rattaché à aucun verbe exprimé dans ce seul verset : la construction suppose un verbe sous-entendu du type « rappelle » (*udhkur*), fréquent dans la langue coranique pour introduire un nouveau récit sans en répéter l'amorce. Ce Bloc rend cette ellipse par « Et Ibrāhīm, quand il dit… », sans ajouter de verbe que le texte ne porte pas lui-même.
@@ -106,7 +106,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:16"
    ar="وَإِبْرَاهِيمَ إِذْ قَالَ لِقَوْمِهِ اعْبُدُوا اللَّهَ وَاتَّقُوهُ ۖ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ"
    trl="Wa-ibrāhīma idh qāla li-qawmihi ʿbudū llāha wa-ttaqūhu — dhālikum khayrun lakum in kuntum taʿlamūn"
-   trad="Et Ibrāhīm, quand il dit à son peuple : « Adorez (ʿbudū) Allaah, et prémunissez-vous (wa-ttaqūhu) de Lui — cela est meilleur pour vous, si vous le savez (taʿlamūn). »"
+   trad="Et Ibrāhīm, quand il dit à son peuple : « Servez (ʿbudū) Allaah, et prémunissez-vous (wa-ttaqūhu) de Lui — cela est meilleur pour vous, si vous le savez (taʿlamūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -114,7 +114,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">iʿbudū … wa-ttaqūhu</span></dt>
-<dd>couple déjà rencontré sous d'autres formes — l'adoration exclusive conjointe à la *taqwā* (se prémunir). <strong>Dit</strong> : la raison donnée (« cela est meilleur pour vous ») est elle-même conditionnée par le texte à une connaissance (*in kuntum taʿlamūn*) que ce seul verset ne détaille pas davantage.</dd>
+<dd>couple déjà rencontré sous d'autres formes — le service exclusif conjointe à la *taqwā* (se prémunir). <strong>Dit</strong> : la raison donnée (« cela est meilleur pour vous ») est elle-même conditionnée par le texte à une connaissance (*in kuntum taʿlamūn*) que ce seul verset ne détaille pas davantage.</dd>
 </div>
 </dl>
 </div>
@@ -130,7 +130,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:17"
    ar="إِنَّمَا تَعْبُدُونَ مِنْ دُونِ اللَّهِ أَوْثَانًا وَتَخْلُقُونَ إِفْكًا ۚ إِنَّ الَّذِينَ تَعْبُدُونَ مِنْ دُونِ اللَّهِ لَا يَمْلِكُونَ لَكُمْ رِزْقًا فَابْتَغُوا عِنْدَ اللَّهِ الرِّزْقَ وَاعْبُدُوهُ وَاشْكُرُوا لَهُ ۖ إِلَيْهِ تُرْجَعُونَ"
    trl="Innamā taʿbudūna min dūni llāhi awthānan wa-takhluqūna ifkan — inna lladhīna taʿbudūna min dūni llāhi lā yamlikūna lakum rizqan fa-btaghū ʿinda llāhi r-rizqa wa-ʿbudūhu wa-shkurū lahu — ilayhi turjaʿūn"
-   trad="Vous n'adorez, en dehors d'Allaah, que des idoles (awthān), et vous fabriquez (takhluqūna) un ifk (un mensonge forgé par inversion du vrai). Ceux que vous adorez en dehors d'Allaah ne possèdent (lā yamlikūna) pour vous aucun rizq — recherchez donc (fa-btaghū) le rizq auprès d'Allaah, adorez-Le, et soyez-Lui reconnaissants (wa-shkurū) : c'est vers Lui que vous serez ramenés (turjaʿūn)."
+   trad="Vous n'adorez, en dehors d'Allaah, que des idoles (awthān), et vous fabriquez (takhluqūna) un ifk (un mensonge forgé par inversion du vrai). Ceux que vous adorez en dehors d'Allaah ne possèdent (lā yamlikūna) pour vous aucun rizq — recherchez donc (fa-btaghū) le rizq auprès d'Allaah, servez-Le, et soyez-Lui reconnaissants (wa-shkurū) : c'est vers Lui que vous serez ramenés (turjaʿūn)."
 %}
 
 <div class="notes-lexicales">

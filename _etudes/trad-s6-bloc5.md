@@ -369,7 +369,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:102"
    ar="ذَٰلِكُمُ اللَّهُ رَبُّكُمْ ۖ لَا إِلَٰهَ إِلَّا هُوَ ۖ خَالِقُ كُلِّ شَيْءٍ فَاعْبُدُوهُ ۚ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ وَكِيلٌ"
    trl="Dhālikumu llāhu rabbukum lā ilāha illā huwa khāliqu kulli shayʾin fa-ʿbudūhu wa-huwa ʿalā kulli shayʾin wakīl"
-   trad="Voilà Allaah, votre *Rabb* — nul *ilāh* si ce n'est Lui, créateur (*khāliq*) de toute chose — adorez-Le donc. Et Il est, sur toute chose, *wakīl*."
+   trad="Voilà Allaah, votre *Rabb* — nul *ilāh* si ce n'est Lui, créateur (*khāliq*) de toute chose — servez-Le donc. Et Il est, sur toute chose, *wakīl*."
 %}
 
 <div class="notes-lexicales">

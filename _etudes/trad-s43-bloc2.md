@@ -450,7 +450,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.43:63-64"
    ar="وَلَمَّا جَاءَ عِيسَىٰ بِالْبَيِّنَاتِ قَالَ قَدْ جِئْتُكُمْ بِالْحِكْمَةِ وَلِأُبَيِّنَ لَكُمْ بَعْضَ الَّذِي تَخْتَلِفُونَ فِيهِ ۖ فَاتَّقُوا اللَّهَ وَأَطِيعُونِ ۝ إِنَّ اللَّهَ هُوَ رَبِّي وَرَبُّكُمْ فَاعْبُدُوهُ ۚ هَٰذَا صِرَاطٌ مُسْتَقِيمٌ"
    trl="Wa lammā jāʾa ʿīsā bi-l-bayyināti qāla qad jiʾtukum bi-l-ḥikmati wa li-ubayyina lakum baʿḑa l-ladhī takhtalifūna fīhi fa-ttaqū llāha wa aṭīʿūn. Inna llāha huwa rabbī wa rabbukum fa-ʿbudūhu hādhā ṣirāṭun mustaqīm."
-   trad="Et quand ʿĪsā vint avec les preuves manifestes (al-bayyināt), il dit : « Je vous suis certes venu avec la sagesse (ḥikma), et pour vous rendre manifeste (li-ubayyina) une partie de ce sur quoi vous divergez ; craignez (fa-ttaqū) donc Allaah, et obéissez-moi. Allaah, c'est Lui qui est mon Rabb et votre Rabb : adorez-Le donc. Ceci est un chemin droit (ṣirāṭ mustaqīm). »"
+   trad="Et quand ʿĪsā vint avec les preuves manifestes (al-bayyināt), il dit : « Je vous suis certes venu avec la sagesse (ḥikma), et pour vous rendre manifeste (li-ubayyina) une partie de ce sur quoi vous divergez ; craignez (fa-ttaqū) donc Allaah, et obéissez-moi. Allaah, c'est Lui qui est mon Rabb et votre Rabb : servez-Le donc. Ceci est un chemin droit (ṣirāṭ mustaqīm). »"
 %}
 
 <div class="notes-lexicales">
@@ -462,7 +462,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="rabbi-rabbukum-s43-64">
 <dt><span class="lex-trl">inna llāha huwa rabbī wa rabbukum fa-ʿbudūhu</span></dt>
-<dd>**Dit** : parole directement attribuée à ʿĪsā lui-même, affirmant sans ambiguïté qu'Allaah est son propre Rabb tout autant que celui de ses destinataires, et appelant à Son adoration exclusive — une affirmation que ce Bloc rapporte telle qu'elle est formulée par le texte, sans qu'aucune élaboration supplémentaire ne soit nécessaire ici, le verset étant d'une clarté directe.</dd>
+<dd>**Dit** : parole directement attribuée à ʿĪsā lui-même, affirmant sans ambiguïté qu'Allaah est son propre Rabb tout autant que celui de ses destinataires, et appelant à Son service exclusif — une affirmation que ce Bloc rapporte telle qu'elle est formulée par le texte, sans qu'aucune élaboration supplémentaire ne soit nécessaire ici, le verset étant d'une clarté directe.</dd>
 </div>
 </dl>
 </div>

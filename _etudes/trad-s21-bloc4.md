@@ -467,7 +467,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.21:92"
    ar="إِنَّ هَٰذِهِ أُمَّتُكُمْ أُمَّةً وَاحِدَةً وَأَنَا رَبُّكُمْ فَاعْبُدُونِ"
    trl="Inna hādhihi ummatukum ummatan wāḥidatan wa-anā rabbukum fa-ʿbudūn"
-   trad="Ceci est votre communauté (*ummatukum*), une communauté unique (*ummatan wāḥidatan*) — et Je suis votre *Rabb* : adorez-Moi donc (*fa-ʿbudūn*)."
+   trad="Ceci est votre communauté (*ummatukum*), une communauté unique (*ummatan wāḥidatan*) — et Je suis votre *Rabb* : servez-Moi donc (*fa-ʿbudūn*)."
 %}
 
 <div class="notes-lexicales">

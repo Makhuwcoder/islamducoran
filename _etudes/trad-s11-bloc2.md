@@ -58,7 +58,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:25–26"
    ar="وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ إِنِّي لَكُمْ نَذِيرٌ مُبِينٌ أَنْ لَا تَعْبُدُوا إِلَّا اللَّهَ ۖ إِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ أَلِيمٍ"
    trl="Wa-la-qad arsalnā nūḥan ilā qawmihi innī lakum nadhīrun mubīn · an lā taʿbudū illā llāha innī akhāfu ʿalaykum ʿadhāba yawmin alīm"
-   trad="Et Nous avons certes envoyé Nūḥ vers son peuple : « Je suis pour vous un nadhīr manifeste (mubīn) — [à savoir] que vous n'adoriez qu'Allaah : je crains pour vous le châtiment d'un jour douloureux (alīm). »"
+   trad="Et Nous avons certes envoyé Nūḥ vers son peuple : « Je suis pour vous un nadhīr manifeste (mubīn) — [à savoir] que vous ne serviez qu'Allaah : je crains pour vous le châtiment d'un jour douloureux (alīm). »"
 %}
 
 <div class="notes-lexicales">

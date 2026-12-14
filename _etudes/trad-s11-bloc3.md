@@ -66,7 +66,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:50"
    ar="وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا ۚ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ إِنْ أَنْتُمْ إِلَّا مُفْتَرُونَ"
    trl="Wa-ilā ʿādin akhāhum hūdan qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu in antum illā muftarūn"
-   trad="Et vers ʿĀd, leur frère (akhāhum) Hūd — il dit : « Ô mon peuple, adorez Allaah : vous n'avez pas d'ilāh en dehors de Lui. Vous n'êtes que des inventeurs de mensonge (muftarūn). »"
+   trad="Et vers ʿĀd, leur frère (akhāhum) Hūd — il dit : « Ô mon peuple, servez Allaah : vous n'avez pas d'ilāh en dehors de Lui. Vous n'êtes que des inventeurs de mensonge (muftarūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:61"
    ar="۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا ۚ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ هُوَ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَاسْتَعْمَرَكُمْ فِيهَا فَاسْتَغْفِرُوهُ ثُمَّ تُوبُوا إِلَيْهِ ۚ إِنَّ رَبِّي قَرِيبٌ مُجِيبٌ"
    trl="Wa-ilā thamūda akhāhum ṣāliḥan qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu huwa anshaʾakum mina l-arḍi wa-staʿmarakum fīhā fa-staghfirūhu thumma tūbū ilayhi inna rabbī qarībun mujīb"
-   trad="Et vers Thamūd, leur frère Ṣāliḥ — il dit : « Ô mon peuple, adorez Allaah : vous n'avez pas d'ilāh en dehors de Lui. C'est Lui qui vous a fait naître (anshaʾakum) de la terre et vous y a établis pour la faire fructifier (istaʿmarakum) — demandez-Lui donc pardon, puis revenez à Lui : mon Rabb est certes qarīb, Ce qui répond (mujīb). »"
+   trad="Et vers Thamūd, leur frère Ṣāliḥ — il dit : « Ô mon peuple, servez Allaah : vous n'avez pas d'ilāh en dehors de Lui. C'est Lui qui vous a fait naître (anshaʾakum) de la terre et vous y a établis pour la faire fructifier (istaʿmarakum) — demandez-Lui donc pardon, puis revenez à Lui : mon Rabb est certes qarīb, Ce qui répond (mujīb). »"
 %}
 
 <div class="notes-lexicales">

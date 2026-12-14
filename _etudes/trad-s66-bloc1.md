@@ -153,7 +153,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.66:5"
    ar="عَسَىٰ رَبُّهُ إِنْ طَلَّقَكُنَّ أَنْ يُبْدِلَهُ أَزْوَاجًا خَيْرًا مِنْكُنَّ مُسْلِمَاتٍ مُؤْمِنَاتٍ قَانِتَاتٍ تَائِبَاتٍ عَابِدَاتٍ سَائِحَاتٍ ثَيِّبَاتٍ وَأَبْكَارًا"
    trl="ʿAsā rabbuhu in ṭallaqakunna an yubdilahu azwājan khayran minkunna muslimātin muʾminātin qānitātin tāʾibātin ʿābidātin sāʾiḥātin thayyibātin wa-abkārā."
-   trad="Il se peut (ʿasā) que son Rabb, s'il vous répudie (ṭallaqakunna), lui donne en échange (yubdilahu) des épouses meilleures que vous : soumises (muslimāt), croyantes (muʾminat), constantes dans l'obéissance (qānitāt), revenant sans cesse [vers Allaah] (tāʾibāt), vouées à l'adoration (ʿābidāt), [parcourant un chemin en retrait du monde — ou : jeûnant] (sāʾiḥāt), déjà mariées (thayyibāt), et vierges (abkārā)."
+   trad="Il se peut (ʿasā) que son Rabb, s'il vous répudie (ṭallaqakunna), lui donne en échange (yubdilahu) des épouses meilleures que vous : soumises (muslimāt), croyantes (muʾminat), constantes dans l'obéissance (qānitāt), revenant sans cesse [vers Allaah] (tāʾibāt), de celles qui servent (ʿābidāt), [parcourant un chemin en retrait du monde — ou : jeûnant] (sāʾiḥāt), déjà mariées (thayyibāt), et vierges (abkārā)."
 %}
 
 <div class="notes-lexicales">
@@ -165,7 +165,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qānitātin … ʿābidātin</span></dt>
-<dd><em>Qānit</em>, racine <em>q-n-t</em> : se tenir dans la soumission constante — précédent extensivement établi dans ce corpus (S2:116-117/238, S16:120, déjà publiées). <em>ʿĀbid</em>, racine <em>ʿ-b-d</em> : l'adoration exclusive.</dd>
+<dd><em>Qānit</em>, racine <em>q-n-t</em> : se tenir dans la soumission constante — précédent extensivement établi dans ce corpus (S2:116-117/238, S16:120, déjà publiées). <em>ʿĀbid</em>, racine <em>ʿ-b-d</em> : le service exclusif.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sāʾiḥātin</span></dt>

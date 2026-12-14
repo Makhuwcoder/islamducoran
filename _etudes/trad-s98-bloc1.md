@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — Sourate 98 (Al-Bayyina), S98:1–8 (sourate entière, fichier unique).** Trois mouvements resserrés : d'abord l'affirmation que les dénégateurs, parmi les gens du Kitāb et les mushrikūn, n'allaient pas se détacher de leur état avant que ne leur vienne la preuve manifeste (al-bayyina) — identifiée en apposition comme un rasūl venant d'Allaah, récitant des feuillets purifiés où se trouvent des écrits fermement établis (1–3) ; puis le constat que la division des gens du Kitāb n'est survenue qu'après la venue de cette même preuve, et le rappel de ce qui leur a été — et leur est — ordonné : adorer Allaah en Lui rendant exclusif le dīn, en ḥunafāʾ, accomplir la ṣalāt et donner la zakāt, cela même désigné comme le dīn fermement établi (4–5) ; enfin deux destinées strictement opposées — les dénégateurs, dans le feu de Jahannam, qualifiés des pires de la création, et les croyants aux œuvres droites, qualifiés des meilleurs de la création, dont la rétribution est détaillée dans sa clôture (6–8).
+**Structure du Bloc I — Sourate 98 (Al-Bayyina), S98:1–8 (sourate entière, fichier unique).** Trois mouvements resserrés : d'abord l'affirmation que les dénégateurs, parmi les gens du Kitāb et les mushrikūn, n'allaient pas se détacher de leur état avant que ne leur vienne la preuve manifeste (al-bayyina) — identifiée en apposition comme un rasūl venant d'Allaah, récitant des feuillets purifiés où se trouvent des écrits fermement établis (1–3) ; puis le constat que la division des gens du Kitāb n'est survenue qu'après la venue de cette même preuve, et le rappel de ce qui leur a été — et leur est — ordonné : servir Allaah en Lui rendant exclusif le dīn, en ḥunafāʾ, accomplir la ṣalāt et donner la zakāt, cela même désigné comme le dīn fermement établi (4–5) ; enfin deux destinées strictement opposées — les dénégateurs, dans le feu de Jahannam, qualifiés des pires de la création, et les croyants aux œuvres droites, qualifiés des meilleurs de la création, dont la rétribution est détaillée dans sa clôture (6–8).
 
 {:.callout .callout--avertissement}
 **Avertissement de méthode — plusieurs points de prudence lexicale et grammaticale, aucun crux portant sur une *ṣifa* d'Allaah.** *Munfakkīn* (v.1, racine *f-k-k*) : premier développement de cette racine dans ce corpus, non-dit maintenu sur ce dont ces gens ne se détachaient pas avant la *bayyina* — voir la note dédiée. *Dīnu l-qayyimah* (v.5) : point de grammaire signalé, la forme féminine *al-qayyimah* ne s'accordant pas directement avec le substantif masculin *dīn* — deux lectures classiques rapportées sans trancher, voir le callout dédié. *Al-Bariyyah* (v.6–7) : terme dont l'étymologie même est discutée par les lexicographes classiques — deux rattachements de racine rapportés, sans imposer l'un contre l'autre. Aucun de ces points ne porte sur une description d'Allaah Lui-même.
@@ -25,7 +25,7 @@ methode: "Dit / Non-dit / Inférence"
 |------|-------------------|
 | S.98:1–3 | Les dénégateurs n'allaient pas se détacher avant la preuve manifeste — un rasūl récitant des feuillets purifiés |
 | S.98:4 | La division des gens du Kitāb survenue seulement après la preuve manifeste |
-| S.98:5 | Ce qui leur a été ordonné : adoration exclusive, ḥunafāʾ, ṣalāt et zakāt — le dīn fermement établi |
+| S.98:5 | Ce qui leur a été ordonné : service exclusif, ḥunafāʾ, ṣalāt et zakāt — le dīn fermement établi |
 | S.98:6 | Les dénégateurs dans le feu de Jahannam — les pires de la création |
 | S.98:7 | Les croyants aux œuvres droites — les meilleurs de la création |
 | S.98:8 | Leur rétribution : jardins d'ʿAdn, à jamais — agrément réciproque — pour qui redoute son Rabb |
@@ -77,7 +77,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.98:4-5"
    ar="وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِنْ بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ ۝ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ ۚ وَذَٰلِكَ دِينُ الْقَيِّمَةِ"
    trl="Wa-mā tafarraqa lladhīna ūtū l-kitāba illā min baʿdi mā jāʾathumu l-bayyinah. Wa-mā umirū illā li-yaʿbudū llāha mukhliṣīna lahu d-dīna ḥunafāʾa wa-yuqīmū ṣ-ṣalāta wa-yuʾtū z-zakāta wa-dhālika dīnu l-qayyimah."
-   trad="Et ceux à qui le Kitāb a été donné ne se sont divisés (tafarraqa) qu'après que la preuve manifeste leur fut venue. Et il ne leur a été ordonné que d'adorer Allaah en Lui rendant exclusif le dīn (mukhliṣīna lahu d-dīn), en ḥunafāʾ, d'accomplir la ṣalāt et de donner la zakāt — et voilà le dīn fermement établi (dīnu l-qayyimah)."
+   trad="Et ceux à qui le Kitāb a été donné ne se sont divisés (tafarraqa) qu'après que la preuve manifeste leur fut venue. Et il ne leur a été ordonné que de servir Allaah en Lui rendant exclusif le dīn (mukhliṣīna lahu d-dīn), en ḥunafāʾ, d'accomplir la ṣalāt et de donner la zakāt — et voilà le dīn fermement établi (dīnu l-qayyimah)."
 %}
 
 <div class="notes-lexicales">

@@ -207,7 +207,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:36"
    ar="وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ ۖ فَمِنْهُمْ مَنْ هَدَى اللَّهُ وَمِنْهُمْ مَنْ حَقَّتْ عَلَيْهِ الضَّلَالَةُ ۚ فَسِيرُوا فِي الْأَرْضِ فَانْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الْمُكَذِّبِينَ"
    trl="Wa-la-qad baʿathnā fī kulli ummatin rasūlan ani ʿbudū llāha wa-jtanibū ṭ-ṭāghūta — fa-minhum man hadā llāhu wa-minhum man ḥaqqat ʿalayhi ḍ-ḍalālatu — fa-sīrū fī l-arḍi fa-nẓurū kayfa kāna ʿāqibatu l-mukadhdhibīn"
-   trad="Et Nous avons certes envoyé, dans chaque umma, un rasūl [portant ce message] : « Adorez Allaah et évitez le ṭāghūt. » Parmi eux il en est que Allaah a guidés (hadā), et parmi eux il en est sur qui l'égarement (aḍ-ḍalāla) s'est confirmé (ḥaqqat) — parcourez donc la terre, puis regardez quelle a été la fin de ceux qui ont démenti."
+   trad="Et Nous avons certes envoyé, dans chaque umma, un rasūl [portant ce message] : « Servez Allaah et évitez le ṭāghūt. » Parmi eux il en est que Allaah a guidés (hadā), et parmi eux il en est sur qui l'égarement (aḍ-ḍalāla) s'est confirmé (ḥaqqat) — parcourez donc la terre, puis regardez quelle a été la fin de ceux qui ont démenti."
 %}
 
 <div class="notes-lexicales">

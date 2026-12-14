@@ -35,7 +35,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.21:103 | La plus grande frayeur ne les afflige pas — l'accueil des *malāʾika* |
 | S.21:104 | Le ciel enroulé comme le *sijill* — la création recommencée |
 | S.21:105 | Le *Zabūr* : la terre héritée par les *ʿibād ṣāliḥūn* |
-| S.21:106 | Une communication suffisante pour un peuple qui adore |
+| S.21:106 | Une communication suffisante pour un peuple qui sert |
 | S.21:107 | « Nous ne t'avons envoyé que comme *raḥma* pour les mondes » |
 | S.21:108 | « Il m'est seulement révélé que votre *ilāh* est un *ilāh* unique » |
 | S.21:109 | S'ils se détournent — averti à parts égales, ignorant du moment |
@@ -364,13 +364,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.21:106 · Une communication suffisante pour un peuple qui adore
+### S.21:106 · Une communication suffisante pour un peuple qui sert
 
 {% include verset.html
    ref="S.21:106"
    ar="إِنَّ فِي هَٰذَا لَبَلَاغًا لِقَوْمٍ عَابِدِينَ"
    trl="Inna fī hādhā la-balāghan li-qawmin ʿābidīn"
-   trad="En cela se trouve certes une communication suffisante (*balāgh*) pour un peuple qui rend un culte (*ʿābidīn*)."
+   trad="En cela se trouve certes une communication suffisante (*balāgh*) pour un peuple de ceux qui servent (*ʿābidīn*)."
 %}
 
 <div class="notes-lexicales">

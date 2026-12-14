@@ -23,7 +23,7 @@ methode: "Dit / Non-dit / Inférence"
 
 | Réf. | Titre thématique |
 |------|-----------------|
-| S.17:23 | Le décret : nulle adoration hors Allaah, l'excellence envers les parents |
+| S.17:23 | Le décret : nul service rendu hors Allaah, l'excellence envers les parents |
 | S.17:24 | Abaisser l'aile de la soumission humble, l'invocation pour les parents |
 | S.17:25 | Votre Rabb sait mieux ce qu'il y a dans vos âmes |
 | S.17:26 | Le droit du proche, du nécessiteux, du voyageur — ne pas gaspiller |
@@ -45,16 +45,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ## L'excellence envers les parents · S17:23–25
 
-### S.17:23 · Le décret : nulle adoration hors Allaah, l'excellence envers les parents
+### S.17:23 · Le décret : nul service rendu hors Allaah, l'excellence envers les parents
 
 {:.callout .callout--pivot}
-**Point de méthode — S17:23, qaḍā : un second emploi de la racine, au sens normatif.** Ibn Fāris (*Maqāyīs al-Lugha*) : la racine *q-ḍ-y* porte l'idée d'un aboutissement, d'une chose menée à son terme et rendue certaine — vue en S17:4 au sens d'une **annonce** rendue certaine par avance (le double *fasād* des Banū Isrāʾīl). Ici, le même verbe porte un second emploi, non moins attesté par les lexicographes : un **décret normatif**, un ordre arrêté et rendu contraignant (« Nous avons décrété que vous ne rendrez votre adoration qu'à Lui »). Les deux emplois relèvent de la même racine et du même sens fondamental (rendre certain, mener à son terme) — l'un informatif (ce qui adviendra), l'autre prescriptif (ce qui doit être).
+**Point de méthode — S17:23, qaḍā : un second emploi de la racine, au sens normatif.** Ibn Fāris (*Maqāyīs al-Lugha*) : la racine *q-ḍ-y* porte l'idée d'un aboutissement, d'une chose menée à son terme et rendue certaine — vue en S17:4 au sens d'une **annonce** rendue certaine par avance (le double *fasād* des Banū Isrāʾīl). Ici, le même verbe porte un second emploi, non moins attesté par les lexicographes : un **décret normatif**, un ordre arrêté et rendu contraignant (« Nous avons décrété que vous ne serviez que Lui »). Les deux emplois relèvent de la même racine et du même sens fondamental (rendre certain, mener à son terme) — l'un informatif (ce qui adviendra), l'autre prescriptif (ce qui doit être).
 
 {% include verset.html
    ref="S.17:23"
    ar="۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَرِيمًا"
    trl="Wa-qaḍā rabbuka allā taʿbudū illā iyyāhu wa-bi-l-wālidayni iḥsānan immā yablughanna ʿindaka l-kibara aḥaduhumā aw kilāhumā fa-lā taqul lahumā uffin wa-lā tanharhumā wa-qul lahumā qawlan karīmā"
-   trad="Et ton Rabb a décrété (qaḍā) que vous ne rendiez votre adoration (ʿibāda) qu'à Lui seul, et [qu'il y ait], envers les deux parents (al-wālidayn), l'excellence (iḥsān) — si l'un des deux, ou tous deux, atteignent auprès de toi la vieillesse, ne leur dis pas « uff » [le moindre soupir d'agacement], ne les rabroue pas (lā tanharhumā), et adresse-leur une parole noble (qawlan karīmā)."
+   trad="Et ton Rabb a décrété (qaḍā) que vous ne serviez (ʿibāda) que Lui seul, et [qu'il y ait], envers les deux parents (al-wālidayn), l'excellence (iḥsān) — si l'un des deux, ou tous deux, atteignent auprès de toi la vieillesse, ne leur dis pas « uff » [le moindre soupir d'agacement], ne les rabroue pas (lā tanharhumā), et adresse-leur une parole noble (qawlan karīmā)."
 %}
 
 <div class="notes-lexicales">

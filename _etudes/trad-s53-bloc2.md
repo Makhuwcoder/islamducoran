@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II — clôture de la Sourate 53.** D'abord la rétribution exacte, selon ce que chacun a fait, et l'avertissement contre toute auto-proclamation de pureté (S53:31–32). Puis le portrait bref de celui qui s'est détourné après avoir donné peu (S53:33–35). Puis l'ouverture d'une longue énumération — ce qui se trouve dans les feuillets (*ṣuḥuf*) de Mūsā et d'Ibrāhīm — qui court sans interruption grammaticale jusqu'au v.54, et que referme la question rhétorique du v.55 : responsabilité strictement individuelle, effort et rétribution, aboutissement en ton Rabb, rire et pleurs, mort et vie, création du couple, seconde genèse, richesse et possession durable, Rabb de ash-Shiʿrā, puis les peuples détruits — ʿĀd, Thamūd, le peuple de Nūḥ, les cités renversées (S53:36–55). Puis le rappel de ce rappel, parmi les avertissements anciens (S53:56). Puis l'Imminente, que nul ne peut dévoiler sinon Allaah (S53:57–58). Enfin l'apostrophe finale aux dénégateurs — étonnement, rire sans pleurs, insouciance hautaine — et l'ordre de clôture : se prosterner devant Allaah et L'adorer (S53:59–62).
+**Structure du Bloc II — clôture de la Sourate 53.** D'abord la rétribution exacte, selon ce que chacun a fait, et l'avertissement contre toute auto-proclamation de pureté (S53:31–32). Puis le portrait bref de celui qui s'est détourné après avoir donné peu (S53:33–35). Puis l'ouverture d'une longue énumération — ce qui se trouve dans les feuillets (*ṣuḥuf*) de Mūsā et d'Ibrāhīm — qui court sans interruption grammaticale jusqu'au v.54, et que referme la question rhétorique du v.55 : responsabilité strictement individuelle, effort et rétribution, aboutissement en ton Rabb, rire et pleurs, mort et vie, création du couple, seconde genèse, richesse et possession durable, Rabb de ash-Shiʿrā, puis les peuples détruits — ʿĀd, Thamūd, le peuple de Nūḥ, les cités renversées (S53:36–55). Puis le rappel de ce rappel, parmi les avertissements anciens (S53:56). Puis l'Imminente, que nul ne peut dévoiler sinon Allaah (S53:57–58). Enfin l'apostrophe finale aux dénégateurs — étonnement, rire sans pleurs, insouciance hautaine — et l'ordre de clôture : se prosterner devant Allaah et Le servir (S53:59–62).
 
 ### Sommaire du bloc
 
@@ -38,7 +38,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.53:56 | Un avertissement parmi les avertissements anciens |
 | S.53:57–58 | L'Imminente — nul, hors Allaah, ne peut la dévoiler |
 | S.53:59–61 | Étonnement, rire sans pleurs, insouciance hautaine |
-| S.53:62 | Prosternez-vous devant Allaah, et adorez-Le |
+| S.53:62 | Prosternez-vous devant Allaah, et servez-Le |
 
 ---
 
@@ -507,13 +507,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.53:62 · Prosternez-vous devant Allaah, et adorez-Le
+### S.53:62 · Prosternez-vous devant Allaah, et servez-Le
 
 {% include verset.html
    ref="S.53:62"
    ar="فَاسْجُدُوا لِلَّهِ وَاعْبُدُوا ۩"
    trl="Fa-sjudū li-llāhi wa-ʿbudū"
-   trad="Prosternez-vous donc devant Allaah, et adorez-Le."
+   trad="Prosternez-vous donc devant Allaah, et servez-Le."
 %}
 
 <div class="notes-lexicales">
@@ -521,7 +521,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-sjudū … ۩</span></dt>
-<dd>marque de prosternation, convention déjà établie depuis S22:77/S25:60/S32:15/S41:37–38. Clôture de toute la sourate sur un double impératif — se prosterner, puis adorer — adressé directement à l'auditoire qui vient d'être interpellé sur son insouciance (v.59–61).</dd>
+<dd>marque de prosternation, convention déjà établie depuis S22:77/S25:60/S32:15/S41:37–38. Clôture de toute la sourate sur un double impératif — se prosterner, puis servir — adressé directement à l'auditoire qui vient d'être interpellé sur son insouciance (v.59–61).</dd>
 </div>
 </dl>
 </div>

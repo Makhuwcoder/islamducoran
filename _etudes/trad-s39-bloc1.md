@@ -65,13 +65,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.39:2 · Le Kitāb descendu *bi-l-ḥaqq* — adorer Allaah, le *dīn* rendu exclusif
+### S.39:2 · Le Kitāb descendu *bi-l-ḥaqq* — servir Allaah, le *dīn* rendu exclusif
 
 {% include verset.html
    ref="S.39:2"
    ar="إِنَّا أَنْزَلْنَا إِلَيْكَ الْكِتَابَ بِالْحَقِّ فَاعْبُدِ اللَّهَ مُخْلِصًا لَهُ الدِّينَ"
    trl="Innā anzalnā ilayka l-kitāba bi-l-ḥaqqi fa-ʿbudi llāha mukhliṣan lahu d-dīn"
-   trad="Nous avons fait descendre vers toi le Kitāb, par le vrai (bi-l-ḥaqq) — adore donc Allaah, en Lui rendant exclusif (mukhliṣan) le dīn."
+   trad="Nous avons fait descendre vers toi le Kitāb, par le vrai (bi-l-ḥaqq) — sers donc Allaah, en Lui rendant exclusif (mukhliṣan) le dīn."
 %}
 
 <div class="notes-lexicales">
@@ -342,13 +342,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Déclaration du *rasūl* : exclusivité du *dīn*, crainte du Jour, la perte véritable · S39:11–15
 
-### S.39:11–12 · « J'ai reçu l'ordre d'adorer Allaah, exclusivement » — « d'être le premier des *muslimūn* »
+### S.39:11–12 · « J'ai reçu l'ordre d'servir Allaah, exclusivement » — « d'être le premier des *muslimūn* »
 
 {% include verset.html
    ref="S.39:11-12"
    ar="قُلْ إِنِّي أُمِرْتُ أَنْ أَعْبُدَ اللَّهَ مُخْلِصًا لَهُ الدِّينَ ۝ وَأُمِرْتُ لِأَنْ أَكُونَ أَوَّلَ الْمُسْلِمِينَ"
    trl="Qul innī umirtu an aʿbuda llāha mukhliṣan lahu d-dīn wa-umirtu li-an akūna awwala l-muslimīn"
-   trad="Dis : « On m'a ordonné (umirtu) d'adorer Allaah en Lui rendant exclusif le dīn. Et on m'a ordonné d'être le premier de ceux qui se remettent pleinement (awwala l-muslimīn). »"
+   trad="Dis : « On m'a ordonné (umirtu) de servir Allaah en Lui rendant exclusif le dīn. Et on m'a ordonné d'être le premier de ceux qui se remettent pleinement (awwala l-muslimīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -388,7 +388,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.39:14–15 · « Allaah, j'adore, en Lui rendant exclusif mon dīn » — « adorez ce que vous voulez » — la perte véritable
+### S.39:14–15 · « Allaah, je sers, en Lui rendant exclusif mon dīn » — « adorez ce que vous voulez » — la perte véritable
 
 {:.callout .callout--pivot}
 **Point de grammaire — un ordre au mode de la mise en garde, non une permission.** *Fa-ʿbudū mā shiʾtum min dūnihi* (« adorez donc ce que vous voulez, en dehors de Lui ») est un impératif grammatical qui ne vaut pas, dans son contexte, comme une autorisation réelle : la phrase qui suit immédiatement (le défi de nommer les véritables perdants) en fait un ordre de mise en garde (*amr at-tahdīd*), un procédé rhétorique déjà rencontré sous une forme proche dans ce Coran — comparer, par la structure, à S18:29 (*fa-man shāʾa fa-l-yuʾmin wa-man shāʾa fa-l-yakfur*, « quiconque veut, qu'il croie ; quiconque veut, qu'il mécroie ») : même procédé rhétorique de choix apparemment laissé libre, immédiatement suivi d'une clôture qui en révèle la portée de mise en garde — ici le défi de nommer les véritables perdants ; là, l'annonce immédiate du Feu préparé pour les ẕālimūn.
@@ -397,7 +397,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:14"
    ar="قُلِ اللَّهَ أَعْبُدُ مُخْلِصًا لَهُ دِينِي"
    trl="Quli llāha aʿbudu mukhliṣan lahu dīnī"
-   trad="Dis : « Allaah, j'adore — en Lui rendant exclusif mon dīn (dīnī). »"
+   trad="Dis : « Allaah, je sers — en Lui rendant exclusif mon dīn (dīnī). »"
 %}
 
 <div class="notes-lexicales">

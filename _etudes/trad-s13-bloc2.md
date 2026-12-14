@@ -509,7 +509,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.13:36"
    ar="وَالَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَفْرَحُونَ بِمَا أُنْزِلَ إِلَيْكَ ۖ وَمِنَ الْأَحْزَابِ مَنْ يُنْكِرُ بَعْضَهُ ۚ قُلْ إِنَّمَا أُمِرْتُ أَنْ أَعْبُدَ اللَّهَ وَلَا أُشْرِكَ بِهِ ۚ إِلَيْهِ أَدْعُو وَإِلَيْهِ مَآبِ"
    trl="Wa-lladhīna ātaynāhumu l-kitāba yafraḥūna bi-mā unzila ilayka wa-mina l-aḥzābi man yunkiru baʿḍahu qul innamā umirtu an aʿbuda llāha wa-lā ushrika bihi ilayhi adʿū wa-ilayhi maʾāb"
-   trad="Et ceux à qui Nous avons donné le Kitāb se réjouissent (yafraḥūna) de ce qui a été fait descendre vers toi — mais, parmi les factions (al-aḥzāb), certains en renient (yunkiru) une partie. Dis : « Il m'est seulement ordonné d'adorer (aʿbuda) Allaah et de ne rien Lui associer (lā ushrika bihi) — c'est vers Lui que j'appelle (adʿū), et vers Lui est mon retour (maʾāb). »"
+   trad="Et ceux à qui Nous avons donné le Kitāb se réjouissent (yafraḥūna) de ce qui a été fait descendre vers toi — mais, parmi les factions (al-aḥzāb), certains en renient (yunkiru) une partie. Dis : « Il m'est seulement ordonné de servir (aʿbuda) Allaah et de ne rien Lui associer (lā ushrika bihi) — c'est vers Lui que j'appelle (adʿū), et vers Lui est mon retour (maʾāb). »"
 %}
 
 <div class="notes-lexicales">

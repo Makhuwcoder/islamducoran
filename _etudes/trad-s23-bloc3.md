@@ -93,7 +93,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">hādhihi ummatukum ummatan wāḥidatan wa-anā rabbukum</span></dt>
-<dd>précédent presque exact, mot pour mot, déjà établi (S21:92 : « *inna hādhihi ummatukum ummatan wāḥidatan wa-anā rabbukum fa-ʿbudūn* ») — même ouverture, mais clôture différente : « *fa-ʿbudūn* » (adorez-Moi) là-bas, « *fa-ttaqūni* » (prémunissez-vous envers Moi) ici. Deux appels distincts pour une même formule-cadre d'unité de l'*umma* des *rusul*, l'un n'étant pas réduit à l'autre.</dd>
+<dd>précédent presque exact, mot pour mot, déjà établi (S21:92 : « *inna hādhihi ummatukum ummatan wāḥidatan wa-anā rabbukum fa-ʿbudūn* ») — même ouverture, mais clôture différente : « *fa-ʿbudūn* » (servez-Moi) là-bas, « *fa-ttaqūni* » (prémunissez-vous envers Moi) ici. Deux appels distincts pour une même formule-cadre d'unité de l'*umma* des *rusul*, l'un n'étant pas réduit à l'autre.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ttaqūn</span></dt>

@@ -144,7 +144,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:133"
    ar="أَمْ كُنتُمْ شُهَدَآءَ إِذْ حَضَرَ يَعْقُوبَ ٱلْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِنۢ بَعْدِى قَالُوا۟ نَعْبُدُ إِلَٰهَكَ وَ إِلَٰهَ ءَابَآئِكَ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ إِلَٰهًا وَٰحِدًا وَنَحْنُ لَهُۥ مُسْلِمُونَ"
    trl="Am kuntum shuhadāʾa idh ḥaḍara Yaʿqūba l-mawtu idh qāla li-banīhi mā taʿbudūna min baʿdī qālū naʿbudu ilāhaka wa-ilāha ābāʾika Ibrāhīma wa-Ismāʿīla wa-Isḥāqa ilāhan wāḥidan wa-naḥnu lahu muslimūn"
-   trad="Étiez-vous témoins quand la mort se présenta à Yaʿqūb, quand il dit à ses fils : « Qu'adorerez-vous après moi ? » Ils dirent : « Nous adorons ton ilāh et l'ilāh de tes pères, Ibrāhīm, Ismāʿīl et Isḥāq — un ilāh unique — et nous Lui sommes soumis. »"
+   trad="Étiez-vous témoins quand la mort se présenta à Yaʿqūb, quand il dit à ses fils : « Que servirez-vous après moi ? » Ils dirent : « Nous servons ton ilāh et l'ilāh de tes pères, Ibrāhīm, Ismāʿīl et Isḥāq — un ilāh unique — et nous Lui sommes soumis. »"
 %}
 
 <div class="notes-lexicales">

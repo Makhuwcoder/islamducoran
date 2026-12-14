@@ -1,7 +1,7 @@
 ---
 layout: etude
 title: "Sourate 15 · Al-Ḥijr · Bloc IV — S15:78–99"
-subtitle: "aṣḥāb al-Aykah · aṣḥāb al-Ḥijr · sabʿ al-mathānī · muqtasimīn · adoration jusqu'à la certitude"
+subtitle: "aṣḥāb al-Aykah · aṣḥāb al-Ḥijr · sabʿ al-mathānī · muqtasimīn · service jusqu'à la certitude"
 categorie: "Traduction Linguistique"
 categorie_slug: "traduction"
 categorie_url: "/traduction/"
@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc IV, dernier Bloc de la Sourate 15.** Cinq ensembles. D'abord un bref rappel de deux peuples anéantis : les gens du Fourré (*aṣḥāb al-Aykah*) et les gens d'al-Ḥijr, qui ont traité de menteurs les envoyés, reçu des *āyāt* dont ils se détournaient, taillé des demeures dans les montagnes — et que le Cri a saisis, sans que ce qu'ils avaient acquis ne leur soit d'aucune utilité (S15:78–84). Puis une affirmation sur la création par le *ḥaqq*, l'Heure qui vient, et l'ordre adressé au *nabī* Muḥammad d'accorder un détournement empreint de beauté — car son Rabb est *al-Khallāq*, *al-ʿAlīm* (S15:85–86). Puis les sept versets qui se répètent et le Qurʾān immense, l'ordre de ne pas tendre les yeux vers ce dont jouissent d'autres, et l'auto-désignation du *nabī* comme l'avertisseur manifeste (S15:87–89). Puis les *muqtasimīn*, qui ont fait du Qurʾān des parts séparées, et le serment que tous seront interrogés sur leurs actes (S15:90–93). Enfin l'ordre de proclamer ouvertement, la protection promise contre les moqueurs, le rejet du *shirk*, et la clôture de la sourate sur l'ordre d'adorer son Rabb jusqu'à ce que vienne la certitude (S15:94–99).
+**Structure du Bloc IV, dernier Bloc de la Sourate 15.** Cinq ensembles. D'abord un bref rappel de deux peuples anéantis : les gens du Fourré (*aṣḥāb al-Aykah*) et les gens d'al-Ḥijr, qui ont traité de menteurs les envoyés, reçu des *āyāt* dont ils se détournaient, taillé des demeures dans les montagnes — et que le Cri a saisis, sans que ce qu'ils avaient acquis ne leur soit d'aucune utilité (S15:78–84). Puis une affirmation sur la création par le *ḥaqq*, l'Heure qui vient, et l'ordre adressé au *nabī* Muḥammad d'accorder un détournement empreint de beauté — car son Rabb est *al-Khallāq*, *al-ʿAlīm* (S15:85–86). Puis les sept versets qui se répètent et le Qurʾān immense, l'ordre de ne pas tendre les yeux vers ce dont jouissent d'autres, et l'auto-désignation du *nabī* comme l'avertisseur manifeste (S15:87–89). Puis les *muqtasimīn*, qui ont fait du Qurʾān des parts séparées, et le serment que tous seront interrogés sur leurs actes (S15:90–93). Enfin l'ordre de proclamer ouvertement, la protection promise contre les moqueurs, le rejet du *shirk*, et la clôture de la sourate sur l'ordre d'servir son Rabb jusqu'à ce que vienne la certitude (S15:94–99).
 
 {:.callout .callout--pivot}
 **Note de méthode — des points de continuité avec d'autres versets.** *Aṣ-ṣayḥa* (« le Cri », S15:83) reprend le rendu de S7:78/91, S11:67/94 et S15:73. *Yanḥitūna l-jibāla buyūtan* (S15:82) reprend, presque mot pour mot, la formule de S7:74 (*tanḥitūna l-jibāla buyūtan*). *Mā aghnā ʿanhum* (S15:84) reprend la formule de S111:2. *Sabʿan mina l-mathānī* (S15:87) rejoint le nom alternatif de la Sourate 1 et le sens de *mathānī* (« ce qui se répète », S39:23, voir l'étude [Ḥadīth](/etudes/hadith-coran/)). *Wa-khfiḍ janāḥaka* (S15:88) reprend l'idiome de S17:24 (« abaisser l'aile »), commenté dans l'étude [Les rapports aux parents](/etudes/rapports-parents/). *Al-mustahziʾīn* (S15:95) est à distinguer du rendu de *yastahziʾu* appliqué à Allaah (S2:14–16 : « Allaah leur rétribue leur dérision », jamais « Se moque ») — ici le mot désigne les moqueurs eux-mêmes (des humains, agents actifs de la moquerie), non Allaah : aucune restriction méthodologique ne s'applique à ce sens ordinaire. *Al-yaqīn* (S15:99) rejoint la définition posée dans l'étude [Al-ʿIlm — La saisie certaine du réel](/etudes/ilm-ulama/) (*al-ʿilm = al-yaqīn*, la connaissance certaine, opposée au *ẓann*).
@@ -41,7 +41,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.15:96 | Ceux qui associent à Allaah un autre ilāh — ils sauront bientôt |
 | S.15:97 | La poitrine qui se resserre à cause de ce qu'ils disent |
 | S.15:98 | Glorifier par la ḥamd, être de ceux qui se prosternent |
-| S.15:99 | Adorer ton Rabb jusqu'à ce que vienne la certitude |
+| S.15:99 | Servir ton Rabb jusqu'à ce que vienne la certitude |
 
 ---
 
@@ -488,13 +488,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.15:99 · Adorer ton Rabb jusqu'à ce que vienne la certitude
+### S.15:99 · Servir ton Rabb jusqu'à ce que vienne la certitude
 
 {% include verset.html
    ref="S.15:99"
    ar="وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ"
    trl="Wa-ʿbud rabbaka ḥattā yaʾtiyaka l-yaqīn"
-   trad="Et adore ton Rabb jusqu'à ce que te vienne la certitude (al-yaqīn)."
+   trad="Et sers ton Rabb jusqu'à ce que te vienne la certitude (al-yaqīn)."
 %}
 
 <div class="notes-lexicales">
@@ -502,7 +502,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-yaqīn</span></dt>
-<dd>racine *y-q-n* — voir l'étude <a href="/etudes/ilm-ulama/">Al-ʿIlm — La saisie certaine du réel</a> : *al-ʿilm = al-yaqīn*, la connaissance certaine, la saisie d'une chose telle qu'elle est réellement, opposée au *ẓann* (la conjecture). **Dit** : le texte affirme un ordre d'adoration valable jusqu'à ce que survienne cette certitude — sans nommer cette certitude elle-même. **Inférence, non affirmation du texte** : une partie majoritaire de la tradition exégétique identifie *al-yaqīn* à la mort — lecture cohérente avec la position de ce verset à la toute fin de la sourate, mais qui reste une identification ajoutée au mot, non ce que le mot dit par lui-même (*yaqīn* signifie « certitude », non « mort », et aucun terme de ce verset ne nomme la mort). Ce Bloc rapporte donc ce que le texte affirme à la lettre — une adoration prescrite jusqu'à une certitude à venir — sans trancher, au-delà de ce que le mot lui-même porte, sur la nature exacte de cette certitude.</dd>
+<dd>racine *y-q-n* — voir l'étude <a href="/etudes/ilm-ulama/">Al-ʿIlm — La saisie certaine du réel</a> : *al-ʿilm = al-yaqīn*, la connaissance certaine, la saisie d'une chose telle qu'elle est réellement, opposée au *ẓann* (la conjecture). **Dit** : le texte affirme un ordre de service valable jusqu'à ce que survienne cette certitude — sans nommer cette certitude elle-même. **Inférence, non affirmation du texte** : une partie majoritaire de la tradition exégétique identifie *al-yaqīn* à la mort — lecture cohérente avec la position de ce verset à la toute fin de la sourate, mais qui reste une identification ajoutée au mot, non ce que le mot dit par lui-même (*yaqīn* signifie « certitude », non « mort », et aucun terme de ce verset ne nomme la mort). Ce Bloc rapporte donc ce que le texte affirme à la lettre — un service prescrit jusqu'à une certitude à venir — sans trancher, au-delà de ce que le mot lui-même porte, sur la nature exacte de cette certitude.</dd>
 </div>
 </dl>
 </div>

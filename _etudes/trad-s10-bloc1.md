@@ -108,7 +108,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:3"
    ar="إِنَّ رَبَّكُمُ اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ ۖ يُدَبِّرُ الْأَمْرَ ۖ مَا مِنْ شَفِيعٍ إِلَّا مِنْ بَعْدِ إِذْنِهِ ۚ ذَٰلِكُمُ اللَّهُ رَبُّكُمْ فَاعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ"
    trl="Inna rabbakumu llāhu lladhī khalaqa s-samāwāti wa-l-arḍa fī sittati ayyāmin thumma-stawā ʿalā l-ʿarshi yudabbiru l-amra — mā min shafīʿin illā min baʿdi idhnihi — dhālikumu llāhu rabbukum fa-ʿbudūhu — a-fa-lā tadhakkarūn"
-   trad="Votre Rabb, c'est Allaah — Ce qui a créé les cieux et la terre en six jours, puis a pris pleinement possession du *ʿArsh* : Il administre l'affaire [de toute chose]. Nul *shafīʿ* si ce n'est après Son autorisation (*idhn*). Voilà Allaah, votre Rabb — adorez-Le donc. Ne vous rappelez-vous donc pas ?"
+   trad="Votre Rabb, c'est Allaah — Ce qui a créé les cieux et la terre en six jours, puis a pris pleinement possession du *ʿArsh* : Il administre l'affaire [de toute chose]. Nul *shafīʿ* si ce n'est après Son autorisation (*idhn*). Voilà Allaah, votre Rabb — servez-Le donc. Ne vous rappelez-vous donc pas ?"
 %}
 
 <div class="notes-lexicales">

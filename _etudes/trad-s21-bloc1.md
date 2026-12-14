@@ -579,7 +579,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.21:25"
    ar="وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ"
    trl="Wa-mā arsalnā min qablika min rasūlin illā nūḥī ilayhi annahu lā ilāha illā anā fa-ʿbudūni"
-   trad="Et Nous n'avons envoyé, avant toi, aucun *rasūl* sans lui révéler ceci : « Il n'y a nul *ilāh* que Moi — adorez-Moi donc (*fa-ʿbudūni*) ! »"
+   trad="Et Nous n'avons envoyé, avant toi, aucun *rasūl* sans lui révéler ceci : « Il n'y a nul *ilāh* que Moi — servez-Moi donc (*fa-ʿbudūni*) ! »"
 %}
 
 <div class="notes-lexicales">

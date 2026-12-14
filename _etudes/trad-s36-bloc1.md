@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — ouverture de la Sourate 36 (Yā-Sīn), S36:1–32.** Six mouvements. D'abord l'exorde : les lettres séparées, le serment par le Qurʾān al-Ḥakīm, l'affirmation que le *rasūl* est bien du nombre des *mursalīn*, sur un chemin droit, porteur d'une descente venant de al-ʿAzīz, ar-Raḥīm, pour avertir un peuple dont les pères n'avaient reçu nul avertissement (S36:1–6). Puis le constat que, pour la plupart, la parole s'est déjà réalisée contre eux : l'image des chaînes aux cous et des barrières devant/derrière qui scellent leur refus, l'égalité de l'avertissement reçu ou non reçu — contrastée, en miroir, par celui qui suit le Rappel et craint ar-Raḥmān dans le ghayb (S36:7–12). Puis la longue parabole de la cité et des trois envoyés : le double démenti, la réponse des envoyés, la menace de lapidation, puis l'arrivée d'un homme venu du bout de la cité (S36:13–19). Puis le discours de cet homme — suivre les envoyés, adorer Ce qui l'a fait surgir à l'existence, sa profession de foi, et la parole qui lui est adressée (S36:20–27). Puis la destruction de son peuple par un unique Cri, sans armée envoyée, et l'exclamation sur le regret attaché aux *ʿibād* qui tournent en dérision chaque *rasūl* qui leur vient (S36:28–30). Enfin le rappel des générations détruites avant eux, et la clôture sur le rassemblement de tous, sans exception, devant Allaah (S36:31–32).
+**Structure du Bloc I — ouverture de la Sourate 36 (Yā-Sīn), S36:1–32.** Six mouvements. D'abord l'exorde : les lettres séparées, le serment par le Qurʾān al-Ḥakīm, l'affirmation que le *rasūl* est bien du nombre des *mursalīn*, sur un chemin droit, porteur d'une descente venant de al-ʿAzīz, ar-Raḥīm, pour avertir un peuple dont les pères n'avaient reçu nul avertissement (S36:1–6). Puis le constat que, pour la plupart, la parole s'est déjà réalisée contre eux : l'image des chaînes aux cous et des barrières devant/derrière qui scellent leur refus, l'égalité de l'avertissement reçu ou non reçu — contrastée, en miroir, par celui qui suit le Rappel et craint ar-Raḥmān dans le ghayb (S36:7–12). Puis la longue parabole de la cité et des trois envoyés : le double démenti, la réponse des envoyés, la menace de lapidation, puis l'arrivée d'un homme venu du bout de la cité (S36:13–19). Puis le discours de cet homme — suivre les envoyés, servir Ce qui l'a fait surgir à l'existence, sa profession de foi, et la parole qui lui est adressée (S36:20–27). Puis la destruction de son peuple par un unique Cri, sans armée envoyée, et l'exclamation sur le regret attaché aux *ʿibād* qui tournent en dérision chaque *rasūl* qui leur vient (S36:28–30). Enfin le rappel des générations détruites avant eux, et la clôture sur le rassemblement de tous, sans exception, devant Allaah (S36:31–32).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode.** Cette traduction procède par analyse linguistique pure — racines arabes, grammaire, dictionnaires classiques (*Kitāb al-ʿAyn*, *Maqāyīs al-Lugha*, *Lisān al-ʿArab*) — sans recours aux tafsīrs classiques ou modernes ni aux habits culturels déjà posés sur le texte. **Point signalé d'emblée, valable pour tout ce Bloc** : la parabole de S36:13–27 ne nomme, dans le texte lui-même, ni la cité (*al-qarya*) ni aucun des trois envoyés, ni l'homme venu du bout de la cité. La tradition exégétique leur attribue des identités précises (une cité associée à Antioche, des envoyés rattachés à ʿĪsā, un homme nommé) — mais ces identités n'appartiennent pas au texte coranique lui-même. Conformément à la méthode constante, ce Bloc ne les importe à aucun moment, et signale ce silence du texte chaque fois qu'il devient pertinent. Le texte arabe de S36:1 est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.
@@ -39,7 +39,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.36:18 | La menace : « Nous avons trouvé en vous un mauvais présage » |
 | S.36:19 | « Votre présage est avec vous-mêmes » — un peuple outrancier |
 | S.36:20–21 | L'homme venu du bout de la cité : « Suivez les envoyés » |
-| S.36:22 | « Pourquoi n'adorerais-je pas Ce qui m'a fait surgir à l'existence ? » |
+| S.36:22 | « Pourquoi ne servirais-je pas Ce qui m'a fait surgir à l'existence ? » |
 | S.36:23 | Nulle intercession, nul secours, hors d'Allaah |
 | S.36:24 | « Je serais alors dans un égarement manifeste » |
 | S.36:25 | « J'ai cru en votre Rabb — écoutez-moi donc » |
@@ -495,7 +495,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## L'homme venu du bout de la cité — suivre les envoyés, adorer Ce qui fait surgir à l'existence · S36:20–27
+## L'homme venu du bout de la cité — suivre les envoyés, servir Ce qui fait surgir à l'existence · S36:20–27
 
 ### S.36:20–21 · L'homme venu du bout de la cité : « Suivez les envoyés »
 
@@ -537,13 +537,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.36:22 · « Pourquoi n'adorerais-je pas Ce qui m'a fait surgir à l'existence ? »
+### S.36:22 · « Pourquoi ne servirais-je pas Ce qui m'a fait surgir à l'existence ? »
 
 {% include verset.html
    ref="S.36:22"
    ar="وَمَا لِيَ لَا أَعْبُدُ الَّذِي فَطَرَنِي وَإِلَيْهِ تُرْجَعُونَ"
    trl="Wa-mā liya lā aʿbudu lladhī faṭaranī wa-ilayhi turjaʿūn"
-   trad="Et pourquoi n'adorerais-je pas Ce qui m'a fait surgir à l'existence (faṭaranī) — et c'est vers Lui que vous serez ramenés ?"
+   trad="Et pourquoi ne servirais-je pas Ce qui m'a fait surgir à l'existence (faṭaranī) — et c'est vers Lui que vous serez ramenés ?"
 %}
 
 <div class="notes-lexicales">
@@ -555,7 +555,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ilayhi turjaʿūn</span></dt>
-<dd>**Point de grammaire** : le verset bascule, sans transition marquée, de la première personne (« pourquoi n'adorerais-*je* pas ») à la deuxième personne du pluriel (« vous serez ramenés ») — l'homme s'adresse ici directement à son peuple, les incluant dans l'affirmation du retour vers Allaah qu'il vient de poser pour lui-même.</dd>
+<dd>**Point de grammaire** : le verset bascule, sans transition marquée, de la première personne (« pourquoi ne servirais-*je* pas ») à la deuxième personne du pluriel (« vous serez ramenés ») — l'homme s'adresse ici directement à son peuple, les incluant dans l'affirmation du retour vers Allaah qu'il vient de poser pour lui-même.</dd>
 </div>
 </dl>
 </div>

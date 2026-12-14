@@ -31,7 +31,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.29:33 | Les envoyés chez Lūṭ — sa détresse, le réconfort immédiat |
 | S.29:34 | Le *rijz* promis, venu du ciel, à cause du *fisq* |
 | S.29:35 | Un signe manifeste laissé pour un peuple qui raisonne |
-| S.29:36 | Shuʿayb à Madyan : « Adorez Allaah, espérez le Jour Dernier » |
+| S.29:36 | Shuʿayb à Madyan : « Servez Allaah, espérez le Jour Dernier » |
 | S.29:37 | Le démenti — la secousse qui les saisit |
 | S.29:38 | ʿĀd et Thamūd — le *shayṭān* leur a embelli leurs actions |
 | S.29:39 | Qārūn, Firʿawn, Hāmān — l'orgueil malgré les preuves de Mūsā |
@@ -263,13 +263,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Shuʿayb à Madyan — l'appel, le démenti, la secousse · S29:36–37
 
-### S.29:36 · Shuʿayb : « Adorez Allaah, espérez le Jour Dernier »
+### S.29:36 · Shuʿayb : « Servez Allaah, espérez le Jour Dernier »
 
 {% include verset.html
    ref="S.29:36"
    ar="وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا فَقَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ وَارْجُوا الْيَوْمَ الْآخِرَ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ"
    trl="Wa-ilā madyana akhāhum shuʿayban fa-qāla yā qawmi ʿbudū llāha wa-rjū l-yawma l-ākhira wa-lā taʿthaw fi l-arḑi mufsidīn"
-   trad="Et à Madyan [Nous avons envoyé] leur frère (akhāhum) Shuʿayb ; il dit : « Ô mon peuple, adorez Allaah, espérez (wa-rjū) le Jour Dernier, et ne répandez pas le désordre (lā taʿthaw) sur la terre en mufsidīn. »"
+   trad="Et à Madyan [Nous avons envoyé] leur frère (akhāhum) Shuʿayb ; il dit : « Ô mon peuple, servez Allaah, espérez (wa-rjū) le Jour Dernier, et ne répandez pas le désordre (lā taʿthaw) sur la terre en mufsidīn. »"
 %}
 
 <div class="notes-lexicales">

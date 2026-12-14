@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II.** Cinq ensembles. D'abord une génération nouvelle, née après le peuple de Nūḥ, à qui un *rasūl* est envoyé avec le même appel : adorez Allaah, vous n'avez pas d'*ilāh* en dehors de Lui — rejet de l'assemblée dans l'aisance matérielle, qui n'y voit qu'un être humain ordinaire, nie la résurrection, et accuse le *rasūl* d'avoir forgé un mensonge contre Allaah (S23:31–38). Puis l'invocation du *rasūl*, la réponse annonçant un regret prochain, et le châtiment par le Cri qui les réduit à des débris emportés (S23:39–41). Puis d'autres générations encore, chacune démentant le *rasūl* qui lui est envoyé, aucune ne devançant ni ne retardant son terme fixé, toutes réduites à n'être que des récits (S23:42–44). Puis Mūsā et Hārūn envoyés avec une autorité manifeste vers Firʿawn et son assemblée, qui refusent de croire en deux êtres humains dont le peuple leur est asservi, et sont anéantis pour avoir démenti (S23:45–48). Enfin le Kitāb donné à Mūsā pour la guidance, et le fils de Maryam avec sa mère faits signe, abrités vers une hauteur dotée de stabilité et d'une eau courante (S23:49–50).
+**Structure du Bloc II.** Cinq ensembles. D'abord une génération nouvelle, née après le peuple de Nūḥ, à qui un *rasūl* est envoyé avec le même appel : servez Allaah, vous n'avez pas d'*ilāh* en dehors de Lui — rejet de l'assemblée dans l'aisance matérielle, qui n'y voit qu'un être humain ordinaire, nie la résurrection, et accuse le *rasūl* d'avoir forgé un mensonge contre Allaah (S23:31–38). Puis l'invocation du *rasūl*, la réponse annonçant un regret prochain, et le châtiment par le Cri qui les réduit à des débris emportés (S23:39–41). Puis d'autres générations encore, chacune démentant le *rasūl* qui lui est envoyé, aucune ne devançant ni ne retardant son terme fixé, toutes réduites à n'être que des récits (S23:42–44). Puis Mūsā et Hārūn envoyés avec une autorité manifeste vers Firʿawn et son assemblée, qui refusent de croire en deux êtres humains dont le peuple leur est asservi, et sont anéantis pour avoir démenti (S23:45–48). Enfin le Kitāb donné à Mūsā pour la guidance, et le fils de Maryam avec sa mère faits signe, abrités vers une hauteur dotée de stabilité et d'une eau courante (S23:49–50).
 
 ### Sommaire du bloc
 
@@ -75,7 +75,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.23:32"
    ar="فَأَرْسَلْنَا فِيهِمْ رَسُولًا مِنْهُمْ أَنِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ أَفَلَا تَتَّقُونَ"
    trl="Fa-arsalnā fīhim rasūlan minhum ani ʿbudū llāha mā lakum min ilāhin ghayruhu a-fa-lā tattaqūn"
-   trad="Nous envoyâmes alors, parmi eux, un *rasūl* issu d'eux-mêmes [portant cet ordre] : « Adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Ne vous prémunirez-vous (*tattaqūn*) donc pas ? »"
+   trad="Nous envoyâmes alors, parmi eux, un *rasūl* issu d'eux-mêmes [portant cet ordre] : « Servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Ne vous prémunirez-vous (*tattaqūn*) donc pas ? »"
 %}
 
 <div class="notes-lexicales">
@@ -404,7 +404,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.23:47 · « Croirons-nous en deux humains semblables, dont le peuple nous est asservi ? »
 
 {:.callout .callout--pivot}
-**Point de méthode — *qawmuhumā lanā ʿābidūn*, la racine *ʿ-b-d* au sens de servitude sociale.** La racine *ʿ-b-d*, établie au sens cultuel (*ʿibāda*, l'adoration rendue à Allaah seul), est employée dans ce verset par l'assemblée de Firʿawn en un tout autre sens : « leur peuple nous est *ʿābidūn* » désigne la condition sociale d'asservissement, de sujétion matérielle des Banū Isrāʾīl sous la domination égyptienne — non un culte religieux qui leur serait rendu. Cet emploi est donc distingué explicitement du sens cultuel de la même racine (S23:23/32, ce Bloc même, Bloc I et II : *ʿbudū llāha*), par simple parenté de racine sans confusion de sens, sur le même principe méthodologique déjà appliqué à d'autres homonymies radicales (par exemple *lam yaghnaw*, S7:92, distingué d'*al-Ghanī*).
+**Point de méthode — *qawmuhumā lanā ʿābidūn*, la racine *ʿ-b-d* au sens de servitude sociale.** La racine *ʿ-b-d*, établie au sens cultuel (*ʿibāda*, le service rendu à Allaah seul), est employée dans ce verset par l'assemblée de Firʿawn en un tout autre sens : « leur peuple nous est *ʿābidūn* » désigne la condition sociale d'asservissement, de sujétion matérielle des Banū Isrāʾīl sous la domination égyptienne — non un culte religieux qui leur serait rendu. Cet emploi est donc distingué explicitement du sens cultuel de la même racine (S23:23/32, ce Bloc même, Bloc I et II : *ʿbudū llāha*), par simple parenté de racine sans confusion de sens, sur le même principe méthodologique déjà appliqué à d'autres homonymies radicales (par exemple *lam yaghnaw*, S7:92, distingué d'*al-Ghanī*).
 
 {% include verset.html
    ref="S.23:47"

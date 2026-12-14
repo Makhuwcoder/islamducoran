@@ -47,7 +47,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:45"
    ar="وَلَقَدْ أَرْسَلْنَا إِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا أَنِ اعْبُدُوا اللَّهَ فَإِذَا هُمْ فَرِيقَانِ يَخْتَصِمُونَ"
    trl="Wa-la-qad arsalnā ilā thamūda akhāhum ṣāliḥan ani ʿbudū llāha fa-idhā hum farīqāni yakhtaṣimūn"
-   trad="Et Nous avons certes envoyé vers Thamūd leur frère Ṣāliḥ : « Adorez Allaah. » — et voilà qu'ils sont deux factions (farīqāni) qui s'opposent (yakhtaṣimūn)."
+   trad="Et Nous avons certes envoyé vers Thamūd leur frère Ṣāliḥ : « Servez Allaah. » — et voilà qu'ils sont deux factions (farīqāni) qui s'opposent (yakhtaṣimūn)."
 %}
 
 <div class="notes-lexicales">

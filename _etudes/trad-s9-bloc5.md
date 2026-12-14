@@ -86,7 +86,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:112"
    ar="التَّائِبُونَ الْعَابِدُونَ الْحَامِدُونَ السَّائِحُونَ الرَّاكِعُونَ السَّاجِدُونَ الْآمِرُونَ بِالْمَعْرُوفِ وَالنَّاهُونَ عَنِ الْمُنْكَرِ وَالْحَافِظُونَ لِحُدُودِ اللَّهِ ۗ وَبَشِّرِ الْمُؤْمِنِينَ"
    trl="At-tāʾibūna l-ʿābidūna l-ḥāmidūna s-sāʾiḥūna r-rākiʿūna s-sājidūna l-āmirūna bi-l-maʿrūfi wa-n-nāhūna ʿani l-munkari wa-l-ḥāfiẓūna li-ḥudūdi llāhi — wa-bashshiri l-muʾminīn"
-   trad="Ceux qui reviennent sans cesse (at-tāʾibūn), ceux qui adorent (al-ʿābidūn), ceux qui louent (al-ḥāmidūn), ceux qui parcourent (as-sāʾiḥūn), ceux qui s'inclinent (ar-rākiʿūn), ceux qui se prosternent (as-sājidūn), ceux qui ordonnent le maʿrūf et interdisent le munkar, ceux qui gardent les limites (ḥudūd) d'Allaah — annonce une bonne nouvelle aux muʾminūn."
+   trad="Ceux qui reviennent sans cesse (at-tāʾibūn), ceux qui servent (al-ʿābidūn), ceux qui louent (al-ḥāmidūn), ceux qui parcourent (as-sāʾiḥūn), ceux qui s'inclinent (ar-rākiʿūn), ceux qui se prosternent (as-sājidūn), ceux qui ordonnent le maʿrūf et interdisent le munkar, ceux qui gardent les limites (ḥudūd) d'Allaah — annonce une bonne nouvelle aux muʾminūn."
 %}
 
 <div class="notes-lexicales">

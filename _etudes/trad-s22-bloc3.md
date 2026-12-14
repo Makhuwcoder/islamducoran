@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc III, dernier Bloc de la Sourate 22.** Treize ensembles. D'abord le doute persistant des *kāfirūn* jusqu'à la survenue soudaine de l'Heure ou le châtiment d'un jour stérile (S22:55). Puis la royauté qui, ce Jour-là, appartient à Allaah seul, qui juge entre les gens — jardins du délice pour les croyants, châtiment humiliant pour ceux qui ont démenti (S22:56–57). Puis la promesse faite à ceux qui ont émigré dans le *sabīl* d'Allaah, puis ont été tués ou sont morts : un *rizq* généreux, une entrée qu'ils agréeront (S22:58–59). Puis la rétribution à la mesure exacte de ce qui fut subi, et le secours promis à qui, ayant été lésé, a ensuite répondu (S22:60). Puis la nuit insérée dans le jour et le jour dans la nuit, le *Ḥaqq* opposé au *bāṭil*, *al-ʿAliyy*, *al-Kabīr* (S22:61–62). Puis l'eau qui fait verdir la terre, *Laṭīf*, *Khabīr* ; ce qui est dans les cieux et sur la terre, *al-Ghaniyy*, *al-Ḥamīd* ; ce qui est assujetti sur terre et en mer, le ciel retenu de s'abattre, *Raʾūf*, *Raḥīm* envers les gens ; Ce qui a fait vivre, fait mourir, et fera revivre (S22:63–66). Puis un *mansak* propre à chaque *umma*, l'ordre de ne pas se laisser disputer l'affaire, et le jugement réservé au Jour de la Résurrection (S22:67–70). Puis ce qu'ils adorent en dehors d'Allaah sans preuve ni science (S22:71). Puis l'hostilité qui se lit sur le visage des *kāfirūn* à l'écoute des *āyāt* évidentes (S22:72). Puis la parabole de la mouche, et l'affirmation que ces gens n'ont pas estimé Allaah à Sa juste mesure (S22:73–74). Puis l'élection de messagers, pris parmi les *malāʾika* et parmi les humains (S22:75–76). Puis l'appel au *rukūʿ*, au *sujūd*, à l'adoration et au bien — verset de prosternation (S22:77). Enfin la clôture de la sourate : le *jihād* véritable, l'élection de cette *umma*, nulle gêne dans le *dīn*, la *milla* d'Ibrāhīm, le nom de *muslimūn*, le *rasūl* témoin sur vous et vous témoins sur les gens, la *ṣalāt*, la *zakāt*, et Allaah comme *mawlā* (S22:78).
+**Structure du Bloc III, dernier Bloc de la Sourate 22.** Treize ensembles. D'abord le doute persistant des *kāfirūn* jusqu'à la survenue soudaine de l'Heure ou le châtiment d'un jour stérile (S22:55). Puis la royauté qui, ce Jour-là, appartient à Allaah seul, qui juge entre les gens — jardins du délice pour les croyants, châtiment humiliant pour ceux qui ont démenti (S22:56–57). Puis la promesse faite à ceux qui ont émigré dans le *sabīl* d'Allaah, puis ont été tués ou sont morts : un *rizq* généreux, une entrée qu'ils agréeront (S22:58–59). Puis la rétribution à la mesure exacte de ce qui fut subi, et le secours promis à qui, ayant été lésé, a ensuite répondu (S22:60). Puis la nuit insérée dans le jour et le jour dans la nuit, le *Ḥaqq* opposé au *bāṭil*, *al-ʿAliyy*, *al-Kabīr* (S22:61–62). Puis l'eau qui fait verdir la terre, *Laṭīf*, *Khabīr* ; ce qui est dans les cieux et sur la terre, *al-Ghaniyy*, *al-Ḥamīd* ; ce qui est assujetti sur terre et en mer, le ciel retenu de s'abattre, *Raʾūf*, *Raḥīm* envers les gens ; Ce qui a fait vivre, fait mourir, et fera revivre (S22:63–66). Puis un *mansak* propre à chaque *umma*, l'ordre de ne pas se laisser disputer l'affaire, et le jugement réservé au Jour de la Résurrection (S22:67–70). Puis ce qu'ils adorent en dehors d'Allaah sans preuve ni science (S22:71). Puis l'hostilité qui se lit sur le visage des *kāfirūn* à l'écoute des *āyāt* évidentes (S22:72). Puis la parabole de la mouche, et l'affirmation que ces gens n'ont pas estimé Allaah à Sa juste mesure (S22:73–74). Puis l'élection de messagers, pris parmi les *malāʾika* et parmi les humains (S22:75–76). Puis l'appel au *rukūʿ*, au *sujūd*, au service et au bien — verset de prosternation (S22:77). Enfin la clôture de la sourate : le *jihād* véritable, l'élection de cette *umma*, nulle gêne dans le *dīn*, la *milla* d'Ibrāhīm, le nom de *muslimūn*, le *rasūl* témoin sur vous et vous témoins sur les gens, la *ṣalāt*, la *zakāt*, et Allaah comme *mawlā* (S22:78).
 
 ### Sommaire du bloc
 
@@ -42,7 +42,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.22:74 | Ils n'ont pas estimé Allaah à Sa juste mesure |
 | S.22:75 | Allaah élit des messagers parmi les *malāʾika* et parmi les humains |
 | S.22:76 | Ce qui sait ce qui est devant eux et derrière eux |
-| S.22:77 | Inclinez-vous, prosternez-vous, adorez votre *Rabb*, faites le bien |
+| S.22:77 | Inclinez-vous, prosternez-vous, servez votre *Rabb*, faites le bien |
 | S.22:78 | Clôture — le *jihād* véritable, l'élection, nulle gêne dans le *dīn*, la *milla* d'Ibrāhīm, témoins sur les gens |
 
 ---
@@ -607,9 +607,9 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## L'appel au rukūʿ, au sujūd, à l'adoration, au bien · S22:77
+## L'appel au rukūʿ, au sujūd, au service, au bien · S22:77
 
-### S.22:77 · Inclinez-vous, prosternez-vous, adorez votre Rabb, faites le bien
+### S.22:77 · Inclinez-vous, prosternez-vous, servez votre Rabb, faites le bien
 
 {:.callout .callout--pivot}
 **Marque de prosternation (۩).** La marque de *sajda* présente dans le texte source est conservée dans le champ `ar=`, comme pour S13:15. C'est la seconde marque de ce type dans la sourate (la première se trouvant en S22:18).
@@ -618,7 +618,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:77"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ وَافْعَلُوا الْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ ۩"
    trl="Yā ayyuhā lladhīna āmanu rkaʿū wa-sjudū wa-ʿbudū rabbakum wa-fʿalu l-khayra laʿallakum tufliḥūn"
-   trad="Ô vous qui avez cru, inclinez-vous (*irkaʿū*), prosternez-vous (*usjudū*), adorez votre *Rabb*, et faites le bien (*al-khayr*) — ainsi, peut-être, réussirez-vous (*tufliḥūn*)."
+   trad="Ô vous qui avez cru, inclinez-vous (*irkaʿū*), prosternez-vous (*usjudū*), servez votre *Rabb*, et faites le bien (*al-khayr*) — ainsi, peut-être, réussirez-vous (*tufliḥūn*)."
 %}
 
 <div class="notes-lexicales">

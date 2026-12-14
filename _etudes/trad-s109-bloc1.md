@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure de la sourate 109 (Al-Kāfirūn), S109:1–6, sourate entière, fichier unique.** Deux mouvements resserrés en une seule déclaration : un ordre donné au nabī de déclarer, en adresse directe aux kāfirūn eux-mêmes, la séparation totale entre ce que lui adore et ce qu'eux adorent — par une construction grammaticale qui glisse, d'un verset à l'autre, du verbe conjugué au participe substantivé (1–5) ; une clôture qui pose, côte à côte et sans rapport de force affirmé entre eux, le *dīn* de chacun (6).
+**Structure de la sourate 109 (Al-Kāfirūn), S109:1–6, sourate entière, fichier unique.** Deux mouvements resserrés en une seule déclaration : un ordre donné au nabī de déclarer, en adresse directe aux kāfirūn eux-mêmes, la séparation totale entre ce que lui sert et ce qu'eux servent — par une construction grammaticale qui glisse, d'un verset à l'autre, du verbe conjugué au participe substantivé (1–5) ; une clôture qui pose, côte à côte et sans rapport de force affirmé entre eux, le *dīn* de chacun (6).
 
 {:.callout .callout--avertissement}
 **Avertissement de méthode.** Cette sourate répète, mot pour mot, un même énoncé (S109:3 et S109:5) et fait alterner, sur un propos par ailleurs très resserré, une construction verbale (v.2) et une construction nominale/participiale (v.3, 4, 5) pour des négations qui portent, en apparence, sur la même chose. Ce Bloc rapporte ce que ces constructions disent d'elles-mêmes, du seul point de vue de la grammaire arabe, sans importer aucune lecture sur une évolution future des personnes interpellées, ni sur l'identité historique précise de ces kāfirūn — points qui relèveraient d'un récit de circonstance extérieur à ce texte.
@@ -24,10 +24,10 @@ methode: "Dit / Non-dit / Inférence"
 | Versets | Contenu |
 |---------|---------|
 | 1 | Dis : « Ô vous, les kāfirūn » |
-| 2 | Je n'adore pas ce que vous adorez |
-| 3 | Et vous n'êtes pas adorateurs de ce que j'adore |
-| 4 | Et je ne suis pas adorateur de ce que vous avez adoré |
-| 5 | Et vous n'êtes pas adorateurs de ce que j'adore |
+| 2 | Je ne sers pas ce que vous servez |
+| 3 | Et vous n'êtes pas ceux qui servent ce que je sers |
+| 4 | Et je ne suis pas celui qui sert ce que vous avez servi |
+| 5 | Et vous n'êtes pas ceux qui servent ce que je sers |
 | 6 | À vous votre *dīn*, et à moi mon *dīn* |
 
 ---
@@ -62,16 +62,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.109:2 · Je n'adore pas ce que vous adorez
+### S.109:2 · Je ne sers pas ce que vous servez
 
 {:.callout .callout--pivot}
-**Point de grammaire — négation d'une proposition verbale (*jumla fiʿliyya*).** Racine *ʿ-b-d* (adorer, servir par le culte), extensivement établie dans ce corpus, rendue de façon constante par « adorer ». *Lā aʿbudu* : verbe conjugué à l'inaccompli (présent/habituel), à la première personne — la négation porte ici sur l'acte lui-même, pris dans sa répétition présente. *Mā* : pronom relatif neutre (« ce que »), et non *man* (« qui ») — **non-dit** : ce seul mot ne précise pas si l'objet visé est une chose, plusieurs, ou un ensemble plus large ; aucune identification (idoles nommées, personnes) n'est donnée par ce verset pris seul.
+**Point de grammaire — négation d'une proposition verbale (*jumla fiʿliyya*).** Racine *ʿ-b-d* (servir, se tenir en position de servitude), extensivement établie dans ce corpus : rendue par « servir » lorsque son objet est Allaah, par « adorer » lorsque son objet est une idole, le *shayṭān* ou le *ṭāghūt* (règle mixte du corpus, selon l'objet). Ici, le verbe porte à la fois sur ce que sert le nabī et sur ce que servent les kāfirūn : il est conservé en « servir » des deux côtés, pour préserver l'effet de miroir de la sourate, sans que « servir » préjuge de la valeur de l'objet servi. *Lā aʿbudu* : verbe conjugué à l'inaccompli (présent/habituel), à la première personne — la négation porte ici sur l'acte lui-même, pris dans sa répétition présente. *Mā* : pronom relatif neutre (« ce que »), et non *man* (« qui ») — **non-dit** : ce seul mot ne précise pas si l'objet visé est une chose, plusieurs, ou un ensemble plus large ; aucune identification (idoles nommées, personnes) n'est donnée par ce verset pris seul.
 
 {% include verset.html
    ref="S.109:2"
    ar="لَا أَعْبُدُ مَا تَعْبُدُونَ"
    trl="Lā aʿbudu mā taʿbudūn."
-   trad="— je n'adore pas ce que vous adorez,"
+   trad="— je ne sers pas ce que vous servez,"
 %}
 
 <div class="notes-lexicales">
@@ -86,16 +86,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.109:3 · Et vous n'êtes pas adorateurs de ce que j'adore
+### S.109:3 · Et vous n'êtes pas ceux qui servent ce que je sers
 
 {:.callout .callout--pivot}
-**Point de grammaire — bascule du verbe conjugué (v.2) au participe substantivé (*ism*).** *ʿĀbidūna* : participe actif (nom d'agent) de la même racine *ʿ-b-d*, employé ici comme attribut d'une proposition nominale (« vous n'êtes pas [des] adorateurs »), et non comme un verbe conjugué. **Point de grammaire signalé, non tranché** : les grammairiens arabes rapportent, pour ce type d'alternance entre proposition verbale et proposition nominale, un principe général — la négation d'un verbe conjugué porte sur l'occurrence d'un acte précis, tandis que la négation d'un participe substantivé, pris comme attribut, porte plus largement sur la qualité ou l'état eux-mêmes. Appliqué ici, par **inférence** de ce seul principe grammatical, cela donnerait : non pas seulement « vous n'accomplissez pas tel acte d'adoration », mais « vous n'êtes pas, par votre qualité même, du genre de ceux qui adorent ce que j'adore ». Ce Bloc rapporte cette lecture grammaticale sans l'ériger en certitude et sans y ajouter aucune conséquence sur une évolution possible ou non des interlocuteurs, qui ne relève pas de la seule grammaire de ce verset.
+**Point de grammaire — bascule du verbe conjugué (v.2) au participe substantivé (*ism*).** *ʿĀbidūna* : participe actif (nom d'agent) de la même racine *ʿ-b-d*, employé ici comme attribut d'une proposition nominale (« vous n'êtes pas [de ceux] qui servent »), et non comme un verbe conjugué. **Point de grammaire signalé, non tranché** : les grammairiens arabes rapportent, pour ce type d'alternance entre proposition verbale et proposition nominale, un principe général — la négation d'un verbe conjugué porte sur l'occurrence d'un acte précis, tandis que la négation d'un participe substantivé, pris comme attribut, porte plus largement sur la qualité ou l'état eux-mêmes. Appliqué ici, par **inférence** de ce seul principe grammatical, cela donnerait : non pas seulement « vous n'accomplissez pas tel acte de service », mais « vous n'êtes pas, par votre qualité même, du genre de ceux qui servent ce que je sers ». Ce Bloc rapporte cette lecture grammaticale sans l'ériger en certitude et sans y ajouter aucune conséquence sur une évolution possible ou non des interlocuteurs, qui ne relève pas de la seule grammaire de ce verset.
 
 {% include verset.html
    ref="S.109:3"
    ar="وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ"
    trl="Wa-lā antum ʿābidūna mā aʿbud."
-   trad="— et vous n'êtes pas, vous, adorateurs de ce que j'adore,"
+   trad="— et vous n'êtes pas, vous, ceux qui servent ce que je sers,"
 %}
 
 <div class="notes-lexicales">
@@ -110,16 +110,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.109:4 · Et je ne suis pas adorateur de ce que vous avez adoré
+### S.109:4 · Et je ne suis pas celui qui sert ce que vous avez servi
 
 {:.callout .callout--pivot}
-**Point de grammaire — même construction nominale que v.3, mais objet à l'accompli (passé).** *ʿĀbidun* : même participe substantivé que *ʿābidūna* (v.3), ici au singulier, attribut de « je ». *Mā ʿabadtum* : verbe à l'accompli (« ce que vous avez adoré »), à la différence de *mā taʿbudūn* (v.2), à l'inaccompli (« ce que vous adorez »). **Point de grammaire signalé, non tranché** : ce glissement temporel, du présent/habituel (v.2) au passé accompli (v.4), est lu diversement par les grammairiens anciens — soit comme une simple variation stylistique accompagnant la répétition du propos (le second énoncé reprenant le premier sous un autre angle temporel sans viser un objet distinct), soit comme désignant deux objets de culte réellement distincts (ce qu'ils adorent de façon habituelle, et ce qu'ils ont adoré par le passé). Ce Bloc rapporte les deux lectures sans trancher, et n'importe aucune élaboration narrative sur ce que ce changement d'objet désignerait concrètement.
+**Point de grammaire — même construction nominale que v.3, mais objet à l'accompli (passé).** *ʿĀbidun* : même participe substantivé que *ʿābidūna* (v.3), ici au singulier, attribut de « je ». *Mā ʿabadtum* : verbe à l'accompli (« ce que vous avez servi »), à la différence de *mā taʿbudūn* (v.2), à l'inaccompli (« ce que vous servez »). **Point de grammaire signalé, non tranché** : ce glissement temporel, du présent/habituel (v.2) au passé accompli (v.4), est lu diversement par les grammairiens anciens — soit comme une simple variation stylistique accompagnant la répétition du propos (le second énoncé reprenant le premier sous un autre angle temporel sans viser un objet distinct), soit comme désignant deux objets de culte réellement distincts (ce qu'ils servent de façon habituelle, et ce qu'ils ont servi par le passé). Ce Bloc rapporte les deux lectures sans trancher, et n'importe aucune élaboration narrative sur ce que ce changement d'objet désignerait concrètement.
 
 {% include verset.html
    ref="S.109:4"
    ar="وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ"
    trl="Wa-lā anā ʿābidun mā ʿabadtum."
-   trad="— et je ne suis pas, moi, adorateur de ce que vous avez adoré,"
+   trad="— et je ne suis pas, moi, celui qui sert ce que vous avez servi,"
 %}
 
 <div class="notes-lexicales">
@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.109:5 · Et vous n'êtes pas adorateurs de ce que j'adore
+### S.109:5 · Et vous n'êtes pas ceux qui servent ce que je sers
 
 {:.callout .callout--avertissement}
 **Point de structure — répétition mot pour mot du v.3.** Ce verset reprend, à la lettre, l'énoncé déjà posé au v.3 de ce même Bloc (*wa-lā antum ʿābidūna mā aʿbud*). **Non-dit, deux lectures rapportées sans trancher** : (1) une répétition purement rhétorique, procédé d'insistance (*tikrār*) attesté ailleurs dans ce Coran sous forme de refrains répétés (par exemple le retour du même verset dans S55 et dans S77) ; (2) une répétition qui, prise avec celle du mouvement précédent, fermerait une structure en anneau (v.2 verbe/présent — v.3 nom/général — v.4 nom/passé — v.5 nom/général, reprise exacte de v.3), sans qu'aucune marque supplémentaire du texte ne permette d'assigner à cette seconde occurrence une portée distincte de la première. Ce Bloc ne tranche pas entre ces deux lectures.
@@ -143,7 +143,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.109:5"
    ar="وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ"
    trl="Wa-lā antum ʿābidūna mā aʿbud."
-   trad="— et vous n'êtes pas, vous, adorateurs de ce que j'adore. »"
+   trad="— et vous n'êtes pas, vous, ceux qui servent ce que je sers. »"
 %}
 
 <div class="notes-lexicales">

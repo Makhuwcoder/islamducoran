@@ -35,7 +35,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.29:53 | Ils hâtent le châtiment — mais un terme fixé le retient — il viendra soudainement |
 | S.29:54 | Jahannam cerne déjà les *kāfirūn* |
 | S.29:55 | Le jour où le châtiment les enveloppera — « Goûtez ce que vous faisiez » |
-| S.29:56 | « Ma terre est vaste — adorez-Moi donc, Moi seul » |
+| S.29:56 | « Ma terre est vaste — servez-Moi donc, Moi seul » |
 | S.29:57 | Toute âme goûtera la mort — puis vers Nous le retour |
 | S.29:58 | La rétribution de ceux qui ont cru et accompli les œuvres droites |
 | S.29:59 | Ceux qui ont été patients et s'en remettent à leur Rabb |
@@ -363,13 +363,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## La terre vaste, la mort, la rétribution, la *dābba*, les questions rhétoriques, *al-Ḥayawān* · S29:56–64
 
-### S.29:56 · « Ma terre est vaste — adorez-Moi donc, Moi seul »
+### S.29:56 · « Ma terre est vaste — servez-Moi donc, Moi seul »
 
 {% include verset.html
    ref="S.29:56"
    ar="يَا عِبَادِيَ الَّذِينَ آمَنُوا إِنَّ أَرْضِي وَاسِعَةٌ فَإِيَّايَ فَاعْبُدُونِ"
    trl="Yā ʿibādiya lladhīna āmanū inna arḑī wāsiʿatun fa-iyyāya fa-ʿbudūn"
-   trad="Ô Mes ʿibād [serviteurs] qui avez cru, Ma terre (arḑī) est certes vaste (wāsiʿa) — adorez-Moi donc, Moi seul (fa-iyyāya fa-ʿbudūn)."
+   trad="Ô Mes ʿibād [serviteurs] qui avez cru, Ma terre (arḑī) est certes vaste (wāsiʿa) — servez-Moi donc, Moi seul (fa-iyyāya fa-ʿbudūn)."
 %}
 
 <div class="notes-lexicales">
@@ -377,11 +377,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">inna arḑī wāsiʿatun</span></dt>
-<dd><strong>Non-dit</strong> : ce seul verset ne nomme aucune circonstance précise (un lieu quitté, une contrainte subie) qui justifierait ce rappel de l'étendue de la terre — il affirme seulement cette étendue, immédiatement suivie de l'ordre d'adoration exclusive.</dd>
+<dd><strong>Non-dit</strong> : ce seul verset ne nomme aucune circonstance précise (un lieu quitté, une contrainte subie) qui justifierait ce rappel de l'étendue de la terre — il affirme seulement cette étendue, immédiatement suivie de l'ordre de service exclusif.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-iyyāya fa-ʿbudūn</span></dt>
-<dd><strong>Point de grammaire</strong> : le pronom *iyyāya* (« Moi »), placé avant le verbe qu'il complète, en reçoit une emphase d'exclusivité propre à cette construction — « c'est Moi, et nul autre, qu'il faut adorer ».</dd>
+<dd><strong>Point de grammaire</strong> : le pronom *iyyāya* (« Moi »), placé avant le verbe qu'il complète, en reçoit une emphase d'exclusivité propre à cette construction — « c'est Moi, et nul autre, qu'il faut servir ».</dd>
 </div>
 </dl>
 </div>

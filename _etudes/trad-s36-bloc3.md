@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc III — dernier Bloc de la Sourate 36 (Yā-Sīn), S36:55–83.** Cinq mouvements. D'abord le sort des gens du Jardin, ce jour-là : occupés dans un contentement (S36:55), eux et leurs épouses accoudés à l'ombre (S36:56), fruit et tout ce qu'ils appellent (S36:57), une parole de paix venant d'un Rabb, Raḥīm (S36:58). Puis l'ordre de séparation donné aux mujrimūn (S36:59), le rappel du pacte fait aux fils d'Ādam contre le shayṭān et pour l'adoration exclusive d'Allaah, et le constat qu'une grande multitude s'est pourtant laissée égarer (S36:60–62) ; la présentation de Jahannam et l'ordre d'y entrer à cause du kufr (S36:63–64) ; le scellement des bouches, le témoignage des mains et des pieds (S36:65) ; les deux châtiments hypothétiques retenus — aveuglement, métamorphose (S36:66–67) ; le renversement de la création par le grand âge (S36:68). Puis la défense que le Qurʾān soit de la poésie, sa seule fonction d'avertissement (S36:69–70) ; les anʿām créés pour l'humain, leurs utilités (S36:71–73) ; les fausses divinités prises en espérant un secours qui ne vient jamais, et la consolation adressée au rasūl (S36:74–76). Puis l'humain créé d'une nuṭfa devenu disputeur, l'objection sur les os décomposés et sa réponse (S36:77–79) ; le feu tiré de l'arbre vert (S36:80) ; la capacité de recréer, al-Khallāq al-ʿAlīm (S36:81). Enfin la formule de l'aisance créatrice — *kun fa-yakūn* (S36:82) — et la clôture de toute la sourate sur la pureté absolue de Ce qui tient en main le *malakūt* de toute chose, et vers qui est le retour (S36:83).
+**Structure du Bloc III — dernier Bloc de la Sourate 36 (Yā-Sīn), S36:55–83.** Cinq mouvements. D'abord le sort des gens du Jardin, ce jour-là : occupés dans un contentement (S36:55), eux et leurs épouses accoudés à l'ombre (S36:56), fruit et tout ce qu'ils appellent (S36:57), une parole de paix venant d'un Rabb, Raḥīm (S36:58). Puis l'ordre de séparation donné aux mujrimūn (S36:59), le rappel du pacte fait aux fils d'Ādam contre le shayṭān et pour le service exclusif d'Allaah, et le constat qu'une grande multitude s'est pourtant laissée égarer (S36:60–62) ; la présentation de Jahannam et l'ordre d'y entrer à cause du kufr (S36:63–64) ; le scellement des bouches, le témoignage des mains et des pieds (S36:65) ; les deux châtiments hypothétiques retenus — aveuglement, métamorphose (S36:66–67) ; le renversement de la création par le grand âge (S36:68). Puis la défense que le Qurʾān soit de la poésie, sa seule fonction d'avertissement (S36:69–70) ; les anʿām créés pour l'humain, leurs utilités (S36:71–73) ; les fausses divinités prises en espérant un secours qui ne vient jamais, et la consolation adressée au rasūl (S36:74–76). Puis l'humain créé d'une nuṭfa devenu disputeur, l'objection sur les os décomposés et sa réponse (S36:77–79) ; le feu tiré de l'arbre vert (S36:80) ; la capacité de recréer, al-Khallāq al-ʿAlīm (S36:81). Enfin la formule de l'aisance créatrice — *kun fa-yakūn* (S36:82) — et la clôture de toute la sourate sur la pureté absolue de Ce qui tient en main le *malakūt* de toute chose, et vers qui est le retour (S36:83).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode, dans la continuité des Blocs I et II.** Ce Bloc clôt la Sourate 36 en poursuivant la même analyse linguistique pure — racines arabes, grammaire, dictionnaires classiques (*Kitāb al-ʿAyn*, *Maqāyīs al-Lugha*, *Lisān al-ʿArab*) — sans recours aux tafsīrs ni aux habits culturels déjà posés sur le texte. Plusieurs points de prudence sont signalés à leur verset propre : un crux grammatical sans lecture tranchée (S36:74–75, le référent de « *jundun muḥḑarūn* ») ; un point de lexicographie pure, non théologique, sur l'arbre qui produit le feu (S36:80) ; et la vigilance déjà constante sur tout vocabulaire pouvant suggérer une corporéité pour Allaah (S36:71, *aydīnā* ; S36:83, *bi-yadihi*), reconduite ici sans aucun développement sur la *kayfiyya*.
@@ -27,7 +27,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.36:56 | Eux et leurs épouses, à l'ombre, accoudés sur les divans |
 | S.36:57–58 | Fruit et tout ce qu'ils appellent — une parole de paix, d'un Rabb Raḥīm |
 | S.36:59 | « Séparez-vous aujourd'hui, ô mujrimūn ! » |
-| S.36:60–61 | Le pacte fait aux fils d'Ādam — ne pas adorer le shayṭān, M'adorer Moi |
+| S.36:60–61 | Le pacte fait aux fils d'Ādam — ne pas adorer le shayṭān, Me servir, Moi |
 | S.36:62 | Une grande multitude déjà égarée — ne raisonniez-vous donc pas ? |
 | S.36:63–64 | « Voici Jahannam » — « Entrez-y aujourd'hui, pour votre kufr » |
 | S.36:65 | Le scellement des bouches — mains et pieds témoins |
@@ -143,16 +143,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.36:60–61 · Le pacte fait aux fils d'Ādam — ne pas adorer le shayṭān, M'adorer Moi
+### S.36:60–61 · Le pacte fait aux fils d'Ādam — ne pas adorer le shayṭān, Me servir, Moi
 
 {:.callout .callout--pivot}
-**Point de syntaxe — une seule période sur deux *āyāt*.** La particule *an* (« que ») introduit, à l'identique, les deux objets d'un seul et même verbe, « *a-lam aʿhad* » (« ne vous ai-Je pas engagés par un pacte ») : *an lā taʿbudū sh-shayṭāna* (« à ne pas adorer le shayṭān », S36:60) et *wa-ani ʿbudūnī* (« et à M'adorer », S36:61). Ce Bloc regroupe ces deux versets en un seul verset affiché pour ne pas briser cette construction continue.
+**Point de syntaxe — une seule période sur deux *āyāt*.** La particule *an* (« que ») introduit, à l'identique, les deux objets d'un seul et même verbe, « *a-lam aʿhad* » (« ne vous ai-Je pas engagés par un pacte ») : *an lā taʿbudū sh-shayṭāna* (« à ne pas adorer le shayṭān », S36:60) et *wa-ani ʿbudūnī* (« et à Me servir », S36:61). Ce Bloc regroupe ces deux versets en un seul verset affiché pour ne pas briser cette construction continue.
 
 {% include verset.html
    ref="S.36:60-61"
    ar="۞ أَلَمْ أَعْهَدْ إِلَيْكُمْ يَا بَنِي آدَمَ أَنْ لَا تَعْبُدُوا الشَّيْطَانَ ۖ إِنَّهُ لَكُمْ عَدُوٌّ مُبِينٌ ۝ وَأَنِ اعْبُدُونِي ۚ هَٰذَا صِرَاطٌ مُسْتَقِيمٌ"
    trl="A-lam aʿhad ilaykum yā banī ādama an lā taʿbudu sh-shayṭāna innahu lakum ʿaduwwun mubīn — wa-ani ʿbudūnī hādhā ṣirāṭun mustaqīm"
-   trad="Ne vous ai-Je pas engagés par un pacte (a-lam aʿhad), ô fils d'Ādam, à ne pas adorer le shayṭān — il est pour vous un ennemi manifeste —, et à M'adorer, Moi ? Voici un chemin droit (ṣirāṭ mustaqīm)."
+   trad="Ne vous ai-Je pas engagés par un pacte (a-lam aʿhad), ô fils d'Ādam, à ne pas adorer le shayṭān — il est pour vous un ennemi manifeste —, et à Me servir, Moi ? Voici un chemin droit (ṣirāṭ mustaqīm)."
 %}
 
 <div class="notes-lexicales">

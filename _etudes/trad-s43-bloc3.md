@@ -263,7 +263,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Si ar-Raḥmān avait un fils — condition d'impossibilité · S43:81
 
 {:.callout .callout--pivot}
-**Point de méthode — cohérence intra-coranique avec les autres déclarations de dénégation d'un fils attribué à Allaah.** La construction *in kāna … fa-anā* (« si tel était le cas … alors moi … ») pose ici une condition dont la conséquence énoncée — que le rasūl serait lui-même le premier à adorer ce fils hypothétique — est immédiatement rendue absurde par tout ce que la sourate affirme ailleurs sur l'adoration exclusive d'Allaah (S43:45, S43:64). **Dit** : il s'agit d'un argument par l'absurde porté par la structure même de la phrase, non d'une concession sur la possibilité réelle d'un tel fils — même principe de fond que les dénégations déjà rencontrées (S19:88–93, S21:26 ; S37:149–157), chacune construite différemment mais visant le même rejet.
+**Point de méthode — cohérence intra-coranique avec les autres déclarations de dénégation d'un fils attribué à Allaah.** La construction *in kāna … fa-anā* (« si tel était le cas … alors moi … ») pose ici une condition dont la conséquence énoncée — que le rasūl serait lui-même le premier à adorer ce fils hypothétique — est immédiatement rendue absurde par tout ce que la sourate affirme ailleurs sur le service exclusif d'Allaah (S43:45, S43:64). **Dit** : il s'agit d'un argument par l'absurde porté par la structure même de la phrase, non d'une concession sur la possibilité réelle d'un tel fils — même principe de fond que les dénégations déjà rencontrées (S19:88–93, S21:26 ; S37:149–157), chacune construite différemment mais visant le même rejet.
 
 {% include verset.html
    ref="S.43:81"

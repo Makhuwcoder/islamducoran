@@ -456,7 +456,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:114"
    ar="فَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا وَاشْكُرُوا نِعْمَتَ اللَّهِ إِنْ كُنْتُمْ إِيَّاهُ تَعْبُدُونَ"
    trl="Fa-kulū mimmā razaqakumu llāhu ḥalālan ṭayyiban wa-shkurū niʿmata llāhi in kuntum iyyāhu taʿbudūn"
-   trad="Mangez donc de ce qu'Allaah vous a accordé comme subsistance, licite (ḥalāl) et bon (ṭayyib), et soyez reconnaissants (ushkurū) du bienfait d'Allaah, si c'est Lui seul que vous adorez."
+   trad="Mangez donc de ce qu'Allaah vous a accordé comme subsistance, licite (ḥalāl) et bon (ṭayyib), et soyez reconnaissants (ushkurū) du bienfait d'Allaah, si c'est Lui seul que vous servez."
 %}
 
 <div class="notes-lexicales">

@@ -472,7 +472,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.23:23"
    ar="وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ فَقَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ أَفَلَا تَتَّقُونَ"
    trl="Wa-la-qad arsalnā nūḥan ilā qawmihi fa-qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu a-fa-lā tattaqūn"
-   trad="Et Nous avons certes envoyé Nūḥ vers son peuple. Il dit : « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Ne vous prémunirez-vous (*tattaqūn*) donc pas ? »"
+   trad="Et Nous avons certes envoyé Nūḥ vers son peuple. Il dit : « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Ne vous prémunirez-vous (*tattaqūn*) donc pas ? »"
 %}
 
 <div class="notes-lexicales">

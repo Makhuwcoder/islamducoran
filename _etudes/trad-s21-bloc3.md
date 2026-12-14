@@ -447,7 +447,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.21:73"
    ar="وَجَعَلْنَاهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا وَأَوْحَيْنَا إِلَيْهِمْ فِعْلَ الْخَيْرَاتِ وَإِقَامَ الصَّلَاةِ وَإِيتَاءَ الزَّكَاةِ ۖ وَكَانُوا لَنَا عَابِدِينَ"
    trl="Wa-jaʿalnāhum aʾimmatan yahdūna bi-amrinā wa-awḥaynā ilayhim fiʿla l-khayrāti wa-iqāma ṣ-ṣalāti wa-ītāʾa z-zakāti wa-kānū lanā ʿābidīn"
-   trad="Et Nous avons fait d'eux des imams (*aʾimma*) qui guident par Notre ordre, et Nous leur avons inspiré par *waḥy* (*awḥaynā*) l'accomplissement des œuvres bonnes (*fiʿl al-khayrāt*), l'accomplissement de la *ṣalāt* et le don de la *zakāt* — et ils étaient, pour Nous, dans l'adoration (*ʿābidīn*)."
+   trad="Et Nous avons fait d'eux des imams (*aʾimma*) qui guident par Notre ordre, et Nous leur avons inspiré par *waḥy* (*awḥaynā*) l'accomplissement des œuvres bonnes (*fiʿl al-khayrāt*), l'accomplissement de la *ṣalāt* et le don de la *zakāt* — et ils étaient, pour Nous, de ceux qui servent (*ʿābidīn*)."
 %}
 
 <div class="notes-lexicales">

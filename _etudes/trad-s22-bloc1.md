@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I, ouverture de la Sourate 22.** Neuf ensembles. D'abord l'annonce de l'ébranlement (*zalzala*) de l'Heure et la scène de terreur qu'il provoque (S22:1–2). Puis un premier portrait de qui dispute au sujet d'Allaah sans science, suivant tout *shayṭān* rebelle (S22:3–4). Puis les étapes successives de la création humaine, données comme preuve de la résurrection, et le parallèle de la terre morte revivifiée par l'eau (S22:5–7). Puis un second portrait, plus développé, de la même dispute sans science, sans guidance ni Livre éclairant, et la sentence qui s'ensuit (S22:8–10). Puis le portrait de qui adore Allaah « sur un bord », selon que la fortune lui sourit ou non (S22:11–13). Puis l'entrée des croyants dans les jardins, et l'affirmation qu'Allaah fait ce qu'Il veut (S22:14). Puis le défi lancé à qui doute du secours d'Allaah, et la descente du Qurʾān en signes évidents (S22:15–16). Puis l'énumération de six groupes — croyants, judaïsants, *ṣābiʾūn*, *naṣārā*, *Majūs*, polythéistes — dont Allaah tranchera entre eux au Jour de la Résurrection (S22:17). Puis la prosternation universelle de tout ce qui est dans les cieux et sur la terre (S22:18). Enfin la scène des deux groupes adverses disputant au sujet de leur Rabb — vêtements de feu, eau bouillante, maillets de fer pour l'un ; jardins, bracelets d'or et soie pour l'autre (S22:19–24).
+**Structure du Bloc I, ouverture de la Sourate 22.** Neuf ensembles. D'abord l'annonce de l'ébranlement (*zalzala*) de l'Heure et la scène de terreur qu'il provoque (S22:1–2). Puis un premier portrait de qui dispute au sujet d'Allaah sans science, suivant tout *shayṭān* rebelle (S22:3–4). Puis les étapes successives de la création humaine, données comme preuve de la résurrection, et le parallèle de la terre morte revivifiée par l'eau (S22:5–7). Puis un second portrait, plus développé, de la même dispute sans science, sans guidance ni Livre éclairant, et la sentence qui s'ensuit (S22:8–10). Puis le portrait de qui sert Allaah « sur un bord », selon que la fortune lui sourit ou non (S22:11–13). Puis l'entrée des croyants dans les jardins, et l'affirmation qu'Allaah fait ce qu'Il veut (S22:14). Puis le défi lancé à qui doute du secours d'Allaah, et la descente du Qurʾān en signes évidents (S22:15–16). Puis l'énumération de six groupes — croyants, judaïsants, *ṣābiʾūn*, *naṣārā*, *Majūs*, polythéistes — dont Allaah tranchera entre eux au Jour de la Résurrection (S22:17). Puis la prosternation universelle de tout ce qui est dans les cieux et sur la terre (S22:18). Enfin la scène des deux groupes adverses disputant au sujet de leur Rabb — vêtements de feu, eau bouillante, maillets de fer pour l'un ; jardins, bracelets d'or et soie pour l'autre (S22:19–24).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode.** Cette traduction procède par analyse linguistique pure — racines arabes, grammaire, dictionnaires classiques (*Kitāb al-ʿAyn*, *Maqāyīs al-Lugha*, *Lisān al-ʿArab*) — sans recours aux tafsīrs classiques ou modernes ni aux habits culturels déjà posés sur le texte. Un crux syntaxique et référentiel majeur est isolé dans ce Bloc (S22:15, la corde tendue vers le ciel) et nommé sans trancher, selon deux lectures classiques distinctes. Avec ce Bloc s'ouvre la Sourate 22 (Al-Ḥajj, 78 versets).
@@ -33,7 +33,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.22:8 | Qui dispute sans science, ni guidance, ni Livre éclairant |
 | S.22:9 | Détournant son flanc avec arrogance |
 | S.22:10 | Ce que tes mains ont avancé — Allaah n'est pas injuste |
-| S.22:11 | Qui adore Allaah sur un bord |
+| S.22:11 | Qui sert Allaah sur un bord |
 | S.22:12 | Il invoque ce qui ne nuit ni ne profite |
 | S.22:13 | Quel détestable allié, quel détestable compagnon |
 | S.22:14 | Les croyants dans les jardins — Allaah fait ce qu'Il veut |
@@ -345,18 +345,18 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Qui adore Allaah sur un bord · S22:11–13
+## Qui sert Allaah sur un bord · S22:11–13
 
-### S.22:11 · Qui adore Allaah sur un bord
+### S.22:11 · Qui sert Allaah sur un bord
 
 {:.callout .callout--pivot}
-**Point de méthode — S22:11, *ʿalā ḥarf*.** La racine *ḥ-r-f* (Ibn Fāris, *Maqāyīs al-Lugha* ; Ibn Manẓūr, *Lisān al-ʿArab*) désigne d'abord le bord tranchant, l'extrémité ou l'arête d'une chose — le bord d'une montagne, le tranchant d'une lame, la lettre elle-même (*ḥarf* au sens grammatical, un bord/une limite du mot). Appliquée ici à l'adoration, l'image est celle d'une position instable, tenue sur une seule arête, prête à basculer d'un côté ou de l'autre selon ce qui arrive — non un bord géographique ni un lieu, mais une posture d'équilibre précaire. Ce Bloc rend l'expression par « sur un bord », en gardant l'image du déséquilibre plutôt que de la remplacer par une glose explicative (« de façon conditionnelle ») qui effacerait la métaphore du texte.
+**Point de méthode — S22:11, *ʿalā ḥarf*.** La racine *ḥ-r-f* (Ibn Fāris, *Maqāyīs al-Lugha* ; Ibn Manẓūr, *Lisān al-ʿArab*) désigne d'abord le bord tranchant, l'extrémité ou l'arête d'une chose — le bord d'une montagne, le tranchant d'une lame, la lettre elle-même (*ḥarf* au sens grammatical, un bord/une limite du mot). Appliquée ici au service, l'image est celle d'une position instable, tenue sur une seule arête, prête à basculer d'un côté ou de l'autre selon ce qui arrive — non un bord géographique ni un lieu, mais une posture d'équilibre précaire. Ce Bloc rend l'expression par « sur un bord », en gardant l'image du déséquilibre plutôt que de la remplacer par une glose explicative (« de façon conditionnelle ») qui effacerait la métaphore du texte.
 
 {% include verset.html
    ref="S.22:11"
    ar="وَمِنَ النَّاسِ مَنْ يَعْبُدُ اللَّهَ عَلَىٰ حَرْفٍ ۖ فَإِنْ أَصَابَهُ خَيْرٌ اطْمَأَنَّ بِهِ ۖ وَإِنْ أَصَابَتْهُ فِتْنَةٌ انْقَلَبَ عَلَىٰ وَجْهِهِ خَسِرَ الدُّنْيَا وَالْآخِرَةَ ۚ ذَٰلِكَ هُوَ الْخُسْرَانُ الْمُبِينُ"
    trl="Wa-mina n-nāsi man yaʿbudu llāha ʿalā ḥarfin fa-in aṣābahu khayrun iṭmaʾanna bihi wa-in aṣābathu fitnatun inqalaba ʿalā wajhihi khasira d-dunyā wa-l-ākhirata dhālika huwa l-khusrānu l-mubīn"
-   trad="Et parmi les gens, il en est qui adore Allaah sur un bord (ʿalā ḥarf) : si un bien l'atteint, il s'en apaise (iṭmaʾanna) ; mais si une épreuve (fitna) l'atteint, il se retourne complètement (inqalaba ʿalā wajhihi), perdant (khasira) ce monde et l'Ākhira — cela, c'est la perte manifeste (al-khusrān al-mubīn)."
+   trad="Et parmi les gens, il en est qui sert Allaah sur un bord (ʿalā ḥarf) : si un bien l'atteint, il s'en apaise (iṭmaʾanna) ; mais si une épreuve (fitna) l'atteint, il se retourne complètement (inqalaba ʿalā wajhihi), perdant (khasira) ce monde et l'Ākhira — cela, c'est la perte manifeste (al-khusrān al-mubīn)."
 %}
 
 <div class="notes-lexicales">

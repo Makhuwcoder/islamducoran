@@ -244,13 +244,13 @@ methode: "Dit / Non-dit / Inférence"
 ### S.24:55 · La promesse de l'istikhlāf
 
 {:.callout .callout--pivot}
-**Point de méthode — portée et conditions explicites de cette promesse, sans élaboration historique importée.** Ce verset pose une promesse (*waʿada*) à trois volets — l'*istikhlāf* (l'établissement comme successeurs) sur terre, l'affermissement (*tamkīn*) du *dīn* qu'Allaah a agréé pour eux, le remplacement de la peur par la sécurité — et l'assortit, dans le même souffle, d'une condition explicitement nommée par le texte lui-même : « ils M'adorent, ils ne M'associent rien ». **Dit** : la condition n'est pas seulement la foi et l'œuvre droite énoncées en ouverture du verset, mais se referme sur ce *tawḥīd* pur, repris et précisé au verset suivant (S24:56, ce Bloc : établir la *ṣalāt*, donner la *zakāt*, obéir au *rasūl*). **Non-dit** : ce seul verset ne nomme ni la génération précise qu'il vise, ni le moment ou la forme concrète de cet *istikhlāf* — ce Bloc n'y importe aucune identification historique particulière (communauté, période, régime politique), au-delà de ce que le texte énonce par ses propres conditions.
+**Point de méthode — portée et conditions explicites de cette promesse, sans élaboration historique importée.** Ce verset pose une promesse (*waʿada*) à trois volets — l'*istikhlāf* (l'établissement comme successeurs) sur terre, l'affermissement (*tamkīn*) du *dīn* qu'Allaah a agréé pour eux, le remplacement de la peur par la sécurité — et l'assortit, dans le même souffle, d'une condition explicitement nommée par le texte lui-même : « ils Me servent, ils ne M'associent rien ». **Dit** : la condition n'est pas seulement la foi et l'œuvre droite énoncées en ouverture du verset, mais se referme sur ce *tawḥīd* pur, repris et précisé au verset suivant (S24:56, ce Bloc : établir la *ṣalāt*, donner la *zakāt*, obéir au *rasūl*). **Non-dit** : ce seul verset ne nomme ni la génération précise qu'il vise, ni le moment ou la forme concrète de cet *istikhlāf* — ce Bloc n'y importe aucune identification historique particulière (communauté, période, régime politique), au-delà de ce que le texte énonce par ses propres conditions.
 
 {% include verset.html
    ref="S.24:55"
    ar="وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُمْ فِي الْأَرْضِ كَمَا اسْتَخْلَفَ الَّذِينَ مِنْ قَبْلِهِمْ وَلَيُمَكِّنَنَّ لَهُمْ دِينَهُمُ الَّذِي ارْتَضَىٰ لَهُمْ وَلَيُبَدِّلَنَّهُمْ مِنْ بَعْدِ خَوْفِهِمْ أَمْنًا ۚ يَعْبُدُونَنِي لَا يُشْرِكُونَ بِي شَيْئًا ۚ وَمَنْ كَفَرَ بَعْدَ ذَٰلِكَ فَأُولَٰئِكَ هُمُ الْفَاسِقُونَ"
    trl="Waʿada llāhu lladhīna āmanū minkum wa-ʿamilū ṣ-ṣāliḥāti la-yastakhlifannahum fi l-arḍi kamā stakhlafa lladhīna min qablihim wa-la-yumakkinanna lahum dīnahumu lladhi rtaḍā lahum wa-la-yubaddilannahum min baʿdi khawfihim amnan — yaʿbudūnanī lā yushrikūna bī shayʾan — wa-man kafara baʿda dhālika fa-ulāʾika humu l-fāsiqūn"
-   trad="Allaah a promis (waʿada) à ceux qui, parmi vous, ont cru et ont accompli les œuvres droites, qu'Il les établira certainement comme successeurs (la-yastakhlifannahum) sur la terre, comme Il a établi comme successeurs ceux d'avant eux ; qu'Il affermira (la-yumakkinanna) pour eux leur dīn, celui qu'Il a agréé (irtaḍā) pour eux ; et qu'Il leur substituera certainement, après leur peur, une sécurité (amn) — à condition qu'ils M'adorent, sans rien M'associer. Et quiconque, après cela, commet le kufr, ceux-là sont les fāsiqūn."
+   trad="Allaah a promis (waʿada) à ceux qui, parmi vous, ont cru et ont accompli les œuvres droites, qu'Il les établira certainement comme successeurs (la-yastakhlifannahum) sur la terre, comme Il a établi comme successeurs ceux d'avant eux ; qu'Il affermira (la-yumakkinanna) pour eux leur dīn, celui qu'Il a agréé (irtaḍā) pour eux ; et qu'Il leur substituera certainement, après leur peur, une sécurité (amn) — à condition qu'ils Me servent, sans rien M'associer. Et quiconque, après cela, commet le kufr, ceux-là sont les fāsiqūn."
 %}
 
 <div class="notes-lexicales">
@@ -295,7 +295,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aqīmu ṣ-ṣalāta wa-ātu z-zakāta</span></dt>
-<dd><strong>Cohérence intra-coranique</strong> : ce verset précise, par cette triple exigence concrète, la condition du *tawḥīd* pur posée en S24:55 (ce Bloc) — la *ṣalāt*, la *zakāt* et l'obéissance au *rasūl* comme traduction pratique de l'adoration exclusive qui vient d'être énoncée.</dd>
+<dd><strong>Cohérence intra-coranique</strong> : ce verset précise, par cette triple exigence concrète, la condition du *tawḥīd* pur posée en S24:55 (ce Bloc) — la *ṣalāt*, la *zakāt* et l'obéissance au *rasūl* comme traduction pratique de le service exclusif qui vient d'être énoncée.</dd>
 </div>
 </dl>
 </div>

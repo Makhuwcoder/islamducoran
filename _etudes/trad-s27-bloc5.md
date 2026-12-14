@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc V — clôture de la Sourate 27.** Cinq mouvements. D'abord le rôle du Qurʾān envers les *banī Isrāʾīl* — relater l'essentiel de leur désaccord, être *hudā* et *raḥma* pour les *muʾminūn* — puis le *ḥukm* final laissé au *Rabb* et l'ordre donné au *rasūl* de s'en remettre à Allaah (S27:76–79). Puis les limites explicitement posées au rôle du *rasūl* : il ne fait pas entendre les morts ni les sourds, il ne guide pas les aveugles hors de leur égarement (S27:80–81). Puis la *dābba*, signe annoncé lors de la chute de la Parole (S27:82) — passage que ce Bloc traite avec la prudence maximale déjà appliquée aux passages les plus sensibles de ce Projet. Puis une série de scènes du Jour : le rassemblement par troupes et la confrontation qui rend muet (S27:83–85), l'alternance nuit/jour comme *āya* (S27:86), le souffle dans le *Ṣūr* et les montagnes qui, prises pour immobiles, passent comme des nuées (S27:87–88). Enfin la rétribution *ḥasana*/*sayyiʾa*, et la clôture de la sourate sur l'adresse au *rasūl* : adorer le *Rabb* de « cette *balda* », réciter le Qurʾān, et la *ḥamd* finale qui referme la sourate en écho à son ouverture et à S27:59 (S27:89–93).
+**Structure du Bloc V — clôture de la Sourate 27.** Cinq mouvements. D'abord le rôle du Qurʾān envers les *banī Isrāʾīl* — relater l'essentiel de leur désaccord, être *hudā* et *raḥma* pour les *muʾminūn* — puis le *ḥukm* final laissé au *Rabb* et l'ordre donné au *rasūl* de s'en remettre à Allaah (S27:76–79). Puis les limites explicitement posées au rôle du *rasūl* : il ne fait pas entendre les morts ni les sourds, il ne guide pas les aveugles hors de leur égarement (S27:80–81). Puis la *dābba*, signe annoncé lors de la chute de la Parole (S27:82) — passage que ce Bloc traite avec la prudence maximale déjà appliquée aux passages les plus sensibles de ce Projet. Puis une série de scènes du Jour : le rassemblement par troupes et la confrontation qui rend muet (S27:83–85), l'alternance nuit/jour comme *āya* (S27:86), le souffle dans le *Ṣūr* et les montagnes qui, prises pour immobiles, passent comme des nuées (S27:87–88). Enfin la rétribution *ḥasana*/*sayyiʾa*, et la clôture de la sourate sur l'adresse au *rasūl* : servir le *Rabb* de « cette *balda* », réciter le Qurʾān, et la *ḥamd* finale qui referme la sourate en écho à son ouverture et à S27:59 (S27:89–93).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode, valable pour tout ce Bloc — et plus particulièrement pour S27:82 et S27:88.** Ce Bloc clôt la Sourate 27 sur une suite de passages qui touchent directement à l'eschatologie (le Jour, le *Ṣūr*, le rassemblement, un signe annoncé par une *dābba*). Conformément à la règle posée pour les passages les plus sensibles (S4:157–158, S4:171–172, et S27:82 lui-même), la méthode suivie ici isole strictement ce que chaque verset affirme de ce qu'il tait, et refuse d'importer un récit, une chronologie des « signes de l'Heure » ou une identification extérieure au texte — fût-elle ancienne et répandue. Là où plusieurs lectures demeurent linguistiquement possibles, ce Bloc les nomme toutes, sans trancher au-delà de ce que la langue et la cohérence intra-coranique autorisent.
@@ -35,7 +35,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.27:88 | Les montagnes prises pour immobiles, qui passent comme des nuées |
 | S.27:89 | Qui vient avec une ḥasana — récompense meilleure, sécurité contre l'effroi |
 | S.27:90 | Qui vient avec une sayyiʾa — visages précipités dans le Feu |
-| S.27:91 | Adorer le Rabb de cette balda, qui l'a rendue sacrée |
+| S.27:91 | Servir le Rabb de cette balda, qui l'a rendue sacrée |
 | S.27:92 | Réciter le Qurʾān — qui se guide, qui s'égare |
 | S.27:93 | Clôture : la ḥamd — « Il vous montrera Ses āyāt » |
 
@@ -375,13 +375,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Clôture de la sourate — la balda, la récitation, la ḥamd · S27:91–93
 
-### S.27:91 · Adorer le Rabb de cette balda, qui l'a rendue sacrée
+### S.27:91 · Servir le Rabb de cette balda, qui l'a rendue sacrée
 
 {% include verset.html
    ref="S.27:91"
    ar="إِنَّمَا أُمِرْتُ أَنْ أَعْبُدَ رَبَّ هَٰذِهِ الْبَلْدَةِ الَّذِي حَرَّمَهَا وَلَهُ كُلُّ شَيْءٍ ۖ وَأُمِرْتُ أَنْ أَكُونَ مِنَ الْمُسْلِمِينَ"
    trl="Innamā umirtu an aʿbuda rabba hādhihi l-baldati lladhī ḥarramahā wa-lahu kullu shayʾin wa-umirtu an akūna mina l-muslimīn"
-   trad="Il m'est seulement ordonné (umirtu) d'adorer le Rabb de cette balda (hādhihi l-baldati), Ce qui l'a rendue sacrée (ḥarramahā) — et à Lui toute chose appartient — et il m'est ordonné d'être du nombre des muslimūn."
+   trad="Il m'est seulement ordonné (umirtu) de servir le Rabb de cette balda (hādhihi l-baldati), Ce qui l'a rendue sacrée (ḥarramahā) — et à Lui toute chose appartient — et il m'est ordonné d'être du nombre des muslimūn."
 %}
 
 <div class="notes-lexicales">

@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc III.** Cinq récits, parallèles dans leur construction. D'abord Nūḥ envoyé à son peuple : l'appel au tawḥīd, le refus de l'assemblée (*al-malaʾ*) qui n'y voit qu'un égarement, la défense de Nūḥ, le démenti et le sauvetage dans l'arche (S7:59–64). Puis Hūd envoyé à ʿĀd : même structure, l'accusation de folie (*safāha*), le rappel des bienfaits — la succession après le peuple de Nūḥ, la stature physique accrue —, la réponse de son peuple, le *rijs* et le *ghaḍab* déjà abattus sur eux, le sauvetage par *raḥma* (S7:65–72). Puis Ṣāliḥ envoyé à Thamūd : la chamelle d'Allaah comme signe, le rappel des bienfaits — la succession après ʿĀd, les demeures taillées dans le roc —, l'assemblée orgueilleuse qui interroge les *mustaḍʿafūn*, le sacrifice mutilant de la chamelle, la secousse (S7:73–79). Puis Lūṭ à son peuple : la *fāḥisha* sans précédent parmi les *ʿālamīn*, la seule réponse étant l'expulsion, le sauvetage hormis l'épouse restée en arrière, la pluie sur la cité (S7:80–84). Enfin Shuʿayb à Madyan : l'appel joint à l'exigence de pleine mesure et de pleine pesée, la mise en garde contre qui s'assied sur le chemin pour détourner et menacer, l'assemblée qui menace l'expulsion, la réponse de Shuʿayb — le *tawakkul*, la *mashīʾa* d'Allaah, la demande de jugement —, et le même sort que Thamūd (S7:85–93).
 
 {:.callout .callout--pivot}
-**Note de méthode — la structure répétée du récit, et ce qu'elle ne tranche pas.** Les quatre premiers récits de ce Bloc (Nūḥ excepté pour la formule exacte, puis Hūd, Ṣāliḥ, Shuʿayb) partagent un même schéma verbal : « Et vers [peuple], leur frère (*akhāhum*) [nom] » suivi de l'appel identique « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui » (*mā lakum min ilāhin ghayruhu*), puis du rejet par « l'assemblée » (*al-malaʾ*, racine *m-l-ʾ*, voir S2:246 : ceux qui « remplissent » le corps dirigeant par leur rang), puis de la défense du *rasūl*, puis du châtiment. **Dit** : cette répétition volontaire est un procédé du texte lui-même, qui présente ces récits comme des variations d'un même schéma. **Non-dit** : le texte ne tire nulle part, dans ce seul Bloc, de conclusion explicite sur la nature exacte de ce parallélisme (typologie littéraire délibérée, ou reflet d'une même situation humaine répétée) — ce Bloc s'en tient à ce que le texte donne à lire, sans trancher au-delà. Point non théologique à signaler : l'introduction du récit de Lūṭ (S7:80, *wa-lūṭan idh qāla li-qawmihi*, « Et Lūṭ, quand il dit à son peuple ») ne reprend pas la formule « leur frère » (*akhāhum*) employée pour les quatre autres — observation purement descriptive, sans qu'aucun sens supplémentaire n'y soit attaché ici.
+**Note de méthode — la structure répétée du récit, et ce qu'elle ne tranche pas.** Les quatre premiers récits de ce Bloc (Nūḥ excepté pour la formule exacte, puis Hūd, Ṣāliḥ, Shuʿayb) partagent un même schéma verbal : « Et vers [peuple], leur frère (*akhāhum*) [nom] » suivi de l'appel identique « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui » (*mā lakum min ilāhin ghayruhu*), puis du rejet par « l'assemblée » (*al-malaʾ*, racine *m-l-ʾ*, voir S2:246 : ceux qui « remplissent » le corps dirigeant par leur rang), puis de la défense du *rasūl*, puis du châtiment. **Dit** : cette répétition volontaire est un procédé du texte lui-même, qui présente ces récits comme des variations d'un même schéma. **Non-dit** : le texte ne tire nulle part, dans ce seul Bloc, de conclusion explicite sur la nature exacte de ce parallélisme (typologie littéraire délibérée, ou reflet d'une même situation humaine répétée) — ce Bloc s'en tient à ce que le texte donne à lire, sans trancher au-delà. Point non théologique à signaler : l'introduction du récit de Lūṭ (S7:80, *wa-lūṭan idh qāla li-qawmihi*, « Et Lūṭ, quand il dit à son peuple ») ne reprend pas la formule « leur frère » (*akhāhum*) employée pour les quatre autres — observation purement descriptive, sans qu'aucun sens supplémentaire n'y soit attaché ici.
 
 ### Sommaire du bloc
 
@@ -69,7 +69,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:59"
    ar="لَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ فَقَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ إِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ عَظِيمٍ"
    trl="La-qad arsalnā nūḥan ilā qawmihi fa-qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu innī akhāfu ʿalaykum ʿadhāba yawmin ʿaẓīm"
-   trad="Nous avons certes envoyé Nūḥ vers son peuple. Il dit : « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Je crains pour vous le châtiment d'un jour immense (*ʿaẓīm*). »"
+   trad="Nous avons certes envoyé Nūḥ vers son peuple. Il dit : « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Je crains pour vous le châtiment d'un jour immense (*ʿaẓīm*). »"
 %}
 
 <div class="notes-lexicales">
@@ -197,7 +197,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:65"
    ar="۞ وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا ۗ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۚ أَفَلَا تَتَّقُونَ"
    trl="Wa-ilā ʿādin akhāhum hūdan qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu a-fa-lā tattaqūn"
-   trad="Et vers ʿĀd, leur frère (*akhāhum*) Hūd — il dit : « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Ne vous prémunirez-vous donc pas ? »"
+   trad="Et vers ʿĀd, leur frère (*akhāhum*) Hūd — il dit : « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Ne vous prémunirez-vous donc pas ? »"
 %}
 
 <div class="notes-lexicales">
@@ -300,7 +300,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:70"
    ar="قَالُوا أَجِئْتَنَا لِنَعْبُدَ اللَّهَ وَحْدَهُ وَنَذَرَ مَا كَانَ يَعْبُدُ آبَاؤُنَا ۖ فَأْتِنَا بِمَا تَعِدُنَا إِنْ كُنْتَ مِنَ الصَّادِقِينَ"
    trl="Qālū a-jiʾtanā li-naʿbuda llāha waḥdahu wa-nadhara mā kāna yaʿbudu ābāʾunā fa-tinā bi-mā taʿidunā in kunta mina ṣ-ṣādiqīn"
-   trad="Ils dirent : « Es-tu venu à nous pour que nous adorions Allaah seul (*waḥdahu*), et que nous délaissions (*nadhara*) ce qu'adoraient nos pères ? Apporte-nous donc ce que tu nous promets, si tu es du nombre des véridiques. »"
+   trad="Ils dirent : « Es-tu venu à nous pour que nous servions Allaah seul (*waḥdahu*), et que nous délaissions (*nadhara*) ce qu'adoraient nos pères ? Apporte-nous donc ce que tu nous promets, si tu es du nombre des véridiques. »"
 %}
 
 <div class="notes-lexicales">
@@ -368,7 +368,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:73"
    ar="وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا ۗ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ قَدْ جَاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ ۖ هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً ۖ فَذَرُوهَا تَأْكُلْ فِي أَرْضِ اللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ"
    trl="Wa-ilā thamūda akhāhum ṣāliḥan qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu qad jāʾatkum bayyinatun min rabbikum hādhihi nāqatu llāhi lakum āyatan fa-dharūhā taʾkul fī arḍi llāhi wa-lā tamassūhā bi-sūʾin fa-yaʾkhudhakum ʿadhābun alīm"
-   trad="Et vers Thamūd, leur frère Ṣāliḥ — il dit : « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Une preuve manifeste (*bayyina*) vous est certes venue de votre Rabb : voici la chamelle d'Allaah (*nāqatu llāh*), un signe (*āya*) pour vous — laissez-la donc se nourrir sur la terre d'Allaah, et ne lui faites aucun mal (*sūʾ*), sinon un châtiment douloureux vous saisirait. »"
+   trad="Et vers Thamūd, leur frère Ṣāliḥ — il dit : « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Une preuve manifeste (*bayyina*) vous est certes venue de votre Rabb : voici la chamelle d'Allaah (*nāqatu llāh*), un signe (*āya*) pour vous — laissez-la donc se nourrir sur la terre d'Allaah, et ne lui faites aucun mal (*sūʾ*), sinon un châtiment douloureux vous saisirait. »"
 %}
 
 <div class="notes-lexicales">
@@ -626,7 +626,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:85"
    ar="وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا ۗ قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ۖ قَدْ جَاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ ۖ فَأَوْفُوا الْكَيْلَ وَالْمِيزَانَ وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا ۚ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ"
    trl="Wa-ilā madyana akhāhum shuʿayban qāla yā qawmi ʿbudū llāha mā lakum min ilāhin ghayruhu qad jāʾatkum bayyinatun min rabbikum fa-awfū l-kayla wa-l-mīzāna wa-lā tabkhasū n-nāsa ashyāʾahum wa-lā tufsidū fi l-arḍi baʿda iṣlāḥihā dhālikum khayrun lakum in kuntum muʾminīn"
-   trad="Et vers Madyan, leur frère Shuʿayb — il dit : « Ô mon peuple, adorez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Une preuve manifeste vous est certes venue de votre Rabb : donnez donc pleine mesure (*awfū l-kayl*) et pleine pesée (*al-mīzān*), ne lésez pas les gens dans leurs biens (*lā tabkhasū*), et ne répandez pas le *fasād* sur la terre après sa réforme (*iṣlāḥ*) — cela est meilleur pour vous, si vous êtes croyants. »"
+   trad="Et vers Madyan, leur frère Shuʿayb — il dit : « Ô mon peuple, servez Allaah — vous n'avez pas d'*ilāh* en dehors de Lui. Une preuve manifeste vous est certes venue de votre Rabb : donnez donc pleine mesure (*awfū l-kayl*) et pleine pesée (*al-mīzān*), ne lésez pas les gens dans leurs biens (*lā tabkhasū*), et ne répandez pas le *fasād* sur la terre après sa réforme (*iṣlāḥ*) — cela est meilleur pour vous, si vous êtes croyants. »"
 %}
 
 <div class="notes-lexicales">

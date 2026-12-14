@@ -349,7 +349,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.41:14"
    ar="إِذْ جَاءَتْهُمُ الرُّسُلُ مِنْ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ أَلَّا تَعْبُدُوا إِلَّا اللَّهَ ۖ قَالُوا لَوْ شَاءَ رَبُّنَا لَأَنْزَلَ مَلَائِكَةً فَإِنَّا بِمَا أُرْسِلْتُمْ بِهِ كَافِرُونَ"
    trl="Idh jāʾathumu r-rusulu min bayni aydīhim wa-min khalfihim an lā taʿbudū illā llāha qālū law shāʾa rabbunā la-anzala malāʾikatan fa-innā bimā ursiltum bihi kāfirūn"
-   trad="Lorsque les *rusul* leur vinrent, de devant eux et de derrière eux [l'un après l'autre, sans relâche] : « N'adorez qu'Allaah ! » Ils dirent : « Si notre Rabb avait voulu, Il aurait fait descendre des *malāʾika* — nous rejetons donc (*kāfirūn*) ce avec quoi vous avez été envoyés. »"
+   trad="Lorsque les *rusul* leur vinrent, de devant eux et de derrière eux [l'un après l'autre, sans relâche] : « Ne servez qu'Allaah ! » Ils dirent : « Si notre Rabb avait voulu, Il aurait fait descendre des *malāʾika* — nous rejetons donc (*kāfirūn*) ce avec quoi vous avez été envoyés. »"
 %}
 
 <div class="notes-lexicales">
