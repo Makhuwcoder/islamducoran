@@ -443,7 +443,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:51"
    ar="الَّذِينَ اتَّخَذُوا دِينَهُمْ لَهْوًا وَلَعِبًا وَغَرَّتْهُمُ الْحَيَاةُ الدُّنْيَا ۚ فَالْيَوْمَ نَنْسَاهُمْ كَمَا نَسُوا لِقَاءَ يَوْمِهِمْ هَٰذَا وَمَا كَانُوا بِآيَاتِنَا يَجْحَدُونَ"
    trl="Alladhīna ttakhadhū dīnahum lahwan wa-laʿiban wa-gharrat-humu l-ḥayātu d-dunyā fa-l-yawma nansāhum ka-mā nasū liqāʾa yawmihim hādhā wa-mā kānū bi-āyātinā yajḥadūn"
-   trad="Ceux qui ont pris leur *dīn* en divertissement (*lahwan*) et en jeu (*laʿiban*), et que la vie d'ici-bas a trompés (*gharrat*) — aujourd'hui, Nous les oublierons (*nansāhum*) comme ils ont oublié (*nasū*) la rencontre (*liqāʾ*) de ce jour, et parce qu'ils niaient en le sachant (*yajḥadūn*) Nos *āyāt*."
+   trad="Ceux qui ont pris leur *dīn* en divertissement (*lahwan*) et en jeu (*laʿiban*), et que la vie d'ici-bas a trompés (*gharrat*) — aujourd'hui, Nous les délaisserons (*nansāhum*) comme ils ont délaissé (*nasū*) la rencontre (*liqāʾ*) de ce jour, et parce qu'ils niaient en le sachant (*yajḥadūn*) Nos *āyāt*."
 %}
 
 <div class="notes-lexicales">
@@ -455,7 +455,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nansāhum ka-mā nasū</span></dt>
-<dd>jeu rhétorique sur la racine *n-s-y* (oublier). <strong>Précision méthodologique</strong> : cet « oubli » attribué à Allaah est la conséquence rétributive, exactement symétrique, de l'oubli des hommes eux-mêmes — non un oubli au sens d'une défaillance de mémoire (comparer *wa-mā kunnā ghāʾibīn*, S7:7).</dd>
+<dd>jeu rhétorique sur la racine *n-s-y* (oublier, laisser de côté ; rendue ici par « délaisser », comme en S9:67). <strong>Précision méthodologique</strong> : ce délaissement attribué à Allaah est la conséquence rétributive, exactement symétrique, du délaissement par les hommes eux-mêmes — non un oubli au sens d'une défaillance de mémoire (comparer *wa-mā kunnā ghāʾibīn*, S7:7).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">liqāʾa yawmihim hādhā</span></dt>

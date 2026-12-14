@@ -287,7 +287,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:162–163"
    ar="أَفَمَنِ ٱتَّبَعَ رِضْوَٰنَ ٱللَّهِ كَمَنۢ بَآءَ بِسَخَطٍ مِّنَ ٱللَّهِ وَمَأْوَىٰهُ جَهَنَّمُ ۚ وَبِئْسَ ٱلْمَصِيرُ ۝ هُمْ دَرَجَـٰتٌ عِندَ ٱللَّهِ ۗ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ"
    trl="A-fa-mani ttabaʿa riḍwāna llāhi ka-man bāʾa bi-sakhaṭin mina llāhi wa-maʾwāhu jahannam — wa-biʾsa l-maṣīr — hum darajātun ʿinda llāh — wa-llāhu baṣīrun bi-mā yaʿmalūn"
-   trad="Celui qui a suivi l'agrément d'Allaah est-il comparable à celui qui est revenu chargé d'un courroux d'Allaah, et dont le refuge est jahannam — quelle détestable destination ? Ils sont des degrés auprès d'Allaah — Allaah voit parfaitement ce qu'ils font."
+   trad="Celui qui a suivi l'agrément d'Allaah est-il comparable à celui qui est revenu chargé du *sakhaṭ* d'Allaah, et dont le refuge est jahannam — quelle détestable destination ? Ils sont des degrés auprès d'Allaah — Allaah voit parfaitement ce qu'ils font."
 %}
 
 {% include verset.html

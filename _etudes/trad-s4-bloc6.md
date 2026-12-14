@@ -71,7 +71,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:93"
    ar="وَمَن يَقْتُلْ مُؤْمِنًا مُّتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ خَالِدًا فِيهَا وَغَضِبَ اللَّهُ عَلَيْهِ وَلَعَنَهُ وَأَعَدَّ لَهُ عَذَابًا عَظِيمًا"
    trl="Wa-man yaqtul muʾminan mutaʿammidan fa-jazāʾuhu jahannamu khālidan fīhā wa-ghaḍiba llāhu ʿalayhi wa-laʿanahu wa-aʿadda lahu ʿadhāban ʿaẓīmā"
-   trad="Et quiconque tue un croyant intentionnellement (*mutaʿammidan*), sa rétribution est Jahannam, y demeurant fixement ; Allaah s'est courroucé contre lui, *[l'a éloigné](/etudes/trad-s4-bloc3/#laana)* (*laʿana*), et lui a préparé un châtiment immense."
+   trad="Et quiconque tue un croyant intentionnellement (*mutaʿammidan*), sa rétribution est Jahannam, y demeurant fixement ; le *ghaḍab* d'Allaah s'est abattu sur lui, *[l'a éloigné](/etudes/trad-s4-bloc3/#laana)* (*laʿana*), et lui a préparé un châtiment immense."
 %}
 
 <div class="notes-lexicales">

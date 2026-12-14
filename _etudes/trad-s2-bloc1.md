@@ -274,7 +274,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:14–16"
    ar="وَإِذَا لَقُوا الَّذِينَ آمَنُوا قَالُوا آمَنَّا وَإِذَا خَلَوْا إِلَىٰ شَيَاطِينِهِمْ قَالُوا إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِئُونَ ۝ اللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِي طُغْيَانِهِمْ يَعْمَهُونَ ۝ أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَت تِّجَارَتُهُمْ وَمَا كَانُوا مُهْتَدِينَ"
    trl="*Wa-idhā laqū lladhīna āmanū qālū āmannā wa-idhā khalaw ilā shayāṭīnihim qālū innā maʿakum innamā naḥnu mustahziʾūn · Allāhu yastahziʾu bihim wa-yamadduhum fī ṭughyānihim yaʿmahūn · Ulāʾika lladhīna shtarawu ḍ-ḍalālata bi-l-hudā fa-mā rabiḥat tijāratuhum wa-mā kānū muhtadīn*"
-   trad="Quand ils rencontrent ceux qui ont cru, ils disent : « Nous croyons » ; et quand ils se retrouvent seuls avec leurs *shayāṭīn*, ils disent : « Nous sommes avec vous — nous les raillons. » — Allaah les rend dérisoires et les prolonge dans leur *ṭughyān* — égarés sans repère. — Voilà ceux qui ont troqué le *hudā* contre la *[ḍalāla](/etudes/trad-s1-al-talab/#dalal)* : leur commerce n'a fait aucun profit."
+   trad="Quand ils rencontrent ceux qui ont cru, ils disent : « Nous croyons » ; et quand ils se retrouvent seuls avec leurs *shayāṭīn*, ils disent : « Nous sommes avec vous — nous les raillons. » — Allaah leur rétribue leur dérision et les prolonge dans leur *ṭughyān* — égarés sans repère. — Voilà ceux qui ont troqué le *hudā* contre la *[ḍalāla](/etudes/trad-s1-al-talab/#dalal)* : leur commerce n'a fait aucun profit."
 %}
 
 <div class="notes-lexicales">

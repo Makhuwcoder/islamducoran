@@ -246,7 +246,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:142"
    ar="إِنَّ الْمُنَافِقِينَ يُخَادِعُونَ اللَّهَ وَهُوَ خَادِعُهُمْ وَإِذَا قَامُوا إِلَى الصَّلَاةِ قَامُوا كُسَالَىٰ يُرَاءُونَ النَّاسَ وَلَا يَذْكُرُونَ اللَّهَ إِلَّا قَلِيلًا"
    trl="Inna l-munāfiqīna yukhādiʿūna llāha wa-huwa khādiʿuhum wa-idhā qāmū ila ṣ-ṣalāti qāmū kusālā yurāʾūna n-nāsa wa-lā yadhkurūna llāha illā qalīlā"
-   trad="Les *munāfiqūn* cherchent à tromper (*yukhādiʿūna*) Allaah, alors que c'est Lui qui les trompe. Et lorsqu'ils se lèvent pour la *ṣalāt*, ils se lèvent *[paresseusement](#kasal)* (*kusālā*), se donnant en spectacle aux gens (*yurāʾūna n-nās*), et ne se rappellent (*yadhkurūna*) Allaah que peu."
+   trad="Les *munāfiqūn* cherchent à tromper (*yukhādiʿūna*) Allaah, alors que leur tromperie se retourne contre eux (*khādiʿuhum*). Et lorsqu'ils se lèvent pour la *ṣalāt*, ils se lèvent *[paresseusement](#kasal)* (*kusālā*), se donnant en spectacle aux gens (*yurāʾūna n-nās*), et ne se rappellent (*yadhkurūna*) Allaah que peu."
 %}
 
 <div class="notes-lexicales">
@@ -258,7 +258,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yukhādiʿūna / khādiʿuhum</span></dt>
-<dd>racine <em>kh-d-ʿ</em> (tromper), à la forme III (chercher à tromper). Le texte emploie la même racine pour les deux sujets dans une construction en miroir : leur tentative retournée contre eux, sans que ce miroir suppose une identité de nature entre les deux actions — la forme grammaticale marque un retournement, non une symétrie de sens.</dd>
+<dd>racine <em>kh-d-ʿ</em> : au sens premier, cacher, dissimuler (Lisān al-ʿArab, Lane ; d'où <em>makhdaʿ</em>, la pièce cachée), puis montrer le contraire de ce que l'on cache. Forme III <em>yukhādiʿūna</em> : chercher à l'emporter par cette apparence. <em>Khādiʿuhum</em> : lu, avec al-Rāghib (<em>Mufradāt</em>, « les rétribuer par le retour de leur tromperie »), comme un retournement en miroir de leur propre manœuvre contre eux — non comme une ruse que l'on prêterait à Allaah. La traduction retient donc : leur tromperie se retourne contre eux.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yurāʾūna n-nās</span></dt>

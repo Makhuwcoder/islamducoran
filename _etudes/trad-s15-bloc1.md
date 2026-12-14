@@ -302,7 +302,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yastahziʾūn</span></dt>
-<dd>même racine que *yastahziʾu* (S2:14–15 : « Allaah les rend dérisoires », jamais « Se moque ») — mais emploi ici distinct : ce sont les gens qui se moquent des rusul, un sens ordinaire, humain, de la racine, sans aucune question méthodologique concernant Allaah.</dd>
+<dd>même racine que *yastahziʾu* (S2:14–15 : « Allaah leur rétribue leur dérision », jamais « Se moque ») — mais emploi ici distinct : ce sont les gens qui se moquent des rusul, un sens ordinaire, humain, de la racine, sans aucune question méthodologique concernant Allaah.</dd>
 </div>
 </dl>
 </div>
