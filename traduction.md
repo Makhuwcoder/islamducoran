@@ -804,6 +804,9 @@ permalink: /traduction/
     <optgroup label="Sourate 82 · Al-Infiṭār — S82:1–19 (complète)">
       <option value="/etudes/trad-s82-bloc1/">↓ Bloc I · S82:1–19 — ciel fendu · mers jaillies · âme instruite · création en juste proportion · gardiens nobles · Jour du dīn</option>
     </optgroup>
+    <optgroup label="Sourate 83 · Al-Muṭaffifīn — S83:1–36 (complète)">
+      <option value="/etudes/trad-s83-bloc1/">↓ Bloc unique · S83:1–36 — fraude sur la mesure · Sijjīn/ʿIlliyyūn · tenus à l'écart de leur Rabb · raḥīq scellé</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -897,6 +900,7 @@ permalink: /traduction/
     <option value="/sourate/80/">↓ Sourate 80 · ʿAbasa — S80:1–42 (complète)</option>
     <option value="/sourate/81/">↓ Sourate 81 · At-Takwīr — S81:1–29 (complète)</option>
     <option value="/sourate/82/">↓ Sourate 82 · Al-Infiṭār — S82:1–19 (complète)</option>
+    <option value="/sourate/83/">↓ Sourate 83 · Al-Muṭaffifīn — S83:1–36 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
