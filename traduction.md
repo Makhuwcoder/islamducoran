@@ -852,6 +852,9 @@ permalink: /traduction/
     <optgroup label="Sourate 98 · Al-Bayyina — S98:1–8 (complète)">
       <option value="/etudes/trad-s98-bloc1/">↓ Bloc I · S98:1–8 — al-bayyina · ahl al-kitāb et mushrikīn · ḥunafāʾ, ṣalāt, zakāt · khayr/shar al-bariyyah</option>
     </optgroup>
+    <optgroup label="Sourate 99 · Az-Zalzala — S99:1–8 (complète)">
+      <option value="/etudes/trad-s99-bloc1/">↓ Bloc unique · S99:1–8 — zalzala · ébranlement de la terre · athqāl mis au jour · awḥā à la terre · mithqāl dharra</option>
+    </optgroup>
   </select>
 
   <div class="trad-nav__row">
@@ -961,6 +964,7 @@ permalink: /traduction/
     <option value="/sourate/96/">↓ Sourate 96 · Al-ʿAlaq — S96:1–19 (complète)</option>
     <option value="/sourate/97/">↓ Sourate 97 · Al-Qadr — S97:1–5 (complète)</option>
     <option value="/sourate/98/">↓ Sourate 98 · Al-Bayyina — S98:1–8 (complète)</option>
+    <option value="/sourate/99/">↓ Sourate 99 · Az-Zalzala — S99:1–8 (complète)</option>
   </select>
 
   <div class="trad-nav__row">
