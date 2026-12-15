@@ -29,7 +29,8 @@ permalink: /etudes/
   {% assign edl = site.data.etude_downloads %}
   {% if edl and edl.size > 0 %}
   <section class="etude-dl no-print" aria-label="Téléchargements des études">
-    <h2 class="etude-dl__titre">⬇ Télécharger une étude <span class="etude-dl__tag">PDF · ebook EPUB — phase de test</span></h2>
+    <h2 class="etude-dl__titre">⬇ Télécharger une étude <span class="etude-dl__tag">PDF · ebook EPUB</span></h2>
+    <input type="search" id="etude-dl-filter" class="etude-dl__filter" placeholder="Filtrer : titre, catégorie…" aria-label="Filtrer les téléchargements">
     <div class="dl-list">
       {% for e in edl %}{% assign et = nil %}{% assign want = '/etudes/' | append: e.slug | append: '/' %}{% for x in site.etudes %}{% if x.url == want %}{% assign et = x %}{% endif %}{% endfor %}
       {% if et %}
@@ -42,6 +43,9 @@ permalink: /etudes/
       </div>
       {% endif %}{% endfor %}
     </div>
+    <script>
+    (function(){var i=document.getElementById("etude-dl-filter");if(!i)return;i.addEventListener("input",function(){var q=i.value.trim().toLowerCase();document.querySelectorAll(".etude-dl .dl-row").forEach(function(r){r.hidden=!!q&&r.textContent.toLowerCase().indexOf(q)<0;});});})();
+    </script>
   </section>
   {% endif %}
 
