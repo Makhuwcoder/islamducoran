@@ -6,18 +6,15 @@ jobs:
   probe:
     runs-on: ubuntu-24.04
     steps:
-      - name: Sonde 2
+      - name: Sonde 3
         run: |
           ID=wsC65b99JnTdUcpi
-          loc=$(curl -s -o /dev/null -w "%{redirect_url}" -A "Mozilla/5.0" "https://cloud.umami.is/share/$ID")
-          echo "::notice::redirection -> $loc"
-          curl -sL -A "Mozilla/5.0" "https://cloud.umami.is/share/$ID" -o /tmp/page.html -w "%{url_effective} %{http_code}\n"
-          echo "::notice::page $(wc -c < /tmp/page.html) octets ; scripts : $(grep -o '/_next/static/[^"]*\.js' /tmp/page.html | wc -l)"
-          for s in $(grep -o '/_next/static/[^"]*\.js' /tmp/page.html | sort -u); do
-            curl -s -A "Mozilla/5.0" "https://cloud.umami.is$s" -o /tmp/c.js
-            m=$(grep -o '.\{50\}share.\{70\}' /tmp/c.js | grep -i 'api\|token\|fetch\|slug' | head -4 | tr '\n' ' ')
-            [ -n "$m" ] && echo "::notice::$s :: $m"
+          for p in "/analytics/eu/api/share/$ID" "/analytics/eu/share/$ID" "/analytics/eu/api/heartbeat" "/analytics/eu/api/websites/share/$ID"; do
+            c=$(curl -s -o /tmp/o -w "%{http_code}" -A "Mozilla/5.0" "https://cloud.umami.is$p"); echo "::notice::$p -> $c $(head -c 300 /tmp/o | tr '\n' ' ')"
           done
-          for p in "/api/share/$ID/Islam-du-Coran" "/api/websites/share/$ID" "/api/share/website/$ID"; do
-            c=$(curl -s -o /tmp/o -w "%{http_code}" -A "Mozilla/5.0" "https://cloud.umami.is$p"); echo "::notice::$p -> $c $(head -c 150 /tmp/o | tr '\n' ' ')"
+          curl -s -A "Mozilla/5.0" "https://cloud.umami.is/analytics/eu/share/$ID" -o /tmp/page.html
+          for s in $(grep -o '/analytics/eu/_next/static/[^"]*\.js\|/_next/static/[^"]*\.js' /tmp/page.html | sort -u); do
+            curl -s -A "Mozilla/5.0" "https://cloud.umami.is$s" -o /tmp/c.js
+            m=$(grep -o '.\{60\}/share/.\{60\}\|.\{50\}api/share.\{50\}' /tmp/c.js | head -4 | tr '\n' ' ')
+            [ -n "$m" ] && echo "::notice::$s :: $m"
           done
