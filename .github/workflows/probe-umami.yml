@@ -6,15 +6,23 @@ jobs:
   probe:
     runs-on: ubuntu-24.04
     steps:
-      - name: Sonde 3
+      - name: Sonde 4
         run: |
-          ID=wsC65b99JnTdUcpi
-          for p in "/analytics/eu/api/share/$ID" "/analytics/eu/share/$ID" "/analytics/eu/api/heartbeat" "/analytics/eu/api/websites/share/$ID"; do
-            c=$(curl -s -o /tmp/o -w "%{http_code}" -A "Mozilla/5.0" "https://cloud.umami.is$p"); echo "::notice::$p -> $c $(head -c 300 /tmp/o | tr '\n' ' ')"
-          done
-          curl -s -A "Mozilla/5.0" "https://cloud.umami.is/analytics/eu/share/$ID" -o /tmp/page.html
-          for s in $(grep -o '/analytics/eu/_next/static/[^"]*\.js\|/_next/static/[^"]*\.js' /tmp/page.html | sort -u); do
-            curl -s -A "Mozilla/5.0" "https://cloud.umami.is$s" -o /tmp/c.js
-            m=$(grep -o '.\{60\}/share/.\{60\}\|.\{50\}api/share.\{50\}' /tmp/c.js | head -4 | tr '\n' ' ')
-            [ -n "$m" ] && echo "::notice::$s :: $m"
-          done
+          python3 - <<'PY'
+          import json, urllib.request, time
+          B="https://cloud.umami.is/analytics/eu"
+          def get(p, tok=None):
+              h={"User-Agent":"Mozilla/5.0"}
+              if tok: h["x-umami-share-token"]=tok
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(B+p,headers=h),timeout=30) as r: return r.status, r.read().decode()
+              except urllib.error.HTTPError as e: return e.code, e.read().decode()[:200]
+          s,b=get("/api/share/wsC65b99JnTdUcpi"); d=json.loads(b)
+          print("::notice::clés share:", {k:(type(v).__name__ if k in("token",) else v) for k,v in d.items() if k!="parameters"})
+          tok=d.get("token"); wid=d.get("websiteId") or d.get("entityId") or d.get("id")
+          now=int(time.time()*1000); q=f"startAt={now-30*86400000}&endAt={now}"
+          for p in (f"/api/websites/{wid}/stats?{q}", f"/api/websites/{wid}/pageviews?{q}&unit=day&timezone=Europe/Paris",
+                    f"/api/websites/{wid}/metrics?{q}&type=path&limit=5", f"/api/websites/{wid}/metrics?{q}&type=event",
+                    f"/api/websites/{wid}/event-data/values?{q}&event=Lecture&propertyName=document"):
+              c,t=get(p,tok); print("::notice::", p.split("?")[0], "->", c, t[:260].replace("\n"," "))
+          PY
