@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Récupère les statistiques publiques (lien de partage Umami) et écrit _data/frequentation.json.
 Ne fait jamais échouer le build : en cas d'erreur, la page affiche « données en cours de collecte »."""
-import json, re, sys, time, datetime, urllib.request, urllib.parse, yaml
+import json, re, sys, time, datetime, urllib.request, urllib.error, urllib.parse, yaml
 
 BASE = "https://cloud.umami.is"
 cfg = yaml.safe_load(open("_config.yml", encoding="utf8"))
@@ -13,8 +13,12 @@ if not SHARE:
 def get(path, token=None, **params):
     url = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     req = urllib.request.Request(url, headers={"User-Agent": "islamducoran-stats", **({"x-umami-share-token": token} if token else {})})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf8"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode("utf8"))
+    except urllib.error.HTTPError as e:
+        print("::warning::HTTP %s sur %s : %s" % (e.code, path, e.read()[:200].decode("utf8", "replace")))
+        raise
 
 def val(x):
     return x.get("value", 0) if isinstance(x, dict) else (x or 0)
@@ -22,13 +26,13 @@ def val(x):
 def safe(fn, default=None):
     try: return fn()
     except Exception as e:
-        print("  avertissement :", e); return default
+        print("::warning::échec appel : %s" % e); return default
 
 try:
     sh = get(f"/api/share/{SHARE}")
     wid, tok = sh["websiteId"], sh["token"]
 except Exception as e:
-    print("Lien de partage inaccessible :", e); sys.exit(0)
+    print("::warning::Lien de partage inaccessible : %s" % e); sys.exit(0)
 
 now = int(time.time() * 1000)
 day = 86400000
@@ -63,4 +67,4 @@ for key, days, unit in (("7j", 7, "day"), ("30j", 30, "day"), ("12m", 365, "mont
         "documents": rows[:10],
     }
 json.dump(data, open(OUT, "w", encoding="utf8"), ensure_ascii=False)
-print("écrit", OUT)
+print("::notice::écrit %s (visiteurs 30j = %s)" % (OUT, data["periodes"]["30j"]["visiteurs"]))
