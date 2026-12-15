@@ -46,6 +46,14 @@ layout: default
     </div>
   </header>
 
+  {% assign etude_dl = site.data.etude_downloads | where: "slug", page.slug | first %}
+  {% if etude_dl %}
+  <p class="etude-dlbar no-print">
+    <a class="dl-pill" href="{{ '/downloads/etude-' | append: page.slug | append: '.pdf' | relative_url }}" data-title="{{ page.title | escape }} (PDF)">▸ Lire le PDF</a>
+    <a class="dl-pill" href="{{ '/downloads/etude-' | append: page.slug | append: '.epub' | relative_url }}" data-title="{{ page.title | escape }} (ebook)">▸ Lire l'ebook</a>
+  </p>
+  {% endif %}
+
   <!-- ── TABLE DES MATIÈRES (auto si définie) ── -->
   {% if page.toc %}
   <nav class="toc" aria-label="Table des matières">
