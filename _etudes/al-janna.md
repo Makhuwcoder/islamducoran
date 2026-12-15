@@ -31,7 +31,7 @@ Elle est le prolongement de [Les événements du Jour dernier](/etudes/evenement
 | L'état des morts avant le Jour : *marqad*, *barzakh* | [Amwāt, aḥyāʾ, barzakh](/etudes/amwat-ahyaa-barzakh/) |
 | La séparation, le Livre, la balance, les trois *azwāj* de S.56 | [Les événements du Jour dernier](/etudes/evenements-jour-dernier/) |
 
-L'étude suivante traitera d'an-Nār.
+Le pendant, le Feu, est traité dans [An-Nār](/etudes/an-nar/).
 
 ---
 
@@ -557,7 +557,7 @@ Le verset 11:108 contient la clause *illā mā shāʾa rabbuka* (« sauf ce que 
 4. **Ce qui est dit « plus grand encore » que les jardins** est un *riḍwān* venant d'Allaah (9:72) — non une chose de la liste.
 5. **Le texte laisse ouvert** : la nature de ce que les mots désignent, le rapport de la janna d'Ādam au Jardin promis, la chronologie entre l'entrée « à la mort » et au Jour, la lecture de 35:32–33, la modalité du regard (75:23).
 
-L'étude suivante — *an-Nār* — reprendra la même méthode à partir de la même séparation.
+Le pendant — [*an-Nār*](/etudes/an-nar/) — reprend la même méthode à partir de la même séparation.
 
 <div class="declaration">
   <span class="declaration__label">Note épistémologique finale</span>
