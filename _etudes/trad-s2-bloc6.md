@@ -543,7 +543,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:174"
    ar="إِنَّ ٱلَّذِينَ يَكْتُمُونَ مَآ أَنزَلَ ٱللَّهُ مِنَ ٱلْكِتَٰبِ وَيَشْتَرُونَ بِهِۦ ثَمَنًا قَلِيلًا ۙ أُو۟لَٰٓئِكَ مَا يَأْكُلُونَ فِى بُطُونِهِمْ إِلَّا ٱلنَّارَ وَلَا يُكَلِّمُهُمُ ٱللَّهُ يَوْمَ ٱلْقِيَٰمَةِ وَلَا يُزَكِّيهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ"
    trl="Inna lladhīna yaktumūna mā anzala llāhu mina l-kitābi wa-yashtarūna bihi thamanan qalīlan — ulāʾika mā yaʾkulūna fī buṭūnihim illā l-nāra wa-lā yukallimuhumu llāhu yawma l-qiyāmati wa-lā yuzakkīhim wa-lahum ʿadhābun alīm"
-   trad="Ceux qui dissimulent ce qu'Allaah a fait descendre du Kitāb, et en font commerce pour un prix dérisoire — ceux-là ne mangent dans leurs ventres que le feu, et Allaah ne leur parlera pas au Jour de la résurrection, ne les purifiera pas, et pour eux un ʿadhāb douloureux."
+   trad="Ceux qui dissimulent ce qu'Allaah a fait descendre du Kitāb, et en font commerce pour un prix dérisoire — ceux-là ne mangent dans leurs ventres que le feu. Aucune communication d'Allaah ne leur parviendra au Jour de la résurrection, aucune purification ne leur sera accordée, et pour eux un ʿadhāb douloureux."
 %}
 
 <div class="notes-lexicales">
@@ -559,7 +559,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">لَا يُزَكِّيهِمْ</span><span class="lex-trl">lā yuzakkīhim</span></dt>
-<dd>racine z-k-w : purifier, faire croître dans la pureté. Trois négations cumulatives structurent le verset : pas de parole, pas de purification, un ʿadhāb — chacune retire une forme de relation.</dd>
+<dd>racine z-k-w : purifier, faire croître dans la pureté. Trois privations structurent le verset : pas de communication, pas de purification, un ʿadhāb — chacune retire une forme de relation.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-ar">وَلَا يُكَلِّمُهُمُ ٱللَّهُ</span><span class="lex-trl">wa-lā yukallimuhumu llāh</span></dt>
+<dd>racine k-l-m, forme II (<em>kallama</em>) : acte de communication à l'adresse d'un destinataire. 42:51 donne les modalités du <em>taklīm</em> divin (révélation, derrière un voile, par un messager) : on traduit la fonction de l'acte, « aucune communication d'Allaah ne leur parviendra », sans représentation vocale. Voir l'<a href="/etudes/kallama-yanzuru-yuzakki/">étude dédiée</a>.</dd>
 </div>
 </dl>
 </div>
