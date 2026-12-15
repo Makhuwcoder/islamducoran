@@ -26,6 +26,25 @@ permalink: /etudes/
     <div id="search-results"></div>
   </div>
 
+  {% assign edl = site.data.etude_downloads %}
+  {% if edl and edl.size > 0 %}
+  <section class="etude-dl no-print" aria-label="Téléchargements des études">
+    <h2 class="etude-dl__titre">⬇ Télécharger une étude <span class="etude-dl__tag">PDF · ebook EPUB — phase de test</span></h2>
+    <div class="dl-list">
+      {% for e in edl %}{% assign et = nil %}{% assign want = '/etudes/' | append: e.slug | append: '/' %}{% for x in site.etudes %}{% if x.url == want %}{% assign et = x %}{% endif %}{% endfor %}
+      {% if et %}
+      <div class="dl-row">
+        <div class="dl-row__id"><span class="sourate-card__txt"><span class="sourate-card__nom"><a href="{{ et.url | relative_url }}">{{ et.title }}</a></span>{% if et.categorie %}<span class="sourate-card__sub">{{ et.categorie }}</span>{% endif %}</span></div>
+        <div class="dl-row__btns">
+          <a class="dl-pill" href="{{ '/downloads/etude-' | append: e.slug | append: '.pdf' | relative_url }}" download>⬇ PDF</a>
+          <a class="dl-pill" href="{{ '/downloads/etude-' | append: e.slug | append: '.epub' | relative_url }}" download>⬇ Ebook EPUB</a>
+        </div>
+      </div>
+      {% endif %}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <!-- ═══ NAVIGATION DEUX NIVEAUX ═══ -->
   <div class="filter-wrap" id="filter-bar">
     <div class="filter-row">

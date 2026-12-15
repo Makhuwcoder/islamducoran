@@ -7,6 +7,8 @@ from bs4 import BeautifulSoup
 SITE = '_site'; OUT = f'{SITE}/downloads'; PORT = 8123
 os.makedirs(OUT, exist_ok=True)
 dl = yaml.safe_load(open('_data/downloads.yml'))
+ET = yaml.safe_load(open('_data/etude_downloads.yml')) if os.path.exists('_data/etude_downloads.yml') else []
+ET = [e['slug'] if isinstance(e, dict) else e for e in (ET or [])]
 H = functools.partial(http.server.SimpleHTTPRequestHandler, directory=SITE)
 H.log_message = lambda *a, **k: None
 class S(socketserver.ThreadingTCPServer): allow_reuse_address = True
@@ -38,6 +40,7 @@ for k, d in dl.items():
     n = k[1:]
     jobs += [(f'/sourate/{n}/', d['texte']), (f'/blocs/{n}/', d['etude'])]
     jobs += [(b['url'], b['file']) for b in d['blocs']]
+jobs += [(f'/etudes/{sl}/', f'etude-{sl}.pdf') for sl in ET]
 t = time.time()
 with ThreadPoolExecutor(4) as ex: res = list(ex.map(lambda j: pdf(*j), jobs))
 print(f'{sum(res)}/{len(jobs)} PDF en {time.time()-t:.0f}s')
@@ -94,3 +97,47 @@ subprocess.run(['pandoc', '/tmp/kitab.html', '-f', 'html', '-o', f'{OUT}/kitab.e
                 '--metadata', 'lang=fr', '--metadata', 'publisher=islamducoran.fr'], check=True)
 print('EPUB', os.path.getsize(f'{OUT}/kitab.epub'), 'police arabe:', bool(fonts))
 for f in sorted(os.listdir(OUT)): print(f, os.path.getsize(f'{OUT}/{f}'))
+
+# ---- EPUB des études ----
+extra_css = """
+.callout{margin:1em 0;padding:.6em .9em;border-left:3px solid #a07820;background:#f3ead8;page-break-inside:avoid}
+.callout__label{display:block;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;font-weight:bold;color:#6b4e0f;margin-bottom:.3em}
+.callout p{margin:.3em 0}
+h2{font-size:1.25em;color:#6b4e0f;border-bottom:1px solid #d8cdb0;padding-bottom:.2em;margin-top:1.6em}
+h3{font-size:1.08em;color:#4a3418}
+table{border-collapse:collapse;width:100%;font-size:.88em;margin:1em 0}
+th,td{border:1px solid #cdbf9f;padding:.3em .5em;text-align:left;vertical-align:top}
+th{background:#eadfc6}
+.declaration{border:1px solid #cdbf9f;padding:.6em .9em;font-size:.9em;margin:1em 0}
+.declaration__label{display:block;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;font-weight:bold;color:#6b4e0f}
+h1.etude{font-size:1.6em;text-align:center;color:#6b4e0f;margin:1em 0 .2em}
+p.sous{text-align:center}
+"""
+def to_public(soup):
+    for a in soup.find_all('a', href=True):
+        h = a['href']
+        if h.startswith('/'): a['href'] = PUBLIC + h
+        elif h.startswith('#'): a.unwrap()
+for sl in ET:
+    p = f'{SITE}/etudes/{sl}/index.html'
+    if not os.path.exists(p): print('étude introuvable', sl); continue
+    soup = BeautifulSoup(open(p, encoding='utf-8'), 'html.parser')
+    h1 = soup.select_one('h1.page-header__title'); sub = soup.select_one('.page-header__subtitle'); body = soup.select_one('.etude-corps')
+    if not body: continue
+    for x in body.select('.verset__audio, .verset__bridge, .verset__notes, .audio-block, script, style, .no-print'): x.decompose()
+    for x in body.find_all(id=True): del x['id']
+    to_public(body)
+    title = h1.get_text(strip=True) if h1 else sl
+    cat = soup.select_one('.page-header__categorie')
+    head = (f'<h1 class="etude">{title}</h1>' + (f'<p class="sous">{sub.get_text(strip=True)}</p>' if sub else '') +
+            f'<p class="meta" style="text-align:center">{cat.get_text(strip=True) if cat else ""} — Dit / Non-dit / Inférence · Sans tafsīr · Sans ḥadīth</p>')
+    foot = f'<hr/><p class="meta">Version en ligne : <a href="{PUBLIC}/etudes/{sl}/">islamducoran.fr/etudes/{sl}/</a></p>'
+    open('/tmp/etude.html', 'w', encoding='utf-8').write('<html lang="fr"><body>' + head + body.decode_contents() + foot + '</body></html>')
+    open('/tmp/etude.css', 'w').write(open('/tmp/kitab.css').read() + extra_css)
+    subprocess.run(['pandoc', '/tmp/etude.html', '-f', 'html', '-o', f'{OUT}/etude-{sl}.epub', '--toc', '--toc-depth=2',
+                    '--css=/tmp/etude.css', '--epub-cover-image=/tmp/logo.jpg', *embed,
+                    '--metadata', f'title={title}', '--metadata', 'author=islamducoran.fr',
+                    '--metadata', 'lang=fr', '--metadata', 'publisher=islamducoran.fr'], check=True)
+    print('EPUB étude', sl, os.path.getsize(f'{OUT}/etude-{sl}.epub'))
+for f in sorted(os.listdir(OUT)):
+    if f.startswith('etude-'): print(f, os.path.getsize(f'{OUT}/{f}'))
