@@ -2641,3 +2641,20 @@ details.etude-dl[open] > summary.etude-dl__titre { margin-bottom: .5rem; }
 .tdd__grp { position: sticky; top: 0; padding: .45rem .9rem; font-family: var(--font-titre); font-size: .82rem; font-weight: 700; letter-spacing: .04em; color: #4a3200; background: #e3c46a; border-left: 4px solid #9a7324; }
 .tdd__opt { padding: .45rem .9rem .45rem 1.4rem; font-size: 1rem; color: var(--texte); cursor: pointer; border-bottom: 1px solid var(--bg5); }
 .tdd__opt:hover { background: rgba(201,168,76,.3); }
+
+/* ── Abonnement et nouveautés ── */
+.abo { max-width: 760px; margin: 0 auto 1.4rem; padding: 1rem 1.2rem; background: rgba(201,168,76,.14); border: 1px solid var(--or2); border-radius: 8px; text-align: left; }
+.abo__titre { font-family: var(--font-titre); font-size: 1rem; letter-spacing: .06em; color: #3a2808; margin-bottom: .3rem; }
+.abo__txt { margin: 0 0 .6rem; font-size: 1rem; }
+.abo__form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.abo__lab { position: absolute; left: -9999px; }
+.abo__in { flex: 1 1 240px; min-height: 44px; padding: 0 .8rem; font-size: 1rem; background: var(--bg); border: 1px solid var(--bg5); border-radius: 6px; color: var(--texte); }
+.abo__btn { min-height: 44px; padding: 0 1.4rem; font-family: var(--font-titre); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: var(--or2); border: 0; border-radius: 6px; cursor: pointer; }
+.abo__rgpd { flex-basis: 100%; margin: 0; font-size: .85rem; color: var(--texte3); }
+.nouv { list-style: none; padding: 0; margin: 1rem 0; }
+.nouv__item { padding: .7rem 0; border-bottom: 1px solid var(--bg5); font-size: 1rem; }
+.nouv__date { color: var(--texte3); margin-right: .5rem; }
+.nouv__type { font-family: var(--font-titre); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; padding: .1rem .5rem; border-radius: 3px; color: #fff; background: var(--or2); margin-right: .4rem; }
+.nouv__type--correction { background: #8a3b1d; }
+.nouv__type--modification { background: #1f5a4a; }
+.nouv__res { display: block; margin-top: .2rem; font-size: .95rem; color: var(--texte3); }

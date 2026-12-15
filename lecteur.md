@@ -31,9 +31,12 @@ sitemap: false
   function fail(s){msg.hidden=false;msg.textContent=s;}
   if(!/^\/downloads\/[A-Za-z0-9._-]+\.(pdf|epub)$/i.test(f)){fail("Document introuvable. Retournez à la page précédente.");return;}
   var isPdf=/\.pdf$/i.test(f);
+  var docName=(t||f.split('/').pop());
+  if(window.idcTrack) idcTrack('Lecture',{document:docName,format:isPdf?'PDF':'EPUB'});
   document.getElementById('lec-titre').textContent=t||f.split('/').pop();
   document.title=(t||'Lecteur')+' — islamducoran.fr';
   var dl=document.getElementById('lec-dl'); dl.href=f; dl.setAttribute('download',f.split('/').pop());
+  dl.addEventListener('click',function(){if(window.idcTrack) idcTrack('Telechargement',{document:docName,format:isPdf?'PDF':'EPUB'});});
   dl.textContent=isPdf?'⬇ Télécharger le PDF sur mon appareil':'⬇ Télécharger l\'EPUB sur mon appareil';
   function load(src){return new Promise(function(ok,ko){var s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=function(){ko(new Error(src));};document.head.appendChild(s);});}
   if(isPdf){

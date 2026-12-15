@@ -1,0 +1,22 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
+  <title>Nouveautés — islamducoran.fr</title>
+  <subtitle>Ajouts, corrections et modifications</subtitle>
+  <link href="{{ '/nouveautes.xml' | absolute_url }}" rel="self"/>
+  <link href="{{ '/nouveautes/' | absolute_url }}"/>
+  <id>{{ '/nouveautes/' | absolute_url }}</id>
+  <updated>{{ site.data.nouveautes[0].date | date_to_xmlschema }}</updated>
+  {% for n in site.data.nouveautes limit: 50 %}
+  <entry>
+    <title>[{{ n.type | capitalize }}] {{ n.titre | xml_escape }}</title>
+    <link href="{{ n.url | absolute_url }}"/>
+    <id>{{ n.url | absolute_url }}#{{ n.date }}</id>
+    <updated>{{ n.date | date_to_xmlschema }}</updated>
+    <summary>{{ n.resume | xml_escape }}</summary>
+  </entry>
+  {% endfor %}
+</feed>
