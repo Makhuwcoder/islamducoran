@@ -253,7 +253,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yaghfirū li-lladhīna lā yarjūna ayyāma llāh</span></dt>
-<dd>voir les deux callouts ci-dessus.</dd>
+<dd>voir les deux encadrés ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man ʿamila ṣāliḥan fa-li-nafsihi wa-man asāʾa fa-ʿalayhā</span></dt>
@@ -293,7 +293,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">baghyan baynahum</span></dt>
-<dd>racine *b-gh-y* : la transgression, l'excès qui dépasse la mesure due, souvent par rivalité ou convoitise entre pairs — voir le callout ci-dessus.</dd>
+<dd>racine *b-gh-y* : la transgression, l'excès qui dépasse la mesure due, souvent par rivalité ou convoitise entre pairs — voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿalā sharīʿatin mina l-amri</span></dt>
-<dd>voir le callout ci-dessus. *Al-amr* conservé en translittération — la même retenue méthodologique que pour *ʿinda* : une référence d'autorité, non spatialisée.</dd>
+<dd>voir l'encadré ci-dessus. *Al-amr* conservé en translittération — la même retenue méthodologique que pour *ʿinda* : une référence d'autorité, non spatialisée.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ahwāʾa lladhīna lā yaʿlamūn</span></dt>
@@ -412,11 +412,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ittakhadha ilāhahu hawāhu</span></dt>
-<dd>voir le callout ci-dessus. Précédent exact S25:43 ; structure apparentée S28:50, où la même racine *h-w-y* est opposée terme à terme au fait d'agir « avec une guidance venant d'Allaah ».</dd>
+<dd>voir l'encadré ci-dessus. Précédent exact S25:43 ; structure apparentée S28:50, où la même racine *h-w-y* est opposée terme à terme au fait d'agir « avec une guidance venant d'Allaah ».</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aḑallahu llāhu ʿalā ʿilmin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khatama ʿalā samʿihi wa-qalbihi wa-jaʿala ʿalā baṣarihi ghishāwatan</span></dt>
@@ -452,7 +452,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā lahum bi-dhālika min ʿilmin in hum illā yaẕunnūn</span></dt>
-<dd>voir le callout ci-dessus. Racine *ẕ-n-n* : la conjecture, l'opinion non fondée sur un savoir établi — opposée terme à terme, dans tout ce Bloc, à *yūqinūn* (S45:3/4/20, savoir avec pleine certitude).</dd>
+<dd>voir l'encadré ci-dessus. Racine *ẕ-n-n* : la conjecture, l'opinion non fondée sur un savoir établi — opposée terme à terme, dans tout ce Bloc, à *yūqinūn* (S45:3/4/20, savoir avec pleine certitude).</dd>
 </div>
 </dl>
 </div>
@@ -501,7 +501,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jāthiyatan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kitābihā</span></dt>
@@ -583,7 +583,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nansākum kamā nasītum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-lā hum yustaʿtabūn</span></dt>
@@ -615,7 +615,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-lahu l-kibriyāʾu fi s-samāwāti wa-l-arḑi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿazīzu l-ḥakīm</span></dt>

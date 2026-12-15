@@ -136,7 +136,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min baʿdi mā tabayyana lahum</span></dt>
-<dd>racine *b-y-n* (devenir clair, manifeste) — <strong>Dit</strong> : l'interdiction est explicitement conditionnée à une clarté acquise (le sort de ces personnes comme *aṣḥāb al-jaḥīm*), non posée dans l'absolu avant cette clarté — voir le callout de méthode ci-dessus, et S9:114 qui applique ce même principe à Ibrāhīm.</dd>
+<dd>racine *b-y-n* (devenir clair, manifeste) — <strong>Dit</strong> : l'interdiction est explicitement conditionnée à une clarté acquise (le sort de ces personnes comme *aṣḥāb al-jaḥīm*), non posée dans l'absolu avant cette clarté — voir l'encadré de méthode ci-dessus, et S9:114 qui applique ce même principe à Ibrāhīm.</dd>
 </div>
 </dl>
 </div>
@@ -157,7 +157,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿan mawʿidatin waʿadahā iyyāhu</span></dt>
-<dd>racine *w-ʿ-d* — <strong>Non-dit</strong> : ni la teneur ni les circonstances de cette promesse ne sont précisées par ce seul verset. Voir le callout de méthode ci-dessus.</dd>
+<dd>racine *w-ʿ-d* — <strong>Non-dit</strong> : ni la teneur ni les circonstances de cette promesse ne sont précisées par ce seul verset. Voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tabarraʾa minhu</span></dt>

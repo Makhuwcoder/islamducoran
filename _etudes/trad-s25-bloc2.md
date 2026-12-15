@@ -532,7 +532,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="matar-sau-s25">
 <dt><span class="lex-trl">maṭara s-sawʾ</span></dt>
-<dd>voir le callout ci-dessus. *Sawʾ*, racine *s-w-ʾ*, largement établie : le mal, le malheur — ici qualifiant la pluie elle-même, une pluie de malheur plutôt que de bienfait.</dd>
+<dd>voir l'encadré ci-dessus. *Sawʾ*, racine *s-w-ʾ*, largement établie : le mal, le malheur — ici qualifiant la pluie elle-même, une pluie de malheur plutôt que de bienfait.</dd>
 </div>
 <div class="lex-entree" id="nushur-2-s25">
 <dt><span class="lex-trl">lā yarjūna nushūrā</span></dt>

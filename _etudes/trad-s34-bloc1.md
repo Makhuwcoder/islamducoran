@@ -390,7 +390,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tamathil-s34">
 <dt><span class="lex-trl">tamāthīla</span></dt>
-<dd>voir le callout de prudence ci-dessus.</dd>
+<dd>voir l'encadré de prudence ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jifānin ka-l-jawābi</span></dt>
@@ -434,7 +434,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kharra</span></dt>
-<dd>racine *kh-r-r* : s'effondrer, tomber d'un coup. Voir le callout ci-dessus.</dd>
+<dd>racine *kh-r-r* : s'effondrer, tomber d'un coup. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tabayyanati l-jinnu</span></dt>
@@ -493,7 +493,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">sayla l-ʿarimi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khamt-athl-sidr-s34">
 <dt><span class="lex-trl">ukulin khamṭin wa-athlin wa-shayʾin min sidrin qalīl</span></dt>
@@ -677,7 +677,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fuzziʿa ʿan qulūbihim</span></dt>
-<dd>racine *f-z-ʿ*, forme passive : être saisi d'effroi, puis en être délivré. Voir le callout ci-dessus.</dd>
+<dd>racine *f-z-ʿ*, forme passive : être saisi d'effroi, puis en être délivré. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="aliyy-kabir-s34">
 <dt><span class="lex-trl">al-ʿaliyyu l-kabīr</span></dt>

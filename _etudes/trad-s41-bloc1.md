@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — Sourate 41 (Fuṣṣilat), S41:1–32.** Sept mouvements. D'abord l'exorde : les lettres séparées, un Kitāb détaillé (*fuṣṣilat āyātuhu*) en *qurʾān* arabe, le voile posé par les dénégateurs entre eux et le *rasūl* (S41:1–5). Puis la mission — « je ne suis qu'un être humain comme vous » —, le reproche fait à qui ne donne pas la *zakāt* et ne croit pas à l'Ultime, la récompense sans fin promise aux croyants (S41:6–8). Puis la séquence de la création — la terre en deux jours, les montagnes et la répartition des subsistances en quatre jours, puis le *samāʾ*, *dukhān* à l'origine, mené à son achèvement en sept *samāwāt* en deux jours (S41:9–12). Puis l'avertissement du sort d'ʿĀd et de Thamūd, et le salut de ceux qui ont cru (S41:13–18). Puis le Jour où les ennemis d'Allaah seront rassemblés, le témoignage de leur ouïe, de leur vue et de leurs peaux (*julūd*), et l'assomption erronée qui causa leur perte (S41:19–23). Puis le sort scellé des dénégateurs, les compagnons (*quranāʾ*) qui leur furent assignés, et l'ordre donné entre eux de ne pas écouter ce *qurʾān* (S41:24–28). Enfin, le vœu de vengeance des dénégateurs contre qui les a égarés, et la clôture sur ceux qui ont dit « notre Rabb est Allaah » puis s'y sont tenus droit — l'accueil des *malāʾika* et le *nuzul* promis (S41:29–32).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode.** Ce Bloc rencontre, en S41:9–12, l'énoncé le plus détaillé de tout le Qurʾān sur le compte des « jours » de la création — un point qui pose une question arithmétique propre au texte lui-même, distincte de toute question théologique, et qui est signalée sans être arbitrairement tranchée (voir le callout dédié). Il rencontre également, en S41:19–23, une scène déjà approchée par construction voisine (S36:65, Bloc III : le scellement des bouches et le témoignage des mains et des pieds) — ce Bloc en marque les similitudes et les différences sans fusionner les deux scènes.
+**Avertissement de méthode.** Ce Bloc rencontre, en S41:9–12, l'énoncé le plus détaillé de tout le Qurʾān sur le compte des « jours » de la création — un point qui pose une question arithmétique propre au texte lui-même, distincte de toute question théologique, et qui est signalée sans être arbitrairement tranchée (voir l'encadré dédié). Il rencontre également, en S41:19–23, une scène déjà approchée par construction voisine (S36:65, Bloc III : le scellement des bouches et le témoignage des mains et des pieds) — ce Bloc en marque les similitudes et les différences sans fusionner les deux scènes.
 
 ### Sommaire du bloc
 
@@ -136,7 +136,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">innamā anā basharun mithlukum … ilāhun wāḥidun</span></dt>
-<dd>voir le callout ci-dessus et S18:110.</dd>
+<dd>voir l'encadré ci-dessus et S18:110.</dd>
 </div>
 <div class="lex-entree" id="fastaqimu-s41">
 <dt><span class="lex-trl">fa-staqīmū ilayhi</span></dt>
@@ -210,7 +210,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fī yawmayni</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="andad-s41">
 <dt><span class="lex-trl">andādan</span></dt>
@@ -245,7 +245,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sawāʾan li-s-sāʾilīn</span></dt>
-<dd>voir le callout ci-dessus pour la portée de cette clause dans la question arithmétique posée par ce passage.</dd>
+<dd>voir l'encadré ci-dessus pour la portée de cette clause dans la question arithmétique posée par ce passage.</dd>
 </div>
 </dl>
 </div>
@@ -272,7 +272,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="istawa-sama-s41">
 <dt><span class="lex-trl">istawā ilā s-samāʾi</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dukhan-s41">
 <dt><span class="lex-trl">dukhān</span></dt>
@@ -280,7 +280,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ītiyā ṭawʿan aw karhan … qālatā ataynā ṭāʾiʿīn</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -303,7 +303,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="sab-samawat-s41">
 <dt><span class="lex-trl">sabʿa samāwātin … fī yawmayni</span></dt>
-<dd>voir le premier callout du verset précédent pour la translittération de *samāwāt*, et le callout en tête de cette section pour la question arithmétique du total des jours.</dd>
+<dd>voir le premier encadré du verset précédent pour la translittération de *samāwāt*, et l'encadré en tête de cette section pour la question arithmétique du total des jours.</dd>
 </div>
 <div class="lex-entree" id="awha-amraha-s41">
 <dt><span class="lex-trl">awḥā fī kulli samāʾin amrahā</span></dt>
@@ -493,7 +493,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="julud-s41">
 <dt><span class="lex-trl">samʿuhum wa-abṣāruhum wa-julūduhum</span></dt>
-<dd>voir le callout ci-dessus. *Julūd*, racine *j-l-d* : la peau prise comme surface extérieure du corps — première occurrence développée de cette racine appliquée au témoignage.</dd>
+<dd>voir l'encadré ci-dessus. *Julūd*, racine *j-l-d* : la peau prise comme surface extérieure du corps — première occurrence développée de cette racine appliquée au témoignage.</dd>
 </div>
 </dl>
 </div>
@@ -514,7 +514,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="antaqa-s41">
 <dt><span class="lex-trl">anṭaqanā llāhu lladhī anṭaqa kulla shayʾin</span></dt>
-<dd>racine *n-ṭ-q* : faire sortir une parole articulée, intelligible — distincte de *qāla* (dire), plus générale. Première occurrence développée de cette racine. **Dit** : le texte affirme ici, sans restriction, qu'Allaah fait parler « toute chose » (*kulla shayʾin*) — voir le callout du verset S41:11 (ce Bloc) pour la portée, non décisive à elle seule, de ce rapprochement avec la parole déjà attribuée à la terre et au *samāʾ*. **Non-dit** : ce seul verset ne précise pas davantage la nature de cette parole lorsqu'elle est attribuée à ce qui n'est pas, par ailleurs, désigné comme doué de raison.</dd>
+<dd>racine *n-ṭ-q* : faire sortir une parole articulée, intelligible — distincte de *qāla* (dire), plus générale. Première occurrence développée de cette racine. **Dit** : le texte affirme ici, sans restriction, qu'Allaah fait parler « toute chose » (*kulla shayʾin*) — voir l'encadré du verset S41:11 (ce Bloc) pour la portée, non décisive à elle seule, de ce rapprochement avec la parole déjà attribuée à la terre et au *samāʾ*. **Non-dit** : ce seul verset ne précise pas davantage la nature de cette parole lorsqu'elle est attribuée à ce qui n'est pas, par ailleurs, désigné comme doué de raison.</dd>
 </div>
 </dl>
 </div>
@@ -584,7 +584,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qayyadna-quranaa-s41">
 <dt><span class="lex-trl">qayyaḑnā lahum quranāʾa</span></dt>
-<dd>voir le callout ci-dessus. *Qayyaḑa*, racine *q-y-ḑ* : destiner, faire advenir une chose à une autre comme résultat d'un enchaînement. *Qarīn*, racine *q-r-n* : ce qui est étroitement associé, accouplé à une autre chose. Première occurrence développée de ces deux racines dans ce sens précis.</dd>
+<dd>voir l'encadré ci-dessus. *Qayyaḑa*, racine *q-y-ḑ* : destiner, faire advenir une chose à une autre comme résultat d'un enchaînement. *Qarīn*, racine *q-r-n* : ce qui est étroitement associé, accouplé à une autre chose. Première occurrence développée de ces deux racines dans ce sens précis.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā bayna aydīhim wa-mā khalfahum</span></dt>
@@ -655,7 +655,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">arinā lladhayni aḑallānā mina l-jinni wa-l-insi</span></dt>
-<dd>voir le callout de S41:25 (ce Bloc) pour le rapprochement, non décisif, avec les *quranāʾ* du *jinn* et des humains assignés plus haut dans ce même Bloc. **Dit** : ce vœu de vengeance reporte explicitement une part de responsabilité sur des tiers nommément désignés (égareurs du *jinn* et des humains) — **non-dit**, ce seul verset ne précise pas si ce transfert de responsabilité est validé ou simplement rapporté comme la parole, non corrigée à cet endroit, de ceux qui la prononcent.</dd>
+<dd>voir l'encadré de S41:25 (ce Bloc) pour le rapprochement, non décisif, avec les *quranāʾ* du *jinn* et des humains assignés plus haut dans ce même Bloc. **Dit** : ce vœu de vengeance reporte explicitement une part de responsabilité sur des tiers nommément désignés (égareurs du *jinn* et des humains) — **non-dit**, ce seul verset ne précise pas si ce transfert de responsabilité est validé ou simplement rapporté comme la parole, non corrigée à cet endroit, de ceux qui la prononcent.</dd>
 </div>
 </dl>
 </div>
@@ -683,7 +683,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tatanazzalu-s41">
 <dt><span class="lex-trl">tatanazzalu ʿalayhimu l-malāʾikatu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -710,7 +710,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="nuzul-s41">
 <dt><span class="lex-trl">nuzulan</span></dt>
-<dd>voir le second callout ci-dessus pour le jeu de racine avec *Tanzīl* et *tatanazzalu*. *Nuzul*, racine *n-z-l* : l'accueil, la provision offerte au nouvel arrivant dès sa descente — première occurrence développée de ce substantif précis.</dd>
+<dd>voir le second encadré ci-dessus pour le jeu de racine avec *Tanzīl* et *tatanazzalu*. *Nuzul*, racine *n-z-l* : l'accueil, la provision offerte au nouvel arrivant dès sa descente — première occurrence développée de ce substantif précis.</dd>
 </div>
 </dl>
 </div>

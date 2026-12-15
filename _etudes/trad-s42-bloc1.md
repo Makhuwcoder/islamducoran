@@ -288,7 +288,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="laysa-ka-mithlihi-s42-11">
 <dt><span class="lex-trl">laysa ka-mithlihi shayʾun</span></dt>
-<dd>voir le callout ci-dessus. Construction en double effacement de ressemblance : la négation porte d'abord sur le fait d'avoir « comme Son pareil » quoi que ce soit, puis cette impossibilité est étendue à « aucune chose » prise dans son ensemble — non une simple affirmation que « rien ne Lui ressemble exactement », mais que la catégorie même de la ressemblance ne s'applique pas à Lui.</dd>
+<dd>voir l'encadré ci-dessus. Construction en double effacement de ressemblance : la négation porte d'abord sur le fait d'avoir « comme Son pareil » quoi que ce soit, puis cette impossibilité est étendue à « aucune chose » prise dans son ensemble — non une simple affirmation que « rien ne Lui ressemble exactement », mais que la catégorie même de la ressemblance ne s'applique pas à Lui.</dd>
 </div>
 <div class="lex-entree" id="sami-basir-s42-11">
 <dt><span class="lex-trl">wa huwa s-samīʿu l-baṣīr</span></dt>
@@ -563,7 +563,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mawadda-qurba-s42-23">
 <dt><span class="lex-trl">illā l-mawaddata fi l-qurbā</span></dt>
-<dd>voir le callout ci-dessus pour les trois lectures possibles, aucune tranchée.</dd>
+<dd>voir l'encadré ci-dessus pour les trois lectures possibles, aucune tranchée.</dd>
 </div>
 <div class="lex-entree" id="ghafur-shakur-s42-23">
 <dt><span class="lex-trl">inna llāha ghafūrun shakūr</span></dt>

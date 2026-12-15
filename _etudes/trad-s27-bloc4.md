@@ -272,7 +272,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">iddāraka</span></dt>
-<dd>voir le callout ci-dessus. Racine *d-r-k* : atteindre, rattraper, faire converger plusieurs éléments vers un même point — première occurrence développée de cette racine.</dd>
+<dd>voir l'encadré ci-dessus. Racine *d-r-k* : atteindre, rattraper, faire converger plusieurs éléments vers un même point — première occurrence développée de cette racine.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿamūn</span></dt>

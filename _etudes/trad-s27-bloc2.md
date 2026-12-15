@@ -335,7 +335,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ladhī ʿindahu ʿilmun mina l-kitāb</span></dt>
-<dd>voir le callout de méthode ci-dessus. *Kitāb*, ici conservé en translittération au sens d'une science ou d'un écrit révélé — à distinguer du sens de « lettre » rencontré au début de ce Bloc (*kitābī hādhā*, S27:28).</dd>
+<dd>voir l'encadré de méthode ci-dessus. *Kitāb*, ici conservé en translittération au sens d'une science ou d'un écrit révélé — à distinguer du sens de « lettre » rencontré au début de ce Bloc (*kitābī hādhā*, S27:28).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qabla an yartadda ilayka ṭarfuka</span></dt>

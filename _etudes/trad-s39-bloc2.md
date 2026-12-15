@@ -56,7 +56,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kadhaba-ala-s39-32">
 <dt><span class="lex-trl">kadhaba ʿala llāhi wa-kadhdhaba bi-ṣ-ṣidqi</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>k-dh-b</em> au double emploi : *kadhaba ʿalā* (mentir au sujet de quelqu'un, lui attribuer faussement une parole ou un fait) et *kadhdhaba bi-* (démentir activement une chose). <strong>Dit</strong> : le verset accole les deux torts dans la même phrase, l'un portant sur Allaah, l'autre sur ce qui est reçu comme vrai.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>k-dh-b</em> au double emploi : *kadhaba ʿalā* (mentir au sujet de quelqu'un, lui attribuer faussement une parole ou un fait) et *kadhdhaba bi-* (démentir activement une chose). <strong>Dit</strong> : le verset accole les deux torts dans la même phrase, l'un portant sur Allaah, l'autre sur ce qui est reçu comme vrai.</dd>
 </div>
 <div class="lex-entree" id="mathwa-s39-32">
 <dt><span class="lex-trl">mathwan</span></dt>
@@ -168,7 +168,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hasbiya-tawakkul-s39-38">
 <dt><span class="lex-trl">ḥasbiya llāhu ʿalayhi yatawakkalu l-mutawakkilūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -248,7 +248,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yatawaffa-anfus-s39-42">
 <dt><span class="lex-trl">yatawaffa l-anfusa … fī manāmihā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yumsiku-yursilu-s39-42">
 <dt><span class="lex-trl">fa-yumsiku … wa-yursilu</span></dt>
@@ -338,7 +338,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="iftadaw-s39-47">
 <dt><span class="lex-trl">la-ftadaw bihi</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>f-d-y</em> : racheter par substitution d'un bien contre un sort évité.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>f-d-y</em> : racheter par substitution d'un bien contre un sort évité.</dd>
 </div>
 <div class="lex-entree" id="haqa-bihim-s39-48">
 <dt><span class="lex-trl">ḥāqa bihim mā kānū bihi yastahziʾūn</span></dt>
@@ -368,7 +368,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ala-ilmin-s39-49">
 <dt><span class="lex-trl">innamā ūtītuhu ʿalā ʿilmin</span></dt>
-<dd>voir le callout ci-dessus. <strong>Non-dit</strong> : ce seul verset ne précise pas la nature de cette « science » revendiquée — compétence propre, mérite supposé, ou toute autre forme de savoir que l'humain s'attribue comme cause de ce qui lui est accordé.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Non-dit</strong> : ce seul verset ne précise pas la nature de cette « science » revendiquée — compétence propre, mérite supposé, ou toute autre forme de savoir que l'humain s'attribue comme cause de ce qui lui est accordé.</dd>
 </div>
 <div class="lex-entree" id="fitna-s39-49">
 <dt><span class="lex-trl">bal hiya fitnatun</span></dt>

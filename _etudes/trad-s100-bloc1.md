@@ -53,7 +53,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 <dl class="lexique">
 <div class="lex-entree" id="al-adiyat-s100-1">
 <dt><span class="lex-trl">wa-l-ʿādiyāti</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dabhan-s100-1">
 <dt><span class="lex-trl">ḑabḥā</span></dt>
@@ -160,7 +160,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 </div>
 <div class="lex-entree" id="jaman-s100-5">
 <dt><span class="lex-trl">jamʿā</span></dt>
-<dd>racine <em>j-m-ʿ</em> : un ensemble rassemblé, une troupe, une multitude réunie en un même lieu — le texte ne précise pas, par ce seul mot, la nature de ce rassemblement (voir le callout ci-dessus).</dd>
+<dd>racine <em>j-m-ʿ</em> : un ensemble rassemblé, une troupe, une multitude réunie en un même lieu — le texte ne précise pas, par ce seul mot, la nature de ce rassemblement (voir l'encadré ci-dessus).</dd>
 </div>
 </dl>
 </div>
@@ -184,7 +184,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 <dl class="lexique">
 <div class="lex-entree" id="kanud-s100-6">
 <dt><span class="lex-trl">la-kanūd</span></dt>
-<dd>voir le callout ci-dessus. Grammaticalement, ce verset forme la réponse au serment (<em>jawāb al-qasam</em>) posé aux v.1–5 — la particule <em>la-</em> qui précède <em>kanūd</em> marquant, comme le <em>la-</em> d'ouverture de <em>la-khabīr</em> au v.11, l'affirmation emphatique propre à ce type de construction.</dd>
+<dd>voir l'encadré ci-dessus. Grammaticalement, ce verset forme la réponse au serment (<em>jawāb al-qasam</em>) posé aux v.1–5 — la particule <em>la-</em> qui précède <em>kanūd</em> marquant, comme le <em>la-</em> d'ouverture de <em>la-khabīr</em> au v.11, l'affirmation emphatique propre à ce type de construction.</dd>
 </div>
 </dl>
 </div>
@@ -208,7 +208,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 <dl class="lexique">
 <div class="lex-entree" id="shahid-s100-7">
 <dt><span class="lex-trl">la-shahīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -232,7 +232,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 <dl class="lexique">
 <div class="lex-entree" id="hubb-al-khayr-s100-8">
 <dt><span class="lex-trl">li-ḥubbi l-khayri</span></dt>
-<dd>voir le callout ci-dessus. <em>Al-khayr</em> : racine <em>kh-y-r</em>, « le bien » — ici, par l'usage que les dictionnaires anciens rapportent pour ce mot dans ce type de contexte (le bien que l'on amasse, que l'on possède, que l'on transmet par héritage), il désigne concrètement les biens matériels, la richesse, non le bien moral au sens large.</dd>
+<dd>voir l'encadré ci-dessus. <em>Al-khayr</em> : racine <em>kh-y-r</em>, « le bien » — ici, par l'usage que les dictionnaires anciens rapportent pour ce mot dans ce type de contexte (le bien que l'on amasse, que l'on possède, que l'on transmet par héritage), il désigne concrètement les biens matériels, la richesse, non le bien moral au sens large.</dd>
 </div>
 <div class="lex-entree" id="shadid-s100-8">
 <dt><span class="lex-trl">la-shadīd</span></dt>
@@ -260,7 +260,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 <dl class="lexique">
 <div class="lex-entree" id="budhira-s100-9">
 <dt><span class="lex-trl">buʿthira</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-qubur-s100-9">
 <dt><span class="lex-trl">mā fi l-qubūr</span></dt>
@@ -313,7 +313,7 @@ Sourate mecquoise, 11 versets. Trois mouvements : serment quintuple sur une scè
 <dl class="lexique">
 <div class="lex-entree" id="khabir-s100-11">
 <dt><span class="lex-trl">la-khabīr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

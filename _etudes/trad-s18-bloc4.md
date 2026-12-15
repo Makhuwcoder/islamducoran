@@ -268,7 +268,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">dakkāʾa</span></dt>
-<dd>racine *d-k-k* : aplatir, niveler, réduire une masse compacte en une surface plane. Voir le callout ci-dessus.</dd>
+<dd>racine *d-k-k* : aplatir, niveler, réduire une masse compacte en une surface plane. Voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -299,7 +299,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yawmaʾidhin</span></dt>
-<dd>voir le callout de méthode ci-dessus (S18:97–98) : ce « jour-là » enchaîne directement sur le verset qui annonce l'effondrement du rempart, sans rupture narrative marquée dans le texte.</dd>
+<dd>voir l'encadré de méthode ci-dessus (S18:97–98) : ce « jour-là » enchaîne directement sur le verset qui annonce l'effondrement du rempart, sans rupture narrative marquée dans le texte.</dd>
 </div>
 </dl>
 </div>
@@ -500,7 +500,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">innamā anā basharun mithlukum … yūḥā ilayya</span></dt>
-<dd>voir le callout ci-dessus. <strong>Dit</strong> : le texte ne relativise en rien l'autorité du message reçu — il précise seulement la nature de celui qui le reçoit, un être humain, non un être d'une autre nature.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Dit</strong> : le texte ne relativise en rien l'autorité du message reçu — il précise seulement la nature de celui qui le reçoit, un être humain, non un être d'une autre nature.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ilāhun wāḥidun</span></dt>
@@ -512,7 +512,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yushrik bi-ʿibādati rabbihi aḥadā</span></dt>
-<dd>voir le callout ci-dessus, et l'étude <a href="/etudes/shirk/">Le Shirk</a>, qui traite cette racine. *ʿIbāda*, racine *ʿ-b-d* : le service rendu, le culte. <strong>Dit</strong> : la sourate se referme sur une exigence pratique et non seulement doctrinale — non un simple énoncé de l'unicité, mais l'exclusivité qu'elle commande dans l'acte même du culte.</dd>
+<dd>voir l'encadré ci-dessus, et l'étude <a href="/etudes/shirk/">Le Shirk</a>, qui traite cette racine. *ʿIbāda*, racine *ʿ-b-d* : le service rendu, le culte. <strong>Dit</strong> : la sourate se referme sur une exigence pratique et non seulement doctrinale — non un simple énoncé de l'unicité, mais l'exclusivité qu'elle commande dans l'acte même du culte.</dd>
 </div>
 </dl>
 </div>

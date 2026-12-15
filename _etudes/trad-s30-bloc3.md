@@ -89,7 +89,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ẕahara l-fasādu</span></dt>
-<dd>voir le callout ci-dessus. *Ẕahara*, même racine *ẕ-h-r* que *ẕāhiran* (S30:7, Bloc I) et *tuẕhirūn* (S30:18, Bloc I) — ici au sens premier de « devenir visible, apparaître », appliqué non à une connaissance superficielle mais à un dérèglement qui se manifeste concrètement.</dd>
+<dd>voir l'encadré ci-dessus. *Ẕahara*, même racine *ẕ-h-r* que *ẕāhiran* (S30:7, Bloc I) et *tuẕhirūn* (S30:18, Bloc I) — ici au sens premier de « devenir visible, apparaître », appliqué non à une connaissance superficielle mais à un dérèglement qui se manifeste concrètement.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bimā kasabat aydi n-nāsi</span></dt>
@@ -220,7 +220,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-riyāḥa mubashshirāt</span></dt>
-<dd>voir le callout ci-dessus. *Mubashshirāt*, racine *b-sh-r*, même racine que *bushrā* (précédent extensivement établi, S27:2, et *passim*) — ici au participe actif pluriel féminin, qualifiant directement les vents eux-mêmes comme porteurs de l'annonce, plutôt que l'annonce posée en complément du verbe d'envoi.</dd>
+<dd>voir l'encadré ci-dessus. *Mubashshirāt*, racine *b-sh-r*, même racine que *bushrā* (précédent extensivement établi, S27:2, et *passim*) — ici au participe actif pluriel féminin, qualifiant directement les vents eux-mêmes comme porteurs de l'annonce, plutôt que l'annonce posée en complément du verbe d'envoi.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-tajriya l-fulku bi-amrihi</span></dt>
@@ -252,7 +252,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="haqqan-alayna-s30">
 <dt><span class="lex-trl">kāna ḥaqqan ʿalaynā naṣru l-muʾminīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -378,11 +378,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tusmiʿu l-mawtā … ṣ-ṣumma … wallaw mudbirīn</span></dt>
-<dd>voir le callout ci-dessus. *Mudbirīn*, racine *d-b-r* : tourner le dos — image d'un rejet actif, non d'une simple absence d'écoute.</dd>
+<dd>voir l'encadré ci-dessus. *Mudbirīn*, racine *d-b-r* : tourner le dos — image d'un rejet actif, non d'une simple absence d'écoute.</dd>
 </div>
 <div class="lex-entree" id="hadi-alumyi-s30">
 <dt><span class="lex-trl">bi-hādi l-ʿumyi ʿan ḑalālatihim</span></dt>
-<dd>voir le callout ci-dessus. *Hādi*, racine *h-d-y*, extensivement établie pour la guidance. **Dit** : le texte distingue explicitement, par cette négation adressée au destinataire humain du message (« tu n'es pas ce qui guide »), la fonction du *rasūl* — transmettre, faire entendre — de la guidance elle-même, qu'aucun mot de ce verset n'attribue au *rasūl* comme sa propre capacité.</dd>
+<dd>voir l'encadré ci-dessus. *Hādi*, racine *h-d-y*, extensivement établie pour la guidance. **Dit** : le texte distingue explicitement, par cette négation adressée au destinataire humain du message (« tu n'es pas ce qui guide »), la fonction du *rasūl* — transmettre, faire entendre — de la guidance elle-même, qu'aucun mot de ce verset n'attribue au *rasūl* comme sa propre capacité.</dd>
 </div>
 </dl>
 </div>
@@ -408,7 +408,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">min ḑaʿfin … quwwatan … ḑaʿfan wa-shaybatan</span></dt>
-<dd>voir le callout ci-dessus. *Shayba*, racine *sh-y-b*, la blancheur des cheveux marquant la vieillesse. Première occurrence développée de cette racine.</dd>
+<dd>voir l'encadré ci-dessus. *Shayba*, racine *sh-y-b*, la blancheur des cheveux marquant la vieillesse. Première occurrence développée de cette racine.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿalīmu l-qadīr</span></dt>

@@ -177,7 +177,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nasū llāha fa-nasiyahum</span></dt>
-<dd>Voir le callout de méthode ci-dessus.</dd>
+<dd>Voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">laʿanahumu llāh</span></dt>
@@ -353,7 +353,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-minhum man ʿāhada llāh</span></dt>
-<dd><strong>Dit</strong> : le texte rapporte un engagement pris par une personne non nommée (*man*, « il en est qui »), sa rupture, et sa conséquence. <strong>Non-dit</strong> : aucune identité n'est donnée par ce passage — voir le callout de méthode ci-dessus.</dd>
+<dd><strong>Dit</strong> : le texte rapporte un engagement pris par une personne non nommée (*man*, « il en est qui »), sa rupture, et sa conséquence. <strong>Non-dit</strong> : aucune identité n'est donnée par ce passage — voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bakhilū bihi</span></dt>
@@ -424,7 +424,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sakhira llāhu minhum</span></dt>
-<dd>Voir le callout de méthode ci-dessus.</dd>
+<dd>Voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -445,7 +445,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">sabʿīna marratan</span></dt>
-<dd><strong>Dit</strong> : le texte rattache la clôture (« ne leur pardonnera jamais ») à une cause précise (le *kufr* envers Allaah et Son *rasūl*), non à une personne nommée — voir le callout de méthode plus haut. Le chiffre « soixante-dix » est, comme souvent en arabe classique (Ibn Fāris), un nombre d'intensification rhétorique plutôt qu'un compte destiné à être pris littéralement comme seuil testable : le sens porté est celui d'une exclusion sans appel, quel que soit le nombre de demandes.</dd>
+<dd><strong>Dit</strong> : le texte rattache la clôture (« ne leur pardonnera jamais ») à une cause précise (le *kufr* envers Allaah et Son *rasūl*), non à une personne nommée — voir l'encadré de méthode plus haut. Le chiffre « soixante-dix » est, comme souvent en arabe classique (Ibn Fāris), un nombre d'intensification rhétorique plutôt qu'un compte destiné à être pris littéralement comme seuil testable : le sens porté est celui d'une exclusion sans appel, quel que soit le nombre de demandes.</dd>
 </div>
 </dl>
 </div>
@@ -497,7 +497,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-lā tuṣalli ʿalā aḥadin minhum</span></dt>
-<dd><strong>Dit</strong> : le verset interdit un acte précis désigné par le verbe *ṣallā* — ici, une invocation faite pour un défunt — distinct de la ṣalāt rituelle conservée en translittération. La racine est la même, mais l'objet visé (une invocation funéraire) diffère nettement de la prière ordinaire. <strong>Non-dit</strong> : ce seul verset ne nomme personne ; voir le callout de méthode plus haut sur les identités non importées.</dd>
+<dd><strong>Dit</strong> : le verset interdit un acte précis désigné par le verbe *ṣallā* — ici, une invocation faite pour un défunt — distinct de la ṣalāt rituelle conservée en translittération. La racine est la même, mais l'objet visé (une invocation funéraire) diffère nettement de la prière ordinaire. <strong>Non-dit</strong> : ce seul verset ne nomme personne ; voir l'encadré de méthode plus haut sur les identités non importées.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-lā taqum ʿalā qabrihi</span></dt>

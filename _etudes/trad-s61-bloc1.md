@@ -107,7 +107,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣaffan</span></dt>
-<dd>voir le callout ci-dessus. Mot qui donne son nom à la sourate.</dd>
+<dd>voir l'encadré ci-dessus. Mot qui donne son nom à la sourate.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bunyānun marṣūṣ</span></dt>
@@ -168,7 +168,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ismuhu aḥmad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hādhā siḥrun mubīn</span></dt>
@@ -246,7 +246,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-l-hudā wa-dīni l-ḥaqqi li-yuẕhirahu ʿala d-dīni kullihi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -270,7 +270,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tijāratin tunjīkum min ʿadhābin alīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tujāhidūna fī sabīli llāhi bi-amwālikum wa-anfusikum</span></dt>

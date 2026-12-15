@@ -257,7 +257,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shura-s42-38">
 <dt><span class="lex-trl">wa amruhum shūrā baynahum</span></dt>
-<dd>voir le callout ci-dessus. Terme qui donne son nom à la sourate ; seule occurrence de ce substantif exact dans l'ensemble du Qurʾān.</dd>
+<dd>voir l'encadré ci-dessus. Terme qui donne son nom à la sourate ; seule occurrence de ce substantif exact dans l'ensemble du Qurʾān.</dd>
 </div>
 </dl>
 </div>
@@ -497,15 +497,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="bashar-yukallimahu-s42-51">
 <dt><span class="lex-trl">mā kāna li-basharin an yukallimahu llāh</span></dt>
-<dd>voir le callout ci-dessus pour la structure générale des trois modalités.</dd>
+<dd>voir l'encadré ci-dessus pour la structure générale des trois modalités.</dd>
 </div>
 <div class="lex-entree" id="wahy-restreint-s42-51">
 <dt><span class="lex-trl">illā waḥyan</span></dt>
-<dd>voir le callout ci-dessus sur la portée restreinte de ce terme dans cette seule énumération, distincte de son emploi générique ailleurs.</dd>
+<dd>voir l'encadré ci-dessus sur la portée restreinte de ce terme dans cette seule énumération, distincte de son emploi générique ailleurs.</dd>
 </div>
 <div class="lex-entree" id="hijab-s42-51">
 <dt><span class="lex-trl">aw min warāʾi ḥijābin</span></dt>
-<dd>racine *ḥ-j-b*, précédent établi (S33:53, S17:45/S19:17) : ce qui fait obstacle à l'accès. Conservé en translittération. Voir le callout ci-dessus sur l'absence de toute portée locative appliquée à Allaah Lui-même.</dd>
+<dd>racine *ḥ-j-b*, précédent établi (S33:53, S17:45/S19:17) : ce qui fait obstacle à l'accès. Conservé en translittération. Voir l'encadré ci-dessus sur l'absence de toute portée locative appliquée à Allaah Lui-même.</dd>
 </div>
 <div class="lex-entree" id="aliyy-hakim-s42-51">
 <dt><span class="lex-trl">innahu ʿaliyyun ḥakīm</span></dt>

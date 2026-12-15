@@ -53,11 +53,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="saala-sailun-s70-1">
 <dt><span class="lex-trl">saʾala sāʾilun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="waqi-s70-1">
 <dt><span class="lex-trl">bi-ʿadhābin wāqiʿ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dafi-s70-2">
 <dt><span class="lex-trl">laysa lahu dāfiʿ</span></dt>
@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="maarij-s70-3">
 <dt><span class="lex-trl">dhī l-maʿārij</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -109,15 +109,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taruju-ilayhi-s70-4">
 <dt><span class="lex-trl">taʿruju … ilayhi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khamsina-alfa-s70-4">
 <dt><span class="lex-trl">fī yawmin kāna miqdāruhu khamsīna alfa sanah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ruh-s70-4">
 <dt><span class="lex-trl">wa-r-rūḥu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -141,7 +141,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sabran-jamilan-s70-5">
 <dt><span class="lex-trl">ṣabran jamīlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -165,7 +165,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qariban-s70-7">
 <dt><span class="lex-trl">narāhu qarībā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -189,11 +189,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muhl-s70-8">
 <dt><span class="lex-trl">ka-l-muhli</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ihn-s70-9">
 <dt><span class="lex-trl">ka-l-ʿihn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -217,7 +217,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hamim-s70-10">
 <dt><span class="lex-trl">ḥamīmun ḥamīmā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -241,15 +241,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yubassarunahum-s70-11">
 <dt><span class="lex-trl">yubaṣṣarūnahum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yaftadi-s70-11">
 <dt><span class="lex-trl">yaftadī</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fasila-s70-13">
 <dt><span class="lex-trl">faṣīlatihi llatī tuʾwīhi</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>f-ṣ-l</em> (séparer, détacher en groupe distinct) — ici le groupe de parenté le plus immédiat, détaché par degrés de la liste qui s'élargit ensuite jusqu'à « quiconque est sur la terre ».</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>f-ṣ-l</em> (séparer, détacher en groupe distinct) — ici le groupe de parenté le plus immédiat, détaché par degrés de la liste qui s'élargit ensuite jusqu'à « quiconque est sur la terre ».</dd>
 </div>
 </dl>
 </div>
@@ -273,11 +273,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="laza-s70-15">
 <dt><span class="lex-trl">innahā laẕā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="shawa-s70-16">
 <dt><span class="lex-trl">nazzāʿatan li-sh-shawā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -305,7 +305,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="awaa-s70-18">
 <dt><span class="lex-trl">jamaʿa fa-awʿā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

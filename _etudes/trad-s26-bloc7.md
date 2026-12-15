@@ -81,7 +81,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-rūḥu l-amīn</span></dt>
-<dd>voir le callout de méthode donné en tête de ce Bloc. **Dit** : ce *rūḥ* est qualifié ici d'*amīn* (digne de confiance) — exactement le même qualificatif que celui attribué, dans cette sourate même, à chacun des envoyés humains (*rasūlun amīn*, S26:107/125/143/162/178, Blocs IV-VII) : un lien lexical notable entre la fidélité du messager humain et celle de l'intermédiaire de la révélation, que ce Bloc relève sans en tirer d'identification supplémentaire.</dd>
+<dd>voir l'encadré de méthode donné en tête de ce Bloc. **Dit** : ce *rūḥ* est qualifié ici d'*amīn* (digne de confiance) — exactement le même qualificatif que celui attribué, dans cette sourate même, à chacun des envoyés humains (*rasūlun amīn*, S26:107/125/143/162/178, Blocs IV-VII) : un lien lexical notable entre la fidélité du messager humain et celle de l'intermédiaire de la révélation, que ce Bloc relève sans en tirer d'identification supplémentaire.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qalbika</span></dt>

@@ -81,11 +81,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ghulibat</span></dt>
-<dd>racine *gh-l-b* : dominer, l'emporter sur — précédent établi pour cette même racine, employée au sens figuré d'une emprise intérieure (S23:106 : « *shiqwatunā ghalabat ʿalaynā* »). Ici, au sens concret d'une défaite subie — voir le callout ci-dessus.</dd>
+<dd>racine *gh-l-b* : dominer, l'emporter sur — précédent établi pour cette même racine, employée au sens figuré d'une emprise intérieure (S23:106 : « *shiqwatunā ghalabat ʿalaynā* »). Ici, au sens concret d'une défaite subie — voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-Rūm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -138,7 +138,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="amr-s30">
 <dt><span class="lex-trl">lillāhi l-amru min qablu wa-min baʿdu</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yafraḥu l-muʾminūn</span></dt>
@@ -338,7 +338,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yublisu l-mujrimūn</span></dt>
-<dd>voir le callout ci-dessus pour la racine *b-l-s*. *Mujrimūn*, racine *j-r-m*, extensivement établie : ceux qui commettent la faute délibérée.</dd>
+<dd>voir l'encadré ci-dessus pour la racine *b-l-s*. *Mujrimūn*, racine *j-r-m*, extensivement établie : ceux qui commettent la faute délibérée.</dd>
 </div>
 </dl></div>
 
@@ -445,7 +445,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tumsūna … tuṣbiḥūn … ʿashiyyan … tuẕhirūn</span></dt>
-<dd>quatre moments qui structurent la journée entière : l'entrée dans le soir, l'entrée dans le matin, le déclin de l'après-midi (*ʿashiyy*, racine *ʿ-sh-w*) et le milieu du jour (*ẕuhr* — voir le callout ci-dessus pour sa racine). **Cohérence intra-coranique** : ce Bloc rapproche ce couple de moments d'un autre déjà rencontré pour le *tasbīḥ* (*al-ghuduww wa-l-āṣāl*, S24:36) — deux désignations distinctes, par des mots différents, d'un même principe : rappeler Allaah aux moments qui jalonnent le jour, sans que l'un de ces découpages n'épuise ni n'annule l'autre.</dd>
+<dd>quatre moments qui structurent la journée entière : l'entrée dans le soir, l'entrée dans le matin, le déclin de l'après-midi (*ʿashiyy*, racine *ʿ-sh-w*) et le milieu du jour (*ẕuhr* — voir l'encadré ci-dessus pour sa racine). **Cohérence intra-coranique** : ce Bloc rapproche ce couple de moments d'un autre déjà rencontré pour le *tasbīḥ* (*al-ghuduww wa-l-āṣāl*, S24:36) — deux désignations distinctes, par des mots différents, d'un même principe : rappeler Allaah aux moments qui jalonnent le jour, sans que l'un de ces découpages n'épuise ni n'annule l'autre.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lahu l-ḥamdu fi s-samāwāti wa-l-arḑi</span></dt>

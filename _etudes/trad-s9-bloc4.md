@@ -206,7 +206,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ashaddu kufran wa-nifāqan</span></dt>
-<dd><strong>Dit</strong> : un jugement porté sur ce groupe dans son ensemble (leur éloignement matériel des lieux d'enseignement direct du nabī étant, dans la suite du verset, corrélé à leur méconnaissance des *ḥudūd*). <strong>Non-dit, et contrepoint textuel immédiat</strong> : voir le callout de méthode en tête de ce Bloc — ce même ensemble de versets nomme, deux versets plus loin (S9:99), des aʿrāb qui croient et donnent avec sincérité ; ce Bloc rapporte l'un et l'autre sans les opposer artificiellement.</dd>
+<dd><strong>Dit</strong> : un jugement porté sur ce groupe dans son ensemble (leur éloignement matériel des lieux d'enseignement direct du nabī étant, dans la suite du verset, corrélé à leur méconnaissance des *ḥudūd*). <strong>Non-dit, et contrepoint textuel immédiat</strong> : voir l'encadré de méthode en tête de ce Bloc — ce même ensemble de versets nomme, deux versets plus loin (S9:99), des aʿrāb qui croient et donnent avec sincérité ; ce Bloc rapporte l'un et l'autre sans les opposer artificiellement.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ajdaru allā yaʿlamū</span></dt>
@@ -286,7 +286,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">as-sābiqūna l-awwalūn</span></dt>
-<dd>racine *s-b-q* (précéder) intensifiée par *al-awwalūn* (les premiers) — un doublement qui insiste sur l'antériorité, sans que ce seul terme n'en fixe la borne exacte. Voir le callout de méthode ci-dessus.</dd>
+<dd>racine *s-b-q* (précéder) intensifiée par *al-awwalūn* (les premiers) — un doublement qui insiste sur l'antériorité, sans que ce seul terme n'en fixe la borne exacte. Voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-muhājirīna wa-l-anṣār</span></dt>
@@ -328,7 +328,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sa-nuʿadhdhibuhum marratayni</span></dt>
-<dd>Voir le callout de méthode ci-dessus.</dd>
+<dd>Voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -477,7 +477,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">irṣādan li-man ḥāraba llāha wa-rasūlahu</span></dt>
-<dd>racine *r-ṣ-d* (surveiller, se poster en attente, comme *murṣid*, celui qui guette). <strong>Non-dit</strong> : ni l'identité de « qui a fait la guerre à Allaah et à Son rasūl auparavant », ni la nature exacte de ce guet, ne sont précisées par ce seul verset — voir le callout de méthode ci-dessus.</dd>
+<dd>racine *r-ṣ-d* (surveiller, se poster en attente, comme *murṣid*, celui qui guette). <strong>Non-dit</strong> : ni l'identité de « qui a fait la guerre à Allaah et à Son rasūl auparavant », ni la nature exacte de ce guet, ne sont précisées par ce seul verset — voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -550,7 +550,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">illā an taqaṭṭaʿa qulūbuhum</span></dt>
-<dd>racine *q-ṭ-ʿ* (couper, disloquer) à forme réfléchie. <strong>Dit</strong> : le texte pose que ce doute persiste tant que dure une certaine condition des cœurs, sans autre précision. <strong>Non-dit</strong> : deux lectures lexicographiques attestées coexistent — l'une entendant cette dislocation au sens de la mort elle-même (le doute ne s'éteint qu'à la fin de la vie), l'autre une dissolution du doute par un autre moyen que ce seul verset ne détaille pas. Ce Bloc ne tranche pas arbitrairement entre les deux, conformément au callout de méthode en tête de ce Bloc.</dd>
+<dd>racine *q-ṭ-ʿ* (couper, disloquer) à forme réfléchie. <strong>Dit</strong> : le texte pose que ce doute persiste tant que dure une certaine condition des cœurs, sans autre précision. <strong>Non-dit</strong> : deux lectures lexicographiques attestées coexistent — l'une entendant cette dislocation au sens de la mort elle-même (le doute ne s'éteint qu'à la fin de la vie), l'autre une dissolution du doute par un autre moyen que ce seul verset ne détaille pas. Ce Bloc ne tranche pas arbitrairement entre les deux, conformément à l'encadré de méthode en tête de ce Bloc.</dd>
 </div>
 </dl>
 </div>

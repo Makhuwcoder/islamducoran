@@ -58,7 +58,7 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 </div>
 <div class="lex-entree" id="alladhi-khalaqa-s96-1">
 <dt><span class="lex-trl">rabbika lladhī khalaq</span></dt>
-<dd>voir le callout ci-dessus pour « Ce qui ». <em>Khalaqa</em>, racine <em>kh-l-q</em>, extensivement établie dans ce corpus : créer, faire exister à partir de rien de préexistant de même nature.</dd>
+<dd>voir l'encadré ci-dessus pour « Ce qui ». <em>Khalaqa</em>, racine <em>kh-l-q</em>, extensivement établie dans ce corpus : créer, faire exister à partir de rien de préexistant de même nature.</dd>
 </div>
 </dl>
 </div>
@@ -82,7 +82,7 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 <dl class="lexique">
 <div class="lex-entree" id="alaq-s96-2">
 <dt><span class="lex-trl">min ʿalaq</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-insan-s96-2">
 <dt><span class="lex-trl">al-insān</span></dt>
@@ -110,7 +110,7 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 <dl class="lexique">
 <div class="lex-entree" id="al-akram-s96-3">
 <dt><span class="lex-trl">rabbuka l-akram</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-qalam-s96-4">
 <dt><span class="lex-trl">ʿallama bi-l-qalam</span></dt>
@@ -146,11 +146,11 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 </div>
 <div class="lex-entree" id="yatgha-s96-6">
 <dt><span class="lex-trl">la-yaṭghā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="istaghna-s96-7">
 <dt><span class="lex-trl">an raʾāhu staghnā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="rujaa-s96-8">
 <dt><span class="lex-trl">ilā rabbika r-rujʿā</span></dt>
@@ -214,7 +214,7 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 <dl class="lexique">
 <div class="lex-entree" id="allaha-yara-s96-14">
 <dt><span class="lex-trl">bi-anna llāha yarā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -242,11 +242,11 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 </div>
 <div class="lex-entree" id="nasfaan-s96-15">
 <dt><span class="lex-trl">la-nasfaʿan bi-n-nāṣiyah</span></dt>
-<dd><em>Nasfaʿu</em>, racine <em>s-f-ʿ</em> (Ibn Fāris, <em>Maqāyīs al-Lugha</em>) : saisir et frapper avec rudesse, empoigner fermement. Voir le callout ci-dessus pour <em>nāṣiya</em>.</dd>
+<dd><em>Nasfaʿu</em>, racine <em>s-f-ʿ</em> (Ibn Fāris, <em>Maqāyīs al-Lugha</em>) : saisir et frapper avec rudesse, empoigner fermement. Voir l'encadré ci-dessus pour <em>nāṣiya</em>.</dd>
 </div>
 <div class="lex-entree" id="kadhiba-khatia-s96-16">
 <dt><span class="lex-trl">kādhibatin khāṭiʾah</span></dt>
-<dd>voir le callout ci-dessus. <em>Khāṭiʾa</em>, racine <em>kh-ṭ-ʾ</em> : qui commet la faute, qui erre de la juste voie — première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Khāṭiʾa</em>, racine <em>kh-ṭ-ʾ</em> : qui commet la faute, qui erre de la juste voie — première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -270,11 +270,11 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 <dl class="lexique">
 <div class="lex-entree" id="nadi-s96-17">
 <dt><span class="lex-trl">fa-l-yadʿu nādiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="zabaniya-s96-18">
 <dt><span class="lex-trl">sa-nadʿu z-zabāniyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -306,7 +306,7 @@ Sourate mecquoise. Quatre mouvements : double ordre de lecture (*iqraʾ*) encadr
 </div>
 <div class="lex-entree" id="wa-qtarib-s96-19">
 <dt><span class="lex-trl">wa-qtarib</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

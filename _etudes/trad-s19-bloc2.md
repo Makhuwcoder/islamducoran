@@ -216,7 +216,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">innā naḥnu narithu</span></dt>
-<dd>insistance grammaticale par la reprise du pronom (*innā* + *naḥnu*). Même racine *w-r-th* que l'héritier demandé par Zakariyyā (*yarithunī*, S19:6, Bloc I) — voir le callout de méthode en tête de ce Bloc sur ce fil lexical. <strong>Dit</strong> : le texte pose la possession ultime de toute chose comme revenant, au terme, à Allaah seul — sans détailler ici le mécanisme de ce retour.</dd>
+<dd>insistance grammaticale par la reprise du pronom (*innā* + *naḥnu*). Même racine *w-r-th* que l'héritier demandé par Zakariyyā (*yarithunī*, S19:6, Bloc I) — voir l'encadré de méthode en tête de ce Bloc sur ce fil lexical. <strong>Dit</strong> : le texte pose la possession ultime de toute chose comme revenant, au terme, à Allaah seul — sans détailler ici le mécanisme de ce retour.</dd>
 </div>
 </dl>
 </div>
@@ -239,7 +239,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-dhkur fi l-kitābi</span></dt>
-<dd>même refrain que celui ouvrant le récit de Maryam (S19:16, Bloc I) — voir le callout de méthode en tête de ce Bloc.</dd>
+<dd>même refrain que celui ouvrant le récit de Maryam (S19:16, Bloc I) — voir l'encadré de méthode en tête de ce Bloc.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣiddīqan</span></dt>
@@ -333,11 +333,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sa-astaghfiru laka rabbī</span></dt>
-<dd>voir le callout de méthode ci-dessus — la promesse elle-même, dont la résolution (l'*istighfār* effectivement engagé, puis le désaveu une fois la clarté acquise sur l'inimitié du père) est rapportée en S9:113–114.</dd>
+<dd>voir l'encadré de méthode ci-dessus — la promesse elle-même, dont la résolution (l'*istighfār* effectivement engagé, puis le désaveu une fois la clarté acquise sur l'inimitié du père) est rapportée en S9:113–114.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥafiyyan</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -505,7 +505,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rafaʿnāhu makānan ʿaliyyan</span></dt>
-<dd>voir le callout de méthode ci-dessus. <strong>Non-dit</strong> : la nature exacte de ce *makān* (lieu) et de cette élévation n'est précisée par aucun autre élément de ce seul verset — ce Bloc n'importe aucun récit extérieur pour la compléter.</dd>
+<dd>voir l'encadré de méthode ci-dessus. <strong>Non-dit</strong> : la nature exacte de ce *makān* (lieu) et de cette élévation n'est précisée par aucun autre élément de ce seul verset — ce Bloc n'importe aucun récit extérieur pour la compléter.</dd>
 </div>
 </dl>
 </div>
@@ -615,7 +615,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">nūrithu</span></dt>
-<dd>même racine *w-r-th* que *yarithunī* (S19:6, Bloc I) et *narithu l-arḍa* (S19:40, ce Bloc) — voir le callout de méthode en tête de ce Bloc sur ce fil lexical qui traverse toute la sourate : un même terme appliqué à l'héritage humain ordinaire, à la possession finale de toute chose par Allaah, et ici à l'accès donné à la Janna.</dd>
+<dd>même racine *w-r-th* que *yarithunī* (S19:6, Bloc I) et *narithu l-arḍa* (S19:40, ce Bloc) — voir l'encadré de méthode en tête de ce Bloc sur ce fil lexical qui traverse toute la sourate : un même terme appliqué à l'héritage humain ordinaire, à la possession finale de toute chose par Allaah, et ici à l'accès donné à la Janna.</dd>
 </div>
 </dl>
 </div>
@@ -639,7 +639,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">natanazzalu</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā kāna rabbuka nasiyyā</span></dt>

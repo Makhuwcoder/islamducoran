@@ -44,7 +44,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fa-l-yanzuri-s80-24">
 <dt><span class="lex-trl">fa-l-yanẕuri l-insānu ilā ṭaʿāmih</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sababna-shaqaqna-s80-25-26">
 <dt><span class="lex-trl">ṣababnā … ṣabbā / shaqaqnā … shaqqā</span></dt>
@@ -92,7 +92,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sakhkha-s80-33">
 <dt><span class="lex-trl">idhā jāʾati ṣ-ṣākhkhah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-mar-sahibatihi-s80-34-36">
 <dt><span class="lex-trl">yafirru l-marʾu … wa ṣāḥibatihi wa banīh</span></dt>

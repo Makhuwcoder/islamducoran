@@ -126,7 +126,7 @@ methode: "Dit / Non-dit / Inférence"
 <dt><span class="lex-trl">al-mujrimīn</span></dt>
 <dd>racine *j-r-m* : ceux qui commettent une faute, un acte répréhensible tranché comme tel.</dd>
 </div>
-<div class="lex-entree"><dt><span class="lex-trl">zurqan</span></dt><dd>voir le callout dédié ci-dessus.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">zurqan</span></dt><dd>voir l'encadré dédié ci-dessus.</dd></div>
 </dl>
 </div>
 

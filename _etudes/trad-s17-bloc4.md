@@ -138,7 +138,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tarkanu</span></dt>
-<dd>racine *r-k-n* : s'appuyer, pencher vers, s'incliner en direction de. Voir le callout ci-dessus.</dd>
+<dd>racine *r-k-n* : s'appuyer, pencher vers, s'incliner en direction de. Voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -159,7 +159,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ḍiʿfa l-ḥayāti wa-ḍiʿfa l-mamāti</span></dt>
-<dd>racine *ḍ-ʿ-f* : le double, le redoublement. <strong>Non-dit</strong> : la nature exacte de ce qui aurait été doublé (le texte dit seulement « le double de la vie » et « le double de la mort », sans nommer le mot « châtiment ») n'est précisée que par le sens général de la phrase — un renforcement de conséquence, non un décompte chiffré. Voir le callout posé à S17:74 : la conséquence entière (S17:74–75) demeure une conditionnelle jamais réalisée.</dd>
+<dd>racine *ḍ-ʿ-f* : le double, le redoublement. <strong>Non-dit</strong> : la nature exacte de ce qui aurait été doublé (le texte dit seulement « le double de la vie » et « le double de la mort », sans nommer le mot « châtiment ») n'est précisée que par le sens général de la phrase — un renforcement de conséquence, non un décompte chiffré. Voir l'encadré posé à S17:74 : la conséquence entière (S17:74–75) demeure une conditionnelle jamais réalisée.</dd>
 </div>
 </dl>
 </div>
@@ -416,7 +416,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">min amri rabbī</span></dt>
-<dd>voir le callout ci-dessus. *Amr*, racine *a-m-r* : l'affaire, l'ordre, ce qui relève d'une décision — voir la formule *yudabbiru l-amr* (S10:3 : Ce qui dispose de l'affaire).</dd>
+<dd>voir l'encadré ci-dessus. *Amr*, racine *a-m-r* : l'affaire, l'ordre, ce qui relève d'une décision — voir la formule *yudabbiru l-amr* (S10:3 : Ce qui dispose de l'affaire).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā ūtītum mina l-ʿilmi illā qalīlā</span></dt>

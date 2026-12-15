@@ -261,7 +261,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿadhāban dūna dhālika</span></dt>
-<dd>voir le callout ci-dessus. Racine *d-w-n* : ce qui est en deçà, au-dessous, ou à part de.</dd>
+<dd>voir l'encadré ci-dessus. Racine *d-w-n* : ce qui est en deçà, au-dessous, ou à part de.</dd>
 </div>
 </dl>
 </div>
@@ -289,7 +289,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-aʿyuninā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sabbiḥ bi-ḥamdi rabbika ḥīna taqūm</span></dt>

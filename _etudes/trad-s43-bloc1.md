@@ -98,7 +98,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="aliyy-hakim-kitab-s43-4">
 <dt><span class="lex-trl">la-ʿaliyyun ḥakīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -174,7 +174,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="aziz-alim-s43-9">
 <dt><span class="lex-trl">khalaqahunna l-ʿazīzu l-ʿalīm</span></dt>
-<dd>voir le callout ci-dessus. *Al-ʿAzīz*, *al-ʿAlīm* : précédents extensivement établis.</dd>
+<dd>voir l'encadré ci-dessus. *Al-ʿAzīz*, *al-ʿAlīm* : précédents extensivement établis.</dd>
 </div>
 </dl>
 </div>
@@ -314,7 +314,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ghayru-mubin-s43-18">
 <dt><span class="lex-trl">fi l-khiṣāmi ghayru mubīn</span></dt>
-<dd>voir le callout précédent (S43:16–19) pour la portée de ce verset comme argument rapporté, non comme doctrine indépendante. *Ghayru mubīn* : négation du même root *b-y-n* signalé dès l'ouverture de ce Bloc (v.2, note dédiée) — seule occurrence négative de cette racine dans ce Bloc.</dd>
+<dd>voir l'encadré précédent (S43:16–19) pour la portée de ce verset comme argument rapporté, non comme doctrine indépendante. *Ghayru mubīn* : négation du même root *b-y-n* signalé dès l'ouverture de ce Bloc (v.2, note dédiée) — seule occurrence négative de cette racine dans ce Bloc.</dd>
 </div>
 </dl>
 </div>
@@ -338,7 +338,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="malaika-inathan-s43-19">
 <dt><span class="lex-trl">jaʿalu l-malāʾikata … ināthan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="satuktabu-s43-19">
 <dt><span class="lex-trl">sa-tuktabu shahādatuhum wa yusʾalūn</span></dt>
@@ -366,7 +366,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yakhrusun-s43-20">
 <dt><span class="lex-trl">in hum illā yakhruṣūn</span></dt>
-<dd>racine *kh-r-ṣ* — Ibn Fāris : estimer, deviner à vue sans mesure exacte, comme on estime le rendement d'une récolte sans la peser. Première occurrence développée. Voir le callout ci-dessus.</dd>
+<dd>racine *kh-r-ṣ* — Ibn Fāris : estimer, deviner à vue sans mesure exacte, comme on estime le rendement d'une récolte sans la peser. Première occurrence développée. Voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -440,7 +440,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="muqtadun-s43-23">
 <dt><span class="lex-trl">wa innā ʿalā āthārihim muqtadūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -577,7 +577,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qaryatayn-s43-31">
 <dt><span class="lex-trl">min al-qaryatayni ʿaẕīm</span></dt>
-<dd>voir le callout ci-dessus. L'objection porte sur le rang social (*ʿaẕīm*, grandeur/importance) attendu par les dénégateurs comme condition de crédibilité d'un rasūl — critère que les versets suivants (v.32) retournent contre eux en rappelant que la répartition des rangs d'ici-bas n'est, de toute façon, jamais laissée à leur propre décision.</dd>
+<dd>voir l'encadré ci-dessus. L'objection porte sur le rang social (*ʿaẕīm*, grandeur/importance) attendu par les dénégateurs comme condition de crédibilité d'un rasūl — critère que les versets suivants (v.32) retournent contre eux en rappelant que la répartition des rangs d'ici-bas n'est, de toute façon, jamais laissée à leur propre décision.</dd>
 </div>
 </dl>
 </div>
@@ -634,7 +634,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="zukhruf-s43-35">
 <dt><span class="lex-trl">wa zukhrufan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-ladhik-inda-rabbika-s43-35">
 <dt><span class="lex-trl">wa l-ākhiratu ʿinda rabbika li-l-muttaqīn</span></dt>

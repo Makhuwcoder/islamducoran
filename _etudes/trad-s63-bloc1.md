@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 63 (Al-Munāfiqūn), S63:1–11 (sourate entière, fichier unique).** Trois mouvements. D'abord un exorde qui pose, en une seule phrase construite en triple écho sur la racine *sh-h-d* (témoigner), la fausse « shahāda » des *munāfiqūn* contre la véridique shahāda d'Allaah à leur sujet (S63:1). Puis un portrait détaillé — serments pris comme un bouclier qui couvre leur détournement du *sabīl* d'Allaah, scellement des cœurs posé comme une conséquence de leur avoir cru puis dénié, apparence physique impressionnante masquant une inconsistance intérieure, refus de l'*istighfār* du rasūl et non-pardon annoncé par avance, obstruction de la dépense envers les compagnons pauvres du rasūl, prétention à une force qui ne leur appartient pas (S63:2–8). Enfin un mouvement d'exhortation adressée directement aux croyants — ne pas se laisser détourner par les biens et les enfants, dépenser avant que la mort ne vienne, et la certitude qu'aucune âme ne voit son terme reporté (S63:9–11).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — aucun crux théologique majeur sur une *ṣifa* d'Allaah dans cette sourate ; plusieurs points de vigilance lexicale, aucun ne nécessitant de validation préalable prioritaire.** *Points de vigilance* : (1) S63:1, ce que recouvre exactement « *la-kādhibūn* » (la fausseté du témoignage, non celle de son contenu — la rasūl-ité étant elle-même confirmée vraie par Allaah dans ce même verset) est une inférence grammaticale prudente, non une affirmation que ce seul verset formulerait en ces termes ; (2) S63:4, « *qātalahumu llāh* » retient la lecture déjà établie dans ce corpus (S9:30) — une formule figée d'imprécation, non la description d'un combat mené par Allaah ; (3) S63:5, « *taʿālaw* » est un impératif figé signifiant simplement « venez », sans portée spatiale ni d'élévation, cohérent avec la même observation déjà posée pour ce mot ailleurs dans ce corpus ; (4) S63:8, « *al-madīna* » est rendu « la cité », conformément à l'usage constant de ce nom commun dans ce corpus — aucune identification toponymique précise n'est importée au-delà de la seule lettre de ce verset ; (5) S63:2, « *junna* » (serments pris comme bouclier) : la formule complète revient mot pour mot en S58:16 — non un hapax coranique, voir le callout dédié ci-dessous.
+**Avertissement de méthode — aucun crux théologique majeur sur une *ṣifa* d'Allaah dans cette sourate ; plusieurs points de vigilance lexicale, aucun ne nécessitant de validation préalable prioritaire.** *Points de vigilance* : (1) S63:1, ce que recouvre exactement « *la-kādhibūn* » (la fausseté du témoignage, non celle de son contenu — la rasūl-ité étant elle-même confirmée vraie par Allaah dans ce même verset) est une inférence grammaticale prudente, non une affirmation que ce seul verset formulerait en ces termes ; (2) S63:4, « *qātalahumu llāh* » retient la lecture déjà établie dans ce corpus (S9:30) — une formule figée d'imprécation, non la description d'un combat mené par Allaah ; (3) S63:5, « *taʿālaw* » est un impératif figé signifiant simplement « venez », sans portée spatiale ni d'élévation, cohérent avec la même observation déjà posée pour ce mot ailleurs dans ce corpus ; (4) S63:8, « *al-madīna* » est rendu « la cité », conformément à l'usage constant de ce nom commun dans ce corpus — aucune identification toponymique précise n'est importée au-delà de la seule lettre de ce verset ; (5) S63:2, « *junna* » (serments pris comme bouclier) : la formule complète revient mot pour mot en S58:16 — non un hapax coranique, voir l'encadré dédié ci-dessous.
 
 ### Sommaire du bloc
 
@@ -51,11 +51,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-munāfiqūn</span></dt>
-<dd>racine <em>n-f-q</em> — voir le callout ci-dessus. Conservé en translittération : « hypocrites » importe en français un jugement moral global que la racine arabe, elle, construit par l'image précise d'une double issue — une sortie montrée, une autre tenue cachée.</dd>
+<dd>racine <em>n-f-q</em> — voir l'encadré ci-dessus. Conservé en translittération : « hypocrites » importe en français un jugement moral global que la racine arabe, elle, construit par l'image précise d'une double issue — une sortie montrée, une autre tenue cachée.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nashhadu … yaʿlamu … yashhadu</span></dt>
-<dd>racine <em>sh-h-d</em> (témoigner, attester de ce dont on a une connaissance directe) encadrant la racine <em>ʿ-l-m</em> (savoir). Voir le callout ci-dessus pour la construction en triple écho et le point de prudence sur ce que « menteurs » qualifie précisément.</dd>
+<dd>racine <em>sh-h-d</em> (témoigner, attester de ce dont on a une connaissance directe) encadrant la racine <em>ʿ-l-m</em> (savoir). Voir l'encadré ci-dessus pour la construction en triple écho et le point de prudence sur ce que « menteurs » qualifie précisément.</dd>
 </div>
 </dl>
 </div>
@@ -79,7 +79,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aymānahum … junnatan</span></dt>
-<dd><em>Aymān</em>, pluriel de <em>yamīn</em> au sens de « serment » — même racine <em>y-m-n</em> que la « droite » et que l'idiome <em>Yamīn</em> employé ailleurs dans ce corpus pour Allaah (S39:67), sans que les deux emplois ne se confondent : ici, un simple pluriel de « serments » humains. <em>Junna</em>, racine <em>j-n-n</em> : ce qui couvre, dérobe à la vue — même mouvement de racine que <em>jinn</em> et <em>janna/jannāt</em> (déjà posé, S2:35). Voir le callout ci-dessus pour le précédent exact (S58:16).</dd>
+<dd><em>Aymān</em>, pluriel de <em>yamīn</em> au sens de « serment » — même racine <em>y-m-n</em> que la « droite » et que l'idiome <em>Yamīn</em> employé ailleurs dans ce corpus pour Allaah (S39:67), sans que les deux emplois ne se confondent : ici, un simple pluriel de « serments » humains. <em>Junna</em>, racine <em>j-n-n</em> : ce qui couvre, dérobe à la vue — même mouvement de racine que <em>jinn</em> et <em>janna/jannāt</em> (déjà posé, S2:35). Voir l'encadré ci-dessus pour le précédent exact (S58:16).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ṭubiʿa ʿalā qulūbihim</span></dt>
@@ -123,7 +123,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qātalahumu llāh … annā yuʾfakūn</span></dt>
-<dd>voir le callout ci-dessus pour le précédent exact (S9:30) et le point de méthode sur cette formule figée. <em>Yuʾfakūn</em>, racine <em>ʾ-f-k</em> : être détourné, retourné de son droit chemin — même racine qu'<em>ifk</em>, le mensonge qui inverse le réel, extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus pour le précédent exact (S9:30) et le point de méthode sur cette formule figée. <em>Yuʾfakūn</em>, racine <em>ʾ-f-k</em> : être détourné, retourné de son droit chemin — même racine qu'<em>ifk</em>, le mensonge qui inverse le réel, extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -147,7 +147,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">taʿālaw</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yastaghfir … lan yaghfira llāhu</span></dt>
@@ -216,7 +216,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-madīna</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-aʿazzu … al-adhall</span></dt>

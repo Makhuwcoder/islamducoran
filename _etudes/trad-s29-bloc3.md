@@ -90,7 +90,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="qata-sabil-s29">
 <dt><span class="lex-trl">wa-taqṭaʿūna s-sabīl</span></dt>
-<dd>racine *q-ṭ-ʿ* (couper, trancher) appliquée ici à *as-sabīl* (la voie, le chemin) : interrompre, barrer la voie — voir le callout ci-dessus.</dd>
+<dd>racine *q-ṭ-ʿ* (couper, trancher) appliquée ici à *as-sabīl* (la voie, le chemin) : interrompre, barrer la voie — voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nadi-s29">
 <dt><span class="lex-trl">nādīkumu</span></dt>
@@ -149,7 +149,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rusulunā … bi-l-bushrā</span></dt>
-<dd>précédent exact, mot pour mot, déjà établi (S11:69 : « *jāʾat rusulunā ibrāhīma bi-l-bushrā* »). <strong>Non-dit</strong> : ce seul mot (*rusul*, des envoyés) ne précise pas davantage, à cet endroit, la nature de ces envoyés — voir le callout ci-dessus pour le renvoi aux passages qui développent cette scène.</dd>
+<dd>précédent exact, mot pour mot, déjà établi (S11:69 : « *jāʾat rusulunā ibrāhīma bi-l-bushrā* »). <strong>Non-dit</strong> : ce seul mot (*rusul*, des envoyés) ne précise pas davantage, à cet endroit, la nature de ces envoyés — voir l'encadré ci-dessus pour le renvoi aux passages qui développent cette scène.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">muhlikū ahli hādhihi l-qarya … ẕālimīn</span></dt>
@@ -233,7 +233,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-mā kānū yafsuqūn</span></dt>
-<dd>voir le callout ci-dessus. *Fisq*, racine *f-s-q*, précédent établi : sortir du cadre fixé.</dd>
+<dd>voir l'encadré ci-dessus. *Fisq*, racine *f-s-q*, précédent établi : sortir du cadre fixé.</dd>
 </div>
 </dl>
 </div>
@@ -369,7 +369,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="sabiqin-s29">
 <dt><span class="lex-trl">wa-mā kānū sābiqīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -397,11 +397,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hasib-s29">
 <dt><span class="lex-trl">ḥāṣiban</span></dt>
-<dd>racine *ḥ-ṣ-b* : projectile de pierres ou de gravier emporté par le vent — précédent établi (S17:68). Voir le callout ci-dessus.</dd>
+<dd>racine *ḥ-ṣ-b* : projectile de pierres ou de gravier emporté par le vent — précédent établi (S17:68). Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khasafnā bihi l-arḑa … aghraqnā</span></dt>
-<dd>voir le callout ci-dessus pour les précédents exacts établis.</dd>
+<dd>voir l'encadré ci-dessus pour les précédents exacts établis.</dd>
 </div>
 <div class="lex-entree" id="ma-kana-llahu-liyazlimahum-s29">
 <dt><span class="lex-trl">wa-mā kāna llāhu li-yaẕlimahum wa-lākin kānū anfusahum yaẕlimūn</span></dt>
@@ -439,7 +439,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ankabut-s29">
 <dt><span class="lex-trl">al-ʿankabūti</span></dt>
-<dd>voir le callout ci-dessus. Mot qui donne son nom à cette sourate — première et seule occurrence de ce terme dans le Coran.</dd>
+<dd>voir l'encadré ci-dessus. Mot qui donne son nom à cette sourate — première et seule occurrence de ce terme dans le Coran.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">awhana l-buyūti</span></dt>

@@ -142,7 +142,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ifk-s29">
 <dt><span class="lex-trl">wa-takhluqūna ifkan</span></dt>
-<dd>voir le callout ci-dessus pour la racine *kh-l-q*. *Ifk*, racine *a-f-k*, précédent exact établi (S24:11, S25:4) : Al-Khalīl (*Kitāb al-ʿAyn*) et Ibn Fāris (*Maqāyīs al-Lugha*) convergent sur le sens d'*inqilāb* — retourner, inverser le vrai en faux —, un mensonge d'une gravité distincte du simple *kadhib*. Conservé en translittération.</dd>
+<dd>voir l'encadré ci-dessus pour la racine *kh-l-q*. *Ifk*, racine *a-f-k*, précédent exact établi (S24:11, S25:4) : Al-Khalīl (*Kitāb al-ʿAyn*) et Ibn Fāris (*Maqāyīs al-Lugha*) convergent sur le sens d'*inqilāb* — retourner, inverser le vrai en faux —, un mensonge d'une gravité distincte du simple *kadhib*. Conservé en translittération.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yamlikūna lakum rizqan … fa-btaghū ʿinda llāhi r-rizqa</span></dt>
@@ -303,7 +303,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qtulūhu aw ḥarriqūhu … fa-anjāhu llāhu mina n-nāri</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -331,7 +331,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yakfuru baʿḑukum bi-baʿḑin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yalʿanu baʿḑukum baʿḑan</span></dt>
@@ -359,7 +359,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-āmana lahu lūṭun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innī muhājirun ilā rabbī</span></dt>

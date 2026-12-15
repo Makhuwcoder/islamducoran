@@ -288,7 +288,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">hudan … kitābin munīr</span></dt>
-<dd>*hudā* : la guidance. *Munīr*, racine *n-w-r* (la lumière) : ce qui éclaire, rend visible. Voir le callout ci-dessus.</dd>
+<dd>*hudā* : la guidance. *Munīr*, racine *n-w-r* (la lumière) : ce qui éclaire, rend visible. Voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -364,7 +364,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿalā ḥarfin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">iṭmaʾanna</span></dt>
@@ -475,7 +475,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">sababin</span></dt>
-<dd>racine *s-b-b* — Ibn Manẓūr : tout moyen par lequel on relie une chose à une autre (une corde, un lien) ; de là, le sens dérivé et plus fréquent de « cause, moyen ». Ici, au sens concret, littéral. Voir le callout ci-dessus.</dd>
+<dd>racine *s-b-b* — Ibn Manẓūr : tout moyen par lequel on relie une chose à une autre (une corde, un lien) ; de là, le sens dérivé et plus fréquent de « cause, moyen ». Ici, au sens concret, littéral. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kayduhu</span></dt>
@@ -526,7 +526,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">hādū … aṣ-ṣābiʾīna … n-naṣārā</span></dt>
-<dd>voir S2:62 et S5:69, et le callout ci-dessus pour la distinction de structure entre ces versets et celui-ci.</dd>
+<dd>voir S2:62 et S5:69, et l'encadré ci-dessus pour la distinction de structure entre ces versets et celui-ci.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Majūsa</span></dt>
@@ -595,7 +595,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">khaṣmāni khtaṣamū</span></dt>
-<dd>racine *kh-ṣ-m* — Ibn Manẓūr : la dispute entre deux parties opposées, chacune défendant sa position. Voir le callout ci-dessus.</dd>
+<dd>racine *kh-ṣ-m* — Ibn Manẓūr : la dispute entre deux parties opposées, chacune défendant sa position. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">quṭṭiʿat lahum thiyābun min nārin</span></dt>

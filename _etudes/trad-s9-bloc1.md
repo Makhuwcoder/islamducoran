@@ -186,7 +186,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-qtulū ... ḥaythu wajadtumūhum</span></dt>
-<dd><strong>Note de cohérence intra-coranique</strong> : cette formule fait écho, sans lui être identique dans son contexte, à S2:191 (« *wa-qtulūhum ḥaythu thaqiftumūhum* »), où le commandement est explicitement circonscrit par le combat déjà engagé par l'autre partie et par l'interdit de combattre près du Masjid al-Ḥarām sauf riposte. Ici, le cadre restrictif est différent — non la riposte immédiate à une agression, mais l'expiration d'un délai accordé à des parties déjà identifiées comme liées par un pacte rompu ou expirant (voir le *callout* ci-dessus) — deux textes de structure voisine, appliqués à deux configurations distinctes, que ce Bloc se garde de fondre en une seule règle générale.</dd>
+<dd><strong>Note de cohérence intra-coranique</strong> : cette formule fait écho, sans lui être identique dans son contexte, à S2:191 (« *wa-qtulūhum ḥaythu thaqiftumūhum* »), où le commandement est explicitement circonscrit par le combat déjà engagé par l'autre partie et par l'interdit de combattre près du Masjid al-Ḥarām sauf riposte. Ici, le cadre restrictif est différent — non la riposte immédiate à une agression, mais l'expiration d'un délai accordé à des parties déjà identifiées comme liées par un pacte rompu ou expirant (voir le *encadré* ci-dessus) — deux textes de structure voisine, appliqués à deux configurations distinctes, que ce Bloc se garde de fondre en une seule règle générale.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ḥṣurūhum wa-qʿudū lahum kulla marṣad</span></dt>
@@ -600,7 +600,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">najasun</span></dt>
-<dd>racine *n-j-s* : la souillure, ce qui est impur — première occurrence. Voir le *callout* ci-dessus pour la portée retenue et celle qui n'est pas importée.</dd>
+<dd>racine *n-j-s* : la souillure, ce qui est impur — première occurrence. Voir le *encadré* ci-dessus pour la portée retenue et celle qui n'est pas importée.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿaylatan</span></dt>

@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Sourate entière, cinq versets, un seul mouvement.** Ordre donné de déclarer un refuge pris auprès du Rabb d'al-Falaq (1), contre une catégorie volontairement la plus large possible — « le mal de ce qu'Il a créé » (2) —, puis contre trois instances particulières de ce mal, nommées chacune par une construction identique (un nom + *idhā* + un verbe de la même racine) : ghāsiq quand il pénètre pleinement (3), les souffleuses dans les nœuds (4), un ḥāsid quand il exerce son ḥasad (5). **Point de méthode constant, rappelé ici** : racine *ʿ-w-dh* (chercher refuge), précédent extensivement établi dans ce corpus (S16:98, S23:97–98, S40:56, S44:20) — toujours un geste du côté de l'humain, jamais une qualité attribuée à Allaah. **Point de prudence maximale, signalé dès ce callout** : S113:2 (« le mal de ce qu'Il a créé ») pose une catégorie générale sans restriction, qui n'est explicitée que par les trois versets suivants ; ce Bloc n'en tire aucune doctrine sur l'origine du mal au sein de la création — voir le callout dédié à ce verset. Trois autres points de prudence lexicale accompagnent ce Bloc, tous signalés dans leurs callouts respectifs : les deux lectures de *al-Falaq* (1), les deux lectures de *ghāsiq*/*waqaba* (3), et le non-dit total sur l'identité des *naffāthāt* (4) — ce dernier point excluant explicitement tout récit extérieur (aucune circonstance de révélation, aucune personne nommée) conformément à la méthode constante de ce corpus. **Point de structure signalé pour la suite** : cette sourate partage sa formule d'ouverture (*qul aʿūdhu bi-rabbi*) avec S114, qui la suit immédiatement dans l'ordre du muṣḥaf — rapprochement repris, sans fusion, en S114. Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate — le seul nom conservé en translittération, hors la *basmala*, est *Rabb* (v.1).
+**Sourate entière, cinq versets, un seul mouvement.** Ordre donné de déclarer un refuge pris auprès du Rabb d'al-Falaq (1), contre une catégorie volontairement la plus large possible — « le mal de ce qu'Il a créé » (2) —, puis contre trois instances particulières de ce mal, nommées chacune par une construction identique (un nom + *idhā* + un verbe de la même racine) : ghāsiq quand il pénètre pleinement (3), les souffleuses dans les nœuds (4), un ḥāsid quand il exerce son ḥasad (5). **Point de méthode constant, rappelé ici** : racine *ʿ-w-dh* (chercher refuge), précédent extensivement établi dans ce corpus (S16:98, S23:97–98, S40:56, S44:20) — toujours un geste du côté de l'humain, jamais une qualité attribuée à Allaah. **Point de prudence maximale, signalé dès ce encadré** : S113:2 (« le mal de ce qu'Il a créé ») pose une catégorie générale sans restriction, qui n'est explicitée que par les trois versets suivants ; ce Bloc n'en tire aucune doctrine sur l'origine du mal au sein de la création — voir l'encadré dédié à ce verset. Trois autres points de prudence lexicale accompagnent ce Bloc, tous signalés dans leurs encadrés respectifs : les deux lectures de *al-Falaq* (1), les deux lectures de *ghāsiq*/*waqaba* (3), et le non-dit total sur l'identité des *naffāthāt* (4) — ce dernier point excluant explicitement tout récit extérieur (aucune circonstance de révélation, aucune personne nommée) conformément à la méthode constante de ce corpus. **Point de structure signalé pour la suite** : cette sourate partage sa formule d'ouverture (*qul aʿūdhu bi-rabbi*) avec S114, qui la suit immédiatement dans l'ordre du muṣḥaf — rapprochement repris, sans fusion, en S114. Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate — le seul nom conservé en translittération, hors la *basmala*, est *Rabb* (v.1).
 
 ### Sommaire du bloc
 
@@ -51,7 +51,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="al-falaq-s113-1">
 <dt><span class="lex-trl">bi-rabbi l-falaq</span></dt>
-<dd>voir le callout ci-dessus pour les deux lectures de <em>al-Falaq</em>. <em>Rabb</em> conservé en translittération, conformément à la règle constante de ce corpus.</dd>
+<dd>voir l'encadré ci-dessus pour les deux lectures de <em>al-Falaq</em>. <em>Rabb</em> conservé en translittération, conformément à la règle constante de ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -75,7 +75,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sharri-ma-khalaqa-s113-2">
 <dt><span class="lex-trl">min sharri mā khalaqa</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>kh-l-q</em>, extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>kh-l-q</em>, extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -99,7 +99,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ghasiq-waqaba-s113-3">
 <dt><span class="lex-trl">ghāsiqin idhā waqaba</span></dt>
-<dd>voir le callout ci-dessus pour les deux lectures. <strong>Point de structure</strong> : construction (un nom + <em>idhā</em> + un verbe de la même racine implicite ou apparentée) reprise à l'identique au v.5 de ce Bloc (<em>ḥāsidin idhā ḥasad</em>) — le mal visé n'est pas la simple existence de la chose nommée, mais son passage effectif à l'acte.</dd>
+<dd>voir l'encadré ci-dessus pour les deux lectures. <strong>Point de structure</strong> : construction (un nom + <em>idhā</em> + un verbe de la même racine implicite ou apparentée) reprise à l'identique au v.5 de ce Bloc (<em>ḥāsidin idhā ḥasad</em>) — le mal visé n'est pas la simple existence de la chose nommée, mais son passage effectif à l'acte.</dd>
 </div>
 </dl>
 </div>
@@ -123,7 +123,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="naffathat-uqad-s113-4">
 <dt><span class="lex-trl">an-naffāthāti fi l-ʿuqad</span></dt>
-<dd>voir le callout ci-dessus pour le non-dit sur l'identité exacte des <em>naffāthāt</em> et l'exclusion de tout récit importé.</dd>
+<dd>voir l'encadré ci-dessus pour le non-dit sur l'identité exacte des <em>naffāthāt</em> et l'exclusion de tout récit importé.</dd>
 </div>
 </dl>
 </div>

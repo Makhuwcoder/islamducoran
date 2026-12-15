@@ -52,11 +52,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="huwa-s112-1">
 <dt><span class="lex-trl">qul huwa llāhu aḥad</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ahad-s112-1">
 <dt><span class="lex-trl">aḥad</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -80,7 +80,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="samad-s112-2">
 <dt><span class="lex-trl">aṣ-ṣamad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -104,7 +104,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="walad-s112-3">
 <dt><span class="lex-trl">lam yalid wa-lam yūlad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -128,7 +128,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kufuwan-ahad-s112-4">
 <dt><span class="lex-trl">lahu kufuwan aḥad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

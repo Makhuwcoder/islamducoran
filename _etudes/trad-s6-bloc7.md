@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc VII — dernier Bloc de la Sourate 6.** Six ensembles. D'abord les pratiques préislamiques autour du bétail et de la culture : la part attribuée aux *shurakāʾ*, les tabous alimentaires arbitraires (*ḥijr*, dos interdits, bétail sans invocation du nom d'Allaah), et l'infanticide par légèreté d'esprit et absence de savoir (S6:136–140). Puis ce que Ce qui a fait véritablement exister les jardins et le bétail a établi — le dû de la récolte, l'interdiction du gaspillage, contre l'arbitraire des huit couples et la liste réelle des interdits, dont celle propre aux *Banū Isrāʾīl* (S6:141–146). Puis la réponse à la dénégation : la *raḥma* vaste, l'excuse fataliste rejetée faute de savoir, le défi de produire des témoins (S6:147–150). Puis le grand passage éthique, dix prescriptions et interdits reliés par une même clôture répétée trois fois — « cela, Il vous l'a enjoint » (S6:151–153). Puis le rappel du Kitāb de Mūsā, ce Kitāb-ci béni, la réfutation des excuses invoquées par avance, le jour où certains *āyāt* ultimes de ton Rabb surviennent et où la foi tardive ne sert plus à rien, la division en sectes, et la rétribution proportionnée (S6:154–160). Enfin la clôture de la sourate : la *milla* d'Ibrāhīm en *ḥanīf*, la *ṣalāt*, le rite, la vie et la mort remis à Allaah seul, nul associé, la responsabilité strictement individuelle, et le dernier verset — *khalāʾif* de la terre, rangs, Ce qui est prompt dans la rétribution et certes *Ghafūr*, *Raḥīm* (S6:161–165).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode.** (1) *S6:146* : la loi alimentaire imposée aux *Banū Isrāʾīl* est présentée comme une rétribution pour leur *baghy* — ce seul verset ne narre pas la teneur concrète de ce *baghy* ; ce Bloc s'en tient à ce qu'il affirme, sans importer de récit extérieur. (2) *S6:154*, *tamāman ʿalā lladhī aḥsan* : crux grammatical non tranché sur l'antécédent, de même nature que ceux relevés en S5:69, S5:107, S6:84. (3) *S6:158*, *aw yaʾtiya rabbuka* : ce verset applique littéralement à Allaah un verbe de survenue (*atā*), comme S2:210 (« qu'Allaah leur vienne dans des ombres de nuées »). Ce point est traité avec la même rigueur que *yad Allaah* (S5:64), *wajhu llāh* (S6:52) et le verset pivot S6:103 — voir le callout dédié à cet endroit, qui nomme le crux grammatical (sujet littéral ou *amr* elliptique). (4) *S6:163*, *awwalu l-muslimīn* : la portée exacte de « premier » (absolument, ou parmi son peuple) n'est pas précisée par ce seul verset — signalé sans trancher.
+**Avertissement de méthode.** (1) *S6:146* : la loi alimentaire imposée aux *Banū Isrāʾīl* est présentée comme une rétribution pour leur *baghy* — ce seul verset ne narre pas la teneur concrète de ce *baghy* ; ce Bloc s'en tient à ce qu'il affirme, sans importer de récit extérieur. (2) *S6:154*, *tamāman ʿalā lladhī aḥsan* : crux grammatical non tranché sur l'antécédent, de même nature que ceux relevés en S5:69, S5:107, S6:84. (3) *S6:158*, *aw yaʾtiya rabbuka* : ce verset applique littéralement à Allaah un verbe de survenue (*atā*), comme S2:210 (« qu'Allaah leur vienne dans des ombres de nuées »). Ce point est traité avec la même rigueur que *yad Allaah* (S5:64), *wajhu llāh* (S6:52) et le verset pivot S6:103 — voir l'encadré dédié à cet endroit, qui nomme le crux grammatical (sujet littéral ou *amr* elliptique). (4) *S6:163*, *awwalu l-muslimīn* : la portée exacte de « premier » (absolument, ou parmi son peuple) n'est pas précisée par ce seul verset — signalé sans trancher.
 
 ### Sommaire du bloc
 
@@ -351,7 +351,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-baghyihim</span></dt>
-<dd>racine *b-gh-y* : l'excès, le dépassement de la limite due, la transgression — distincte de *fasād* (la corruption active ; voir l'étude <a href="/etudes/fasad-mufsidun/">Le fasād et les mufsidūn dans le Coran</a>). Voir le callout dédié ci-dessus.</dd>
+<dd>racine *b-gh-y* : l'excès, le dépassement de la limite due, la transgression — distincte de *fasād* (la corruption active ; voir l'étude <a href="/etudes/fasad-mufsidun/">Le fasād et les mufsidūn dans le Coran</a>). Voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -560,7 +560,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tamāman ʿalā lladhī aḥsan</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tafṣīlan li-kulli shayʾ</span></dt>
@@ -663,7 +663,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aw yaʾtiya rabbuka</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yanfaʿu nafsan īmānuhā</span></dt>

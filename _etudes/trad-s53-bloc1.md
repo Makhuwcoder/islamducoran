@@ -147,7 +147,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">shadīdu l-quwā</span></dt>
-<dd>*quwā*, pluriel de *quwwa* (force, capacité), racine *q-w-y* ; *shadīd*, intense, redoutable. **Identité non nommée par ce verset** : le texte ne précise à aucun moment qui est « ce qui est doté d'une force intense » — voir le callout de méthode en tête de cette section, qui expose l'ensemble du passage S53:5–18.</dd>
+<dd>*quwā*, pluriel de *quwwa* (force, capacité), racine *q-w-y* ; *shadīd*, intense, redoutable. **Identité non nommée par ce verset** : le texte ne précise à aucun moment qui est « ce qui est doté d'une force intense » — voir l'encadré de méthode en tête de cette section, qui expose l'ensemble du passage S53:5–18.</dd>
 </div>
 </dl>
 </div>
@@ -241,7 +241,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-awḥā … ʿabdihi</span></dt>
-<dd>reprise du verbe de S53:4 (*waḥy … yūḥā*), ici à la forme causative (*awḥā*, « il révéla »). **Point exigeant la plus grande prudence, traité dans le callout de méthode en tête de cette section** : le possessif de « Son serviteur » (*ʿabdihi*) n'est rattaché, dans la seule lettre de ce verset, à aucun nom propre. L'usage coranique du mot *ʿabd* avec un tel possessif désigne, dans l'immense majorité des cas du corpus déjà traduit, un serviteur d'Allaah — ce qui oriente la lecture de ce Bloc sans qu'elle soit imposée par la seule grammaire de ce verset pris isolément. Formule volontairement répétitive (*mā awḥā*, « ce qu'il révéla ») : le contenu précis de cette révélation n'est pas donné par ce verset.</dd>
+<dd>reprise du verbe de S53:4 (*waḥy … yūḥā*), ici à la forme causative (*awḥā*, « il révéla »). **Point exigeant la plus grande prudence, traité dans l'encadré de méthode en tête de cette section** : le possessif de « Son serviteur » (*ʿabdihi*) n'est rattaché, dans la seule lettre de ce verset, à aucun nom propre. L'usage coranique du mot *ʿabd* avec un tel possessif désigne, dans l'immense majorité des cas du corpus déjà traduit, un serviteur d'Allaah — ce qui oriente la lecture de ce Bloc sans qu'elle soit imposée par la seule grammaire de ce verset pris isolément. Formule volontairement répétitive (*mā awḥā*, « ce qu'il révéla ») : le contenu précis de cette révélation n'est pas donné par ce verset.</dd>
 </div>
 </dl>
 </div>
@@ -306,7 +306,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">raʾāhu nazlatan ukhrā</span></dt>
-<dd>*nazla*, racine *n-z-l* (la descente) : ici au sens d'une occurrence, d'une « fois » de rencontre. Le pronom objet (*-hu*, « l'a vu ») reprend l'entité décrite aux vv.5–9 — seconde occurrence de la même vision, distincte de la première. Voir le callout de méthode en tête de la section S53:5–18 pour la prudence requise sur ce pronom.</dd>
+<dd>*nazla*, racine *n-z-l* (la descente) : ici au sens d'une occurrence, d'une « fois » de rencontre. Le pronom objet (*-hu*, « l'a vu ») reprend l'entité décrite aux vv.5–9 — seconde occurrence de la même vision, distincte de la première. Voir l'encadré de méthode en tête de la section S53:5–18 pour la prudence requise sur ce pronom.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sidrati l-muntahā</span></dt>
@@ -396,7 +396,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">min āyāti rabbihi l-kubrā</span></dt>
-<dd>la formule referme toute la scène (S53:5–18) en la qualifiant elle-même d'*āyāt* — des signes — « de son Rabb » : le texte range donc cette vision parmi les signes donnés par Allaah, sans affirmer qu'Allaah Lui-même en aurait été l'objet directement vu. Voir le callout de méthode en tête de cette section pour l'ensemble du traitement de ce passage.</dd>
+<dd>la formule referme toute la scène (S53:5–18) en la qualifiant elle-même d'*āyāt* — des signes — « de son Rabb » : le texte range donc cette vision parmi les signes donnés par Allaah, sans affirmer qu'Allaah Lui-même en aurait été l'objet directement vu. Voir l'encadré de méthode en tête de cette section pour l'ensemble du traitement de ce passage.</dd>
 </div>
 </dl>
 </div>

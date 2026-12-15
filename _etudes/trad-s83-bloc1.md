@@ -123,7 +123,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="sijjin-s83-7">
 <dt><span class="lex-trl">sijjīn</span></dt>
-<dd>hapax coranique, racine <em>s-j-n</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>) et Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : <em>as-sijn</em>, la prison, l'enfermement étroit et contraignant. <em>Sijjīn</em>, forme intensive sur le modèle <em>fiʿʿīl</em> : ce qui est porté au comble de cet enfermement. Conservé en translittération, nom propre d'un registre sans équivalent français fidèle. Voir le callout ci-dessus pour le non-dit sur sa nature exacte.</dd>
+<dd>hapax coranique, racine <em>s-j-n</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>) et Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : <em>as-sijn</em>, la prison, l'enfermement étroit et contraignant. <em>Sijjīn</em>, forme intensive sur le modèle <em>fiʿʿīl</em> : ce qui est porté au comble de cet enfermement. Conservé en translittération, nom propre d'un registre sans équivalent français fidèle. Voir l'encadré ci-dessus pour le non-dit sur sa nature exacte.</dd>
 </div>
 <div class="lex-entree" id="ma-adraka-s83-8">
 <dt><span class="lex-trl">wa mā adrāka mā sijjīn</span></dt>
@@ -205,7 +205,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rana-s83-14">
 <dt><span class="lex-trl">rāna ʿalā qulūbihim</span></dt>
-<dd>hapax coranique, racine <em>r-y-n</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>) et Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : <em>ar-rayn</em>, une couche, un dépôt — proche de la rouille — qui se forme sur une surface (un miroir, un métal poli) et en trouble ou en opacifie l'éclat et le reflet. Appliqué ici, par figure, au cœur lui-même. Voir le callout ci-dessus pour le point de méthode sur la structure causale. <strong>Point de vigilance, racine distincte</strong> : <em>r-y-n</em> n'est pas <em>kh-t-m</em> (le scellement, une fermeture hermétique) ni <em>ṭ-b-ʿ</em> (l'empreinte, un cachet qui façonne) — ce Bloc rattache cette occurrence à la même famille de passages par la structure causale qu'elle partage, sans fusionner les trois racines entre elles.</dd>
+<dd>hapax coranique, racine <em>r-y-n</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>) et Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : <em>ar-rayn</em>, une couche, un dépôt — proche de la rouille — qui se forme sur une surface (un miroir, un métal poli) et en trouble ou en opacifie l'éclat et le reflet. Appliqué ici, par figure, au cœur lui-même. Voir l'encadré ci-dessus pour le point de méthode sur la structure causale. <strong>Point de vigilance, racine distincte</strong> : <em>r-y-n</em> n'est pas <em>kh-t-m</em> (le scellement, une fermeture hermétique) ni <em>ṭ-b-ʿ</em> (l'empreinte, un cachet qui façonne) — ce Bloc rattache cette occurrence à la même famille de passages par la structure causale qu'elle partage, sans fusionner les trois racines entre elles.</dd>
 </div>
 <div class="lex-entree" id="yaksibun-s83-14">
 <dt><span class="lex-trl">mā kānū yaksibūn</span></dt>
@@ -235,7 +235,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mahjubun-s83-15">
 <dt><span class="lex-trl">la-maḥjūbūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="salu-l-jahim-s83-16">
 <dt><span class="lex-trl">la-ṣālū l-jaḥīm</span></dt>
@@ -292,7 +292,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="illiyyun-s83-18">
 <dt><span class="lex-trl">ʿilliyyīn</span></dt>
-<dd>hapax coranique, racine <em>ʿ-l-w</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>), Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : même modèle intensif que <em>sijjīn</em> (S83:7, ce Bloc), ici sur la racine de l'élévation — ce qui est porté au comble de la hauteur, de l'excellence. Conservé en translittération, nom propre d'un registre sans équivalent français fidèle. Voir le callout ci-dessus.</dd>
+<dd>hapax coranique, racine <em>ʿ-l-w</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>), Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : même modèle intensif que <em>sijjīn</em> (S83:7, ce Bloc), ici sur la racine de l'élévation — ce qui est porté au comble de la hauteur, de l'excellence. Conservé en translittération, nom propre d'un registre sans équivalent français fidèle. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="kitabun-marqum-s83-20">
 <dt><span class="lex-trl">kitābun marqūm</span></dt>
@@ -354,7 +354,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rahiq-s83-25">
 <dt><span class="lex-trl">raḥīqin makhtūm</span></dt>
-<dd><em>Raḥīq</em>, hapax coranique, racine <em>r-ḥ-q</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>) : le vin ou la boisson la plus pure, la plus raffinée, débarrassée de tout mélange trouble. <em>Makhtūm</em>, racine <em>kh-t-m</em> : <strong>point de vigilance, à ne pas confondre</strong> — même racine que le scellement des cœurs déjà traité dans ce corpus comme conséquence négative (S2:7 et la chaîne qui s'y rattache, voir le callout de S83:14 ci-dessus) ; appliquée ici, à l'inverse, à un contenant préservé intact, jamais altéré — deux emplois opposés d'une même racine, que ce Bloc ne fusionne pas.</dd>
+<dd><em>Raḥīq</em>, hapax coranique, racine <em>r-ḥ-q</em> — Ibn Manẕūr (<em>Lisān al-ʿArab</em>) : le vin ou la boisson la plus pure, la plus raffinée, débarrassée de tout mélange trouble. <em>Makhtūm</em>, racine <em>kh-t-m</em> : <strong>point de vigilance, à ne pas confondre</strong> — même racine que le scellement des cœurs déjà traité dans ce corpus comme conséquence négative (S2:7 et la chaîne qui s'y rattache, voir l'encadré de S83:14 ci-dessus) ; appliquée ici, à l'inverse, à un contenant préservé intact, jamais altéré — deux emplois opposés d'une même racine, que ce Bloc ne fusionne pas.</dd>
 </div>
 <div class="lex-entree" id="khitamuhu-misk-s83-26">
 <dt><span class="lex-trl">khitāmuhu misk</span></dt>
@@ -473,7 +473,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fa-l-yawm-s83-34">
 <dt><span class="lex-trl">fa-l-yawma … yaḑḥakūn</span></dt>
-<dd>voir le callout ci-dessus pour l'inversion de structure avec S83:29–30.</dd>
+<dd>voir l'encadré ci-dessus pour l'inversion de structure avec S83:29–30.</dd>
 </div>
 <div class="lex-entree" id="araik-reprise-s83-35">
 <dt><span class="lex-trl">ʿala l-arāʾiki yanẕurūn</span></dt>

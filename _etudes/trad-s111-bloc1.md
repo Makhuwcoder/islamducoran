@@ -50,11 +50,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tabbat-tabba-s111-1">
 <dt><span class="lex-trl">tabbat yadā … wa-tabb</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="abi-lahab-s111-1">
 <dt><span class="lex-trl">abī lahabin</span></dt>
-<dd><em>Kunya</em> (désignation par filiation substitutive, « père de… »), employée ici comme seul nom donné par le texte. Racine <em>l-h-b</em> : la flamme, le feu qui s'élève et brille — voir le callout du v.3 ci-après pour le registre de cette racine. Voir l'avertissement de méthode ci-dessus : aucune identité au-delà de cette seule kunya n'est importée par ce Bloc. <strong>Point de structure interne au texte lui-même</strong> : cette même racine <em>l-h-b</em>, portée par la kunya dès le premier mot du corps du verset, reparaît exactement au v.3 pour qualifier le feu dans lequel cette personne sera exposée — un rapprochement de mots que ce Bloc relève comme un fait de la seule disposition du texte, sans en tirer une élaboration supplémentaire.</dd>
+<dd><em>Kunya</em> (désignation par filiation substitutive, « père de… »), employée ici comme seul nom donné par le texte. Racine <em>l-h-b</em> : la flamme, le feu qui s'élève et brille — voir l'encadré du v.3 ci-après pour le registre de cette racine. Voir l'avertissement de méthode ci-dessus : aucune identité au-delà de cette seule kunya n'est importée par ce Bloc. <strong>Point de structure interne au texte lui-même</strong> : cette même racine <em>l-h-b</em>, portée par la kunya dès le premier mot du corps du verset, reparaît exactement au v.3 pour qualifier le feu dans lequel cette personne sera exposée — un rapprochement de mots que ce Bloc relève comme un fait de la seule disposition du texte, sans en tirer une élaboration supplémentaire.</dd>
 </div>
 </dl>
 </div>
@@ -78,11 +78,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ma-aghna-s111-2">
 <dt><span class="lex-trl">mā aghnā ʿanhu māluhu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-kasab-s111-2">
 <dt><span class="lex-trl">wa-mā kasab</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -106,11 +106,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yasla-s111-3">
 <dt><span class="lex-trl">sa-yaṣlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="naran-dhata-lahab-s111-3">
 <dt><span class="lex-trl">nāran dhāta lahab</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hammalat-al-hatab-s111-4">
 <dt><span class="lex-trl">ḥammālata l-ḥaṭab</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -158,11 +158,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jid-s111-5">
 <dt><span class="lex-trl">fī jīdihā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="masad-s111-5">
 <dt><span class="lex-trl">ḥablun min masad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

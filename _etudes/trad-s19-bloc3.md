@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wāriduhā</span></dt>
-<dd>voir le callout de méthode ci-dessus — terme conservé en translittération, faute d'un mot français qui tranche entre les deux lectures attestées.</dd>
+<dd>voir l'encadré de méthode ci-dessus — terme conservé en translittération, faute d'un mot français qui tranche entre les deux lectures attestées.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥatman maqḍiyyan</span></dt>
@@ -142,7 +142,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nunajjī</span></dt>
-<dd>racine *n-j-w* : être rendu sauf, échapper à un péril — voir le callout de méthode ci-dessus.</dd>
+<dd>racine *n-j-w* : être rendu sauf, échapper à un péril — voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -318,7 +318,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">taʾuzzuhum azzan</span></dt>
-<dd>racine *a-z-z* : inciter, agiter, pousser avec insistance — voir le callout de méthode ci-dessus.</dd>
+<dd>racine *a-z-z* : inciter, agiter, pousser avec insistance — voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">naʿuddu lahum ʿaddan</span></dt>
@@ -347,7 +347,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wirdan</span></dt>
-<dd>même racine *w-r-d* que *wāriduhā* (S19:71) — voir le callout à cet endroit. Ici le sens premier de la racine (l'arrivée à un point d'eau) est rendu au plus concret : un troupeau mené boire — une occurrence qui renforce, sans la trancher à elle seule, la Lecture A signalée pour S19:71 (arrivée, non nécessairement entrée).</dd>
+<dd>même racine *w-r-d* que *wāriduhā* (S19:71) — voir l'encadré à cet endroit. Ici le sens premier de la racine (l'arrivée à un point d'eau) est rendu au plus concret : un troupeau mené boire — une occurrence qui renforce, sans la trancher à elle seule, la Lecture A signalée pour S19:71 (arrivée, non nécessairement entrée).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sh-shafāʿata</span></dt>
@@ -475,7 +475,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wuddan</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>

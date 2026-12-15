@@ -71,7 +71,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā kāna rabbuka muhlika l-qurā</span></dt>
-<dd>voir le callout dédié ci-dessus. *Ahlaka*, racine *h-l-k*, précédent extensivement établi (S28:58, Bloc V) : détruire, faire disparaître entièrement.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Ahlaka*, racine *h-l-k*, précédent extensivement établi (S28:58, Bloc V) : détruire, faire disparaître entièrement.</dd>
 </div>
 <div class="lex-entree" id="ummiha-s28">
 <dt><span class="lex-trl">fī ummihā</span></dt>
@@ -301,7 +301,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yakhtāru … al-khiyaratu</span></dt>
-<dd>racine *kh-y-r* : choisir ce qui est meilleur, préférer. Première occurrence développée de cette racine. Voir le callout dédié ci-dessus.</dd>
+<dd>racine *kh-y-r* : choisir ce qui est meilleur, préférer. Première occurrence développée de cette racine. Voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">subḥāna llāhi wa-taʿālā ʿammā yushrikūn</span></dt>
@@ -354,7 +354,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lahu l-ḥukmu wa-ilayhi turjaʿūn</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -723,7 +723,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">maʿādin</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -793,11 +793,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">kullu shayʾin hālikun illā wajhahu</span></dt>
-<dd>voir le callout dédié ci-dessus. *Hālik*, même racine *h-l-k* que *ahlaknā*/*muhlik*, extensivement établie dans ce Bloc (S28:58–59) — ici au sens intransitif : ce qui périt par nature, et non ce qui est détruit par un agent extérieur.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Hālik*, même racine *h-l-k* que *ahlaknā*/*muhlik*, extensivement établie dans ce Bloc (S28:58–59) — ici au sens intransitif : ce qui périt par nature, et non ce qui est détruit par un agent extérieur.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lahu l-ḥukmu wa-ilayhi turjaʿūn</span></dt>
-<dd>reprise mot pour mot de la clôture de S28:70 (ce Bloc) — voir le callout qui y est posé : la sourate se referme ainsi sur la même formule qui en marquait déjà, vingt versets plus haut, un premier aboutissement.</dd>
+<dd>reprise mot pour mot de la clôture de S28:70 (ce Bloc) — voir l'encadré qui y est posé : la sourate se referme ainsi sur la même formule qui en marquait déjà, vingt versets plus haut, un premier aboutissement.</dd>
 </div>
 </dl>
 </div>

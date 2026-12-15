@@ -178,7 +178,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿāqaba bi-mithli mā ʿūqiba bihi … thumma bughiya ʿalayhi</span></dt>
-<dd>voir le callout ci-dessus. *Bughiya*, racine *b-gh-y* : le dépassement injustifié d'une limite.</dd>
+<dd>voir l'encadré ci-dessus. *Bughiya*, racine *b-gh-y* : le dépassement injustifié d'une limite.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-yanṣurannahu llāh</span></dt>
@@ -237,7 +237,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿAliyyu l-Kabīr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -321,7 +321,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-n-nāsi la-raʾūfun raḥīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -375,7 +375,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">li-kulli ummatin jaʿalnā mansakan hum nāsikūhu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-lā yunāziʿunnaka fi l-amri</span></dt>
@@ -523,7 +523,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḍaʿufa ṭ-ṭālibu wa-l-maṭlūbu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -664,7 +664,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā jaʿala ʿalaykum fi d-dīni min ḥarajin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">millata abīkum ibrāhīma</span></dt>
@@ -676,11 +676,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-yakūna r-rasūlu shahīdan ʿalaykum wa-takūnū shuhadāʾa ʿalā n-nāsi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ʿtaṣimū bi-llāhi huwa mawlākum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-niʿma l-mawlā wa-niʿma n-naṣīr</span></dt>

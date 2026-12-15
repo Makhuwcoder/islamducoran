@@ -263,7 +263,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-tamaththala lahā basharan sawiyyan</span></dt>
-<dd>*tamaththala*, racine *m-th-l* (forme V) : prendre une apparence, se présenter sous une forme — même racine que *mathal* (l'exemple, la comparaison), au sens ici d'une ressemblance prise, non d'une nature changée. <strong>Non-dit</strong> : le texte ne précise pas la nature exacte de cette apparition (une forme prise à la vue seulement, ou une présence physique pleinement constituée) — voir le callout ci-dessus sur l'identité de ce *rūḥ*. *Sawiyyan* : voir la note à S19:10 (ce Bloc) sur la cohérence intra-Bloc de cette racine.</dd>
+<dd>*tamaththala*, racine *m-th-l* (forme V) : prendre une apparence, se présenter sous une forme — même racine que *mathal* (l'exemple, la comparaison), au sens ici d'une ressemblance prise, non d'une nature changée. <strong>Non-dit</strong> : le texte ne précise pas la nature exacte de cette apparition (une forme prise à la vue seulement, ou une présence physique pleinement constituée) — voir l'encadré ci-dessus sur l'identité de ce *rūḥ*. *Sawiyyan* : voir la note à S19:10 (ce Bloc) sur la cohérence intra-Bloc de cette racine.</dd>
 </div>
 </dl>
 </div>

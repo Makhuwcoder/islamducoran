@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc V — clôture de la Sourate 37 (Aṣ-Ṣāffāt), S37:149–182.** Trois mouvements. D'abord la polémique sur les filles attribuées à Allaah : la question posée en avis tranché (*istiftāʾ*) — pour ton Rabb les filles, pour eux les fils ? —, la question sur la création des *malāʾika* femelles, l'accusation d'*ifk* portée contre le dire « Allaah a enfanté », le défi d'une autorité manifeste ou d'un livre, et le *nasab* prétendu entre Lui et le jinn — le jinn lui-même sachant que les auteurs de cette prétention seront amenés (S37:149–158). Puis la double proclamation de transcendance qui encadre toute la suite : *subḥāna llāhi ʿammā yaṣifūn*, l'exception des serviteurs rendus purs — ici pour la quatrième et dernière fois dans cette sourate —, l'affirmation que ce qui est adoré en dehors d'Allaah ne peut égarer que celui déjà voué à la Fournaise, et la déclaration à la première personne — « nul de nous sans station connue », « nous sommes les rangés », « nous sommes ceux qui font le *tasbīḥ* » — qui referme, par un echo direct, le serment resté sans identité nommée à l'ouverture de toute la sourate (S37:159–166). Enfin la clôture : le souhait resté vain d'un rappel reçu des premiers peuples, la Parole déjà devancée en faveur des envoyés, l'ordre de se détourner pour un temps et d'observer, le châtiment qui finit par descendre, et la double formule de clôture — *subḥāna rabbika rabbi l-ʿizzati ʿammā yaṣifūn*, *salāmun ʿalā l-mursalīn*, *wa-l-ḥamdu lillāhi rabbi l-ʿālamīn* — qui ferme non seulement ce Bloc, mais la sourate entière (S37:167–182).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode, valable pour tout ce Bloc.** Ce Bloc rapporte, en S37:164–166, la plus forte cohérence intra-coranique rencontrée dans cette sourate avec son propre serment d'ouverture (S37:1–3, Bloc I) — sans pour autant que le mot *malāʾika* n'apparaisse à cet endroit précis : voir le callout dédié posé à cette place. Aucun récit extérieur au texte n'est importé pour trancher ce point ni aucun autre point de prudence signalé ci-après.
+**Avertissement de méthode, valable pour tout ce Bloc.** Ce Bloc rapporte, en S37:164–166, la plus forte cohérence intra-coranique rencontrée dans cette sourate avec son propre serment d'ouverture (S37:1–3, Bloc I) — sans pour autant que le mot *malāʾika* n'apparaisse à cet endroit précis : voir l'encadré dédié posé à cette place. Aucun récit extérieur au texte n'est importé pour trancher ce point ni aucun autre point de prudence signalé ci-après.
 
 ### Sommaire du bloc
 
@@ -209,7 +209,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="muhdarun-s37-158">
 <dt><span class="lex-trl">la-muḥḑarūn</span></dt>
-<dd>**Quatrième occurrence de cette même racine dans cette seule sourate** (*ḥ-ḑ-r*, « être amené, rendu présent devant » — voir S37:127, Bloc IV, pour la première occurrence développée ; et S34:38). Voir le callout ci-dessus pour le point de grammaire sur son référent exact.</dd>
+<dd>**Quatrième occurrence de cette même racine dans cette seule sourate** (*ḥ-ḑ-r*, « être amené, rendu présent devant » — voir S37:127, Bloc IV, pour la première occurrence développée ; et S34:38). Voir l'encadré ci-dessus pour le point de grammaire sur son référent exact.</dd>
 </div>
 </dl>
 </div>
@@ -313,7 +313,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="saffun-s37-165">
 <dt><span class="lex-trl">aṣ-ṣāffūn</span></dt>
-<dd>voir le callout ci-dessus. Même racine exacte que le serment d'ouverture (*aṣ-ṣāffāt*, S37:1, Bloc I), ici au masculin pluriel substantivé et à la première personne.</dd>
+<dd>voir l'encadré ci-dessus. Même racine exacte que le serment d'ouverture (*aṣ-ṣāffāt*, S37:1, Bloc I), ici au masculin pluriel substantivé et à la première personne.</dd>
 </div>
 <div class="lex-entree" id="musabbihun-s37-166">
 <dt><span class="lex-trl">al-musabbiḥūn</span></dt>
@@ -475,7 +475,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Clôture — *subḥāna*, *salām*, *al-ḥamd* · S37:180–182
 
 {:.callout .callout--pivot}
-**Point de structure — la triple formule de clôture.** Ces trois derniers versets referment non seulement ce Bloc, mais la sourate entière, par trois mouvements successifs : la transcendance proclamée une seconde fois (voir le callout posé en S37:159, ce Bloc, pour le premier terme de cet anneau) ; la paix proclamée sur l'ensemble des envoyés, non plus un seul nommément comme dans les refrains du Bloc IV ; et la *ḥamd*, qui ouvre aussi, par la même racine, la Sourate 1 de ce corpus.
+**Point de structure — la triple formule de clôture.** Ces trois derniers versets referment non seulement ce Bloc, mais la sourate entière, par trois mouvements successifs : la transcendance proclamée une seconde fois (voir l'encadré posé en S37:159, ce Bloc, pour le premier terme de cet anneau) ; la paix proclamée sur l'ensemble des envoyés, non plus un seul nommément comme dans les refrains du Bloc IV ; et la *ḥamd*, qui ouvre aussi, par la même racine, la Sourate 1 de ce corpus.
 
 ### S.37:180 · Il est dégagé de toute imperfection, ton Rabb, Rabb de la puissance
 
@@ -491,7 +491,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="izza-s37-180">
 <dt><span class="lex-trl">rabbi l-ʿizzati</span></dt>
-<dd>racine *ʿ-z-z*, précédent déjà établi (S4:139 : « la force qui ne cède pas, la puissance inentamée » — « l'*ʿizza* appartient à Allaah tout entière » ; voir aussi S35:10, Bloc I) : conservé en translittération, apposé ici à *Rabb* dans une construction génitive (« le Rabb de la puissance ») qui n'est pas rencontrée sous cette forme précise ailleurs. Voir le callout posé en S37:159 (ce Bloc) pour le second terme de cet anneau de clôture, et la note qui y est donnée sur *yaṣifūn*.</dd>
+<dd>racine *ʿ-z-z*, précédent déjà établi (S4:139 : « la force qui ne cède pas, la puissance inentamée » — « l'*ʿizza* appartient à Allaah tout entière » ; voir aussi S35:10, Bloc I) : conservé en translittération, apposé ici à *Rabb* dans une construction génitive (« le Rabb de la puissance ») qui n'est pas rencontrée sous cette forme précise ailleurs. Voir l'encadré posé en S37:159 (ce Bloc) pour le second terme de cet anneau de clôture, et la note qui y est donnée sur *yaṣifūn*.</dd>
 </div>
 </dl>
 </div>

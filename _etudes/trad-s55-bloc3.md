@@ -60,7 +60,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="maqam-rabbihi-s55-46">
 <dt><span class="lex-trl">khāfa maqāma rabbihi</span></dt>
-<dd>voir le callout ci-dessus. *Khāfa*, racine *kh-w-f* : craindre, redouter — extensivement établi dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. *Khāfa*, racine *kh-w-f* : craindre, redouter — extensivement établi dans ce corpus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jannatān</span></dt>
@@ -88,7 +88,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="afnan-s55-48">
 <dt><span class="lex-trl">dhawātā afnān</span></dt>
-<dd>voir le callout ci-dessus. *Dhawātā*, duel féminin de *dhū* (possesseur de), qualifiant les deux jardins annoncés au verset précédent.</dd>
+<dd>voir l'encadré ci-dessus. *Dhawātā*, duel féminin de *dhū* (possesseur de), qualifiant les deux jardins annoncés au verset précédent.</dd>
 </div>
 </dl>
 </div>
@@ -133,7 +133,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="zawjan-fakiha-s55-52">
 <dt><span class="lex-trl">min kulli fākihatin zawjān</span></dt>
-<dd>voir le callout ci-dessus. *Fākiha* : précédent établi dans ce corpus (S55:11, Bloc I).</dd>
+<dd>voir l'encadré ci-dessus. *Fākiha* : précédent établi dans ce corpus (S55:11, Bloc I).</dd>
 </div>
 </dl>
 </div>
@@ -235,7 +235,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ihsan-s55-60">
 <dt><span class="lex-trl">hal jazāʾu l-iḥsāni illā l-iḥsān</span></dt>
-<dd>voir le callout ci-dessus. **Non-dit** : ce seul verset ne précise pas en quoi consiste concrètement cette excellence — il affirme seulement la stricte proportion de sa rétribution à elle-même.</dd>
+<dd>voir l'encadré ci-dessus. **Non-dit** : ce seul verset ne précise pas en quoi consiste concrètement cette excellence — il affirme seulement la stricte proportion de sa rétribution à elle-même.</dd>
 </div>
 </dl>
 </div>
@@ -259,7 +259,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="min-duniha-s55-62">
 <dt><span class="lex-trl">min dūnihimā jannatān</span></dt>
-<dd>voir le callout ci-dessus. Ouvre le second des deux ensembles de « deux jardins » décrits dans ce Bloc.</dd>
+<dd>voir l'encadré ci-dessus. Ouvre le second des deux ensembles de « deux jardins » décrits dans ce Bloc.</dd>
 </div>
 </dl>
 </div>
@@ -283,7 +283,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mudhammatan-s55-64">
 <dt><span class="lex-trl">mudhāmmatān</span></dt>
-<dd>voir le callout ci-dessus. Qualificatif appliqué aux deux jardins annoncés au verset précédent (S55:62, ce Bloc).</dd>
+<dd>voir l'encadré ci-dessus. Qualificatif appliqué aux deux jardins annoncés au verset précédent (S55:62, ce Bloc).</dd>
 </div>
 </dl>
 </div>
@@ -346,7 +346,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khayrat-hisan-s55-70">
 <dt><span class="lex-trl">khayrātun ḥisān</span></dt>
-<dd>*Khayrāt*, pluriel féminin de *khayr* (le bien) ; *ḥisān*, pluriel de *ḥasan* (le beau), même racine *ḥ-s-n* que *al-iḥsān* (S55:60, ce Bloc). **Non-dit** : ce seul mot ne précise pas davantage la nature de ces « bonnes et belles » [choses/êtres] — le pronom *fīhinna* reprend la même variation grammaticale déjà signalée au callout de S55:56 (ce Bloc).</dd>
+<dd>*Khayrāt*, pluriel féminin de *khayr* (le bien) ; *ḥisān*, pluriel de *ḥasan* (le beau), même racine *ḥ-s-n* que *al-iḥsān* (S55:60, ce Bloc). **Non-dit** : ce seul mot ne précise pas davantage la nature de ces « bonnes et belles » [choses/êtres] — le pronom *fīhinna* reprend la même variation grammaticale déjà signalée à l'encadré de S55:56 (ce Bloc).</dd>
 </div>
 </dl>
 </div>
@@ -370,7 +370,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hur-s55-72">
 <dt><span class="lex-trl">ḥūrun maqṣūrātun fi l-khiyām</span></dt>
-<dd>*Ḥūr* : précédent établi dans ce corpus (S44:54, « première occurrence développée de *ḥūr* » dans ce corpus — même prudence reprise ici, aucune identité importée au-delà de ce que le texte nomme). Voir le callout ci-dessus pour *maqṣūrāt*/*khiyām*.</dd>
+<dd>*Ḥūr* : précédent établi dans ce corpus (S44:54, « première occurrence développée de *ḥūr* » dans ce corpus — même prudence reprise ici, aucune identité importée au-delà de ce que le texte nomme). Voir l'encadré ci-dessus pour *maqṣūrāt*/*khiyām*.</dd>
 </div>
 </dl>
 </div>
@@ -415,7 +415,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rafraf-abqariyy-s55-76">
 <dt><span class="lex-trl">rafrafin khuḑrin wa-ʿabqariyyin ḥisān</span></dt>
-<dd>voir le callout ci-dessus. *Muttakiʾīn* : précédent établi dans ce Bloc même (S55:54) et dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. *Muttakiʾīn* : précédent établi dans ce Bloc même (S55:54) et dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -439,7 +439,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tabaraka-s55-78">
 <dt><span class="lex-trl">tabāraka smu rabbika</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">dhī l-jalāli wa-l-ikrām</span></dt>

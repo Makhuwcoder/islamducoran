@@ -51,7 +51,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yusabbiḥu lillāhi mā fi s-samāwāti wa-mā fi l-arḑi</span></dt>
-<dd>racine <em>s-b-ḥ</em>, extensivement établie dans ce corpus : s'écarter, se tenir à l'écart de toute imperfection. Voir le callout ci-dessus pour la variante grammaticale par rapport à S57:1/S59:1/S61:1.</dd>
+<dd>racine <em>s-b-ḥ</em>, extensivement établie dans ce corpus : s'écarter, se tenir à l'écart de toute imperfection. Voir l'encadré ci-dessus pour la variante grammaticale par rapport à S57:1/S59:1/S61:1.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Malik</span></dt>
@@ -241,7 +241,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min yawmi l-jumuʿati</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-sʿaw ilā dhikri llāhi</span></dt>
@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">infaḑḑū ilayhā wa-tarakūka qāʾiman</span></dt>
-<dd>racine <em>f-ḑ-ḑ</em> : se séparer, se disperser en éclatant — même racine qu'<em>infiḑāḑ</em>. Voir le callout ci-dessus pour le non-dit sur la nature exacte de cette scène.</dd>
+<dd>racine <em>f-ḑ-ḑ</em> : se séparer, se disperser en éclatant — même racine qu'<em>infiḑāḑ</em>. Voir l'encadré ci-dessus pour le non-dit sur la nature exacte de cette scène.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā ʿinda llāhi</span></dt>

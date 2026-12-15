@@ -259,7 +259,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="la-yasurun-s28">
 <dt><span class="lex-trl">wa-hum lā yashʿurūn</span></dt>
-<dd>**Écho, à l'intérieur de ce Bloc.** Cette même clause revient à l'identique en S28:11 (ce Bloc) — voir le callout de méthode posé en S28:8 : l'action de ceux qui recueillent et protègent l'enfant se fait sans qu'ils en perçoivent la portée véritable, que seul le texte, du point de vue du narrateur, rend manifeste.</dd>
+<dd>**Écho, à l'intérieur de ce Bloc.** Cette même clause revient à l'identique en S28:11 (ce Bloc) — voir l'encadré de méthode posé en S28:8 : l'action de ceux qui recueillent et protègent l'enfant se fait sans qu'ils en perçoivent la portée véritable, que seul le texte, du point de vue du narrateur, rend manifeste.</dd>
 </div>
 </dl>
 </div>
@@ -425,11 +425,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wakazahu … fa-qaḍā ʿalayhi</span></dt>
-<dd>voir le callout de méthode ci-dessus. *Wakaza*, racine *w-k-z* : frapper d'un coup sec, du poing ou du tranchant de la main — première occurrence, et occurrence unique de cette racine. *Qaḏā ʿalā*, construction idiomatique de la racine *q-ḏ-y* (décréter, mettre un terme) avec la préposition *ʿalā* : « il mit un terme à lui », soit la mort — à distinguer de l'emploi de la même racine pour le *ḥukm* divin ou humain au sens de juger/décider (*yaqḏī bainahum bi-ḥukmihi*, S27:78) : ici, un emploi idiomatique concret pour l'issue fatale d'un coup, non un jugement rendu.</dd>
+<dd>voir l'encadré de méthode ci-dessus. *Wakaza*, racine *w-k-z* : frapper d'un coup sec, du poing ou du tranchant de la main — première occurrence, et occurrence unique de cette racine. *Qaḏā ʿalā*, construction idiomatique de la racine *q-ḏ-y* (décréter, mettre un terme) avec la préposition *ʿalā* : « il mit un terme à lui », soit la mort — à distinguer de l'emploi de la même racine pour le *ḥukm* divin ou humain au sens de juger/décider (*yaqḏī bainahum bi-ḥukmihi*, S27:78) : ici, un emploi idiomatique concret pour l'issue fatale d'un coup, non un jugement rendu.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hādhā min ʿamali sh-shayṭāni … ʿaduwwun mubīn</span></dt>
-<dd>**Cohérence intra-coranique.** La même attribution d'un acte au *shayṭān* est déjà établie pour le *khamr* et le *maysir* (*rijsun min ʿamali sh-shayṭāni*, S5:90). La qualification finale, *ʿaduwwun mubīn* appliquée au *shayṭān*, reprend mot pour mot une formule déjà établie (*inna sh-shayṭāna li-l-insāni ʿaduwwun mubīn*, S12:5). **Dit** : Mūsā lui-même attribue cet événement à l'instigation du *shayṭān*, sans que le texte ne détaille ici le mécanisme précis de cette instigation — un **non-dit** cohérent avec l'absence, relevée dans le callout ci-dessus, de toute précision sur l'intention homicide.</dd>
+<dd>**Cohérence intra-coranique.** La même attribution d'un acte au *shayṭān* est déjà établie pour le *khamr* et le *maysir* (*rijsun min ʿamali sh-shayṭāni*, S5:90). La qualification finale, *ʿaduwwun mubīn* appliquée au *shayṭān*, reprend mot pour mot une formule déjà établie (*inna sh-shayṭāna li-l-insāni ʿaduwwun mubīn*, S12:5). **Dit** : Mūsā lui-même attribue cet événement à l'instigation du *shayṭān*, sans que le texte ne détaille ici le mécanisme précis de cette instigation — un **non-dit** cohérent avec l'absence, relevée dans l'encadré ci-dessus, de toute précision sur l'intention homicide.</dd>
 </div>
 </dl>
 </div>
@@ -527,7 +527,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qatalta nafsan bi-l-amsi</span></dt>
-<dd>**Point de transparence** : c'est ici, dans la bouche de cet homme — non dans le récit lui-même au verset S28:15 (ce Bloc, voir le callout de méthode qui y est posé) — que l'acte de Mūsā est nommé sans détour *qatl* (une mise à mort). Le texte rapporte cette parole telle qu'elle est prononcée, par un interlocuteur qui n'a aucune part à juger de l'intention de Mūsā ; ce Bloc ne l'érige pas en verdict du texte lui-même sur la nature exacte de cet acte.</dd>
+<dd>**Point de transparence** : c'est ici, dans la bouche de cet homme — non dans le récit lui-même au verset S28:15 (ce Bloc, voir l'encadré de méthode qui y est posé) — que l'acte de Mūsā est nommé sans détour *qatl* (une mise à mort). Le texte rapporte cette parole telle qu'elle est prononcée, par un interlocuteur qui n'a aucune part à juger de l'intention de Mūsā ; ce Bloc ne l'érige pas en verdict du texte lui-même sur la nature exacte de cet acte.</dd>
 </div>
 <div class="lex-entree" id="jabbar-s28">
 <dt><span class="lex-trl">jabbāran fi l-arḍi</span></dt>

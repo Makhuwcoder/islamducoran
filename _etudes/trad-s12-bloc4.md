@@ -273,7 +273,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Les conseils du départ, le ḥukm qui n'appartient qu'à Allaah · S12:67
 
 {:.callout .callout--pivot}
-**Point de méthode — seconde occurrence de *ini l-ḥukmu illā li-llāh* dans cette sourate (S12:67).** La formule rencontrée en S12:40 (voir le callout qui y est posé, fondé sur l'étude [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/)) revient ici à l'identique, mais dans un contexte entièrement différent : non plus un appel théologique à l'unicité d'Allaah adressé aux compagnons de prison, mais une remarque de Yaʿqūb à ses fils sur les limites de toute précaution humaine — y compris la sienne, qu'il vient de donner (entrer par des portes séparées) — face à ce qu'Allaah a déjà déterminé. La traduction de cette formule est celle de S12:40.
+**Point de méthode — seconde occurrence de *ini l-ḥukmu illā li-llāh* dans cette sourate (S12:67).** La formule rencontrée en S12:40 (voir l'encadré qui y est posé, fondé sur l'étude [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/)) revient ici à l'identique, mais dans un contexte entièrement différent : non plus un appel théologique à l'unicité d'Allaah adressé aux compagnons de prison, mais une remarque de Yaʿqūb à ses fils sur les limites de toute précaution humaine — y compris la sienne, qu'il vient de donner (entrer par des portes séparées) — face à ce qu'Allaah a déjà déterminé. La traduction de cette formule est celle de S12:40.
 
 ### S.12:67 · N'entrez pas par une seule porte
 
@@ -297,7 +297,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ini l-ḥukmu illā li-llāh</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tawakkaltu / al-mutawakkilūn</span></dt>
@@ -463,7 +463,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jazāʾuhu man wujida fī raḥlihi fa-huwa jazāʾuhu</span></dt>
-<dd>**Dit** : les frères énoncent eux-mêmes, de leur propre initiative et sans qu'aucune autorité égyptienne ne le leur impose, une règle précise — celui chez qui l'objet volé est retrouvé devient lui-même, en personne, la rétribution (retenu au service du lésé). **Non-dit** : le texte ne précise ni l'origine de cette règle (une coutume propre à la famille de Yaʿqūb, selon une partie de la tradition juridique ancienne, sans qu'aucun récit extérieur ne soit ici importé) ni sa portée au-delà de ce cas précis — voir le callout de méthode posé à S12:76, ce Bloc, sur la tension entre cette règle et le *dīn* du roi d'Égypte.</dd>
+<dd>**Dit** : les frères énoncent eux-mêmes, de leur propre initiative et sans qu'aucune autorité égyptienne ne le leur impose, une règle précise — celui chez qui l'objet volé est retrouvé devient lui-même, en personne, la rétribution (retenu au service du lésé). **Non-dit** : le texte ne précise ni l'origine de cette règle (une coutume propre à la famille de Yaʿqūb, selon une partie de la tradition juridique ancienne, sans qu'aucun récit extérieur ne soit ici importé) ni sa portée au-delà de ce cas précis — voir l'encadré de méthode posé à S12:76, ce Bloc, sur la tension entre cette règle et le *dīn* du roi d'Égypte.</dd>
 </div>
 </dl>
 </div>
@@ -493,11 +493,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kidnā li-yūsuf</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fī dīni l-malik</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">narfaʿu darajātin man nashāʾ</span></dt>

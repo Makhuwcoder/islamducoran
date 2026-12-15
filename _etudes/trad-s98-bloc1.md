@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — Sourate 98 (Al-Bayyina), S98:1–8 (sourate entière, fichier unique).** Trois mouvements resserrés : d'abord l'affirmation que les dénégateurs, parmi les gens du Kitāb et les mushrikūn, n'allaient pas se détacher de leur état avant que ne leur vienne la preuve manifeste (al-bayyina) — identifiée en apposition comme un rasūl venant d'Allaah, récitant des feuillets purifiés où se trouvent des écrits fermement établis (1–3) ; puis le constat que la division des gens du Kitāb n'est survenue qu'après la venue de cette même preuve, et le rappel de ce qui leur a été — et leur est — ordonné : servir Allaah en Lui rendant exclusif le dīn, en ḥunafāʾ, accomplir la ṣalāt et donner la zakāt, cela même désigné comme le dīn fermement établi (4–5) ; enfin deux destinées strictement opposées — les dénégateurs, dans le feu de Jahannam, qualifiés des pires de la création, et les croyants aux œuvres droites, qualifiés des meilleurs de la création, dont la rétribution est détaillée dans sa clôture (6–8).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — plusieurs points de prudence lexicale et grammaticale, aucun crux portant sur une *ṣifa* d'Allaah.** *Munfakkīn* (v.1, racine *f-k-k*) : premier développement de cette racine dans ce corpus, non-dit maintenu sur ce dont ces gens ne se détachaient pas avant la *bayyina* — voir la note dédiée. *Dīnu l-qayyimah* (v.5) : point de grammaire signalé, la forme féminine *al-qayyimah* ne s'accordant pas directement avec le substantif masculin *dīn* — deux lectures classiques rapportées sans trancher, voir le callout dédié. *Al-Bariyyah* (v.6–7) : terme dont l'étymologie même est discutée par les lexicographes classiques — deux rattachements de racine rapportés, sans imposer l'un contre l'autre. Aucun de ces points ne porte sur une description d'Allaah Lui-même.
+**Avertissement de méthode — plusieurs points de prudence lexicale et grammaticale, aucun crux portant sur une *ṣifa* d'Allaah.** *Munfakkīn* (v.1, racine *f-k-k*) : premier développement de cette racine dans ce corpus, non-dit maintenu sur ce dont ces gens ne se détachaient pas avant la *bayyina* — voir la note dédiée. *Dīnu l-qayyimah* (v.5) : point de grammaire signalé, la forme féminine *al-qayyimah* ne s'accordant pas directement avec le substantif masculin *dīn* — deux lectures classiques rapportées sans trancher, voir l'encadré dédié. *Al-Bariyyah* (v.6–7) : terme dont l'étymologie même est discutée par les lexicographes classiques — deux rattachements de racine rapportés, sans imposer l'un contre l'autre. Aucun de ces points ne porte sur une description d'Allaah Lui-même.
 
 ### Sommaire du bloc
 
@@ -49,7 +49,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="munfakkin-s98-1">
 <dt><span class="lex-trl">lam yakun … munfakkīna ḥattā taʾtiyahumu l-bayyinah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="bayyina-s98-1">
 <dt><span class="lex-trl">al-bayyina</span></dt>
@@ -97,7 +97,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="din-qayyimah-s98-5">
 <dt><span class="lex-trl">dhālika dīnu l-qayyimah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -121,11 +121,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shar-bariyyah-s98-6">
 <dt><span class="lex-trl">ulāʾika humu sharru l-bariyyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khayr-bariyyah-s98-7">
 <dt><span class="lex-trl">ulāʾika humu khayru l-bariyyah</span></dt>
-<dd>voir le callout ci-dessus. <strong>Dit</strong> : la symétrie exacte de construction entre ce verset et le précédent (même ouverture, même clôture, seule la racine <em>kh-y-r</em>/<em>sh-r-r</em> et la qualification du sujet changeant) pose les deux issues comme strictement parallèles.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Dit</strong> : la symétrie exacte de construction entre ce verset et le précédent (même ouverture, même clôture, seule la racine <em>kh-y-r</em>/<em>sh-r-r</em> et la qualification du sujet changeant) pose les deux issues comme strictement parallèles.</dd>
 </div>
 <div class="lex-entree" id="inda-rabbihim-s98-8">
 <dt><span class="lex-trl">jazāʾuhum ʿinda rabbihim</span></dt>

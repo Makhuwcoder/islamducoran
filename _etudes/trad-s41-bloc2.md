@@ -157,7 +157,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="inda-rabbika-s41-38">
 <dt><span class="lex-trl">al-ladhīna ʿinda rabbika … lā yasʾamūn</span></dt>
-<dd>voir le callout ci-dessus pour l'identité non tranchée de ce groupe. *Yasʾamūn*, racine *s-ʾ-m* : se lasser, s'ennuyer d'une chose par sa répétition — première occurrence développée de cette racine, qui reparaît par contraste en S41:49 (ce Bloc) appliquée à l'humain.</dd>
+<dd>voir l'encadré ci-dessus pour l'identité non tranchée de ce groupe. *Yasʾamūn*, racine *s-ʾ-m* : se lasser, s'ennuyer d'une chose par sa répétition — première occurrence développée de cette racine, qui reparaît par contraste en S41:49 (ce Bloc) appliquée à l'humain.</dd>
 </div>
 </dl>
 </div>
@@ -368,7 +368,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ayna-shurakai-s41-47">
 <dt><span class="lex-trl">ayna shurakāʾī</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="adhannaka-s41-47">
 <dt><span class="lex-trl">ādhannāka mā minnā min shahīd</span></dt>

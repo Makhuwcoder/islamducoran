@@ -62,11 +62,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="haluu-s70-19">
 <dt><span class="lex-trl">khuliqa halūʿā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jazuu-s70-20">
 <dt><span class="lex-trl">massahu sh-sharru jazūʿā</span></dt>
-<dd>racine <em>j-z-ʿ</em> — Ibn Fāris : l'impatience et l'effroi qui coupent toute endurance face à l'épreuve ; l'antonyme direct de la <em>ṣabr</em> extensivement établie dans ce corpus. Voir le callout ci-dessus pour l'écho avec S70:5 (ce même Bloc I).</dd>
+<dd>racine <em>j-z-ʿ</em> — Ibn Fāris : l'impatience et l'effroi qui coupent toute endurance face à l'épreuve ; l'antonyme direct de la <em>ṣabr</em> extensivement établie dans ce corpus. Voir l'encadré ci-dessus pour l'écho avec S70:5 (ce même Bloc I).</dd>
 </div>
 <div class="lex-entree" id="manuu-s70-21">
 <dt><span class="lex-trl">massahu l-khayru manūʿā</span></dt>
@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="daimun-s70-23">
 <dt><span class="lex-trl">ʿalā ṣalātihim dāʾimūn</span></dt>
-<dd>racine <em>d-w-m</em> (la permanence, l'absence d'interruption) — non encore rencontrée sous cette forme dans ce corpus au sujet de la <em>ṣalāt</em>. Voir le callout de méthode ci-dessus : ce terme occupe ici la même position d'ouverture de séquence que <em>khāshiʿūn</em> en S23:2, sans lui être identique.</dd>
+<dd>racine <em>d-w-m</em> (la permanence, l'absence d'interruption) — non encore rencontrée sous cette forme dans ce corpus au sujet de la <em>ṣalāt</em>. Voir l'encadré de méthode ci-dessus : ce terme occupe ici la même position d'ouverture de séquence que <em>khāshiʿūn</em> en S23:2, sans lui être identique.</dd>
 </div>
 </dl>
 </div>
@@ -121,11 +121,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="haqq-malum-s70-24">
 <dt><span class="lex-trl">ḥaqqun maʿlūm</span></dt>
-<dd>voir le callout de méthode ci-dessus. <em>Maʿlūm</em>, racine <em>ʿ-l-m</em> (connu, déterminé) — précise ici le <em>ḥaqq</em> comme une part identifiable, non une simple générosité laissée à l'appréciation de chacun.</dd>
+<dd>voir l'encadré de méthode ci-dessus. <em>Maʿlūm</em>, racine <em>ʿ-l-m</em> (connu, déterminé) — précise ici le <em>ḥaqq</em> comme une part identifiable, non une simple générosité laissée à l'appréciation de chacun.</dd>
 </div>
 <div class="lex-entree" id="sail-mahrum-s70-25">
 <dt><span class="lex-trl">li-s-sāʾili wa-l-maḥrūm</span></dt>
-<dd>couple déjà établi dans ce corpus (S51:19) — voir le callout de méthode ci-dessus pour la variante signalée (<em>maʿlūm</em>).</dd>
+<dd>couple déjà établi dans ce corpus (S51:19) — voir l'encadré de méthode ci-dessus pour la variante signalée (<em>maʿlūm</em>).</dd>
 </div>
 </dl>
 </div>
@@ -195,7 +195,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="furuj-s70-29">
 <dt><span class="lex-trl">li-furūjihim ḥāfiẕūn … al-ʿādūn</span></dt>
-<dd>voir le callout ci-dessus et la note lexicale déjà établie en S23:5–7.</dd>
+<dd>voir l'encadré ci-dessus et la note lexicale déjà établie en S23:5–7.</dd>
 </div>
 </dl>
 </div>
@@ -237,7 +237,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shahadat-s70-33">
 <dt><span class="lex-trl">bi-shahādātihim qāʾimūn</span></dt>
-<dd>racine <em>sh-h-d</em> (témoigner) et racine <em>q-w-m</em> (se tenir debout, assumer avec constance) — <strong>écho de racines, non fusionné</strong> : cette même association de racines est déjà rencontrée dans ce corpus sous forme d'ordre direct (S65:2 : « <em>wa-aqīmū sh-shahādata lillāh</em> », établir le témoignage pour Allaah), ici reprise sous forme de trait personnel stable plutôt que d'injonction ponctuelle. <strong>Non-dit</strong> : absent de S23:1–11, ce trait n'y est ajouté par aucune inférence — voir le callout de méthode en tête de ce mouvement.</dd>
+<dd>racine <em>sh-h-d</em> (témoigner) et racine <em>q-w-m</em> (se tenir debout, assumer avec constance) — <strong>écho de racines, non fusionné</strong> : cette même association de racines est déjà rencontrée dans ce corpus sous forme d'ordre direct (S65:2 : « <em>wa-aqīmū sh-shahādata lillāh</em> », établir le témoignage pour Allaah), ici reprise sous forme de trait personnel stable plutôt que d'injonction ponctuelle. <strong>Non-dit</strong> : absent de S23:1–11, ce trait n'y est ajouté par aucune inférence — voir l'encadré de méthode en tête de ce mouvement.</dd>
 </div>
 </dl>
 </div>
@@ -258,7 +258,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yuhafizun-s70-34">
 <dt><span class="lex-trl">ʿalā ṣalātihim yuḥāfiẕūn</span></dt>
-<dd>reprise mot pour mot du texte déjà établi dans ce corpus en S23:9 — voir le callout de méthode en tête de ce mouvement : cette séquence referme ainsi, en miroir avec S23:2/9, l'ensemble des traits sur la racine <em>ṣ-l-w</em>, mais avec un terme d'ouverture différent (<em>dāʾimūn</em>, S70:23, plutôt que <em>khāshiʿūn</em>).</dd>
+<dd>reprise mot pour mot du texte déjà établi dans ce corpus en S23:9 — voir l'encadré de méthode en tête de ce mouvement : cette séquence referme ainsi, en miroir avec S23:2/9, l'ensemble des traits sur la racine <em>ṣ-l-w</em>, mais avec un terme d'ouverture différent (<em>dāʾimūn</em>, S70:23, plutôt que <em>khāshiʿūn</em>).</dd>
 </div>
 </dl>
 </div>
@@ -303,11 +303,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muhtiin-s70-36">
 <dt><span class="lex-trl">qibalaka muhṭiʿīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="izin-s70-37">
 <dt><span class="lex-trl">ʿani l-yamīni wa-ʿani sh-shimāli ʿizīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -335,7 +335,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="mimma-yalamun-s70-39">
 <dt><span class="lex-trl">khalaqnāhum mimmā yaʿlamūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -359,15 +359,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fala-uqsimu-s70-40">
 <dt><span class="lex-trl">fa-lā uqsimu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mashariq-magharib-s70-40">
 <dt><span class="lex-trl">rabbi l-mashāriqi wa-l-maghārib</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nubaddila-s70-41">
 <dt><span class="lex-trl">nubaddila khayran minhum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="masbuqin-s70-41">
 <dt><span class="lex-trl">wa-mā naḥnu bi-masbūqīn</span></dt>
@@ -395,7 +395,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fadharhum-s70-42">
 <dt><span class="lex-trl">fa-dharhum yakhūḑū wa-yalʿabū</span></dt>
-<dd>voir le callout ci-dessus et la note lexicale déjà établie en S43:83.</dd>
+<dd>voir l'encadré ci-dessus et la note lexicale déjà établie en S43:83.</dd>
 </div>
 </dl>
 </div>
@@ -419,11 +419,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ajdath-nusub-s70-43">
 <dt><span class="lex-trl">mina l-ajdāthi sirāʿan … ilā nuṣubin yūfiḑūn</span></dt>
-<dd>voir le callout ci-dessus. <em>Naṣab</em>, racine <em>n-ṣ-b</em> : ce qui est dressé, planté debout, servant de point de ralliement visible — hapax sous cette forme dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Naṣab</em>, racine <em>n-ṣ-b</em> : ce qui est dressé, planté debout, servant de point de ralliement visible — hapax sous cette forme dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="khashiatan-s70-44">
 <dt><span class="lex-trl">khāshiʿatan abṣāruhum tarhaquhum dhillah</span></dt>
-<dd>voir le callout ci-dessus et la note lexicale déjà établie en S68:43. Clôture de toute la sourate — l'humiliation de ce Jour répond, en miroir exact, au refus de toute endurance (<em>jazūʿ</em>) qui ouvrait ce Bloc (S70:20).</dd>
+<dd>voir l'encadré ci-dessus et la note lexicale déjà établie en S68:43. Clôture de toute la sourate — l'humiliation de ce Jour répond, en miroir exact, au refus de toute endurance (<em>jazūʿ</em>) qui ouvrait ce Bloc (S70:20).</dd>
 </div>
 </dl>
 </div>

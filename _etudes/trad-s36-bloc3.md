@@ -160,7 +160,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="alam-ahad-ilaykum-s36-60">
 <dt><span class="lex-trl">a-lam aʿhad ilaykum yā banī ādama</span></dt>
-<dd>voir le callout ci-dessus. <em>ʿAhida</em>, racine <em>ʿ-h-d</em> : engager par un pacte, charger d'une consigne — à distinguer de <em>mīthāq</em> (racine <em>w-th-q</em>), déjà rencontré pour les pactes pris nommément avec les Banī Isrāʾīl ou avec les <em>nabiyyūn</em> (S2:27/63/83/84/93 ; S33:7). <strong>Non-dit</strong> : ce seul verset ne précise pas la modalité de ce pacte adressé à l'ensemble des « fils d'Ādam » — ni le moment, ni le relais (révélation portée par chaque <em>rasūl</em>, ou disposition plus générale) par lequel il leur est parvenu — ce Bloc ne tranche pas entre ces lectures et n'importe aucune identification que le texte ne fournit pas.</dd>
+<dd>voir l'encadré ci-dessus. <em>ʿAhida</em>, racine <em>ʿ-h-d</em> : engager par un pacte, charger d'une consigne — à distinguer de <em>mīthāq</em> (racine <em>w-th-q</em>), déjà rencontré pour les pactes pris nommément avec les Banī Isrāʾīl ou avec les <em>nabiyyūn</em> (S2:27/63/83/84/93 ; S33:7). <strong>Non-dit</strong> : ce seul verset ne précise pas la modalité de ce pacte adressé à l'ensemble des « fils d'Ādam » — ni le moment, ni le relais (révélation portée par chaque <em>rasūl</em>, ou disposition plus générale) par lequel il leur est parvenu — ce Bloc ne tranche pas entre ces lectures et n'importe aucune identification que le texte ne fournit pas.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innahu lakum ʿaduwwun mubīn</span></dt>
@@ -255,7 +255,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">nakhtimu ʿalā afwāhihim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tukallimuna-aydihim-tashhadu-arjuluhum-s36-65">
 <dt><span class="lex-trl">tukallimunā aydīhim wa-tashhadu arjuluhum</span></dt>
@@ -400,7 +400,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mimmā ʿamilat aydīnā anʿāman</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -483,7 +483,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jundun-muhdarun-s36-75">
 <dt><span class="lex-trl">wa-hum lahum jundun muḥḑarūn</span></dt>
-<dd>voir le callout ci-dessus. <em>Jund</em>, déjà rencontré dans ce Bloc de sourate (S36:28, Bloc I, « nulle armée du ciel »). <em>Muḥḑarūn</em>, racine <em>ḥ-ḑ-r</em>, même racine que <em>ladaynā muḥḑarūn</em> (S36:32, Bloc I ; S36:53, Bloc II) — mais ici appliquée, non au rassemblement universel devant Allaah, à une présentation plus restreinte dont le texte ne précise pas davantage le cadre.</dd>
+<dd>voir l'encadré ci-dessus. <em>Jund</em>, déjà rencontré dans ce Bloc de sourate (S36:28, Bloc I, « nulle armée du ciel »). <em>Muḥḑarūn</em>, racine <em>ḥ-ḑ-r</em>, même racine que <em>ladaynā muḥḑarūn</em> (S36:32, Bloc I ; S36:53, Bloc II) — mais ici appliquée, non au rassemblement universel devant Allaah, à une présentation plus restreinte dont le texte ne précise pas davantage le cadre.</dd>
 </div>
 </dl>
 </div>
@@ -601,7 +601,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mina sh-shajari l-akhḑari nāran</span></dt>
-<dd>voir le callout ci-dessus. <em>Tūqidūn</em>, racine <em>w-q-d</em> : allumer, embraser — première occurrence développée de cette racine.</dd>
+<dd>voir l'encadré ci-dessus. <em>Tūqidūn</em>, racine <em>w-q-d</em> : allumer, embraser — première occurrence développée de cette racine.</dd>
 </div>
 </dl>
 </div>
@@ -669,7 +669,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="bi-yadihi-malakutu-kulli-shay-s36-83">
 <dt><span class="lex-trl">bi-yadihi malakūtu kulli shayʾin</span></dt>
-<dd>voir le callout ci-dessus. <strong>Précédent exact, mot pour mot, déjà établi</strong> (S23:88 : « <em>qul bi-yadihi malakūtu kulli shayʾin wa-huwa yujīru wa-lā yujāru ʿalayhi</em> »). <em>Malakūt</em>, racine <em>m-l-k</em> à sa forme intensive, conservé en translittération, distinct d'<em>al-mulk</em> (S6:73) par ce degré d'intensité — précédent déjà établi (S6:75, S7:185 : le <em>malakūt</em> des cieux et de la terre montré à Ibrāhīm).</dd>
+<dd>voir l'encadré ci-dessus. <strong>Précédent exact, mot pour mot, déjà établi</strong> (S23:88 : « <em>qul bi-yadihi malakūtu kulli shayʾin wa-huwa yujīru wa-lā yujāru ʿalayhi</em> »). <em>Malakūt</em>, racine <em>m-l-k</em> à sa forme intensive, conservé en translittération, distinct d'<em>al-mulk</em> (S6:73) par ce degré d'intensité — précédent déjà établi (S6:75, S7:185 : le <em>malakūt</em> des cieux et de la terre montré à Ibrāhīm).</dd>
 </div>
 <div class="lex-entree" id="wa-ilayhi-turjaun-s36-83">
 <dt><span class="lex-trl">wa-ilayhi turjaʿūn</span></dt>

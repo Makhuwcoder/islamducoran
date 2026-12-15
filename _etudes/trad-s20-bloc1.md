@@ -271,7 +271,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-wādi l-muqaddasi</span></dt>
-<dd>racine *q-d-s* (la sanctification, la pureté mise à part). Voir le callout ci-dessus pour *Ṭuwan*.</dd>
+<dd>racine *q-d-s* (la sanctification, la pureté mise à part). Voir l'encadré ci-dessus pour *Ṭuwan*.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yūḥā</span></dt>

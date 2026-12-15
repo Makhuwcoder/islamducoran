@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc II, dernier Bloc de la Sourate 14.** Cinq ensembles. D'abord la création rappelée, le rassemblement devant Allaah et le discours de désaveu du *shayṭān* (S14:19–23). Puis la parabole jumelle de la bonne parole — l'arbre bon à la racine ferme — et de la mauvaise parole — l'arbre mauvais sans stabilité (S14:24–27). Puis ceux qui ont substitué le *niʿma* d'Allaah par le *kufr*, l'appel lancé aux croyants sur la *ṣalāt* et la dépense, et le rappel de la création, du *rizq* et du *taskhīr* (S14:28–34). Puis l'invocation d'Ibrāhīm pour La Mecque, pour sa descendance installée près de la Maison, et pour les siens (S14:35–41). Enfin l'avertissement final — le jour où les regards se figent, la manœuvre des *ẓālimūn* mise en regard de la promesse d'Allaah à Ses *rusul*, le jour où la terre sera changée — et la clôture de la sourate sur une communication pour les gens (S14:42–52).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — quatre points appelant une vigilance particulière.** *(1) S14:41, wa-li-wālidayya* : l'invocation d'Ibrāhīm pour le pardon de « ses deux parents » — ce Bloc renvoie à l'étude [Rapports aux parents](/etudes/rapports-parents/), qui cartographie l'ensemble de l'architecture coranique concernant Ibrāhīm et son père, plutôt que de trancher ici une question qui excéderait ce que ce seul verset affirme ; voir le callout dédié à l'endroit du verset. *(2) S14:46, wa-in kāna makruhum* : crux syntaxique sur la particule *in* — deux lectures grammaticales nommées, sans trancher ; voir le callout dédié. *(3) S14:48, al-Wāḥid al-Qahhār* : même traitement que pour *al-Qahhār* en S12:39 et S13:16 — translittération conservée. *(4) S14:43, wa-afʾidatuhum hawāʾ* : image du cœur « comme de l'air » — crux lexical sur la portée exacte de la métaphore ; voir le callout dédié.
+**Avertissement de méthode — quatre points appelant une vigilance particulière.** *(1) S14:41, wa-li-wālidayya* : l'invocation d'Ibrāhīm pour le pardon de « ses deux parents » — ce Bloc renvoie à l'étude [Rapports aux parents](/etudes/rapports-parents/), qui cartographie l'ensemble de l'architecture coranique concernant Ibrāhīm et son père, plutôt que de trancher ici une question qui excéderait ce que ce seul verset affirme ; voir l'encadré dédié à l'endroit du verset. *(2) S14:46, wa-in kāna makruhum* : crux syntaxique sur la particule *in* — deux lectures grammaticales nommées, sans trancher ; voir l'encadré dédié. *(3) S14:48, al-Wāḥid al-Qahhār* : même traitement que pour *al-Qahhār* en S12:39 et S13:16 — translittération conservée. *(4) S14:43, wa-afʾidatuhum hawāʾ* : image du cœur « comme de l'air » — crux lexical sur la portée exacte de la métaphore ; voir l'encadré dédié.
 
 {:.callout .callout--pivot}
 **Note de méthode — « Ce qui » pour Allaah.** Pour Allaah, l'expression « Celui qui » est remplacée par « Ce qui » — un neutre absolu qu'en français seule la locution « ce qui »/« ce que » peut porter, un pronom comme « celui » désignant grammaticalement une personne. Ce Bloc l'applique dès S14:32 (*Allāhu lladhī khalaqa* → « Allaah, Ce qui a créé »). Le pronom ordinaire « Il »/« Lui » reste employé normalement pour les verbes et les compléments dont Allaah est simplement sujet ou objet.
@@ -637,7 +637,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-li-wālidayya</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yawma yaqūmu l-ḥisāb</span></dt>
@@ -700,7 +700,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hawāʾ</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -774,7 +774,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">in kāna … li-tazūla</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>

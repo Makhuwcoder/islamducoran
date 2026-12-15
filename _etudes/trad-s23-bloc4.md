@@ -110,7 +110,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yuḥyī wa-yumītu</span></dt>
-<dd>racines *ḥ-y-y* et *m-w-t*, étudiées en détail dans l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/) : la *ḥayāh* comme perception active et mouvement propre, le *mawt* comme suspension de cette activité, non comme anéantissement. Ce même couple de racines reparaît, appliqué à la scène même de la mort, en S23:99–100, ce Bloc — voir le callout dédié à cet endroit.</dd>
+<dd>racines *ḥ-y-y* et *m-w-t*, étudiées en détail dans l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/) : la *ḥayāh* comme perception active et mouvement propre, le *mawt* comme suspension de cette activité, non comme anéantissement. Ce même couple de racines reparaît, appliqué à la scène même de la mort, en S23:99–100, ce Bloc — voir l'encadré dédié à cet endroit.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ikhtilāf al-layl wa-n-nahār</span></dt>
@@ -205,7 +205,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">sa-yaqūlūna lillāh</span></dt>
-<dd><strong>Dit</strong> : le texte prête à l'assemblée elle-même l'aveu qui sert son propre argument — voir le callout ci-dessus.</dd>
+<dd><strong>Dit</strong> : le texte prête à l'assemblée elle-même l'aveu qui sert son propre argument — voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -310,7 +310,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">idhan la-dhahaba kullu ilāhin bimā khalaqa wa-la-ʿalā baʿḍuhum ʿalā baʿḍin</span></dt>
-<dd>voir le callout dédié ci-dessus. *Dhahaba bi-* : partir avec, emporter — l'image d'une appropriation exclusive et rivale.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Dhahaba bi-* : partir avec, emporter — l'image d'une appropriation exclusive et rivale.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">subḥāna llāhi ʿammā yaṣifūn</span></dt>
@@ -339,7 +339,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-taʿālā</span></dt>
-<dd>racine *ʿ-l-w*, précédent établi et défini (S6:100/S9:40, S13:9 *al-Mutaʿāl*, S16:1, S17:43) : « transcende », jamais un mot de lieu ou de hauteur spatiale. Voir le callout du verset précédent (S23:91, ce Bloc) pour la distinction entre cet emploi, réservé à Allaah, et l'emploi de la même racine appliqué à une domination hypothétique entre créatures.</dd>
+<dd>racine *ʿ-l-w*, précédent établi et défini (S6:100/S9:40, S13:9 *al-Mutaʿāl*, S16:1, S17:43) : « transcende », jamais un mot de lieu ou de hauteur spatiale. Voir l'encadré du verset précédent (S23:91, ce Bloc) pour la distinction entre cet emploi, réservé à Allaah, et l'emploi de la même racine appliqué à une domination hypothétique entre créatures.</dd>
 </div>
 </dl>
 </div>
@@ -432,7 +432,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hamazāti sh-shayāṭīn</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">an yaḥḍurūn</span></dt>
@@ -470,7 +470,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min warāʾihim barzakhun ilā yawmi yubʿathūn</span></dt>
-<dd>voir le callout dédié ci-dessus et l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/), qui traite nommément ce passage.</dd>
+<dd>voir l'encadré dédié ci-dessus et l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/), qui traite nommément ce passage.</dd>
 </div>
 </dl>
 </div>

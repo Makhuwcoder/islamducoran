@@ -365,7 +365,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="anutimu-man-law-yashau-llahu-atamahu-s36-47">
 <dt><span class="lex-trl">a-nuṭʿimu man law yashāʾu llāhu aṭʿamahu</span></dt>
-<dd>voir le callout ci-dessus. **Dit** : les dénégateurs opposent à l'appel à la dépense un argument fondé sur la volonté (*mashīʾa*) d'Allaah — si Allaah voulait nourrir telle personne, Il le ferait Lui-même, rendant leur propre dépense superflue. **Point de méthode** : ce seul verset ne développe aucune réfutation explicite de cet argument — ce Bloc se limite à rapporter la parole telle que le texte la cite, sans y ajouter l'argumentaire par lequel ce type de raisonnement est par ailleurs contesté à d'autres endroits de ce Coran (hors du périmètre de ce Bloc).</dd>
+<dd>voir l'encadré ci-dessus. **Dit** : les dénégateurs opposent à l'appel à la dépense un argument fondé sur la volonté (*mashīʾa*) d'Allaah — si Allaah voulait nourrir telle personne, Il le ferait Lui-même, rendant leur propre dépense superflue. **Point de méthode** : ce seul verset ne développe aucune réfutation explicite de cet argument — ce Bloc se limite à rapporter la parole telle que le texte la cite, sans y ajouter l'argumentaire par lequel ce type de raisonnement est par ailleurs contesté à d'autres endroits de ce Coran (hors du périmètre de ce Bloc).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fī ḑalālin mubīn</span></dt>
@@ -487,7 +487,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">man baʿathanā min marqadinā</span></dt>
-<dd>voir le callout ci-dessus. *Baʿatha*, racine *b-ʿ-th* : remettre en mouvement, faire surgir — **dit** : les ressuscités n'en sortent pas d'eux-mêmes, un acte extérieur les en fait surgir ; la discontinuité entre l'entrée dans le *marqad* et cette sortie est totale, sans qu'aucune expérience intermédiaire consciente ne soit, par ce seul verset, affirmée entre les deux moments.</dd>
+<dd>voir l'encadré ci-dessus. *Baʿatha*, racine *b-ʿ-th* : remettre en mouvement, faire surgir — **dit** : les ressuscités n'en sortent pas d'eux-mêmes, un acte extérieur les en fait surgir ; la discontinuité entre l'entrée dans le *marqad* et cette sortie est totale, sans qu'aucune expérience intermédiaire consciente ne soit, par ce seul verset, affirmée entre les deux moments.</dd>
 </div>
 </dl>
 </div>

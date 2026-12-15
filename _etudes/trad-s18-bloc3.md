@@ -381,7 +381,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-ghayri nafsin</span></dt>
-<dd>précédent exact, presque mot pour mot : S5:32, « *man qatala nafsan bi-ghayri nafsin aw fasādin fī l-arḍ* » (voir l'étude <a href="/etudes/fasad-mufsidun/">Fasād et mufsidūn</a>). Voir le callout ci-dessus.</dd>
+<dd>précédent exact, presque mot pour mot : S5:32, « *man qatala nafsan bi-ghayri nafsin aw fasādin fī l-arḍ* » (voir l'étude <a href="/etudes/fasad-mufsidun/">Fasād et mufsidūn</a>). Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">zakiyyatan</span></dt>
@@ -578,7 +578,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā faʿaltuhu ʿan amrī</span></dt>
-<dd>voir le callout de méthode ci-dessus, sur les trois sujets grammaticaux du verbe *arāda*. Même racine *ʾ-m-r* que *imrā* (S18:71) — voir la note à cet endroit : ce que Mūsā qualifiait, au premier acte, de « chose grave » (*imr*) reçoit ici, en clôture, sa résolution exacte — aucun de ces actes n'a procédé d'un ordre (*amr*) que le serviteur se serait donné à lui-même.</dd>
+<dd>voir l'encadré de méthode ci-dessus, sur les trois sujets grammaticaux du verbe *arāda*. Même racine *ʾ-m-r* que *imrā* (S18:71) — voir la note à cet endroit : ce que Mūsā qualifiait, au premier acte, de « chose grave » (*imr*) reçoit ici, en clôture, sa résolution exacte — aucun de ces actes n'a procédé d'un ordre (*amr*) que le serviteur se serait donné à lui-même.</dd>
 </div>
 </dl>
 </div>

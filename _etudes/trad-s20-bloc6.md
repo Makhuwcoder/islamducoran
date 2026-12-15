@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc VI, dernier Bloc de la Sourate 20.** Cinq ensembles. D'abord un engagement antérieur confié à Ādam, oublié par lui, et l'ordre de prosternation adressé aux *malāʾika* — Iblīs seul refusant —, suivi de l'installation d'Ādam dans la *janna* et de la promesse d'un bien-être sans faille (S20:115–119). Puis la tentation d'Iblīs — l'arbre de l'éternité et un royaume qui ne s'use pas —, la faute, et sa résolution rapide par le choix, l'accueil du retour et la guidance accordés par le Rabb d'Ādam (S20:120–122). Puis la descente sur terre assortie d'un guide promis, le détournement possible de ce guide et ses deux conséquences — une existence resserrée ici-bas, la cécité au Jour de la Résurrection —, le dialogue de l'aveugle avec son Rabb, et l'appel à observer les générations anciennes détruites (S20:123–128). Puis le report du châtiment déjà fixé par une parole antérieure, et l'ordre adressé au *nabī* de patienter, de glorifier son Rabb à plusieurs moments du jour et de la nuit, de ne pas convoiter l'éclat donné à d'autres, et d'ordonner la *ṣalāt* à sa propre famille (S20:129–132). Enfin la demande d'un signe par les dénégateurs, l'argument de justice selon lequel nul n'est châtié sans qu'un *rasūl* ne lui soit envoyé, et la clôture de la sourate sur l'attente commune et la distinction entre qui suit le chemin égal et qui ne le suit pas (S20:133–135).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — deux points exigeant la plus grande prudence.** *S20:115* et surtout *S20:121* portent sur la faute d'Ādam elle-même : ce Bloc isole strictement ce que chaque verset affirme, dans les termes mêmes qu'il emploie — un engagement (*ʿahd*) oublié (v.115), puis une désobéissance (*ʿaṣā*) et une erreur (*ghawā*) nommées directement par le texte à propos d'Ādam (v.121), aussitôt suivies de son élection, de l'accueil de son retour et de sa guidance (v.122) — sans importer aucune doctrine étrangère au texte (transmission de la faute à sa descendance, débat sur une éventuelle infaillibilité prophétique, etc.), question que ce seul passage ne pose pas. Voir les callouts dédiés à chacun de ces deux versets.
+**Avertissement de méthode — deux points exigeant la plus grande prudence.** *S20:115* et surtout *S20:121* portent sur la faute d'Ādam elle-même : ce Bloc isole strictement ce que chaque verset affirme, dans les termes mêmes qu'il emploie — un engagement (*ʿahd*) oublié (v.115), puis une désobéissance (*ʿaṣā*) et une erreur (*ghawā*) nommées directement par le texte à propos d'Ādam (v.121), aussitôt suivies de son élection, de l'accueil de son retour et de sa guidance (v.122) — sans importer aucune doctrine étrangère au texte (transmission de la faute à sa descendance, débat sur une éventuelle infaillibilité prophétique, etc.), question que ce seul passage ne pose pas. Voir les encadrés dédiés à chacun de ces deux versets.
 
 ### Sommaire du bloc
 
@@ -71,7 +71,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿazmā</span></dt>
-<dd>racine *ʿ-z-m* : la résolution ferme, la détermination qui tient bon. Voir le callout dédié ci-dessus pour la portée exacte de ce verset.</dd>
+<dd>racine *ʿ-z-m* : la résolution ferme, la détermination qui tient bon. Voir l'encadré dédié ci-dessus pour la portée exacte de ce verset.</dd>
 </div>
 </dl>
 </div>
@@ -198,7 +198,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿaṣā … fa-ghawā</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>

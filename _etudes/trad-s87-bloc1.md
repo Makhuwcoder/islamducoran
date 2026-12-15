@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 87 (Al-Aʿlā), S87:1–19, sourate entière.** Un ordre de glorification ouvre la sourate — le nom du Rabb, al-Aʿlā —, aussitôt justifié par une série de quatre actes : création mise en ordre exact, détermination d'une mesure suivie d'une guidance, et le pâturage fait sortir puis réduit à un résidu desséché et noirci (S87:1–5). Une promesse de récitation sans oubli, assortie d'une réserve dont l'étendue appartient à la seule volonté d'Allaah, Ce qui connaît ce qui est manifeste comme ce qui demeure caché (S87:6–7). Une facilité promise, et l'ordre de rappeler si le Rappel est utile (S87:8–9). Deux issues opposées — qui redoute s'en souvient, le plus malheureux s'en détourne et entrera dans le Feu le plus grand, un état qui n'est ni la mort ni la vie (S87:10–13). La réussite de qui s'est purifié, s'est souvenu du nom de son Rabb — écho exact du premier verset — et a accompli la ṣalāt (S87:14–15). Le reproche d'une préférence donnée à la vie d'ici-bas, alors que l'Ākhira est meilleure et plus durable (S87:16–17). La clôture : ceci se trouve déjà dans les feuillets antérieurs, ceux d'Ibrāhīm et de Mūsā (S87:18–19).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode.** (1) *S87:1, al-Aʿlā* : jamais « Le Très-Haut » pour Allaah — translittération conservée, en cohérence avec le traitement déjà réservé dans ce corpus à *taʿālā* (« transcende », S6:100/S9:40) et à *al-Mutaʿāl* (translittéré, S13:9), même racine *ʿ-l-w*. Voir le callout dédié. (2) *S87:3, qaddara fa-hadā* : cohérence intra-coranique exacte avec S20:50 — distinction maintenue, comme en S25:2, entre cet emploi (mesure/nature donnée à chaque chose créée) et le *qadar* théologique de l'acte humain, point laissé en l'état ailleurs dans ce corpus. (3) *S87:7, illā mā shāʾa llāh* : prudence maximale — le texte pose une réserve dont ni le contenu ni l'étendue ne sont précisés par ce seul verset ; ce Bloc n'importe aucune élaboration sur l'abrogation (*an-naskh*) ou toute autre doctrine construite à partir d'autres versets. (4) *S87:13, lā yamūtu fīhā wa-lā yaḥyā* : reprise mot pour mot d'une formule déjà rencontrée et déjà traitée dans ce corpus (S20:74) — même dit/non-dit repris ici. (5) *S87:19, ṣuḥufi Ibrāhīma wa-Mūsā* : même couple de feuillets déjà rencontré dans ce corpus (S53:36–37), mais dans l'ordre inverse et sans le qualificatif attaché là à Ibrāhīm — chaque verset restitué dans ses propres termes, sans fusion. Aucun autre crux théologique majeur n'est signalé dans cette sourate.
+**Avertissement de méthode.** (1) *S87:1, al-Aʿlā* : jamais « Le Très-Haut » pour Allaah — translittération conservée, en cohérence avec le traitement déjà réservé dans ce corpus à *taʿālā* (« transcende », S6:100/S9:40) et à *al-Mutaʿāl* (translittéré, S13:9), même racine *ʿ-l-w*. Voir l'encadré dédié. (2) *S87:3, qaddara fa-hadā* : cohérence intra-coranique exacte avec S20:50 — distinction maintenue, comme en S25:2, entre cet emploi (mesure/nature donnée à chaque chose créée) et le *qadar* théologique de l'acte humain, point laissé en l'état ailleurs dans ce corpus. (3) *S87:7, illā mā shāʾa llāh* : prudence maximale — le texte pose une réserve dont ni le contenu ni l'étendue ne sont précisés par ce seul verset ; ce Bloc n'importe aucune élaboration sur l'abrogation (*an-naskh*) ou toute autre doctrine construite à partir d'autres versets. (4) *S87:13, lā yamūtu fīhā wa-lā yaḥyā* : reprise mot pour mot d'une formule déjà rencontrée et déjà traitée dans ce corpus (S20:74) — même dit/non-dit repris ici. (5) *S87:19, ṣuḥufi Ibrāhīma wa-Mūsā* : même couple de feuillets déjà rencontré dans ce corpus (S53:36–37), mais dans l'ordre inverse et sans le qualificatif attaché là à Ibrāhīm — chaque verset restitué dans ses propres termes, sans fusion. Aucun autre crux théologique majeur n'est signalé dans cette sourate.
 
 {:.callout .callout--pivot}
 **Note de méthode — « Ce qui » pour Allaah.** Pour Allaah, l'expression « Celui qui » est remplacée par « Ce qui » — un neutre absolu qu'en français seule cette locution peut porter, un pronom comme « celui » désignant grammaticalement une personne. Ce Bloc l'applique dès S87:2 (*alladhī khalaqa* → « Ce qui a créé »). Le pronom ordinaire « Il »/« Lui » reste employé normalement pour les verbes et les possessifs dont Allaah est simplement sujet (ainsi *innahu yaʿlamu*, S87:7 ; *rabbihi*, S87:15).
@@ -59,7 +59,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sabbih-aala-s87-1">
 <dt><span class="lex-trl">sabbiḥi sma rabbika l-aʿlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khalaqa-sawwa-s87-2">
 <dt><span class="lex-trl">alladhī khalaqa fa-sawwā</span></dt>
@@ -67,15 +67,15 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="qaddara-hada-s87-3">
 <dt><span class="lex-trl">wa-lladhī qaddara fa-hadā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="maraa-s87-4">
 <dt><span class="lex-trl">wa-lladhī akhraja l-marʿā</span></dt>
-<dd>voir le callout ci-dessus pour <em>ghuthāʾan aḥwā</em>. <em>Akhraja</em>, racine <em>kh-r-j</em> (faire sortir) : extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus pour <em>ghuthāʾan aḥwā</em>. <em>Akhraja</em>, racine <em>kh-r-j</em> (faire sortir) : extensivement établie dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="ghutha-ahwa-s87-5">
 <dt><span class="lex-trl">fa-jaʿalahu ghuthāʾan aḥwā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -103,11 +103,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="illa-ma-shaa-s87-7">
 <dt><span class="lex-trl">illā mā shāʾa llāh</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jahr-yakhfa-s87-7b">
 <dt><span class="lex-trl">innahu yaʿlamu l-jahra wa-mā yakhfā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -131,11 +131,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nuyassiru-yusra-s87-8">
 <dt><span class="lex-trl">wa-nuyassiruka li-l-yusrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dhakkir-nafaat-s87-9">
 <dt><span class="lex-trl">fa-dhakkir in nafaʿati dh-dhikrā</span></dt>
-<dd>voir le callout ci-dessus. <em>Dhakkir</em>, racine <em>dh-k-r</em> : extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Dhakkir</em>, racine <em>dh-k-r</em> : extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -163,7 +163,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ashqa-s87-11">
 <dt><span class="lex-trl">wa-yatajannabuhā l-ashqā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yasla-kubra-s87-12">
 <dt><span class="lex-trl">alladhī yaṣlā n-nāra l-kubrā</span></dt>
@@ -171,7 +171,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="la-yamutu-la-yahya-s87-13">
 <dt><span class="lex-trl">thumma lā yamūtu fīhā wa-lā yaḥyā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -195,11 +195,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="aflaha-tazakka-s87-14">
 <dt><span class="lex-trl">qad aflaḥa man tazakkā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dhakara-salla-s87-15">
 <dt><span class="lex-trl">wa-dhakara sma rabbihi fa-ṣallā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -223,11 +223,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tuthiruna-dunya-s87-16">
 <dt><span class="lex-trl">bal tuʾthirūna l-ḥayāta d-dunyā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="akhira-abqa-s87-17">
 <dt><span class="lex-trl">wa-l-ākhiratu khayrun wa-abqā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -251,11 +251,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="suhuf-ula-s87-18">
 <dt><span class="lex-trl">inna hādhā la-fī ṣ-ṣuḥufi l-ūlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="suhuf-ibrahim-musa-s87-19">
 <dt><span class="lex-trl">ṣuḥufi ibrāhīma wa-mūsā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

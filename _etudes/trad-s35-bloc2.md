@@ -152,7 +152,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ulama-s35-28">
 <dt><span class="lex-trl">innamā yakhshā llāha min ʿibādihi l-ʿulamāʾu</span></dt>
-<dd>voir le callout de grammaire ci-dessus. *Al-ʿulamāʾ*, pluriel de *ʿālim* (racine *ʿ-l-m*) : ceux qui possèdent un savoir — ici substantivé en désignation collective, première occurrence développée sous cette forme. *Yakhshā*, racine *kh-sh-y*, déjà établie dans ce Bloc de Sourate (S35:18, Bloc I) : une crainte portée par une conscience intérieure, distincte de *khawf*. **Dit** : le texte restreint (*innamā*, « seulement ») cette crainte véritable aux détenteurs du savoir, parmi l'ensemble des *ʿibād* — sans préciser, par ce seul verset, en quoi consiste exactement ce savoir, au-delà de ce que l'énumération qui précède (la diversité observée dans la création) donne à voir.</dd>
+<dd>voir l'encadré de grammaire ci-dessus. *Al-ʿulamāʾ*, pluriel de *ʿālim* (racine *ʿ-l-m*) : ceux qui possèdent un savoir — ici substantivé en désignation collective, première occurrence développée sous cette forme. *Yakhshā*, racine *kh-sh-y*, déjà établie dans ce Bloc de Sourate (S35:18, Bloc I) : une crainte portée par une conscience intérieure, distincte de *khawf*. **Dit** : le texte restreint (*innamā*, « seulement ») cette crainte véritable aux détenteurs du savoir, parmi l'ensemble des *ʿibād* — sans préciser, par ce seul verset, en quoi consiste exactement ce savoir, au-delà de ce que l'énumération qui précède (la diversité observée dans la création) donne à voir.</dd>
 </div>
 <div class="lex-entree" id="aziz-ghafur-s35-28">
 <dt><span class="lex-trl">inna llāha ʿazīzun ghafūr</span></dt>
@@ -249,7 +249,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="dalim-muqtasid-sabiq-s35-32">
 <dt><span class="lex-trl">ẕālimun li-nafsihi … muqtaṣidun … sābiqun bi-l-khayrāti</span></dt>
-<dd>voir le callout de prudence ci-dessus. *Muqtaṣid*, racine *q-ṣ-d*, précédent établi dans un tout autre contexte (S31:32 : celui qui, sauvé de la mer, demeure dans une reconnaissance modérée, ni totale ni nulle) — ce Bloc ne fusionne pas les deux emplois : ici, *muqtaṣid* qualifie une catégorie parmi les héritiers du Kitāb, sans lien de contexte avec l'épisode maritime. *Sābiq*, racine *s-b-q* (devancer), déjà établie (*sābiqūn*, S23:61).</dd>
+<dd>voir l'encadré de prudence ci-dessus. *Muqtaṣid*, racine *q-ṣ-d*, précédent établi dans un tout autre contexte (S31:32 : celui qui, sauvé de la mer, demeure dans une reconnaissance modérée, ni totale ni nulle) — ce Bloc ne fusionne pas les deux emplois : ici, *muqtaṣid* qualifie une catégorie parmi les héritiers du Kitāb, sans lien de contexte avec l'épisode maritime. *Sābiq*, racine *s-b-q* (devancer), déjà établie (*sābiqūn*, S23:61).</dd>
 </div>
 </dl>
 </div>

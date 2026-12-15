@@ -96,7 +96,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-la-dhikru llāhi akbaru</span></dt>
-<dd>voir le callout de méthode ci-dessus. *Dhikr*, racine *dh-k-r*, extensivement établie : le rappel, la mention qui maintient présent ce qui pourrait être oublié.</dd>
+<dd>voir l'encadré de méthode ci-dessus. *Dhikr*, racine *dh-k-r*, extensivement établie : le rappel, la mention qui maintient présent ce qui pourrait être oublié.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaʿlamu mā taṣnaʿūn</span></dt>
@@ -132,7 +132,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ilah-wahid-s29">
 <dt><span class="lex-trl">wa-ilāhunā wa-ilāhukum wāḥidun</span></dt>
-<dd>*ilāh*, conservé en translittération, conformément à l'usage déjà retenu pour ce mot (S23:91, S28:70–72) — ce mot n'est traduit ni par « dieu » ni par « divinité », ce dernier mot étant réservé aux divinités hypothétiques des mythologies anciennes. Voir le callout de prudence ci-dessus pour la portée exacte de cette affirmation.</dd>
+<dd>*ilāh*, conservé en translittération, conformément à l'usage déjà retenu pour ce mot (S23:91, S28:70–72) — ce mot n'est traduit ni par « dieu » ni par « divinité », ce dernier mot étant réservé aux divinités hypothétiques des mythologies anciennes. Voir l'encadré de prudence ci-dessus pour la portée exacte de cette affirmation.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-naḥnu lahu muslimūn</span></dt>
@@ -354,7 +354,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-yaqūlu dhūqū mā kuntum taʿmalūn</span></dt>
-<dd>voir le callout de grammaire ci-dessus.</dd>
+<dd>voir l'encadré de grammaire ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -472,7 +472,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-kaʾayyin min dābbatin lā taḥmilu rizqahā</span></dt>
-<dd>voir le callout ci-dessus. *Ḥamala*, racine *ḥ-m-l*, précédent établi (S29:12–13, Bloc I : porter une charge). <strong>Non-dit</strong> : ce seul verset ne nomme aucune espèce particulière de *dābba* répondant à cette description — il affirme un fait général, sans l'illustrer par un exemple nommé.</dd>
+<dd>voir l'encadré ci-dessus. *Ḥamala*, racine *ḥ-m-l*, précédent établi (S29:12–13, Bloc I : porter une charge). <strong>Non-dit</strong> : ce seul verset ne nomme aucune espèce particulière de *dābba* répondant à cette description — il affirme un fait général, sans l'illustrer par un exemple nommé.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">llāhu yarzuquhā wa-iyyākum</span></dt>
@@ -575,7 +575,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hayawan-s29">
 <dt><span class="lex-trl">la-hiya l-ḥayawānu</span></dt>
-<dd>voir le callout de linguistique pure ci-dessus.</dd>
+<dd>voir l'encadré de linguistique pure ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -651,7 +651,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="haram-amin-s29">
 <dt><span class="lex-trl">ḥaraman āminan</span></dt>
-<dd>racine *ḥ-r-m* : ce qui est déclaré inviolable, mis à part de tout usage ordinaire ou de toute violence. Voir le callout de prudence ci-dessus.</dd>
+<dd>racine *ḥ-r-m* : ce qui est déclaré inviolable, mis à part de tout usage ordinaire ou de toute violence. Voir l'encadré de prudence ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yutakhattafu-s29">
 <dt><span class="lex-trl">yutakhaṭṭafu n-nāsu min ḥawlihim</span></dt>
@@ -704,7 +704,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jāhadū fīnā … la-nahdiyannahum subulanā</span></dt>
-<dd>voir le callout de clôture ci-dessus. <strong>Non-dit</strong> : ce seul verset ne précise pas la nature exacte de cet effort « pour Nous » (*fīnā*) — ni sa forme (discursive, matérielle, intérieure), ni son objet concret — au-delà de ce que la racine *j-h-d* porte déjà par elle-même dans cette sourate : un effort soutenu, sans autre détermination que celle que chaque emploi lui donne.</dd>
+<dd>voir l'encadré de clôture ci-dessus. <strong>Non-dit</strong> : ce seul verset ne précise pas la nature exacte de cet effort « pour Nous » (*fīnā*) — ni sa forme (discursive, matérielle, intérieure), ni son objet concret — au-delà de ce que la racine *j-h-d* porte déjà par elle-même dans cette sourate : un effort soutenu, sans autre détermination que celle que chaque emploi lui donne.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-maʿa l-muḥsinīn</span></dt>

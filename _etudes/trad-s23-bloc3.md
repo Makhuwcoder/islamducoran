@@ -268,7 +268,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rājiʿūn</span></dt>
-<dd>racine *r-j-ʿ* : le retour. <strong>Non-dit</strong> : ce seul verset ne précise pas la nature exacte de cette appréhension — doute sur l'acceptation de leur don, ou humilité générale devant le jugement à venir ? Les deux lectures posées dans le callout ci-dessus convergent vers une même disposition de retenue.</dd>
+<dd>racine *r-j-ʿ* : le retour. <strong>Non-dit</strong> : ce seul verset ne précise pas la nature exacte de cette appréhension — doute sur l'acceptation de leur don, ou humilité générale devant le jugement à venir ? Les deux lectures posées dans l'encadré ci-dessus convergent vers une même disposition de retenue.</dd>
 </div>
 </dl>
 </div>
@@ -421,7 +421,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sāmiran … tahjurūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

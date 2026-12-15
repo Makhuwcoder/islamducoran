@@ -272,7 +272,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">banaynāhā bi-aydin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-mūsiʿūn</span></dt>
@@ -412,7 +412,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">illā li-yaʿbudūni</span></dt>
-<dd>voir le callout ci-dessus. Racine *ʿ-b-d* (servir, se soumettre entièrement) — terme extensivement établi depuis S1:5 (*iyyāka naʿbudu*).</dd>
+<dd>voir l'encadré ci-dessus. Racine *ʿ-b-d* (servir, se soumettre entièrement) — terme extensivement établi depuis S1:5 (*iyyāka naʿbudu*).</dd>
 </div>
 </dl>
 </div>

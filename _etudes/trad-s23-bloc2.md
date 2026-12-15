@@ -179,7 +179,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique"><div class="lex-entree">
 <dt><span class="lex-trl">li-mā tūʿadūn</span></dt>
-<dd>voir le callout ci-dessus. <strong>Dit</strong> : l'assemblée déclare ici close, par cette double exclamation, la possibilité même de ce qui vient d'être évoqué au verset précédent (la sortie des morts) — une fermeture catégorique, non une simple hésitation.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Dit</strong> : l'assemblée déclare ici close, par cette double exclamation, la possibilité même de ce qui vient d'être évoqué au verset précédent (la sortie des morts) — une fermeture catégorique, non une simple hésitation.</dd>
 </div></dl>
 </div>
 
@@ -417,7 +417,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique"><div class="lex-entree">
 <dt><span class="lex-trl">li-basharayni mithlinā … ʿābidūn</span></dt>
-<dd>voir le callout ci-dessus ; *bashar*, même emploi déjà rencontré pour l'objection faite à Nūḥ et à son successeur anonyme (S23:24/33, ce Bloc et Bloc I) — un même argument d'humanité ordinaire, retourné ici contre deux *rusul* à la fois.</dd>
+<dd>voir l'encadré ci-dessus ; *bashar*, même emploi déjà rencontré pour l'objection faite à Nūḥ et à son successeur anonyme (S23:24/33, ce Bloc et Bloc I) — un même argument d'humanité ordinaire, retourné ici contre deux *rusul* à la fois.</dd>
 </div></dl>
 </div>
 

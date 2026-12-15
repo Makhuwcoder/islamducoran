@@ -175,7 +175,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tukallimūni</span></dt>
-<dd>racine *k-l-m* (parler), à la forme II (adresser la parole à). <strong>Dit</strong> : cette interdiction ferme tout dialogue ultérieur — voir le callout ci-dessus pour l'identité de qui parle.</dd>
+<dd>racine *k-l-m* (parler), à la forme II (adresser la parole à). <strong>Dit</strong> : cette interdiction ferme tout dialogue ultérieur — voir l'encadré ci-dessus pour l'identité de qui parle.</dd>
 </div>
 </dl>
 </div>
@@ -198,7 +198,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">min ʿibādī</span></dt>
-<dd>racine *ʿ-b-d*, précédent établi. <strong>Dit</strong> : la bascule à la première personne (« Mes ʿibād », « Mon dhikr », S23:110, ce Bloc) confirme la lecture retenue au verset précédent (S23:108, voir le callout dédié) : ce passage est énoncé du point de vue d'Allaah Lui-même.</dd>
+<dd>racine *ʿ-b-d*, précédent établi. <strong>Dit</strong> : la bascule à la première personne (« Mes ʿibād », « Mon dhikr », S23:110, ce Bloc) confirme la lecture retenue au verset précédent (S23:108, voir l'encadré dédié) : ce passage est énoncé du point de vue d'Allaah Lui-même.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khayru r-rāḥimīn</span></dt>
@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">kam labithtum … ʿadada sinīn</span></dt>
-<dd>voir le callout dédié ci-dessus. <strong>Non-dit</strong> : ce seul verset ne nomme pas le locuteur de cette question — la lecture la plus immédiate, par continuité avec S23:108 (ce Bloc) et avec l'ensemble du passage, la rattache à Allaah Lui-même, sans que cela ne soit la seule lecture possible.</dd>
+<dd>voir l'encadré dédié ci-dessus. <strong>Non-dit</strong> : ce seul verset ne nomme pas le locuteur de cette question — la lecture la plus immédiate, par continuité avec S23:108 (ce Bloc) et avec l'ensemble du passage, la rattache à Allaah Lui-même, sans que cela ne soit la seule lecture possible.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿāddīn</span></dt>

@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mawtatuna-ula-s44-35">
 <dt><span class="lex-trl">mawtatunā l-ūlā … bi-munsharīn</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>n-sh-r</em> (déployer, étendre, faire sortir) : par extension, faire se relever d'entre les morts — précédent apparenté (<em>nushūr</em>, S35:9, Bloc I, appliqué à la terre revivifiée par la pluie). <strong>Dit, parole rapportée</strong> : cette négation est mise dans la bouche des dénégateurs eux-mêmes, non validée par le texte qui la rapporte.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>n-sh-r</em> (déployer, étendre, faire sortir) : par extension, faire se relever d'entre les morts — précédent apparenté (<em>nushūr</em>, S35:9, Bloc I, appliqué à la terre revivifiée par la pluie). <strong>Dit, parole rapportée</strong> : cette négation est mise dans la bouche des dénégateurs eux-mêmes, non validée par le texte qui la rapporte.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ʾtū bi-ābāʾinā in kuntum ṣādiqīn</span></dt>
@@ -83,7 +83,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tubba-s44-37">
 <dt><span class="lex-trl">qawmu tubbaʿin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ahlaknāhum … mujrimīn</span></dt>
@@ -182,7 +182,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">shajarata z-zaqqūm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="athim-s44-44">
 <dt><span class="lex-trl">ṭaʿāmu l-athīm</span></dt>
@@ -213,11 +213,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ka-l-muhli</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaghlī … ka-ghalyi l-ḥamīm</span></dt>
-<dd>racine <em>gh-l-y</em> : bouillir, être en ébullition. Première occurrence développée de cette racine, employée ici à la fois comme verbe (<em>yaghlī</em>) et comme nom d'action (<em>ghaly</em>) dans une même construction en écho. Voir le second callout ci-dessus pour <em>al-ḥamīm</em>. <strong>Non-dit</strong> : ce seul verset ne précise pas davantage la nature physique de ce qui, dans les ventres, est ainsi en ébullition, au-delà de la comparaison avec le muhl qui précède.</dd>
+<dd>racine <em>gh-l-y</em> : bouillir, être en ébullition. Première occurrence développée de cette racine, employée ici à la fois comme verbe (<em>yaghlī</em>) et comme nom d'action (<em>ghaly</em>) dans une même construction en écho. Voir le second encadré ci-dessus pour <em>al-ḥamīm</em>. <strong>Non-dit</strong> : ce seul verset ne précise pas davantage la nature physique de ce qui, dans les ventres, est ainsi en ébullition, au-delà de la comparaison avec le muhl qui précède.</dd>
 </div>
 </dl>
 </div>
@@ -249,11 +249,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣubbū … ʿadhābi l-ḥamīm</span></dt>
-<dd>voir le second callout de la section précédente pour <em>al-ḥamīm</em>.</dd>
+<dd>voir le second encadré de la section précédente pour <em>al-ḥamīm</em>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innaka anta l-ʿazīzu l-karīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tamtarun-s44-50">
 <dt><span class="lex-trl">mā kuntum bihi tamtarūn</span></dt>
@@ -281,11 +281,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="maqam-amin-s44-51">
 <dt><span class="lex-trl">fī maqāmin amīn</span></dt>
-<dd>voir le callout ci-dessus. <em>Amīn</em>, racine <em>ʾ-m-n</em>, même racine que <em>rasūlun amīn</em> (S44:18, Bloc I).</dd>
+<dd>voir l'encadré ci-dessus. <em>Amīn</em>, racine <em>ʾ-m-n</em>, même racine que <em>rasūlun amīn</em> (S44:18, Bloc I).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fī jannātin wa ʿuyūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sundus-istabraq-s44-53">
 <dt><span class="lex-trl">sundusin wa-istabraqin mutaqābilīn</span></dt>
@@ -313,7 +313,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥūrin ʿīn</span></dt>
-<dd>voir le callout ci-dessus. <em>ʿĪn</em>, pluriel de <em>aʿyan</em>/<em>ʿaynāʾ</em>, racine <em>ʿ-y-n</em> : aux yeux grands et bien ouverts — précédent exact déjà établi pour ce même qualificatif (S37:48).</dd>
+<dd>voir l'encadré ci-dessus. <em>ʿĪn</em>, pluriel de <em>aʿyan</em>/<em>ʿaynāʾ</em>, racine <em>ʿ-y-n</em> : aux yeux grands et bien ouverts — précédent exact déjà établi pour ce même qualificatif (S37:48).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">zawwajnāhum</span></dt>
@@ -352,7 +352,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Nulle seconde mort — faveur du Rabb — le triomphe immense · S44:56–57
 
 {:.callout .callout--pivot}
-**Point de structure — la réponse exacte au déni du début de ce Bloc.** Voir le premier callout de ce Bloc (S44:34–36) : la formule *illā l-mawtata l-ūlā* (« hormis leur tout premier passage par la mort ») reprend ici, à l'identique, le vocabulaire employé par les dénégateurs pour nier toute résurrection (v.35) — mais affirmée cette fois comme un fait acquis et positif pour les *muttaqīn*, en précédent exact avec ce qui avait déjà été établi pour les gens du Jardin (S37:58 : « *illā mawtatanā l-ūlā* »). Ce Bloc tient les deux emplois pour distincts par leur portée, non par leur lettre.
+**Point de structure — la réponse exacte au déni du début de ce Bloc.** Voir le premier encadré de ce Bloc (S44:34–36) : la formule *illā l-mawtata l-ūlā* (« hormis leur tout premier passage par la mort ») reprend ici, à l'identique, le vocabulaire employé par les dénégateurs pour nier toute résurrection (v.35) — mais affirmée cette fois comme un fait acquis et positif pour les *muttaqīn*, en précédent exact avec ce qui avait déjà été établi pour les gens du Jardin (S37:58 : « *illā mawtatanā l-ūlā* »). Ce Bloc tient les deux emplois pour distincts par leur portée, non par leur lettre.
 
 {% include verset.html
    ref="S.44:56-57"
@@ -366,7 +366,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yadhūqūna fīha l-mawta illā l-mawtata l-ūlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">waqāhum ʿadhāba l-jaḥīm</span></dt>
@@ -402,7 +402,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yassarnahu-s44-58">
 <dt><span class="lex-trl">yassarnāhu bi-lisānika</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>y-s-r</em>, forme causative : rendre facile, mettre à disposition. <strong>Dit</strong> : le moyen de cette accessibilité est précisé — par la langue même de celui à qui le texte est révélé — un moyen linguistique nommé, non une qualité intrinsèque au seul texte indépendamment de sa langue de révélation.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>y-s-r</em>, forme causative : rendre facile, mettre à disposition. <strong>Dit</strong> : le moyen de cette accessibilité est précisé — par la langue même de celui à qui le texte est révélé — un moyen linguistique nommé, non une qualité intrinsèque au seul texte indépendamment de sa langue de révélation.</dd>
 </div>
 </dl>
 </div>
@@ -426,7 +426,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-rtaqib innahum murtaqibūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

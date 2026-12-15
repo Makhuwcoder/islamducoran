@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — ouverture de la Sourate 7.** Sept ensembles. D'abord l'exorde : les lettres séparées, le Kitāb descendu sans gêne (*ḥaraj*) au *nabī*, l'ordre de suivre ce qui a été descendu plutôt que d'autres *walī* (S7:1–3). Puis les cités anéanties, l'interrogation annoncée des *rusul* et de ceux à qui ils furent envoyés, et le jour de la pesée (*al-wazn*) où le *ḥaqq* même est en jeu (S7:4–9). Puis le récit de la création de l'humain, de la mise en forme, de l'ordre de prosternation aux *malāʾika*, et du refus d'Iblīs — son raisonnement autoréférentiel, sa demande de délai, et le programme d'hostilité qu'il déclare (S7:10–18). Puis l'épreuve de l'arbre : l'installation d'Ādam et de son épouse dans la *janna*, l'insufflation du *shayṭān*, la chute, l'aveu, et la descente sur terre (S7:19–25). Puis le vêtement descendu pour recouvrir la nudité, la parure, et le vêtement de la *taqwā* — avec la mise en garde explicite contre le *shayṭān* qui répète, pour les fils d'Ādam, ce qu'il a fait à leurs deux parents (S7:26–27). Puis la fausse excuse ancestrale (« nos pères le faisaient, Allaah nous l'a ordonné ») rejetée, et l'ordre du *qisṭ* (S7:28–30). Enfin la *zīna* d'Allaah et les *ṭayyibāt*, le défi rhétorique sur qui les a interdites, la liste positive de ce que le Rabb du *nabī* interdit réellement, et la clôture sur le *ajal* fixé de chaque *umma* (S7:31–34).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — S7:16, *fa-bi-mā aghwaytanī* (« puisque Tu m'as égaré »).** Ce verset rapporte une parole d'Iblīs qui impute à Allaah la cause de son propre égarement (*ghawāya*), immédiatement après que le texte a narré, quelques versets plus haut (S7:11–12), son refus délibéré de se prosterner et son raisonnement autoréférentiel (« je suis meilleur que lui »). Ce Bloc traite ce point avec la même rigueur que les discussions non tranchées de la *mashīʾa* en Sourate 6 (S6:35/39/107/111/125/148/149) : **ce que le texte affirme**, c'est qu'Iblīs *dit* cela — un discours direct d'un personnage que le texte vient de montrer coupable d'un refus volontaire, non une explication donnée par le texte lui-même sur la cause dernière de la déchéance d'Iblīs. Ce Bloc ne tranche pas, à partir de cette seule parole rapportée, le rapport entre la *mashīʾa* d'Allaah et la responsabilité propre d'Iblīs — question laissée non tranchée en Sourate 6 — et se garde d'en faire une affirmation narrative validée. Voir le callout dédié à cet endroit.
+**Avertissement de méthode — S7:16, *fa-bi-mā aghwaytanī* (« puisque Tu m'as égaré »).** Ce verset rapporte une parole d'Iblīs qui impute à Allaah la cause de son propre égarement (*ghawāya*), immédiatement après que le texte a narré, quelques versets plus haut (S7:11–12), son refus délibéré de se prosterner et son raisonnement autoréférentiel (« je suis meilleur que lui »). Ce Bloc traite ce point avec la même rigueur que les discussions non tranchées de la *mashīʾa* en Sourate 6 (S6:35/39/107/111/125/148/149) : **ce que le texte affirme**, c'est qu'Iblīs *dit* cela — un discours direct d'un personnage que le texte vient de montrer coupable d'un refus volontaire, non une explication donnée par le texte lui-même sur la cause dernière de la déchéance d'Iblīs. Ce Bloc ne tranche pas, à partir de cette seule parole rapportée, le rapport entre la *mashīʾa* d'Allaah et la responsabilité propre d'Iblīs — question laissée non tranchée en Sourate 6 — et se garde d'en faire une affirmation narrative validée. Voir l'encadré dédié à cet endroit.
 
 ### Sommaire du bloc
 
@@ -393,7 +393,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.7:16 · « Puisque Tu m'as égaré »
 
 {:.callout .callout--pivot}
-**Point de méthode — voir le callout d'ouverture du Bloc.** Ce verset rapporte la parole d'Iblīs imputant à Allaah la cause de son propre égarement — discours direct d'un personnage déjà montré, quelques versets plus haut, refusant délibérément et raisonnant pour lui-même. Ce Bloc ne le traite pas comme une affirmation narrative sur le rapport entre la *mashīʾa* d'Allaah et la responsabilité d'Iblīs.
+**Point de méthode — voir l'encadré d'ouverture du Bloc.** Ce verset rapporte la parole d'Iblīs imputant à Allaah la cause de son propre égarement — discours direct d'un personnage déjà montré, quelques versets plus haut, refusant délibérément et raisonnant pour lui-même. Ce Bloc ne le traite pas comme une affirmation narrative sur le rapport entre la *mashīʾa* d'Allaah et la responsabilité d'Iblīs.
 
 {% include verset.html
    ref="S.7:16"
@@ -407,7 +407,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aghwaytanī</span></dt>
-<dd>racine *gh-w-y* à la forme IV causative — voir le callout dédié ci-dessus.</dd>
+<dd>racine *gh-w-y* à la forme IV causative — voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣirāṭaka l-mustaqīm</span></dt>

@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — Sourate 79 (An-Nāziʿāt), S79:1–26.** Quatre mouvements. D'abord cinq serments formulés par des participes féminins pluriels dont le texte ne nomme le sujet à aucun moment (1–5), suivis de la description du Jour — la Tremblante suivie de la Suivante, cœurs agités, regards humiliés (6–9). Puis l'objection rapportée des dénégateurs — seront-ils ramenés au premier état, alors même qu'ils seront ossements décharnés ? Un tel retour, disent-ils, serait perdant — puis la réponse : un seul Cri, et voilà qu'ils se trouvent sur as-sāhirah (10–14). Enfin, sur plus de la moitié de ce Bloc, le récit de Mūsā et Firʿawn — l'appel dans la vallée sanctifiée, Ṭuwā, l'envoi vers Firʿawn, l'invitation à la purification et à la crainte de son Rabb, le plus grand signe montré, le démenti et la fuite, le rassemblement et la proclamation blasphématoire « Je suis votre seigneur suprême », la saisie exemplaire d'Allaah, et la leçon qui s'en dégage pour qui redoute (15–26).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans ce Bloc ; plusieurs points de prudence lexicale signalés.** *Premier point* : S79:1–5, les cinq participes féminins pluriels (*an-nāziʿāt*, *an-nāshiṭāt*, *as-sābiḥāt*, *as-sābiqāt*, *al-mudabbirāt*) ne reçoivent, dans le texte lui-même, aucune identité précisée — même méthode déjà appliquée dans ce corpus pour des séries de serments de structure identique (S37:1–3, S51:1–4, S77:1–5) : ce Bloc s'en tient à l'analyse radicale de chaque participe et de son complément d'état, sans importer aucune identification extérieure (vent, ange, étoile). *Second point* : S79:16, *Ṭuwan* — crux lexical déjà posé et laissé ouvert dans ce corpus pour ce même mot, dans la même formule exacte (S20:12) : deux lectures rapportées sans trancher, non rouvertes ici. *Troisième point* : S79:14, *as-sāhirah*, hapax coranique traité par sa seule racine, sans aucune identification de lieu importée de la tradition postérieure au texte. *Quatrième point* : S79:25, *nakāla l-ākhirati wa-l-ūlā* — deux lectures rapportées sans trancher, voir le callout dédié. Aucun de ces points n'appelle, à ce stade, de validation préalable prioritaire.
+**Avertissement de méthode — aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans ce Bloc ; plusieurs points de prudence lexicale signalés.** *Premier point* : S79:1–5, les cinq participes féminins pluriels (*an-nāziʿāt*, *an-nāshiṭāt*, *as-sābiḥāt*, *as-sābiqāt*, *al-mudabbirāt*) ne reçoivent, dans le texte lui-même, aucune identité précisée — même méthode déjà appliquée dans ce corpus pour des séries de serments de structure identique (S37:1–3, S51:1–4, S77:1–5) : ce Bloc s'en tient à l'analyse radicale de chaque participe et de son complément d'état, sans importer aucune identification extérieure (vent, ange, étoile). *Second point* : S79:16, *Ṭuwan* — crux lexical déjà posé et laissé ouvert dans ce corpus pour ce même mot, dans la même formule exacte (S20:12) : deux lectures rapportées sans trancher, non rouvertes ici. *Troisième point* : S79:14, *as-sāhirah*, hapax coranique traité par sa seule racine, sans aucune identification de lieu importée de la tradition postérieure au texte. *Quatrième point* : S79:25, *nakāla l-ākhirati wa-l-ūlā* — deux lectures rapportées sans trancher, voir l'encadré dédié. Aucun de ces points n'appelle, à ce stade, de validation préalable prioritaire.
 
 ### Sommaire du bloc
 
@@ -52,7 +52,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="naziat-gharqan-s79-1">
 <dt><span class="lex-trl">an-nāziʿāti gharqā</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>n-z-ʿ</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : arracher une chose de son lieu avec force. <em>Gharqan</em>, racine <em>gh-r-q</em> : l'immersion complète, le fait d'aller jusqu'au fond — les lexicographes anciens rapportent cet emploi adverbial pour qualifier un arrachement poussé jusqu'à son terme extrême (image attestée pour l'arc tendu « jusqu'au bout », <em>nazaʿa fī l-qawsi gharqan</em>). <strong>Dit</strong> : ce qui est ici en jeu est un arrachement mené à son plein achèvement — <strong>non-dit</strong> : ni l'agent ni l'objet de cet arrachement ne sont nommés par ce seul mot.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>n-z-ʿ</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : arracher une chose de son lieu avec force. <em>Gharqan</em>, racine <em>gh-r-q</em> : l'immersion complète, le fait d'aller jusqu'au fond — les lexicographes anciens rapportent cet emploi adverbial pour qualifier un arrachement poussé jusqu'à son terme extrême (image attestée pour l'arc tendu « jusqu'au bout », <em>nazaʿa fī l-qawsi gharqan</em>). <strong>Dit</strong> : ce qui est ici en jeu est un arrachement mené à son plein achèvement — <strong>non-dit</strong> : ni l'agent ni l'objet de cet arrachement ne sont nommés par ce seul mot.</dd>
 </div>
 <div class="lex-entree" id="nashitat-nashtan-s79-2">
 <dt><span class="lex-trl">an-nāshiṭāti nashṭā</span></dt>
@@ -92,11 +92,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rajifah-s79-6">
 <dt><span class="lex-trl">tarjufu r-rājifah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="radifah-s79-7">
 <dt><span class="lex-trl">tatbaʿuhā r-rādifah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -120,11 +120,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wajifah-s79-8">
 <dt><span class="lex-trl">qulūbun … wājifah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khashiah-s79-9">
 <dt><span class="lex-trl">abṣāruhā khāshiʿah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -148,15 +148,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hafirah-s79-10">
 <dt><span class="lex-trl">la-mardūdūna fi l-ḥāfirah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nakhirah-s79-11">
 <dt><span class="lex-trl">ʿiẕāman nakhirah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="karratun-khasirah-s79-12">
 <dt><span class="lex-trl">tilka idhan karratun khāsirah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -180,11 +180,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="zajratun-wahidah-s79-13">
 <dt><span class="lex-trl">fa-innamā hiya zajratun wāḥidah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sahirah-s79-14">
 <dt><span class="lex-trl">fa-idhā hum bi-s-sāhirah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -208,23 +208,23 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hadith-musa-s79-15">
 <dt><span class="lex-trl">hal atāka ḥadīthu Mūsā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tuwan-s79-16">
 <dt><span class="lex-trl">nādāhu rabbuhu bi-l-wādi l-muqaddasi ṭuwan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="idhhab-firawn-s79-17">
 <dt><span class="lex-trl">idhhab ilā firʿawna innahu ṭaghā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tazakka-s79-18">
 <dt><span class="lex-trl">hal laka ilā an tazakkā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ahdiyaka-takhsha-s79-19">
 <dt><span class="lex-trl">wa-ahdiyaka ilā rabbika fa-takhshā</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>kh-sh-y</em> : la crainte empreinte de conscience et de respect — extensivement établie dans ce corpus. <strong>Point de structure, à retenir pour la clôture de ce Bloc</strong> : cette même racine reparaît en S79:26 (« <em>li-man yakhshā</em> »), refermant le récit sur le même terme par lequel l'invitation à Firʿawn s'était ouverte.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>kh-sh-y</em> : la crainte empreinte de conscience et de respect — extensivement établie dans ce corpus. <strong>Point de structure, à retenir pour la clôture de ce Bloc</strong> : cette même racine reparaît en S79:26 (« <em>li-man yakhshā</em> »), refermant le récit sur le même terme par lequel l'invitation à Firʿawn s'était ouverte.</dd>
 </div>
 </dl>
 </div>
@@ -248,7 +248,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="aya-kubra-s79-20">
 <dt><span class="lex-trl">fa-arāhu l-āyata l-kubrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="kadhdhaba-asa-s79-21">
 <dt><span class="lex-trl">fa-kadhdhaba wa-ʿaṣā</span></dt>
@@ -256,7 +256,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="adbara-yasa-s79-22">
 <dt><span class="lex-trl">thumma adbara yasʿā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -280,11 +280,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hashara-nada-s79-23">
 <dt><span class="lex-trl">fa-ḥashara fa-nādā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="rabbukumu-l-ala-s79-24">
 <dt><span class="lex-trl">anā rabbukumu l-aʿlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -308,11 +308,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nakal-akhira-ula-s79-25">
 <dt><span class="lex-trl">fa-akhadhahu llāhu nakāla l-ākhirati wa-l-ūlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ibratan-yakhsha-s79-26">
 <dt><span class="lex-trl">inna fī dhālika la-ʿibratan li-man yakhshā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

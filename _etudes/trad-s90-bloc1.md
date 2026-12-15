@@ -65,7 +65,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hillun-s90-2">
 <dt><span class="lex-trl">wa-anta ḥillun bi-hādhā l-balad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -110,7 +110,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fi-kabad-s90-4">
 <dt><span class="lex-trl">fī kabad</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -167,7 +167,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="najdayn-s90-10">
 <dt><span class="lex-trl">hadaynāhu n-najdayn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -191,7 +191,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="iqtahama-aqaba-s90-11">
 <dt><span class="lex-trl">fa-lā qtaḥama l-ʿaqabah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-adraka-s90-12">
 <dt><span class="lex-trl">wa-mā adrāka ma l-ʿaqabah</span></dt>
@@ -219,19 +219,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fakku-raqaba-s90-13">
 <dt><span class="lex-trl">fakku raqabah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="masghaba-s90-14">
 <dt><span class="lex-trl">fī yawmin dhī masghabah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="maqraba-s90-15">
 <dt><span class="lex-trl">yatīman dhā maqrabah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="matraba-s90-16">
 <dt><span class="lex-trl">aw miskīnan dhā matrabah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -255,7 +255,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="thumma-s90-17">
 <dt><span class="lex-trl">thumma kāna mina lladhīna āmanū</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sabr-s90-17">
 <dt><span class="lex-trl">tawāṣaw bi-ṣ-ṣabr</span></dt>
@@ -263,7 +263,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="marhama-s90-17">
 <dt><span class="lex-trl">tawāṣaw bi-l-marḥamah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -329,7 +329,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="musada-s90-20">
 <dt><span class="lex-trl">nārun muʾṣadah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

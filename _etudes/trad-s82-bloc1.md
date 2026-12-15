@@ -95,11 +95,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="rabbika-l-karim-s82-6">
 <dt><span class="lex-trl">bi-rabbika l-karīm</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sawwāka fa-ʿadalaka</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sura-rakkabaka-s82-8">
 <dt><span class="lex-trl">fī ayyi ṣūratin mā shāʾa rakkabaka</span></dt>
@@ -156,7 +156,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kirāman kātibīn</span></dt>
-<dd><em>karīm</em> (ici au pluriel, qualifiant ces gardiens et non Allaah — aucune contrainte de neutralité ne s'applique donc à ce mot à cet endroit) : nobles, honorés. <em>Kātib</em>, racine <em>k-t-b</em> : celui qui écrit, consigne par écrit. Voir le callout ci-dessus pour l'identité de ces gardiens.</dd>
+<dd><em>karīm</em> (ici au pluriel, qualifiant ces gardiens et non Allaah — aucune contrainte de neutralité ne s'applique donc à ce mot à cet endroit) : nobles, honorés. <em>Kātib</em>, racine <em>k-t-b</em> : celui qui écrit, consigne par écrit. Voir l'encadré ci-dessus pour l'identité de ces gardiens.</dd>
 </div>
 </dl>
 </div>
@@ -234,7 +234,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa mā adrāka… thumma mā adrāka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -262,7 +262,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="al-amr-s82-19">
 <dt><span class="lex-trl">wa l-amru yawmaʾidhin li-llāh</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

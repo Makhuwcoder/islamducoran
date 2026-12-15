@@ -59,7 +59,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nadhir-mubin-s71-2">
 <dt><span class="lex-trl">nadhīrun mubīn</span></dt>
-<dd>voir le callout ci-dessus. Formule de présentation déjà extensivement établie dans ce corpus pour l'ouverture du discours d'un <em>rasūl</em>/<em>nabī</em> à son peuple.</dd>
+<dd>voir l'encadré ci-dessus. Formule de présentation déjà extensivement établie dans ce corpus pour l'ouverture du discours d'un <em>rasūl</em>/<em>nabī</em> à son peuple.</dd>
 </div>
 </dl>
 </div>
@@ -83,11 +83,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="min-dhunubikum-s71-4">
 <dt><span class="lex-trl">yaghfir lakum min dhunūbikum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ajal-la-yuakhkhar-s71-4">
 <dt><span class="lex-trl">inna ajala llāhi idhā jāʾa lā yuʾakhkhar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -111,7 +111,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="firara-s71-6">
 <dt><span class="lex-trl">lam yazidhum duʿāʾī illā firārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -135,11 +135,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="asabiahum-adhanihim-s71-7">
 <dt><span class="lex-trl">aṣābiʿahum fī ādhānihim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="istaghshaw-asarru-istakbaru-s71-7">
 <dt><span class="lex-trl">istaghshaw thiyābahum wa-aṣarrū wa-stakbarū stikbārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -205,11 +205,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="midraran-s71-11">
 <dt><span class="lex-trl">yursili s-samāʾa ʿalaykum midrārā</span></dt>
-<dd>voir le callout ci-dessus et la note lexicale déjà établie en S11:52 pour la racine <em>d-r-r</em> (l'écoulement copieux et continu).</dd>
+<dd>voir l'encadré ci-dessus et la note lexicale déjà établie en S11:52 pour la racine <em>d-r-r</em> (l'écoulement copieux et continu).</dd>
 </div>
 <div class="lex-entree" id="yumdidkum-s71-12">
 <dt><span class="lex-trl">yumdidkum bi-amwālin wa-banīn … jannātin … anhārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -233,11 +233,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="waqaran-s71-13">
 <dt><span class="lex-trl">lā tarjūna lillāhi waqārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="atwaran-s71-14">
 <dt><span class="lex-trl">khalaqakum aṭwārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -261,11 +261,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sabaa-samawatin-tibaqan-s71-15">
 <dt><span class="lex-trl">sabʿa samāwātin ṭibāqā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qamar-nuran-shams-sirajan-s71-16">
 <dt><span class="lex-trl">al-qamara … nūran … ash-shamsa sirājā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -289,11 +289,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="anbatakum-nabatan-s71-17">
 <dt><span class="lex-trl">anbatakum mina l-arḑi nabātā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yuidukum-yukhrijukum-s71-18">
 <dt><span class="lex-trl">yuʿīdukum fīhā wa-yukhrijukum ikhrājā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -317,11 +317,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="bisatan-s71-19">
 <dt><span class="lex-trl">al-arḑa bisāṭā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="subulan-fijajan-s71-20">
 <dt><span class="lex-trl">subulan fijājā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -345,11 +345,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khasaran-s71-21">
 <dt><span class="lex-trl">lam yazidhu māluhu wa-waladuhu illā khasārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="makran-kubbaran-s71-22">
 <dt><span class="lex-trl">makarū makran kubbārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -373,11 +373,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wadd-suwa-yaghuth-yauq-nasr-s71-23">
 <dt><span class="lex-trl">waddan wa-suwāʿan wa-yaghūtha wa-yaʿūqa wa-nasrā</span></dt>
-<dd>voir le callout ci-dessus. Noms propres, conservés en translittération.</dd>
+<dd>voir l'encadré ci-dessus. Noms propres, conservés en translittération.</dd>
 </div>
 <div class="lex-entree" id="adallu-kathiran-s71-24">
 <dt><span class="lex-trl">wa-qad aḑallū kathīrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -401,11 +401,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khatiatihim-s71-25">
 <dt><span class="lex-trl">mimmā khaṭīʾātihim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ughriqu-fa-udkhilu-naran-s71-25">
 <dt><span class="lex-trl">ughriqū fa-udkhilū nārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -429,11 +429,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="dayyaran-s71-26">
 <dt><span class="lex-trl">mina l-kāfirīna dayyārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fajiran-kaffaran-s71-27">
 <dt><span class="lex-trl">lā yalidū illā fājiran kaffārā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -457,7 +457,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="walidayya-baytiya-s71-28">
 <dt><span class="lex-trl">li-wālidayya … man dakhala baytiya muʾminan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tabaran-s71-28">
 <dt><span class="lex-trl">lā tazidi ẕ-ẕālimīna illā tabārā</span></dt>

@@ -482,7 +482,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḍayyiqan ḥarajan ka-annamā yaṣṣaʿʿadu fi s-samāʾ</span></dt>
-<dd>voir le callout dédié ci-dessus. *Ḥaraj*, racine *ḥ-r-j* : l'oppression, l'étroitesse extrême, l'absence d'issue.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Ḥaraj*, racine *ḥ-r-j* : l'oppression, l'étroitesse extrême, l'absence d'issue.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-rijsa</span></dt>
@@ -558,7 +558,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">istamtaʿa baʿḍunā bi-baʿḍin</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khālidīna fīhā illā mā shāʾa llāh</span></dt>
@@ -607,7 +607,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rusulun minkum</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">liqāʾa yawmikum hādhā</span></dt>

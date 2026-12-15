@@ -95,7 +95,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yuzahiruna-s58-2">
 <dt><span class="lex-trl">yuẕāhirūna minhunna / minkum min nisāʾihim</span></dt>
-<dd>voir le callout ci-dessus et le précédent établi dans ce corpus (S33:4 : *tuẕāhirūna minhunna*). **Dit** : le texte pose une équivalence stricte entre maternité et le seul fait d'avoir enfanté (*waladnahum*) — aucune parole d'homme ne peut produire ce lien.</dd>
+<dd>voir l'encadré ci-dessus et le précédent établi dans ce corpus (S33:4 : *tuẕāhirūna minhunna*). **Dit** : le texte pose une équivalence stricte entre maternité et le seul fait d'avoir enfanté (*waladnahum*) — aucune parole d'homme ne peut produire ce lien.</dd>
 </div>
 <div class="lex-entree" id="munkar-zur-s58-2">
 <dt><span class="lex-trl">munkaran mina l-qawli wa-zūran</span></dt>
@@ -218,11 +218,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="rabiuhum-sadisuhum-s58-7">
 <dt><span class="lex-trl">illā huwa rābiʿuhum … illā huwa sādisuhum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">illā huwa maʿahum ayna mā kānū</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

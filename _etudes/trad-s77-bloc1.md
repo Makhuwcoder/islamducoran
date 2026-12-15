@@ -51,7 +51,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mursalat-s77-1">
 <dt><span class="lex-trl">al-mursalāti ʿurfā</span></dt>
-<dd>voir le callout de méthode ci-dessus. <em>Al-mursalāt</em>, participe passif féminin pluriel, racine <em>r-s-l</em> (envoyer) — même racine que <em>rasūl</em>/<em>rusul</em>, extensivement établie dans ce corpus pour les envoyés humains, ici appliquée sans identité précisée. <em>ʿUrfā</em>, racine <em>ʿ-r-f</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : le noyau de cette racine porte à la fois l'idée d'une succession continue, ordonnée, sans interruption (d'où <em>ʿurf al-faras</em>, la crinière du cheval, poils serrés en ligne continue) et celle de ce qui est connu, reconnu comme un bien (<em>al-maʿrūf</em>, le bienfait reconnu). <strong>Non-dit, deux lectures rapportées sans trancher</strong> : (1) « en succession continue », qualifiant la manière de l'envoi (l'un après l'autre, sans rupture) ; (2) « pour un dessein reconnu/bienfaisant », qualifiant la finalité de cet envoi. Ce Bloc rapporte les deux sans en retenir une seule.</dd>
+<dd>voir l'encadré de méthode ci-dessus. <em>Al-mursalāt</em>, participe passif féminin pluriel, racine <em>r-s-l</em> (envoyer) — même racine que <em>rasūl</em>/<em>rusul</em>, extensivement établie dans ce corpus pour les envoyés humains, ici appliquée sans identité précisée. <em>ʿUrfā</em>, racine <em>ʿ-r-f</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : le noyau de cette racine porte à la fois l'idée d'une succession continue, ordonnée, sans interruption (d'où <em>ʿurf al-faras</em>, la crinière du cheval, poils serrés en ligne continue) et celle de ce qui est connu, reconnu comme un bien (<em>al-maʿrūf</em>, le bienfait reconnu). <strong>Non-dit, deux lectures rapportées sans trancher</strong> : (1) « en succession continue », qualifiant la manière de l'envoi (l'un après l'autre, sans rupture) ; (2) « pour un dessein reconnu/bienfaisant », qualifiant la finalité de cet envoi. Ce Bloc rapporte les deux sans en retenir une seule.</dd>
 </div>
 <div class="lex-entree" id="asifat-s77-2">
 <dt><span class="lex-trl">fa-l-ʿāṣifāti ʿaṣfā</span></dt>
@@ -91,7 +91,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="udhran-nudhran-s77-6">
 <dt><span class="lex-trl">ʿudhran aw nudhrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tuadun-lawaqi-s77-7">
 <dt><span class="lex-trl">innamā tūʿadūna la-wāqiʿ</span></dt>
@@ -131,7 +131,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="uqqitat-s77-11">
 <dt><span class="lex-trl">ar-rusulu uqqitat</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -184,7 +184,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wayl-s77-15">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -217,7 +217,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-19">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, ce Bloc.</dd>
+<dd>voir l'encadré de S77:15, ce Bloc.</dd>
 </div>
 </dl>
 </div>
@@ -249,11 +249,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="qadar-qadarna-qadirun-s77-22">
 <dt><span class="lex-trl">ilā qadarin maʿlūm … fa-qadarnā fa-niʿma l-qādirūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="wayl-s77-24">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, ce Bloc.</dd>
+<dd>voir l'encadré de S77:15, ce Bloc.</dd>
 </div>
 </dl>
 </div>
@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kifatan-ahya-amwat-s77-25">
 <dt><span class="lex-trl">al-arḑa kifātā … aḥyāʾan wa-amwātā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="rawasi-shamikhat-s77-27">
 <dt><span class="lex-trl">rawāsiya shāmikhātin</span></dt>
@@ -289,7 +289,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-28">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, ce Bloc.</dd>
+<dd>voir l'encadré de S77:15, ce Bloc.</dd>
 </div>
 </dl>
 </div>

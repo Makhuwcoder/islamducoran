@@ -47,7 +47,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">adh-dhāriyāti … dharwan</span></dt>
-<dd>racine *dh-r-w* — Ibn Fāris (*Maqāyīs al-Lugha*) et Ibn Manẕūr (*Lisān al-ʿArab*) : disperser, éparpiller largement (la poussière ou la paille emportée). *Dharwan* est le nom d'action employé comme complément de manière, intensifiant le verbe (« une dispersion [complète] »). Voir le callout de méthode ci-dessus : aucun sujet n'est nommé par le texte pour ce participe féminin pluriel.</dd>
+<dd>racine *dh-r-w* — Ibn Fāris (*Maqāyīs al-Lugha*) et Ibn Manẕūr (*Lisān al-ʿArab*) : disperser, éparpiller largement (la poussière ou la paille emportée). *Dharwan* est le nom d'action employé comme complément de manière, intensifiant le verbe (« une dispersion [complète] »). Voir l'encadré de méthode ci-dessus : aucun sujet n'est nommé par le texte pour ce participe féminin pluriel.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ḥāmilāti … wiqran</span></dt>
@@ -94,7 +94,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Serment par le ciel aux ḥubuk — parole divergente · S51:7–9
 
 {:.callout .callout--pivot}
-**Point lexical — *ḥubuk*, hapax coranique, nature exacte non précisée.** Voir le callout de méthode en tête de ce Bloc.
+**Point lexical — *ḥubuk*, hapax coranique, nature exacte non précisée.** Voir l'encadré de méthode en tête de ce Bloc.
 
 {% include verset.html
    ref="S.51:7-9"
@@ -285,7 +285,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿijlin samīn</span></dt>
-<dd>racine *s-m-n* (l'engraissement). À distinguer de *ʿijlin ḥanīdh* (S11:69 : « rôti ») — un détail différent rapporté par ce récit parallèle, sans qu'il y ait lieu de fusionner les deux descriptions en un récit unique (voir le callout de méthode en tête de cette section).</dd>
+<dd>racine *s-m-n* (l'engraissement). À distinguer de *ʿijlin ḥanīdh* (S11:69 : « rôti ») — un détail différent rapporté par ce récit parallèle, sans qu'il y ait lieu de fusionner les deux descriptions en un récit unique (voir l'encadré de méthode en tête de cette section).</dd>
 </div>
 </dl>
 </div>
@@ -331,7 +331,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fī ṣarratin fa-ṣakkat wajhahā</span></dt>
-<dd>racine *ṣ-r-r* (le cri, la clameur stridente, l'expression sonore et soudaine d'un saisissement) et *ṣ-k-k* (frapper, heurter). **Point signalé** : ce détail (le cri, le geste de se frapper le visage) est absent du récit parallèle de S11:71, qui rapporte plutôt un rire (*ḑaḥikat*) sans mention de cri ni de geste — les deux récits ne sont pas fusionnés, chacun rapportant ce que son propre texte affirme (voir le callout de méthode en tête de cette section).</dd>
+<dd>racine *ṣ-r-r* (le cri, la clameur stridente, l'expression sonore et soudaine d'un saisissement) et *ṣ-k-k* (frapper, heurter). **Point signalé** : ce détail (le cri, le geste de se frapper le visage) est absent du récit parallèle de S11:71, qui rapporte plutôt un rire (*ḑaḥikat*) sans mention de cri ni de geste — les deux récits ne sont pas fusionnés, chacun rapportant ce que son propre texte affirme (voir l'encadré de méthode en tête de cette section).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿajūzun ʿaqīm</span></dt>

@@ -60,7 +60,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="haqqa-s69-1">
 <dt><span class="lex-trl">al-Ḥāqqah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā adrāka</span></dt>
@@ -88,7 +88,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qaria-s69-4">
 <dt><span class="lex-trl">bi-l-qāriʿah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -112,7 +112,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taghiya-s69-5">
 <dt><span class="lex-trl">bi-ṭ-ṭāghiyah</span></dt>
-<dd>voir le callout ci-dessus. Cette même racine reparaîtra au v.11 de ce Bloc, appliquée cette fois à l'eau du déluge — un écho de racine relevé en inférence à cet endroit, non imposé comme un lien causal ou théologique entre les deux scènes.</dd>
+<dd>voir l'encadré ci-dessus. Cette même racine reparaîtra au v.11 de ce Bloc, appliquée cette fois à l'eau du déluge — un écho de racine relevé en inférence à cet endroit, non imposé comme un lien causal ou théologique entre les deux scènes.</dd>
 </div>
 </dl>
 </div>
@@ -140,15 +140,15 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="atiya-s69-6">
 <dt><span class="lex-trl">ʿātiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="husuman-s69-7">
 <dt><span class="lex-trl">ḥusūman</span></dt>
-<dd>voir le callout ci-dessus. Première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="khawiya-s69-7">
 <dt><span class="lex-trl">khāwiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -193,7 +193,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-man qablahu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="muftafikat-s69-9">
 <dt><span class="lex-trl">al-muʾtafikāt</span></dt>
@@ -205,7 +205,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="rabiya-s69-10">
 <dt><span class="lex-trl">akhdhatan rābiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -229,7 +229,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ṭaghā l-māʾu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fi l-jāriyah</span></dt>
@@ -286,7 +286,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">waqaʿati l-wāqiʿah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="wahiya-s69-16">
 <dt><span class="lex-trl">wāhiyah</span></dt>
@@ -314,11 +314,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="malak-s69-17">
 <dt><span class="lex-trl">al-malaku ʿalā arjāʾihā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="thamaniya-s69-17">
 <dt><span class="lex-trl">fawqahum yawmaʾidhin thamāniyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -363,19 +363,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yamin-s69-19">
 <dt><span class="lex-trl">bi-yamīnihi … kitābiyah</span></dt>
-<dd>voir le premier et le second callout ci-dessus.</dd>
+<dd>voir le premier et le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="haumu-s69-19">
 <dt><span class="lex-trl">hāʾumu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="zanantu-s69-20">
 <dt><span class="lex-trl">ẕanantu annī mulāqin ḥisābiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fī ʿīshatin rāḑiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -399,11 +399,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jannatin ʿāliyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">quṭūfuhā dāniyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="hania-s69-24">
 <dt><span class="lex-trl">hanīʾan</span></dt>
@@ -435,19 +435,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shimal-s69-25">
 <dt><span class="lex-trl">bi-shimālihi … kitābiyah</span></dt>
-<dd>voir le premier callout du groupe précédent (S69:19–21) et le second callout ci-dessus.</dd>
+<dd>voir le premier encadré du groupe précédent (S69:19–21) et le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qadiya-s69-27">
 <dt><span class="lex-trl">yā laytahā kānati l-qāḑiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="maliya-s69-28">
 <dt><span class="lex-trl">mā aghnā ʿannī māliyah</span></dt>
-<dd>voir le callout ci-dessus, y compris pour le signe du <em>sakta</em> qui suit ce mot.</dd>
+<dd>voir l'encadré ci-dessus, y compris pour le signe du <em>sakta</em> qui suit ce mot.</dd>
 </div>
 <div class="lex-entree" id="sultaniya-s69-29">
 <dt><span class="lex-trl">halaka ʿannī sulṭāniyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -475,11 +475,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="sallu-s69-31">
 <dt><span class="lex-trl">thumma l-jaḥīma ṣallūhu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="silsila-s69-32">
 <dt><span class="lex-trl">silsilatin dharʿuhā sabʿūna dhirāʿan</span></dt>
-<dd>voir le callout ci-dessus. Première occurrence développée de la racine <em>s-l-s-l</em> (la chaîne) dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Première occurrence développée de la racine <em>s-l-s-l</em> (la chaîne) dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -507,7 +507,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="yahuddu-s69-34">
 <dt><span class="lex-trl">lā yaḥuḑḑu ʿalā ṭaʿāmi l-miskīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -531,15 +531,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hamim-s69-35">
 <dt><span class="lex-trl">hāhunā ḥamīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ghislin-s69-36">
 <dt><span class="lex-trl">min ghislīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khatiun-s69-37">
 <dt><span class="lex-trl">illā l-khāṭiʾūn</span></dt>
-<dd>voir le callout ci-dessus pour l'inclusio avec le v.9.</dd>
+<dd>voir l'encadré ci-dessus pour l'inclusio avec le v.9.</dd>
 </div>
 </dl>
 </div>

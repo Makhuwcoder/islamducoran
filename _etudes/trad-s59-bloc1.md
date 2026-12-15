@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — Sourate 59 (Al-Ḥashr), S59:1–24 (sourate entière, fichier unique).** D'abord le tasbīḥ universel, puis l'expulsion de gens du Kitāb de leurs demeures — « le premier rassemblement » (*al-ḥashr*, qui donne son nom à la sourate) —, leur confiance déçue dans leurs forteresses, l'effroi jeté dans leurs cœurs, et la cause de ce sort : leur opposition (*shāqqū*) à Allaah et à Son rasūl (S59:1–4). Puis la question des palmiers coupés ou laissés debout, par la seule permission d'Allaah (S59:5). Puis la répartition du *fayʾ* — ce qui revient à Allaah par ce retour sans combat —, la règle visant à empêcher qu'il ne devienne un bien circulant seulement entre les riches, et l'ordre de prendre ce que donne le rasūl et de s'abstenir de ce qu'il interdit (S59:6–7). Puis le portrait des *muhājirūn* pauvres et expulsés, puis celui de ceux qui les ont accueillis — préférant les autres à eux-mêmes —, puis la prière de ceux venus après eux pour le pardon et contre toute rancune (S59:8–10). Puis le double visage des *munāfiqūn*, leurs promesses mensongères aux dénégateurs parmi les gens du Kitāb, démenties verset après verset par leur conduite réelle (S59:11–14). Puis deux paraboles en miroir — celle des peuples anéantis « récemment », et celle du shayṭān qui pousse au rejet puis se désavoue en invoquant lui-même la crainte d'Allaah (S59:15–17). Puis l'appel à la *taqwā*, l'image de l'âme qui regarde ce qu'elle a avancé pour un lendemain, et la mise en garde contre l'oubli d'Allaah (S59:18–19). Puis la non-équivalence des compagnons du Feu et du Jardin, et la parabole de la montagne qui se fendrait de crainte si ce Qurʾān descendait sur elle (S59:20–21). Enfin, la clôture de toute la sourate : la série la plus dense de tout ce corpus jusqu'ici de Noms par lesquels on peut parler d'Allaah — treize Noms en trois versets, dont sept réunis pour la première fois (S59:22–24).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — un point majeur à confirmer en priorité, plusieurs points de prudence circonscrite, un sommet lexical en clôture.** *Point le plus important de ce Bloc* : S59:7, l'ordre « ce que le rasūl vous donne, prenez-le ; ce dont il vous écarte, abstenez-vous-en ». Ce Bloc expose, avec toute l'honnêteté requise par la méthode de ce corpus, que ce verset touche directement à la question déjà traitée par l'étude publiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/) — voir le callout dédié à cet endroit précis, qui ne tranche pas lui-même cette articulation et la signale pour confirmation. *Autres points de prudence, tous circonscrits et non bloquants* : la portée de « le premier rassemblement » (S59:2, non-dit sur un second) ; la permission de couper ou laisser les palmiers (S59:5), circonscrite au seul contexte du siège rapporté ; la sincérité non garantie de la parole du shayṭān « je crains Allaah » (S59:16), déjà traitée pour son précédent exact en S8:48. *Sommet lexical* : S59:22–24, treize Noms d'Allaah en trois versets — ce Bloc garde chacun en translittération, conformément à la règle constante de ce corpus, avec un bref rappel lexical entre crochets dans la traduction elle-même et une note complète ci-dessous ; deux Noms (*as-Salām*, *al-Muʾmin*) portent chacun deux lectures classiques non tranchées, signalées comme telles.
+**Avertissement de méthode — un point majeur à confirmer en priorité, plusieurs points de prudence circonscrite, un sommet lexical en clôture.** *Point le plus important de ce Bloc* : S59:7, l'ordre « ce que le rasūl vous donne, prenez-le ; ce dont il vous écarte, abstenez-vous-en ». Ce Bloc expose, avec toute l'honnêteté requise par la méthode de ce corpus, que ce verset touche directement à la question déjà traitée par l'étude publiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/) — voir l'encadré dédié à cet endroit précis, qui ne tranche pas lui-même cette articulation et la signale pour confirmation. *Autres points de prudence, tous circonscrits et non bloquants* : la portée de « le premier rassemblement » (S59:2, non-dit sur un second) ; la permission de couper ou laisser les palmiers (S59:5), circonscrite au seul contexte du siège rapporté ; la sincérité non garantie de la parole du shayṭān « je crains Allaah » (S59:16), déjà traitée pour son précédent exact en S8:48. *Sommet lexical* : S59:22–24, treize Noms d'Allaah en trois versets — ce Bloc garde chacun en translittération, conformément à la règle constante de ce corpus, avec un bref rappel lexical entre crochets dans la traduction elle-même et une note complète ci-dessous ; deux Noms (*as-Salām*, *al-Muʾmin*) portent chacun deux lectures classiques non tranchées, signalées comme telles.
 
 ### Sommaire du bloc
 
@@ -89,7 +89,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">li-awwali l-ḥashr</span></dt>
-<dd>racine *ḥ-sh-r* — Ibn Fāris (*Maqāyīs al-Lugha*) : rassembler, réunir en poussant, rassembler de force. Même racine déjà rencontrée dans ce corpus pour les oiseaux rassemblés autour de Dāwūd (*maḥshūratan*, S38:19), pour les ennemis d'Allaah rassemblés vers le Feu (*yuḥsharu*, S41:19) et pour le rassemblement de la résurrection (*ḥashrun ʿalaynā yasīr*, S50:44) — le même mot couvrant aussi bien un rassemblement forcé de créatures vivantes qu'une expulsion collective d'un lieu, sens retenu ici. Mot qui donne son nom à cette sourate. Voir le callout ci-dessus pour le non-dit sur ce que désigne « le premier ».</dd>
+<dd>racine *ḥ-sh-r* — Ibn Fāris (*Maqāyīs al-Lugha*) : rassembler, réunir en poussant, rassembler de force. Même racine déjà rencontrée dans ce corpus pour les oiseaux rassemblés autour de Dāwūd (*maḥshūratan*, S38:19), pour les ennemis d'Allaah rassemblés vers le Feu (*yuḥsharu*, S41:19) et pour le rassemblement de la résurrection (*ḥashrun ʿalaynā yasīr*, S50:44) — le même mot couvrant aussi bien un rassemblement forcé de créatures vivantes qu'une expulsion collective d'un lieu, sens retenu ici. Mot qui donne son nom à cette sourate. Voir l'encadré ci-dessus pour le non-dit sur ce que désigne « le premier ».</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">māniʿatuhum ḥuṣūnuhum</span></dt>
@@ -97,7 +97,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-atāhumu llāhu min ḥaythu lam yaḥtasibū</span></dt>
-<dd>voir le callout ci-dessus. *Yaḥtasibū*, racine *ḥ-s-b* (compter, calculer, évaluer par anticipation) — même racine que *bi-ghayri ḥisāb* (S39:10) et *sarīʿu l-ḥisāb* (S40:17), ici au sens de prévoir, intégrer dans son calcul.</dd>
+<dd>voir l'encadré ci-dessus. *Yaḥtasibū*, racine *ḥ-s-b* (compter, calculer, évaluer par anticipation) — même racine que *bi-ghayri ḥisāb* (S39:10) et *sarīʿu l-ḥisāb* (S40:17), ici au sens de prévoir, intégrer dans son calcul.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qadhafa fī qulūbihimu r-ruʿb</span></dt>
@@ -204,7 +204,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā ātākumu r-rasūlu fa-khudhūhu wa-mā nahākum ʿanhu fa-ntahū</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -368,7 +368,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique"><div class="lex-entree">
 <dt><span class="lex-trl">innī barīʾun minka innī akhāfu llāha rabba l-ʿālamīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿāqibatahumā … khālidayni fīhā</span></dt>
@@ -400,7 +400,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nasū llāha fa-ansāhum anfusahum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -556,7 +556,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-khāliqu l-bāriʾu l-muṣawwir</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lahu l-asmāʾu l-ḥusnā</span></dt>

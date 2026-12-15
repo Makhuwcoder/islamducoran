@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — ouverture de la Sourate 27.** Ce Bloc ouvre la sourate par un court exorde sur le Qurʾān comme guidance et bonne annonce pour les muʾminūn, et sur l'aveuglement de ceux qui ne croient pas en l'au-delà (S27:1–6). Vient ensuite le récit de Mūsā au feu aperçu dans la nuit : l'appel, l'auto-désignation d'Allaah, le bâton devenu jānn, la main blanchie, les neuf āyāt données à Firʿawn et son peuple, et leur déni malgré la certitude intérieure (S27:7–14). S'ouvre alors le récit de Dāwūd et Sulaymān : la science qui leur est donnée, l'héritage de Sulaymān, son armée de jinn, d'humains et d'oiseaux, l'épisode de la fourmi qui avertit les siennes, et la prière de gratitude de Sulaymān (S27:15–19). Le Bloc se referme sur l'épisode du hudhud : son absence remarquée, la menace, son rapport sur la reine de Sabaʾ et son peuple qui se prosternent devant le soleil, et la question rhétorique sur la prosternation due à Allaah seul, Rabb du ʿArsh immense (S27:20–26).
 
 {:.callout .callout--pivot}
-**Point théologiquement sensible majeur — S27:8, « béni soit qui est dans le feu et qui est autour de lui ».** Ce verset appelle la plus grande prudence méthodologique. Voir le callout dédié à cet endroit : ce Bloc n'affirme à aucun moment qu'Allaah se trouverait spatialement « dans » ce feu — la construction grammaticale de ce verset laisse plusieurs lectures possibles quant au référent de « qui »/« ce qui » (*man*), qu'aucune de ces lectures n'assimile à une présence corporelle ou locative d'Allaah. Les trois lectures possibles sont exposées côte à côte, sans qu'aucune ne soit retenue comme seule valable.
+**Point théologiquement sensible majeur — S27:8, « béni soit qui est dans le feu et qui est autour de lui ».** Ce verset appelle la plus grande prudence méthodologique. Voir l'encadré dédié à cet endroit : ce Bloc n'affirme à aucun moment qu'Allaah se trouverait spatialement « dans » ce feu — la construction grammaticale de ce verset laisse plusieurs lectures possibles quant au référent de « qui »/« ce qui » (*man*), qu'aucune de ces lectures n'assimile à une présence corporelle ou locative d'Allaah. Les trois lectures possibles sont exposées côte à côte, sans qu'aucune ne soit retenue comme seule valable.
 
 ### Sommaire du bloc
 
@@ -211,7 +211,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">nūdiya … būrika man</span></dt>
-<dd>voir le callout de méthode ci-dessus, qui expose l'ensemble du point.</dd>
+<dd>voir l'encadré de méthode ci-dessus, qui expose l'ensemble du point.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">subḥāna llāhi rabbi l-ʿālamīn</span></dt>
@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">innahu anā llāh</span></dt>
-<dd>**Dit** : ce verset identifie directement l'interlocuteur par une auto-désignation à la première personne — exactement la même structure que *innanī anā llāhu lā ilāha illā anā* (S20:14), pour le même épisode. Voir le callout de méthode posé au verset précédent (S27:8, ce Bloc) : c'est cette parole même qui identifie l'interlocuteur, non une localisation.</dd>
+<dd>**Dit** : ce verset identifie directement l'interlocuteur par une auto-désignation à la première personne — exactement la même structure que *innanī anā llāhu lā ilāha illā anā* (S20:14), pour le même épisode. Voir l'encadré de méthode posé au verset précédent (S27:8, ce Bloc) : c'est cette parole même qui identifie l'interlocuteur, non une localisation.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿazīz al-ḥakīm</span></dt>
@@ -592,7 +592,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿarshun ʿaẓīm</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -671,7 +671,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbu l-ʿarshi l-ʿaẓīm</span></dt>
-<dd>précédent exact, mot pour mot, déjà établi (S9:129). *ʿArsh*, conservé en translittération ; *ʿaẓīm* qualifie ici le ʿArsh lui-même, non Allaah directement, et se rend donc sans difficulté par l'adjectif français « immense » — construction distincte de *istawā ʿalā l-ʿarsh* (S7:54), et qui ne rouvre donc pas la question spécifique de l'*istiwāʾ*, laquelle reste un point d'accord explicite séparé. Voir aussi le callout posé en S27:23 (ce Bloc) sur l'écho lexical avec le trône de la reine de Sabaʾ.</dd>
+<dd>précédent exact, mot pour mot, déjà établi (S9:129). *ʿArsh*, conservé en translittération ; *ʿaẓīm* qualifie ici le ʿArsh lui-même, non Allaah directement, et se rend donc sans difficulté par l'adjectif français « immense » — construction distincte de *istawā ʿalā l-ʿarsh* (S7:54), et qui ne rouvre donc pas la question spécifique de l'*istiwāʾ*, laquelle reste un point d'accord explicite séparé. Voir aussi l'encadré posé en S27:23 (ce Bloc) sur l'écho lexical avec le trône de la reine de Sabaʾ.</dd>
 </div>
 </dl>
 </div>

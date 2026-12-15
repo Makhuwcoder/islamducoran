@@ -632,7 +632,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="zanna-fatannahu-s38-24">
 <dt><span class="lex-trl">ẕanna … fatannāhu</span></dt>
-<dd><em>ẕanna</em>, racine <em>ẕ-n-n</em> : tenir pour probable, voire pour établi — un terme qui, selon le contexte, va de la simple conjecture à une certitude pratique (voir S36:7, Bloc I, où a déjà été notée la plasticité de cette racine). <em>Fatannāhu</em>, racine <em>f-t-n</em> (l'épreuve, le creuset qui éprouve le métal) : Nous l'avons mis à l'épreuve. Voir le callout ci-dessus pour ce que ce verset affirme et n'affirme pas de la nature de cette épreuve.</dd>
+<dd><em>ẕanna</em>, racine <em>ẕ-n-n</em> : tenir pour probable, voire pour établi — un terme qui, selon le contexte, va de la simple conjecture à une certitude pratique (voir S36:7, Bloc I, où a déjà été notée la plasticité de cette racine). <em>Fatannāhu</em>, racine <em>f-t-n</em> (l'épreuve, le creuset qui éprouve le métal) : Nous l'avons mis à l'épreuve. Voir l'encadré ci-dessus pour ce que ce verset affirme et n'affirme pas de la nature de cette épreuve.</dd>
 </div>
 <div class="lex-entree" id="kharra-rakiaan-s38-24">
 <dt><span class="lex-trl">kharra rākiʿan wa-anāb</span></dt>
@@ -688,7 +688,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="al-hawa-s38-26">
 <dt><span class="lex-trl">lā tattabiʿi l-hawā</span></dt>
-<dd>racine <em>h-w-y</em> : la pente, l'inclination de l'âme vers ce qu'elle désire — déjà établie (S4:135 : <em>lā tattabiʿū l-hawā</em>, dans un contexte également judiciaire, le témoignage). <strong>Cohérence intra-Bloc</strong> : cet ordre, adressé directement à Dāwūd au sujet du jugement, prolonge exactement la scène qui précède (S38:21–25, ce Bloc) — voir le callout de prudence posé en S38:24 sur le rapprochement entre les deux.</dd>
+<dd>racine <em>h-w-y</em> : la pente, l'inclination de l'âme vers ce qu'elle désire — déjà établie (S4:135 : <em>lā tattabiʿū l-hawā</em>, dans un contexte également judiciaire, le témoignage). <strong>Cohérence intra-Bloc</strong> : cet ordre, adressé directement à Dāwūd au sujet du jugement, prolonge exactement la scène qui précède (S38:21–25, ce Bloc) — voir l'encadré de prudence posé en S38:24 sur le rapprochement entre les deux.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bimā nasū yawma l-ḥisāb</span></dt>

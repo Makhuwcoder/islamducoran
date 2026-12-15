@@ -48,11 +48,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nasr-s110-1">
 <dt><span class="lex-trl">naṣru llāhi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fath-s110-1">
 <dt><span class="lex-trl">al-fatḥ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="idha-jaa-s110-1">
 <dt><span class="lex-trl">idhā jāʾa</span></dt>
@@ -80,7 +80,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nas-s110-2">
 <dt><span class="lex-trl">an-nās</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="din-s110-2">
 <dt><span class="lex-trl">dīni llāhi</span></dt>
@@ -88,7 +88,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="afwajan-s110-2">
 <dt><span class="lex-trl">afwājan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -116,11 +116,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="istaghfirhu-s110-3">
 <dt><span class="lex-trl">wa-staghfirhu</span></dt>
-<dd>racine <em>gh-f-r</em> : demander le pardon (<em>istighfār</em>) — précédent établi dans ce corpus (S40:55, S48:2). Voir le callout ci-dessus pour la différence avec ces deux précédents.</dd>
+<dd>racine <em>gh-f-r</em> : demander le pardon (<em>istighfār</em>) — précédent établi dans ce corpus (S40:55, S48:2). Voir l'encadré ci-dessus pour la différence avec ces deux précédents.</dd>
 </div>
 <div class="lex-entree" id="tawwab-s110-3">
 <dt><span class="lex-trl">innahu kāna tawwābā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

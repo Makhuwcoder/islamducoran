@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tayʾasū / yayʾasu min rawḥi llāh</span></dt>
-<dd>voir le callout de méthode ci-dessus pour *rawḥ*. Racine *y-ʾ-s*, même racine que *stayʾasū* (S12:80, ce Bloc). **Dit** : le texte réserve explicitement le désespoir de l'issue favorable d'Allaah aux seuls *kāfirūn* — une disposition intérieure, non une conséquence automatique de la seule adversité.</dd>
+<dd>voir l'encadré de méthode ci-dessus pour *rawḥ*. Racine *y-ʾ-s*, même racine que *stayʾasū* (S12:80, ce Bloc). **Dit** : le texte réserve explicitement le désespoir de l'issue favorable d'Allaah aux seuls *kāfirūn* — une disposition intérieure, non une conséquence automatique de la seule adversité.</dd>
 </div>
 </dl>
 </div>
@@ -551,7 +551,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿarsh ... sujjadan</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">taʾwīlu ruʾyāya</span></dt>
@@ -594,7 +594,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min taʾwīli l-aḥādīth</span></dt>
-<dd>même expression exacte qu'en S12:6 — voir le callout de méthode qui y est posé.</dd>
+<dd>même expression exacte qu'en S12:6 — voir l'encadré de méthode qui y est posé.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">Fāṭir</span></dt>
@@ -802,7 +802,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qad kudhibū</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>

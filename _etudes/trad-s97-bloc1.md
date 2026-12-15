@@ -47,11 +47,11 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 <dl class="lexique">
 <div class="lex-entree" id="innaa-anzalnahu-s97-1">
 <dt><span class="lex-trl">innā anzalnāhu</span></dt>
-<dd><em>Anzala</em>, racine <em>n-z-l</em>, forme IV (causative) : faire descendre — ici à l'accompli, une descente présentée comme un fait unique et accompli, à distinguer de la forme V (<em>tanazzalu</em>, descente graduelle/répétée) employée au v.4 de ce même Bloc. Voir le callout ci-dessus pour le non-dit sur le référent de « cela ».</dd>
+<dd><em>Anzala</em>, racine <em>n-z-l</em>, forme IV (causative) : faire descendre — ici à l'accompli, une descente présentée comme un fait unique et accompli, à distinguer de la forme V (<em>tanazzalu</em>, descente graduelle/répétée) employée au v.4 de ce même Bloc. Voir l'encadré ci-dessus pour le non-dit sur le référent de « cela ».</dd>
 </div>
 <div class="lex-entree" id="laylat-al-qadr-s97-1">
 <dt><span class="lex-trl">laylati l-qadr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -75,7 +75,7 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 <dl class="lexique">
 <div class="lex-entree" id="ma-adraka-s97-2">
 <dt><span class="lex-trl">wa mā adrāka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -99,7 +99,7 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 <dl class="lexique">
 <div class="lex-entree" id="khayrun-min-s97-3">
 <dt><span class="lex-trl">khayrun min alfi shahr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -123,15 +123,15 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 <dl class="lexique">
 <div class="lex-entree" id="tanazzalu-s97-4">
 <dt><span class="lex-trl">tanazzalu l-malāʾikatu wa-r-rūḥu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="bi-idhni-rabbihim-s97-4">
 <dt><span class="lex-trl">bi-idhni rabbihim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="min-kulli-amr-s97-4">
 <dt><span class="lex-trl">min kulli amr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -155,7 +155,7 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 <dl class="lexique">
 <div class="lex-entree" id="salamun-hiya-s97-5">
 <dt><span class="lex-trl">salāmun hiya</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="matla-al-fajr-s97-5">
 <dt><span class="lex-trl">ḥattā maṭlaʿi l-fajr</span></dt>

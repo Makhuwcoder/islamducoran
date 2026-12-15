@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 92 (Al-Layl), S92:1–21, sourate entière, fichier unique.** Quatre mouvements. D'abord un triple serment — la nuit quand elle enveloppe, le jour quand il se dévoile pleinement, et Ce qui (ou : la création qui) a créé le mâle et la femelle — introduisant le constat que les efforts des hommes sont profondément divergents (1–4). Puis les deux voies opposées, construites en stricte symétrie : qui donne, se prémunit et tient pour vrai le meilleur, Nous le faciliterons vers la plus grande aisance ; qui est avare, se juge dispensé de tout besoin et dément le meilleur, Nous le faciliterons vers la plus grande difficulté — sans que son bien ne lui serve à rien lorsqu'il sombrera (5–11). Puis trois affirmations resserrées : la guidance Nous incombe, l'Ultime et la première [vie] Nous appartiennent, et Je vous ai avertis d'un feu qui s'embrase, où n'entre que le plus malheureux, celui qui a démenti et s'est détourné (12–16). Enfin la clôture sur celui qui en sera tenu à l'écart — le plus prémuni, qui donne son bien pour se purifier et croître en bien, sans qu'aucun bienfait rendu ne soit dû à quiconque auprès de lui, si ce n'est dans la seule quête de son Rabb, Lui-même, al-Aʿlā — et celui-là, certes, en sera satisfait (17–21).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — un point de grammaire (S92:3, le pronom *mā*), un point lexical important repris de précédents déjà établis (S92:6/9, *al-ḥusnā*), une prudence sur le référent de S92:11 (*taraddā*), et le traitement constant déjà établi pour *al-Aʿlā* (S92:20).** (1) *S92:3*, *wa-mā khalaqa dh-dhakara wa-l-unthā* : même construction par *mā* que S91:5–7 (déjà établie dans ce corpus) — deux lectures grammaticales anciennes rapportées sans trancher, voir le callout dédié. (2) *S92:6/9*, *al-ḥusnā* : précédent extensivement établi dans ce corpus (S4:95–96, S9:107, S10:26, S13:18) — rendu par « le meilleur », superlatif substantivé de la racine *ḥ-s-n*, sans qu'aucune identification exégétique précise (ni la Jannah, ni une formule de foi) ne soit importée au-delà de ce que ces passages, pris isolément, portent par eux-mêmes. (3) *S92:11*, *idhā taraddā* : racine *r-d-y*, non-dit sur le référent exact — voir le callout dédié. (4) *S92:20*, *rabbihi l-aʿlā* : jamais « Le Très-Haut » — translittération conservée, en cohérence directe avec le traitement déjà établi dans ce corpus pour cette même racine *ʿ-l-w* appliquée à Allaah (*al-Aʿlā*, S87:1 ; *taʿālā*, S6:100 ; *al-Mutaʿāl*, S13:9). Aucun autre crux théologique majeur distinct de ces points lexicaux n'est signalé dans cette sourate.
+**Avertissement de méthode — un point de grammaire (S92:3, le pronom *mā*), un point lexical important repris de précédents déjà établis (S92:6/9, *al-ḥusnā*), une prudence sur le référent de S92:11 (*taraddā*), et le traitement constant déjà établi pour *al-Aʿlā* (S92:20).** (1) *S92:3*, *wa-mā khalaqa dh-dhakara wa-l-unthā* : même construction par *mā* que S91:5–7 (déjà établie dans ce corpus) — deux lectures grammaticales anciennes rapportées sans trancher, voir l'encadré dédié. (2) *S92:6/9*, *al-ḥusnā* : précédent extensivement établi dans ce corpus (S4:95–96, S9:107, S10:26, S13:18) — rendu par « le meilleur », superlatif substantivé de la racine *ḥ-s-n*, sans qu'aucune identification exégétique précise (ni la Jannah, ni une formule de foi) ne soit importée au-delà de ce que ces passages, pris isolément, portent par eux-mêmes. (3) *S92:11*, *idhā taraddā* : racine *r-d-y*, non-dit sur le référent exact — voir l'encadré dédié. (4) *S92:20*, *rabbihi l-aʿlā* : jamais « Le Très-Haut » — translittération conservée, en cohérence directe avec le traitement déjà établi dans ce corpus pour cette même racine *ʿ-l-w* appliquée à Allaah (*al-Aʿlā*, S87:1 ; *taʿālā*, S6:100 ; *al-Mutaʿāl*, S13:9). Aucun autre crux théologique majeur distinct de ces points lexicaux n'est signalé dans cette sourate.
 
 {:.callout .callout--pivot}
 **Note de méthode — « Ce qui » pour Allaah.** Pour Allaah, l'expression « Celui qui » est remplacée par « Ce qui » — un neutre absolu qu'en français seule cette locution peut porter, un pronom comme « celui » désignant grammaticalement une personne. Ce Bloc l'applique dès S92:3, dans l'une des deux lectures rapportées pour le pronom *mā*. Le pronom ordinaire « Il »/« Lui » reste employé normalement pour les verbes et les possessifs dont Allaah est simplement sujet (ainsi *fa-sa-nuyassiruhu*, S92:7 ; *rabbihi*, S92:20).
@@ -96,7 +96,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ma-khalaqa-s92-3">
 <dt><span class="lex-trl">wa-mā khalaqa dh-dhakara wa-l-unthā</span></dt>
-<dd>voir le callout ci-dessus pour les deux lectures de <em>mā</em>. Racine <em>kh-l-q</em>, extensivement établie dans ce corpus. <em>Adh-dhakar/al-unthā</em> : couple déjà rencontré dans ce Coran pour désigner, sans détail biologique supplémentaire, la dualité mâle/femelle de la création (par exemple S53:45).</dd>
+<dd>voir l'encadré ci-dessus pour les deux lectures de <em>mā</em>. Racine <em>kh-l-q</em>, extensivement établie dans ce corpus. <em>Adh-dhakar/al-unthā</em> : couple déjà rencontré dans ce Coran pour désigner, sans détail biologique supplémentaire, la dualité mâle/femelle de la création (par exemple S53:45).</dd>
 </div>
 </dl>
 </div>
@@ -164,7 +164,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="saddaqa-husna-s92-6">
 <dt><span class="lex-trl">wa-ṣaddaqa bi-l-ḥusnā</span></dt>
-<dd>voir le callout ci-dessus pour <em>al-ḥusnā</em>. <em>Ṣaddaqa bi-</em>, racine <em>ṣ-d-q</em> : tenir pour véridique, donner son assentiment à — construit ici avec la préposition <em>bi-</em>, régime habituel de ce verbe pour ce qu'on reconnaît comme vrai.</dd>
+<dd>voir l'encadré ci-dessus pour <em>al-ḥusnā</em>. <em>Ṣaddaqa bi-</em>, racine <em>ṣ-d-q</em> : tenir pour véridique, donner son assentiment à — construit ici avec la préposition <em>bi-</em>, régime habituel de ce verbe pour ce qu'on reconnaît comme vrai.</dd>
 </div>
 </dl>
 </div>
@@ -232,7 +232,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kadhdhaba-husna-s92-9">
 <dt><span class="lex-trl">wa-kadhdhaba bi-l-ḥusnā</span></dt>
-<dd>voir le callout ci-dessus pour <em>al-ḥusnā</em>. <em>Kadhdhaba bi-</em>, forme intensive de la racine <em>k-dh-b</em>, extensivement établie dans ce corpus : démentir activement, tenir pour mensonge — exact opposé de <em>ṣaddaqa bi-</em> (v.6).</dd>
+<dd>voir l'encadré ci-dessus pour <em>al-ḥusnā</em>. <em>Kadhdhaba bi-</em>, forme intensive de la racine <em>k-dh-b</em>, extensivement établie dans ce corpus : démentir activement, tenir pour mensonge — exact opposé de <em>ṣaddaqa bi-</em> (v.6).</dd>
 </div>
 </dl>
 </div>
@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yughni-tarada-s92-11">
 <dt><span class="lex-trl">wa-mā yughnī ʿanhu māluhu idhā taraddā</span></dt>
-<dd>voir le callout ci-dessus. <em>Yughnī ʿanhu</em>, racine <em>gh-n-y</em> (même racine qu'<em>istaghnā</em>, v.8, mais ici à la forme IV, transitive) : suffire à quelqu'un, lui être utile, le protéger de — ici nié : ne lui sera d'aucune utilité.</dd>
+<dd>voir l'encadré ci-dessus. <em>Yughnī ʿanhu</em>, racine <em>gh-n-y</em> (même racine qu'<em>istaghnā</em>, v.8, mais ici à la forme IV, transitive) : suffire à quelqu'un, lui être utile, le protéger de — ici nié : ne lui sera d'aucune utilité.</dd>
 </div>
 </dl>
 </div>
@@ -303,7 +303,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="alayna-huda-s92-12">
 <dt><span class="lex-trl">inna ʿalaynā la-l-hudā</span></dt>
-<dd>voir le callout ci-dessus. <em>Al-hudā</em>, racine <em>h-d-y</em>, extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Al-hudā</em>, racine <em>h-d-y</em>, extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -348,7 +348,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nar-talazza-s92-14">
 <dt><span class="lex-trl">fa-andhartukum nāran talaẕẕā</span></dt>
-<dd>voir le callout ci-dessus. <em>Andhara</em>, racine <em>n-dh-r</em>, extensivement établie dans ce corpus pour la fonction d'avertissement.</dd>
+<dd>voir l'encadré ci-dessus. <em>Andhara</em>, racine <em>n-dh-r</em>, extensivement établie dans ce corpus pour la fonction d'avertissement.</dd>
 </div>
 </dl>
 </div>
@@ -441,11 +441,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nima-tujza-s92-19">
 <dt><span class="lex-trl">wa-mā li-aḥadin ʿindahu min niʿmatin tujzā</span></dt>
-<dd>voir le callout ci-dessus. <em>Tujzā</em>, racine <em>j-z-y</em> : être rétribué, rendu en retour.</dd>
+<dd>voir l'encadré ci-dessus. <em>Tujzā</em>, racine <em>j-z-y</em> : être rétribué, rendu en retour.</dd>
 </div>
 <div class="lex-entree" id="wajh-aala-s92-20">
 <dt><span class="lex-trl">ibtighāʾa wajhi rabbihi l-aʿlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

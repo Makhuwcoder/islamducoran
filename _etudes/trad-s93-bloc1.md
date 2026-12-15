@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 93 (Aḑ-Ḑuḥā), S93:1–11, sourate entière, fichier unique.** Quatre mouvements. D'abord un double serment — la clarté montante du jour, et la nuit quand elle s'apaise pleinement (1–2). Puis trois assurances adressées directement au nabī : son Rabb ne l'a ni délaissé ni rejeté avec aversion, l'Ultime sera meilleure pour lui que la première, et son Rabb lui donnera assurément de quoi il sera satisfait (3–5). Puis le rappel de trois bienfaits déjà reçus : trouvé orphelin, il a été accueilli ; trouvé sans chemin trouvé, il a été guidé ; trouvé dans le besoin, son manque a été comblé (6–8). Enfin trois exhortations construites en écho partiel avec ces trois bienfaits : ne pas brusquer l'orphelin, ne pas repousser avec rudesse celui qui demande, et faire le récit du bienfait de son Rabb (9–11).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — un point sur une double négation (S93:3), deux lectures rapportées pour un couple de termes déjà rencontré (S93:4), et un point de prudence maximale sur la cohérence intra-coranique de S93:7 avec S53:2.** (1) *S93:3*, *mā waddaʿaka rabbuka wa-mā qalā* : ce verset nie deux attitudes — l'abandon et le rejet par aversion — sans qu'aucune des deux ne soit, de ce fait, affirmée en creux comme une qualité positive du Rabb ; ce Bloc s'en tient à la double négation posée par le texte, sans l'ériger en description. (2) *S93:4*, *al-ākhiratu … mina l-ūlā* : même couple déjà rencontré deux fois dans ce corpus (S79:25, S92:13) — deux lectures rapportées sans trancher, voir le callout dédié. (3) *S93:7*, *wajadaka ḑāllan fa-hadā* : **le point qui exige la plus grande prudence de ce Bloc** — tension apparente avec la négation explicite du même verbe, au sujet du même destinataire, en S53:2 (« *mā ḑalla ṣāḥibukum* ») ; deux lectures rapportées sans trancher, voir le callout dédié, aucun récit biographique extérieur au texte n'étant importé pour la résoudre. Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate — les trois points ci-dessus relèvent de la cohérence du récit et de la grammaire, non d'une description d'Allaah à trancher.
+**Avertissement de méthode — un point sur une double négation (S93:3), deux lectures rapportées pour un couple de termes déjà rencontré (S93:4), et un point de prudence maximale sur la cohérence intra-coranique de S93:7 avec S53:2.** (1) *S93:3*, *mā waddaʿaka rabbuka wa-mā qalā* : ce verset nie deux attitudes — l'abandon et le rejet par aversion — sans qu'aucune des deux ne soit, de ce fait, affirmée en creux comme une qualité positive du Rabb ; ce Bloc s'en tient à la double négation posée par le texte, sans l'ériger en description. (2) *S93:4*, *al-ākhiratu … mina l-ūlā* : même couple déjà rencontré deux fois dans ce corpus (S79:25, S92:13) — deux lectures rapportées sans trancher, voir l'encadré dédié. (3) *S93:7*, *wajadaka ḑāllan fa-hadā* : **le point qui exige la plus grande prudence de ce Bloc** — tension apparente avec la négation explicite du même verbe, au sujet du même destinataire, en S53:2 (« *mā ḑalla ṣāḥibukum* ») ; deux lectures rapportées sans trancher, voir l'encadré dédié, aucun récit biographique extérieur au texte n'étant importé pour la résoudre. Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate — les trois points ci-dessus relèvent de la cohérence du récit et de la grammaire, non d'une description d'Allaah à trancher.
 
 ### Sommaire du bloc
 
@@ -76,7 +76,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="waddaaka-qala-s93-3">
 <dt><span class="lex-trl">mā waddaʿaka rabbuka wa-mā qalā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="akhira-ula-s93-4">
 <dt><span class="lex-trl">wa-la-l-ākhiratu khayrun laka mina l-ūlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -170,7 +170,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="dallan-hada-s93-7">
 <dt><span class="lex-trl">wajadaka ḑāllan fa-hadā</span></dt>
-<dd>voir le callout ci-dessus. <em>Hadā</em>, racine <em>h-d-y</em>, extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Hadā</em>, racine <em>h-d-y</em>, extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -221,7 +221,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taqhar-s93-9">
 <dt><span class="lex-trl">fa-lā taqhar</span></dt>
-<dd>racine <em>q-h-r</em> : dominer par la force, écraser, soumettre avec rudesse — première occurrence développée de cette racine dans ce corpus. Voir le callout ci-dessus pour l'écho avec <em>yatīm</em> (v.6).</dd>
+<dd>racine <em>q-h-r</em> : dominer par la force, écraser, soumettre avec rudesse — première occurrence développée de cette racine dans ce corpus. Voir l'encadré ci-dessus pour l'écho avec <em>yatīm</em> (v.6).</dd>
 </div>
 </dl>
 </div>

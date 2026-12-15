@@ -53,7 +53,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aṭ-Ṭūr</span></dt>
-<dd>racine *ṭ-w-r* — Ibn Fāris (*Maqāyīs al-Lugha*) rattache cette racine à l'idée de limite, de seuil, de passage d'un état à un autre (d'où *aṭwār*, les étapes/états successifs) ; les lexicographes rapportent aussi, pour ce mot précis, le sens de montagne. Voir le callout ci-dessus pour l'identification.</dd>
+<dd>racine *ṭ-w-r* — Ibn Fāris (*Maqāyīs al-Lugha*) rattache cette racine à l'idée de limite, de seuil, de passage d'un état à un autre (d'où *aṭwār*, les étapes/états successifs) ; les lexicographes rapportent aussi, pour ce mot précis, le sens de montagne. Voir l'encadré ci-dessus pour l'identification.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kitābin masṭūrin</span></dt>
@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Bayt al-Maʿmūr</span></dt>
-<dd>voir le callout ci-dessus. Racine *ʿ-m-r* : habiter, peupler, maintenir en état d'activité et de fréquentation.</dd>
+<dd>voir l'encadré ci-dessus. Racine *ʿ-m-r* : habiter, peupler, maintenir en état d'activité et de fréquentation.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">as-Saqf al-Marfūʿ</span></dt>
@@ -266,7 +266,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ttabaʿathum dhurriyyatuhum bi-īmānin</span></dt>
-<dd>voir le callout ci-dessus. Racine *t-b-ʿ* (suivre) ; *dhurriyya*, la descendance.</dd>
+<dd>voir l'encadré ci-dessus. Racine *t-b-ʿ* (suivre) ; *dhurriyya*, la descendance.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">alḥaqnā bihim</span></dt>
@@ -274,7 +274,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā alatnāhum … min shayʾin</span></dt>
-<dd>racine *ʾ-l-t* (ou *w-l-t* selon les grammairiens) : diminuer, retrancher un dû. Voir le callout ci-dessus.</dd>
+<dd>racine *ʾ-l-t* (ou *w-l-t* selon les grammairiens) : diminuer, retrancher un dû. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kullu mriʾin bimā kasaba rahīn</span></dt>

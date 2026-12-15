@@ -50,7 +50,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="intaliqu-s77-29">
 <dt><span class="lex-trl">inṭaliqū ilā mā kuntum bihi tukadhdhibūn</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>ṭ-l-q</em> (forme VII, réfléchi) : se mettre en marche, se diriger vers. Première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>ṭ-l-q</em> (forme VII, réfléchi) : se mettre en marche, se diriger vers. Première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="zill-shuab-s77-30">
 <dt><span class="lex-trl">ẕillin dhī thalāthi shuʿab</span></dt>
@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="sharar-qasr-s77-32">
 <dt><span class="lex-trl">innahā tarmī bi-shararin ka-l-qaṣr</span></dt>
-<dd><em>Tarmī</em>, racine <em>r-m-y</em> (jeter, projeter), extensivement établie dans ce corpus. <em>Sharar</em>, les étincelles — hapax coranique, racine <em>sh-r-r</em>. <em>Ka-l-qaṣr</em> : voir le callout d'avertissement ci-dessus.</dd>
+<dd><em>Tarmī</em>, racine <em>r-m-y</em> (jeter, projeter), extensivement établie dans ce corpus. <em>Sharar</em>, les étincelles — hapax coranique, racine <em>sh-r-r</em>. <em>Ka-l-qaṣr</em> : voir l'encadré d'avertissement ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jimalat-sufr-s77-33">
 <dt><span class="lex-trl">ka'annahu jimālatun ṣufr</span></dt>
@@ -70,7 +70,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-34">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, Bloc I.</dd>
+<dd>voir l'encadré de S77:15, Bloc I.</dd>
 </div>
 </dl>
 </div>
@@ -94,7 +94,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-yantiqun-s77-35">
 <dt><span class="lex-trl">hādhā yawmu lā yanṭiqūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yudhanu-yatadhirun-s77-36">
 <dt><span class="lex-trl">wa-lā yu'dhanu lahum fa-yaʿtadhirūn</span></dt>
@@ -102,7 +102,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-37">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, Bloc I.</dd>
+<dd>voir l'encadré de S77:15, Bloc I.</dd>
 </div>
 </dl>
 </div>
@@ -130,11 +130,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="kayd-s77-39">
 <dt><span class="lex-trl">fa-in kāna lakum kaydun fa-kīdūn</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>k-y-d</em> (le stratagème, la ruse qui cherche à nuire ou à échapper), déjà rencontrée dans ce corpus (Sourate Yūsuf).</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>k-y-d</em> (le stratagème, la ruse qui cherche à nuire ou à échapper), déjà rencontrée dans ce corpus (Sourate Yūsuf).</dd>
 </div>
 <div class="lex-entree" id="wayl-s77-40">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, Bloc I.</dd>
+<dd>voir l'encadré de S77:15, Bloc I.</dd>
 </div>
 </dl>
 </div>
@@ -158,7 +158,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muttaqin-zilal-uyun-s77-41">
 <dt><span class="lex-trl">inna l-muttaqīna fī ẕilālin wa-ʿuyūn</span></dt>
-<dd><em>Al-muttaqīn</em>, racine <em>w-q-y</em> (se prémunir, se garder), extensivement établie dans ce corpus. <em>Ẕilāl</em> : voir le callout ci-dessus. <em>ʿUyūn</em>, pluriel de <em>ʿayn</em> (source), extensivement établie dans ce corpus.</dd>
+<dd><em>Al-muttaqīn</em>, racine <em>w-q-y</em> (se prémunir, se garder), extensivement établie dans ce corpus. <em>Ẕilāl</em> : voir l'encadré ci-dessus. <em>ʿUyūn</em>, pluriel de <em>ʿayn</em> (source), extensivement établie dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="fawakih-yashtahun-s77-42">
 <dt><span class="lex-trl">wa-fawākiha mimmā yashtahūn</span></dt>
@@ -174,7 +174,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-45">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, Bloc I.</dd>
+<dd>voir l'encadré de S77:15, Bloc I.</dd>
 </div>
 </dl>
 </div>
@@ -199,7 +199,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-47">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, Bloc I.</dd>
+<dd>voir l'encadré de S77:15, Bloc I.</dd>
 </div>
 </dl>
 </div>
@@ -224,7 +224,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wayl-s77-49">
 <dt><span class="lex-trl">waylun yawma'idhin li-l-mukadhdhibīn</span></dt>
-<dd>voir le callout de S77:15, Bloc I. Dixième et dernière occurrence de ce refrain dans la sourate.</dd>
+<dd>voir l'encadré de S77:15, Bloc I. Dixième et dernière occurrence de ce refrain dans la sourate.</dd>
 </div>
 </dl>
 </div>
@@ -248,7 +248,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hadith-badahu-s77-50">
 <dt><span class="lex-trl">fa-bi-ayyi ḥadīthin baʿdahu yu'minūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

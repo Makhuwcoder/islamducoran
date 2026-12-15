@@ -401,7 +401,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tudrikuhu l-abṣāru</span></dt>
-<dd>racine *d-r-k* — Ibn Fāris (*Maqāyīs al-Lugha*) : atteindre entièrement une chose, la rattraper jusqu'à son terme, l'encercler par la saisie. *Al-abṣār*, pluriel de *baṣar* : la faculté de vision, non l'œil comme organe (*ʿayn*) — le texte nomme la faculté perceptive, non l'organe physique. Voir le callout dédié ci-dessus.</dd>
+<dd>racine *d-r-k* — Ibn Fāris (*Maqāyīs al-Lugha*) : atteindre entièrement une chose, la rattraper jusqu'à son terme, l'encercler par la saisie. *Al-abṣār*, pluriel de *baṣar* : la faculté de vision, non l'œil comme organe (*ʿayn*) — le texte nomme la faculté perceptive, non l'organe physique. Voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Laṭīf</span></dt>

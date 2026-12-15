@@ -92,7 +92,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">khalaqa … fī sittati ayyāmin thumma-stawā ʿalā l-ʿarshi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min waliyyin wa-lā shafīʿin</span></dt>
@@ -124,7 +124,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaʿruju … ilayhi … miqdāruhu alfa sanatin</span></dt>
-<dd>voir le callout ci-dessus. Racine *ʿ-r-j* : monter, s'élever par degrés — précédent déjà rencontré (S15:14, pour une image distincte). *Miqdār*, racine *q-d-r* : la mesure, l'étendue déterminée.</dd>
+<dd>voir l'encadré ci-dessus. Racine *ʿ-r-j* : monter, s'élever par degrés — précédent déjà rencontré (S15:14, pour une image distincte). *Miqdār*, racine *q-d-r* : la mesure, l'étendue déterminée.</dd>
 </div>
 </dl>
 </div>
@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="malak-al-mawt-s32">
 <dt><span class="lex-trl">yatawaffākum malaku l-mawti</span></dt>
-<dd>voir le callout ci-dessus. *Yatawaffā*, racine *w-f-y*, précédent extensivement établi (S6:60, S10:104, S16:28, déjà publiées) : désigne une fonction — mettre un terme à la vie, reprendre pleinement — non un acte physique ou spatial. *Malak*, rattaché par les lexicographes classiques à la racine *l-ʾ-k* (porter un message), non à *m-l-k* (la royauté) — distinction déjà posée.</dd>
+<dd>voir l'encadré ci-dessus. *Yatawaffā*, racine *w-f-y*, précédent extensivement établi (S6:60, S10:104, S16:28, déjà publiées) : désigne une fonction — mettre un terme à la vie, reprendre pleinement — non un acte physique ou spatial. *Malak*, rattaché par les lexicographes classiques à la racine *l-ʾ-k* (porter un message), non à *m-l-k* (la royauté) — distinction déjà posée.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wukkila bikum</span></dt>
@@ -334,7 +334,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">law shiʾnā la-ātaynā kulla nafsin hudāhā … ḥaqqa l-qawlu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -383,7 +383,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sabbaḥū bi-ḥamdi rabbihim … lā yastakbirūn</span></dt>
-<dd>*sabbaḥa*, racine *s-b-ḥ*, extensivement établie : déclarer Allaah exempt de tout ce qui Lui est impropre. *Istakbara*, racine *k-b-r*, forme X, précédent établi (S16:22–23, S31:7, déjà publiées) : se considérer soi-même comme grand. **Dit, clôture du mouvement** : le texte referme ce portrait sur l'absence d'orgueil, en contraste direct avec le refus de la prosternation déjà rencontré ailleurs (S25:60 — voir le callout ci-dessus).</dd>
+<dd>*sabbaḥa*, racine *s-b-ḥ*, extensivement établie : déclarer Allaah exempt de tout ce qui Lui est impropre. *Istakbara*, racine *k-b-r*, forme X, précédent établi (S16:22–23, S31:7, déjà publiées) : se considérer soi-même comme grand. **Dit, clôture du mouvement** : le texte referme ce portrait sur l'absence d'orgueil, en contraste direct avec le refus de la prosternation déjà rencontré ailleurs (S25:60 — voir l'encadré ci-dessus).</dd>
 </div>
 </dl>
 </div>
@@ -505,7 +505,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿadhābi l-adnā … al-ʿadhābi l-akbari</span></dt>
-<dd>voir le callout ci-dessus. *Adnā*, racine *d-n-w* : le plus proche, le plus bas en degré. *Akbar*, racine *k-b-r* : le plus grand.</dd>
+<dd>voir l'encadré ci-dessus. *Adnā*, racine *d-n-w* : le plus proche, le plus bas en degré. *Akbar*, racine *k-b-r* : le plus grand.</dd>
 </div>
 </dl>
 </div>
@@ -556,7 +556,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fī miryatin min liqāʾihi</span></dt>
-<dd>voir le callout ci-dessus. *Mirya*, racine *m-r-y*, précédent déjà établi (S11:17/110, S22:55) : le doute insistant, qui revient sur lui-même.</dd>
+<dd>voir l'encadré ci-dessus. *Mirya*, racine *m-r-y*, précédent déjà établi (S11:17/110, S22:55) : le doute insistant, qui revient sur lui-même.</dd>
 </div>
 </dl>
 </div>

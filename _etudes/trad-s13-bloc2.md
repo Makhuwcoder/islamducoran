@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc II — clôture de la Sourate 13.** Cinq ensembles. D'abord ceux dotés du minimum de raison (*ulū l-albāb*) : ils honorent le pacte d'Allaah, relient ce qu'Il a commandé de relier, endurent dans la seule quête de leur Rabb, et entrent dans les *jannāt* d'*ʿAdn* avec ceux des leurs qui ont agi dans la droiture (S13:19–24). Puis, en contraste net, ceux qui rompent ce même pacte et sèment le *fasād* (S13:25). Puis le rizq qu'Allaah étend ou resserre, la vie d'ici-bas comme simple objet de jouissance passagère, et l'apaisement des cœurs par le *dhikr* d'Allaah (S13:26–29). Puis l'envoi du *nabī* au sein d'une communauté déjà précédée d'autres, le défi rhétorique d'un Qurʾān qui déplacerait les montagnes, la moquerie déjà subie par les *rusul* d'avant lui, et le principe que la manœuvre (*makr*) appartient tout entière à Allaah (S13:30–34, où ce dernier point rejoint S13:42, ce Bloc). Enfin la parabole du jardin promis aux *muttaqūn*, ceux qui ont reçu le Kitāb et s'en réjouissent, l'envoi de *rusul* avant lui pourvus d'épouses et de descendance, Allaah qui efface et confirme auprès de la Mère du Livre, et la clôture de la sourate sur le témoignage suffisant d'Allaah et de qui détient la science du Kitāb (S13:35–43).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — trois points appelant une vigilance particulière.** *(1) S13:31, wa-law anna qurʾānan* : la condition posée par ce verset n'a pas de proposition principale explicitement formulée dans le texte — un phénomène grammatical connu (*ḥadhf al-jawāb*, l'ellipse de la réponse à une condition) que les grammairiens classiques résolvent de deux manières distinctes ; ce Bloc nomme les deux lectures sans en écarter aucune — voir le callout dédié à l'endroit du verset. *(2) S13:39, yamḥū llāhu mā yashāʾu wa-yuthbitu* : ce verset est cité nommément et traité en détail dans l'étude [Le sens exact du naskh](/etudes/naskh/), qui établit que l'effacement et la confirmation qu'il pose relèvent d'Allaah seul, sans qu'aucun critère humain d'identification n'y soit donné. *(3) S13:43, man ʿindahu ʿilmu l-kitāb* : ce seul verset ne nomme aucune personne précise ; ce Bloc n'importe aucun nom ni récit de la tradition exégétique pour combler cette identité — voir le callout dédié.
+**Avertissement de méthode — trois points appelant une vigilance particulière.** *(1) S13:31, wa-law anna qurʾānan* : la condition posée par ce verset n'a pas de proposition principale explicitement formulée dans le texte — un phénomène grammatical connu (*ḥadhf al-jawāb*, l'ellipse de la réponse à une condition) que les grammairiens classiques résolvent de deux manières distinctes ; ce Bloc nomme les deux lectures sans en écarter aucune — voir l'encadré dédié à l'endroit du verset. *(2) S13:39, yamḥū llāhu mā yashāʾu wa-yuthbitu* : ce verset est cité nommément et traité en détail dans l'étude [Le sens exact du naskh](/etudes/naskh/), qui établit que l'effacement et la confirmation qu'il pose relèvent d'Allaah seul, sans qu'aucun critère humain d'identification n'y soit donné. *(3) S13:43, man ʿindahu ʿilmu l-kitāb* : ce seul verset ne nomme aucune personne précise ; ce Bloc n'importe aucun nom ni récit de la tradition exégétique pour combler cette identité — voir l'encadré dédié.
 
 ### Sommaire du bloc
 
@@ -145,7 +145,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wajhi rabbihim</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yadraʾūna bi-l-ḥasanati s-sayyiʾah</span></dt>
@@ -229,7 +229,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-laʿna</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -386,7 +386,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-law anna qurʾānan … bal li-llāhi l-amru jamīʿan</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qāriʿa</span></dt>
@@ -695,7 +695,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man ʿindahu ʿilmu l-kitāb</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>

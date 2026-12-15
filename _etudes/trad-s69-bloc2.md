@@ -49,7 +49,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-uqsimu-s69-38">
 <dt><span class="lex-trl">fa-lā uqsimu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bimā tubṣirūna wa-mā lā tubṣirūn</span></dt>
@@ -77,7 +77,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rasul-karim-s69-40">
 <dt><span class="lex-trl">rasūlin karīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">shāʿirin</span></dt>
@@ -134,19 +134,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">taqawwala … baʿḑa l-aqāwīl</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yamin-s69-45">
 <dt><span class="lex-trl">la-akhadhnā minhu bi-l-yamīn</span></dt>
-<dd>voir le callout ci-dessus. Rendu ici par « par la force », l'une des deux lectures nommées, sans exclure l'autre.</dd>
+<dd>voir l'encadré ci-dessus. Rendu ici par « par la force », l'une des deux lectures nommées, sans exclure l'autre.</dd>
 </div>
 <div class="lex-entree" id="watin-s69-46">
 <dt><span class="lex-trl">al-watīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥājizīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -195,11 +195,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="haqq-yaqin-s69-51">
 <dt><span class="lex-trl">la-ḥaqqu l-yaqīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-sabbiḥ bi-smi rabbika l-ʿaẕīm</span></dt>
-<dd>voir le callout ci-dessus pour l'inclusio avec S69:33 (Bloc I).</dd>
+<dd>voir l'encadré ci-dessus pour l'inclusio avec S69:33 (Bloc I).</dd>
 </div>
 </dl>
 </div>

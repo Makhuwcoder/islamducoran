@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc III.** Quatre ensembles. D'abord une annonce brève adressée aux *ʿibād* d'Allaah : Il est *al-Ghafūr*, *ar-Raḥīm*, et Son châtiment est le châtiment douloureux (S15:49–50). Puis le récit des hôtes d'Ibrāhīm : leur salut, l'appréhension d'Ibrāhīm, l'annonce d'un garçon empreint de science, son étonnement devant la vieillesse qui l'a atteint, l'insistance des envoyés à ne pas désespérer de la *raḥma* d'Allaah, la question d'Ibrāhīm sur leur mission, et leur réponse — un peuple d'artisans de faute, sauf la famille de Lūṭ tout entière, hormis son épouse, décrétée du nombre de ceux qui restent en arrière (S15:51–60). Puis les mêmes envoyés chez la famille de Lūṭ : son trouble devant des inconnus, leur annonce du *ḥaqq*, l'ordre de partir de nuit, et le décret du retranchement au matin (S15:61–66). Enfin l'irruption des gens de la cité, l'appel de Lūṭ à ne pas le déshonorer devant ses hôtes, leur reproche d'avoir déjà été mis en garde contre quiconque venu du dehors, l'offre de ses filles, un serment sur sa vie et leur ivresse d'égarement, le Cri au lever du jour, le bouleversement de la cité sous une pluie de pierres de *sijjīl*, et les signes qu'elle laisse pour ceux qui savent discerner et pour les *muʾminūn* (S15:67–77).
 
 {:.callout .callout--pivot}
-**Note de méthode — cinq points de continuité.** *(1) S15:65, fa-asri bi-ahlika bi-qiṭʿin mina l-layli … wa-lā yaltafit* : formule presque mot pour mot identique à S11:81 pour le même épisode — ce Bloc en ajoute deux éléments propres à cette version (*wa-ttabiʿ adbārahum*, *wa-mḍū ḥaythu tuʾmarūn*), signalés à leur place. *(2) S15:69, wa-ttaqu llāha wa-lā tukhzūni* : reprise mot pour mot de S11:78 (*fa-ttaqū llāha wa-lā tukhzūni*). *(3) S15:71, hāʾulāʾi banātī* : même prudence maximale que pour S11:78 — sens lexical premier (les filles biologiques de Lūṭ), sans trancher au-delà de ce que le texte donne ; voir le callout dédié à cet endroit. *(4) S15:74, ḥijāratan min sijjīl* : précédent exact S11:82–83, y compris le crux lexical sur *sijjīl* (deux lectures nommées, sans trancher). *(5) aṣ-ṣayḥa* (S15:73) : « le Cri » (S7:78/91, S11:67/94) — mais ce verset emploie ici un complément circonstanciel distinct (*mushriqīn*, « au lever du jour ») là où les versions parallèles employaient *jāthimīn* (« gisant à terre, immobiles ») ; voir la note à cet endroit.
+**Note de méthode — cinq points de continuité.** *(1) S15:65, fa-asri bi-ahlika bi-qiṭʿin mina l-layli … wa-lā yaltafit* : formule presque mot pour mot identique à S11:81 pour le même épisode — ce Bloc en ajoute deux éléments propres à cette version (*wa-ttabiʿ adbārahum*, *wa-mḍū ḥaythu tuʾmarūn*), signalés à leur place. *(2) S15:69, wa-ttaqu llāha wa-lā tukhzūni* : reprise mot pour mot de S11:78 (*fa-ttaqū llāha wa-lā tukhzūni*). *(3) S15:71, hāʾulāʾi banātī* : même prudence maximale que pour S11:78 — sens lexical premier (les filles biologiques de Lūṭ), sans trancher au-delà de ce que le texte donne ; voir l'encadré dédié à cet endroit. *(4) S15:74, ḥijāratan min sijjīl* : précédent exact S11:82–83, y compris le crux lexical sur *sijjīl* (deux lectures nommées, sans trancher). *(5) aṣ-ṣayḥa* (S15:73) : « le Cri » (S7:78/91, S11:67/94) — mais ce verset emploie ici un complément circonstanciel distinct (*mushriqīn*, « au lever du jour ») là où les versions parallèles employaient *jāthimīn* (« gisant à terre, immobiles ») ; voir la note à cet endroit.
 
 ### Sommaire du bloc
 
@@ -565,7 +565,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿālamīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -589,7 +589,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">banātī</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -613,7 +613,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">la-ʿamruka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sakratihim</span></dt>
@@ -674,7 +674,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥijāratan min sijjīl</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

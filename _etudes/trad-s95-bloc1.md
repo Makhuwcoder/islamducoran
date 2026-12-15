@@ -54,7 +54,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tur-sinin-s95-2">
 <dt><span class="lex-trl">wa-ṭūri sīnīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -78,7 +78,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="balad-amin-s95-3">
 <dt><span class="lex-trl">hādhā l-balad al-amīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -102,7 +102,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ahsani-taqwim-s95-4">
 <dt><span class="lex-trl">fī aḥsani taqwīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -126,7 +126,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="asfala-safilin-s95-5">
 <dt><span class="lex-trl">radadnāhu asfala sāfilīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -150,7 +150,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ghayru-mamnun-s95-6">
 <dt><span class="lex-trl">ajrun ghayru mamnūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -174,7 +174,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yukadhdhibuka-bi-d-din-s95-7">
 <dt><span class="lex-trl">fa-mā yukadhdhibuka baʿdu bi-d-dīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -198,7 +198,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ahkam-al-hakimin-s95-8">
 <dt><span class="lex-trl">bi-aḥkami l-ḥākimīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

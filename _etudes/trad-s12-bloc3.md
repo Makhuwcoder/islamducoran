@@ -64,7 +64,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-taʾwīlihi</span></dt>
-<dd>même expression que *taʾwīl al-aḥādīth* (S12:6, Bloc I — voir le callout de méthode qui y est posé, fondé sur l'étude dédiée <a href="/etudes/muhkam-mutashabih/">Muḥkam et Mutashābih</a>) : « l'aboutissement », non « l'interprétation » — ce Bloc applique la même traduction à chaque occurrence du terme, y compris pour l'aboutissement d'un songe.</dd>
+<dd>même expression que *taʾwīl al-aḥādīth* (S12:6, Bloc I — voir l'encadré de méthode qui y est posé, fondé sur l'étude dédiée <a href="/etudes/muhkam-mutashabih/">Muḥkam et Mutashābih</a>) : « l'aboutissement », non « l'interprétation » — ce Bloc applique la même traduction à chaque occurrence du terme, y compris pour l'aboutissement d'un songe.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-muḥsinīn</span></dt>
@@ -95,7 +95,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbī</span></dt>
-<dd>ici, aucune ambiguïté grammaticale contrairement à S12:23 (Bloc II, voir le callout dédié) : Yūsuf s'adresse à ses deux compagnons de cellule sur ce qu'Allaah lui a enseigné — *rabbī* désigne Allaah sans réserve. Ce contraste sera utile pour la suite de ce Bloc, où le même terme redeviendra ambigu (S12:41–42, S12:50, voir les notes posées à ces versets).</dd>
+<dd>ici, aucune ambiguïté grammaticale contrairement à S12:23 (Bloc II, voir l'encadré dédié) : Yūsuf s'adresse à ses deux compagnons de cellule sur ce qu'Allaah lui a enseigné — *rabbī* désigne Allaah sans réserve. Ce contraste sera utile pour la suite de ce Bloc, où le même terme redeviendra ambigu (S12:41–42, S12:50, voir les notes posées à ces versets).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">millata qawmin</span></dt>
@@ -162,7 +162,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Wāḥid, al-Qahhār</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -191,7 +191,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ini l-ḥukmu illā li-llāhi ... dhālika d-dīnu l-qayyim</span></dt>
-<dd>voir le callout de méthode ci-dessus — traduction reprise de l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, qui cite ce verset nommément.</dd>
+<dd>voir l'encadré de méthode ci-dessus — traduction reprise de l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, qui cite ce verset nommément.</dd>
 </div>
 </dl>
 </div>
@@ -252,7 +252,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbika / rabbihi</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">biḍʿa sinīn</span></dt>
@@ -287,7 +287,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-r-ruʾyā taʿburūn</span></dt>
-<dd>*ruʾyā*, même terme que S12:5 (Bloc I) — la vision de songe elle-même. *Taʿburūn*, racine *ʿ-b-r* (traverser, passer d'un point à un autre) : le passage de l'image du songe à sa signification, verbe distinct de *taʾwīl* (l'aboutissement effectif de la chose annoncée, voir le callout de S12:6, Bloc I) — l'assemblée est interrogée sur sa capacité à faire ce passage interprétatif, quand Yūsuf, plus loin dans ce Bloc, livrera l'aboutissement proprement dit.</dd>
+<dd>*ruʾyā*, même terme que S12:5 (Bloc I) — la vision de songe elle-même. *Taʿburūn*, racine *ʿ-b-r* (traverser, passer d'un point à un autre) : le passage de l'image du songe à sa signification, verbe distinct de *taʾwīl* (l'aboutissement effectif de la chose annoncée, voir l'encadré de S12:6, Bloc I) — l'assemblée est interrogée sur sa capacité à faire ce passage interprétatif, quand Yūsuf, plus loin dans ce Bloc, livrera l'aboutissement proprement dit.</dd>
 </div>
 </dl>
 </div>
@@ -335,7 +335,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ddakara</span></dt>
-<dd>racine *dh-k-r*, forme VIII (se souvenir soudainement, après un oubli) — même racine que *dhikra rabbihi* (S12:42, ce Bloc, voir le callout dédié) : ce verset confirme, par ce simple choix de racine, que l'oubli signalé au verset précédent portait bien sur un acte de mémoire.</dd>
+<dd>racine *dh-k-r*, forme VIII (se souvenir soudainement, après un oubli) — même racine que *dhikra rabbihi* (S12:42, ce Bloc, voir l'encadré dédié) : ce verset confirme, par ce simple choix de racine, que l'oubli signalé au verset précédent portait bien sur un acte de mémoire.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">baʿda ummatin</span></dt>
@@ -425,7 +425,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbika / rabbī</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā bālu</span></dt>
@@ -494,7 +494,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lam akhunhu bi-l-ghaybi</span></dt>
-<dd>voir le callout de méthode ci-dessus pour l'identité du locuteur et le référent du pronom *hu*. *Bi-l-ghayb*, ici au sens concret d'« en son absence », distinct de l'usage théologique de la même racine (S12:10, Bloc I, voir la note qui y est posée sur *ghayābati l-jubb*) — même point de vigilance lexicale.</dd>
+<dd>voir l'encadré de méthode ci-dessus pour l'identité du locuteur et le référent du pronom *hu*. *Bi-l-ghayb*, ici au sens concret d'« en son absence », distinct de l'usage théologique de la même racine (S12:10, Bloc I, voir la note qui y est posée sur *ghayābati l-jubb*) — même point de vigilance lexicale.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kayda l-khāʾinīn</span></dt>
@@ -519,7 +519,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mā ubarriʾu nafsī</span></dt>
-<dd>racine *b-r-ʾ* (être libre, exempt, innocent de) ; voir le callout de méthode ci-dessus pour l'identité du locuteur.</dd>
+<dd>racine *b-r-ʾ* (être libre, exempt, innocent de) ; voir l'encadré de méthode ci-dessus pour l'identité du locuteur.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-ammāratun bi-s-sūʾ</span></dt>

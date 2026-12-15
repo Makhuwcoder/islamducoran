@@ -313,7 +313,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-kalimu ṭ-ṭayyib</span></dt>
-<dd>*kalim*, la parole — *ṭayyib*, racine *ṭ-y-b*, ce qui est sain, bon, pur en sa nature. Voir le callout ci-dessus pour « vers Lui monte ».</dd>
+<dd>*kalim*, la parole — *ṭayyib*, racine *ṭ-y-b*, ce qui est sain, bon, pur en sa nature. Voir l'encadré ci-dessus pour « vers Lui monte ».</dd>
 </div>
 <div class="lex-entree" id="yamkuruna-yabur-s35-10">
 <dt><span class="lex-trl">yamkurūna … makru ulāʾika huwa yabūr</span></dt>
@@ -550,7 +550,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā anta bi-musmiʿin man fi l-qubūri</span></dt>
-<dd>voir le callout ci-dessus. **Dit** : la limite posée ne porte pas sur un manque de capacité d'Allaah à faire entendre (le milieu du même verset affirme l'inverse — « Allaah fait entendre qui Il veut ») mais sur la charge propre du *nabī*, qui ne dispose pas de ce pouvoir par lui-même.</dd>
+<dd>voir l'encadré ci-dessus. **Dit** : la limite posée ne porte pas sur un manque de capacité d'Allaah à faire entendre (le milieu du même verset affirme l'inverse — « Allaah fait entendre qui Il veut ») mais sur la charge propre du *nabī*, qui ne dispose pas de ce pouvoir par lui-même.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">in anta illā nadhīr</span></dt>

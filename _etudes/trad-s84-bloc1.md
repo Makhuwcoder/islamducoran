@@ -53,11 +53,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="inshaqqat-s84-1">
 <dt><span class="lex-trl">idhā s-samāʾu nshaqqat</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="adhinat-huqqat-s84-2">
 <dt><span class="lex-trl">adhinat li-rabbihā wa-ḥuqqat</span></dt>
-<dd>voir le callout ci-dessus. Refrain identique au v.5, appliqué à la terre.</dd>
+<dd>voir l'encadré ci-dessus. Refrain identique au v.5, appliqué à la terre.</dd>
 </div>
 </dl>
 </div>
@@ -81,11 +81,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muddat-s84-3">
 <dt><span class="lex-trl">idhā l-arḑu muddat</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="alqat-takhallat-s84-4">
 <dt><span class="lex-trl">alqat mā fīhā wa-takhallat</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-adhinat li-rabbihā wa-ḥuqqat</span></dt>
@@ -113,11 +113,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ya-ayyuha-l-insan-s84-6">
 <dt><span class="lex-trl">yā ayyuhā l-insān</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="kadih-mulaqih-s84-6">
 <dt><span class="lex-trl">kādiḥun ilā rabbika kadḥan fa-mulāqīh</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -141,7 +141,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="bi-yaminihi-s84-7">
 <dt><span class="lex-trl">ūtiya kitābahu bi-yamīnihi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yuḥāsabu ḥisāban yasīrā</span></dt>
@@ -173,15 +173,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="waraa-zahrihi-s84-10">
 <dt><span class="lex-trl">warāʾa ẕahrihi</span></dt>
-<dd>voir le callout ci-dessus et l'avertissement de méthode en tête de Bloc.</dd>
+<dd>voir l'encadré ci-dessus et l'avertissement de méthode en tête de Bloc.</dd>
 </div>
 <div class="lex-entree" id="thubura-s84-11">
 <dt><span class="lex-trl">yadʿū thubūrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaṣlā saʿīrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -205,15 +205,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="masruran-s84-13">
 <dt><span class="lex-trl">kāna fī ahlihi masrūrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="zanna-yahura-s84-14">
 <dt><span class="lex-trl">ẕanna an lan yaḥūr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="bala-basiran-s84-15">
 <dt><span class="lex-trl">balā … kāna bihi baṣīrā</span></dt>
-<dd>voir le callout ci-dessus. <em>Baṣīr</em>, Nom extensivement établi dans ce corpus — ce qui voit pleinement, sans qu'aucun organe ni aucune modalité de vision ne soit importé par ce seul mot.</dd>
+<dd>voir l'encadré ci-dessus. <em>Baṣīr</em>, Nom extensivement établi dans ce corpus — ce qui voit pleinement, sans qu'aucun organe ni aucune modalité de vision ne soit importé par ce seul mot.</dd>
 </div>
 </dl>
 </div>
@@ -237,15 +237,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fala-uqsimu-s84-16">
 <dt><span class="lex-trl">fa-lā uqsimu bi-sh-shafaq</span></dt>
-<dd>voir le callout ci-dessus. <em>Ash-shafaq</em>, hapax coranique : la lumière rougeâtre qui persiste au ciel après le coucher du soleil, avant la nuit pleine.</dd>
+<dd>voir l'encadré ci-dessus. <em>Ash-shafaq</em>, hapax coranique : la lumière rougeâtre qui persiste au ciel après le coucher du soleil, avant la nuit pleine.</dd>
 </div>
 <div class="lex-entree" id="wasaqa-ittasaqa-s84-17-18">
 <dt><span class="lex-trl">mā wasaq … idhā ttasaq</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tabaqan-an-tabaq-s84-19">
 <dt><span class="lex-trl">la-tarkabunna ṭabaqan ʿan ṭabaq</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -290,7 +290,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yuun-s84-23">
 <dt><span class="lex-trl">aʿlamu bimā yūʿūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -314,11 +314,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="bashshirhum-s84-24">
 <dt><span class="lex-trl">fa-bashshirhum bi-ʿadhābin alīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ghayru-mamnun-s84-25">
 <dt><span class="lex-trl">ajrun ghayru mamnūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

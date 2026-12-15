@@ -62,11 +62,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">iqtarabati s-sāʿa</span></dt>
-<dd>racine <em>q-r-b</em>, forme VIII (<em>iqtaraba</em>) : l'idée de proximité portée à son degré le plus intense — se rapprocher tout à fait. <strong>Dit</strong> : l'Heure (<em>as-Sāʿa</em>, terme extensivement établi dans ce corpus) est annoncée comme désormais toute proche, au moyen d'un parfait de certitude — voir le callout ci-dessus.</dd>
+<dd>racine <em>q-r-b</em>, forme VIII (<em>iqtaraba</em>) : l'idée de proximité portée à son degré le plus intense — se rapprocher tout à fait. <strong>Dit</strong> : l'Heure (<em>as-Sāʿa</em>, terme extensivement établi dans ce corpus) est annoncée comme désormais toute proche, au moyen d'un parfait de certitude — voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-nshaqqa l-qamar</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>sh-q-q</em>, forme VII (<em>inshaqqa</em>) : se fendre, s'ouvrir en se séparant — la même racine, à la forme I, désignant ailleurs dans le corpus la pénibilité, l'effort qui déchire (<em>shiqāq</em>). Ici appliquée à la lune (<em>al-qamar</em>, mot qui donne son nom à la sourate), au sens strict d'une fissure, d'une séparation en deux parties.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>sh-q-q</em>, forme VII (<em>inshaqqa</em>) : se fendre, s'ouvrir en se séparant — la même racine, à la forme I, désignant ailleurs dans le corpus la pénibilité, l'effort qui déchire (<em>shiqāq</em>). Ici appliquée à la lune (<em>al-qamar</em>, mot qui donne son nom à la sourate), au sens strict d'une fissure, d'une séparation en deux parties.</dd>
 </div>
 </dl>
 </div>

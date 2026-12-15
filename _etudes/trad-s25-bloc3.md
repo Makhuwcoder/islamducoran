@@ -145,7 +145,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="riyah-bushra-s25">
 <dt><span class="lex-trl">arsala r-riyāḥa bushran bayna yaday raḥmatihi</span></dt>
-<dd>voir le callout ci-dessus sur la variante *riyāḥ*/*rīḥ*. Précédent quasi identique, presque mot pour mot, déjà établi (S7:57 : « *yursilu r-riyāḥa bushran bayna yaday raḥmatihi* », à la forme présente plutôt qu'accomplie). *Bayna yaday*, déjà établi à cet endroit même (S7:57) comme une expression figurative d'antériorité annonciatrice (« devant », « précédant »), sans connotation spatiale ou corporelle appliquée à Allaah — la *raḥma* elle-même (ici la pluie à venir) en est le terme, non Allaah en personne.</dd>
+<dd>voir l'encadré ci-dessus sur la variante *riyāḥ*/*rīḥ*. Précédent quasi identique, presque mot pour mot, déjà établi (S7:57 : « *yursilu r-riyāḥa bushran bayna yaday raḥmatihi* », à la forme présente plutôt qu'accomplie). *Bayna yaday*, déjà établi à cet endroit même (S7:57) comme une expression figurative d'antériorité annonciatrice (« devant », « précédant »), sans connotation spatiale ou corporelle appliquée à Allaah — la *raḥma* elle-même (ici la pluie à venir) en est le terme, non Allaah en personne.</dd>
 </div>
 <div class="lex-entree" id="tahuran-s25">
 <dt><span class="lex-trl">māʾan ṭahūrā</span></dt>
@@ -246,7 +246,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jahidhum-bihi-s25">
 <dt><span class="lex-trl">jāhidhum bihi jihādan kabīrā</span></dt>
-<dd>voir le callout ci-dessus. *Jihād*, nom d'action de la même racine — première occurrence de ce substantif précis sous cette construction (« effort immense »), à distinguer de l'occurrence déjà rencontrée en S22:78 (« *ḥaqqa jihādihi* », la juste mesure de cet effort, sans instrument nommé).</dd>
+<dd>voir l'encadré ci-dessus. *Jihād*, nom d'action de la même racine — première occurrence de ce substantif précis sous cette construction (« effort immense »), à distinguer de l'occurrence déjà rencontrée en S22:78 (« *ḥaqqa jihādihi* », la juste mesure de cet effort, sans instrument nommé).</dd>
 </div>
 </dl>
 </div>
@@ -418,7 +418,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khalaqa-sitta-s25">
 <dt><span class="lex-trl">khalaqa s-samāwāti wa-l-arḍa … fī sittati ayyāmin thumma-stawā ʿalā l-ʿarshi</span></dt>
-<dd>voir le callout ci-dessus. Formule déjà rencontrée à l'identique ou presque (S7:54, S10:3, S13:2, S20:5) — ici introduite par la seule relative (*alladhī*, « Ce qui »), sans la clause d'ouverture *inna rabbakumu llāhu* des occurrences précédentes, le sujet grammatical se rattachant à ce qui précède dans ce même Bloc (le Rabb en qui il faut placer sa confiance, S25:58).</dd>
+<dd>voir l'encadré ci-dessus. Formule déjà rencontrée à l'identique ou presque (S7:54, S10:3, S13:2, S20:5) — ici introduite par la seule relative (*alladhī*, « Ce qui »), sans la clause d'ouverture *inna rabbakumu llāhu* des occurrences précédentes, le sujet grammatical se rattachant à ce qui précède dans ce même Bloc (le Rabb en qui il faut placer sa confiance, S25:58).</dd>
 </div>
 <div class="lex-entree" id="fasal-bihi-khabiran-s25">
 <dt><span class="lex-trl">fa-sʾal bihi khabīrā</span></dt>

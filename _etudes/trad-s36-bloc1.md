@@ -148,7 +148,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tanzīla</span></dt>
-<dd>voir le callout ci-dessus pour le rattachement grammatical de ce terme, à l'accusatif, en apposition au Qurʾān nommé en S36:2 — non à la proposition qui précède immédiatement (S36:3–4). Racine *n-z-l*, extensivement établie.</dd>
+<dd>voir l'encadré ci-dessus pour le rattachement grammatical de ce terme, à l'accusatif, en apposition au Qurʾān nommé en S36:2 — non à la proposition qui précède immédiatement (S36:3–4). Racine *n-z-l*, extensivement établie.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿazīzi r-raḥīm</span></dt>
@@ -356,7 +356,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ashab-al-qarya-s36-13">
 <dt><span class="lex-trl">mathalan aṣḥāba l-qaryati</span></dt>
-<dd>*mathal*, racine *m-th-l* : l'exemple proposé pour porter un enseignement, non un simple récit décoratif. *Qarya*, racine *q-r-y* : la cité, l'agglomération habitée — déjà rencontrée dans le principe général qu'aucune cité n'est détruite sans avoir reçu d'avertisseurs (S26:208–209, « *wa-mā ahlaknā min qaryatin illā lahā munẕirūn* »). **Non-dit, point majeur signalé d'emblée** : ni le nom de cette cité, ni son emplacement, ni son époque ne sont donnés par ce seul verset — voir le callout d'avertissement ci-dessus.</dd>
+<dd>*mathal*, racine *m-th-l* : l'exemple proposé pour porter un enseignement, non un simple récit décoratif. *Qarya*, racine *q-r-y* : la cité, l'agglomération habitée — déjà rencontrée dans le principe général qu'aucune cité n'est détruite sans avoir reçu d'avertisseurs (S26:208–209, « *wa-mā ahlaknā min qaryatin illā lahā munẕirūn* »). **Non-dit, point majeur signalé d'emblée** : ni le nom de cette cité, ni son emplacement, ni son époque ne sont donnés par ce seul verset — voir l'encadré d'avertissement ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -377,7 +377,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="azzazna-bithalith-s36-14">
 <dt><span class="lex-trl">fa-ʿazzaznā bi-thālithin</span></dt>
-<dd>racine *ʿ-z-z*, même racine que *al-ʿAzīz* (S36:5, ce Bloc) : renforcer, rendre plus ferme par un appui supplémentaire. Première occurrence développée de cette racine à ce sens précis. **Non-dit** : ni l'identité des deux premiers envoyés, ni celle du troisième, ne sont données par ce seul verset — voir le callout d'avertissement en tête de cette section.</dd>
+<dd>racine *ʿ-z-z*, même racine que *al-ʿAzīz* (S36:5, ce Bloc) : renforcer, rendre plus ferme par un appui supplémentaire. Première occurrence développée de cette racine à ce sens précis. **Non-dit** : ni l'identité des deux premiers envoyés, ni celle du troisième, ne sont données par ce seul verset — voir l'encadré d'avertissement en tête de cette section.</dd>
 </div>
 </dl>
 </div>
@@ -511,7 +511,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rajulun-yasa-s36-20">
 <dt><span class="lex-trl">min aqṣā l-madīnati rajulun yasʿā</span></dt>
-<dd>*aqṣā*, racine *q-ṣ-w* : le point le plus éloigné, le plus reculé. *Yasʿā*, racine *s-ʿ-y* : marcher avec hâte, en s'empressant vers un but. **Non-dit** : ce seul verset ne nomme pas cet homme — voir le callout d'avertissement posé en tête de cette parabole (S36:13, ce Bloc). *Madīna*, employé ici plutôt que *qarya* (S36:13, ce Bloc) pour désigner la même agglomération — ce Bloc relève la variation lexicale sans lui attribuer de portée distincte, les deux termes désignant ici le même lieu.</dd>
+<dd>*aqṣā*, racine *q-ṣ-w* : le point le plus éloigné, le plus reculé. *Yasʿā*, racine *s-ʿ-y* : marcher avec hâte, en s'empressant vers un but. **Non-dit** : ce seul verset ne nomme pas cet homme — voir l'encadré d'avertissement posé en tête de cette parabole (S36:13, ce Bloc). *Madīna*, employé ici plutôt que *qarya* (S36:13, ce Bloc) pour désigner la même agglomération — ce Bloc relève la variation lexicale sans lui attribuer de portée distincte, les deux termes désignant ici le même lieu.</dd>
 </div>
 </dl>
 </div>
@@ -650,7 +650,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yā layta qawmī yaʿlamūn bimā ghafara lī rabbī</span></dt>
-<dd>voir le callout ci-dessus. **Dit** : le souhait porté par cet homme, une fois reçu lui-même le pardon et l'honneur, se tourne vers son peuple plutôt que vers lui-même — un regret tourné vers autrui, non vers son propre sort, qui referme son discours sur la même sollicitude que celle déjà exprimée en S36:20–21 (ce Bloc).</dd>
+<dd>voir l'encadré ci-dessus. **Dit** : le souhait porté par cet homme, une fois reçu lui-même le pardon et l'honneur, se tourne vers son peuple plutôt que vers lui-même — un regret tourné vers autrui, non vers son propre sort, qui referme son discours sur la même sollicitude que celle déjà exprimée en S36:20–21 (ce Bloc).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mina l-mukramīn</span></dt>

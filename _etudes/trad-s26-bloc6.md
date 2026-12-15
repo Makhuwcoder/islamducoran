@@ -116,7 +116,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.26:165–166 · Le reproche : les mâles recherchés, les épouses délaissées
 
 {:.callout .callout--pivot}
-**Point théologiquement et socialement sensible, prudence maximale — voir le callout de méthode donné en tête de ce Bloc.** Ce Bloc traduit ce reproche dans les termes mêmes du texte, sans importer ni conclusion juridique, ni élaboration extérieure à ce que ces deux versets affirment.
+**Point théologiquement et socialement sensible, prudence maximale — voir l'encadré de méthode donné en tête de ce Bloc.** Ce Bloc traduit ce reproche dans les termes mêmes du texte, sans importer ni conclusion juridique, ni élaboration extérieure à ce que ces deux versets affirment.
 
 {% include verset.html
    ref="S.26:165–166"

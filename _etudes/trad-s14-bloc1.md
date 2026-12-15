@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — ouverture de la Sourate 14.** Six ensembles. D'abord l'exorde — les lettres séparées *Alif-Lām-Rāʾ*, le Kitāb envoyé pour faire sortir les gens des ẓulumāt vers le nūr, Allaah à qui appartient ce qui est dans les cieux et sur la terre, et chaque rasūl envoyé dans la langue de son peuple (S14:1–4). Puis le récit de Mūsā — envoyé pour faire sortir son peuple des ẓulumāt vers le nūr, le rappel des jours d'Allaah, le niʿma de la délivrance de Firʿawn, la proclamation sur le shukr et le kufr, et la réponse de Mūsā à la menace du kufr collectif (S14:5–8). Puis le rappel des peuples anciens — Nūḥ, ʿĀd, Thamūd — et le dialogue entre leurs rusul et ceux qui commirent le kufr, sur le doute, la preuve demandée et le tawakkul (S14:9–12). Puis la menace d'exil, la révélation faite aux rusul, et la promesse d'installation sur la terre pour qui craint (S14:13–14). Puis la demande d'ouverture et le sort de tout tyran récalcitrant, détaillé dans le tourment qui le suit (S14:15–17). Enfin la parabole des œuvres des kāfirūn, semblables à une cendre emportée par le vent (S14:18).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — trois points appelant une vigilance particulière.** *(1) S14:9, raddū aydiyahum fī afwāhihim* : geste dont le sens précis est débattu par les lexicographes classiques — voir le callout dédié à l'endroit du verset. *(2) S14:14, khāfa maqāmī* : construction où le terme *maqām* (la station, le fait de se tenir debout) est grammaticalement rattaché à Allaah par le pronom possessif de la première personne (« Ma station ») — ce Bloc applique ici la prudence maximale pour tout terme susceptible d'installer une connotation de lieu à propos d'Allaah ; voir le callout dédié. *(3) S14:15, wa-staftaḥū* : l'identité du sujet grammatical de ce verbe (les *rusul*, ou un sujet plus large) n'est pas nommée explicitement par ce seul verset — voir le callout dédié.
+**Avertissement de méthode — trois points appelant une vigilance particulière.** *(1) S14:9, raddū aydiyahum fī afwāhihim* : geste dont le sens précis est débattu par les lexicographes classiques — voir l'encadré dédié à l'endroit du verset. *(2) S14:14, khāfa maqāmī* : construction où le terme *maqām* (la station, le fait de se tenir debout) est grammaticalement rattaché à Allaah par le pronom possessif de la première personne (« Ma station ») — ce Bloc applique ici la prudence maximale pour tout terme susceptible d'installer une connotation de lieu à propos d'Allaah ; voir l'encadré dédié. *(3) S14:15, wa-staftaḥū* : l'identité du sujet grammatical de ce verbe (les *rusul*, ou un sujet plus large) n'est pas nommée explicitement par ce seul verset — voir l'encadré dédié.
 
 {:.callout .callout--pivot}
 **Note de méthode — « Ce qui » pour Allaah.** Pour Allaah, l'expression « Celui qui » est remplacée par « Ce qui » — un neutre absolu qu'en français seule la locution « ce qui »/« ce que » peut porter, un pronom comme « celui » désignant grammaticalement une personne. Ce Bloc l'applique dès S14:2 (*Allāhi lladhī lahu* → « Allaah, Ce qui possède »). Le pronom ordinaire « Il »/« Lui » reste employé normalement pour les verbes et les compléments dont Allaah est simplement sujet ou objet.
@@ -286,7 +286,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-raddū aydiyahum fī afwāhihim</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -416,7 +416,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">maqāmī</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">waʿīd</span></dt>
@@ -446,7 +446,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-staftaḥū</span></dt>
-<dd>voir le callout dédié ci-dessus ; même racine qu'en S2:89.</dd>
+<dd>voir l'encadré dédié ci-dessus ; même racine qu'en S2:89.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jabbārin ʿanīd</span></dt>

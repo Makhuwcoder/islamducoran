@@ -49,7 +49,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="araayta-s107-1">
 <dt><span class="lex-trl">a-raʾayta lladhī yukadhdhibu bi-d-dīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -73,11 +73,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yadu-yatim-s107-2">
 <dt><span class="lex-trl">yaduʿʿu l-yatīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yahuddu-taam-miskin-s107-3">
 <dt><span class="lex-trl">lā yaḥuḑḑu ʿalā ṭaʿāmi l-miskīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -101,11 +101,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wayl-musallin-s107-4">
 <dt><span class="lex-trl">fa-waylun li-l-muṣallīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="an-salatihim-sahun-s107-5">
 <dt><span class="lex-trl">alladhīna hum ʿan ṣalātihim sāhūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -131,11 +131,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yuraaun-s107-6">
 <dt><span class="lex-trl">alladhīna hum yurāʾūn</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yamnaun-maun-s107-7">
 <dt><span class="lex-trl">wa-yamnaʿūna l-māʿūn</span></dt>
-<dd>voir le second callout ci-dessus. <em>Yamnaʿūna</em>, racine <em>m-n-ʿ</em> : refuser, retenir, faire obstacle à ce qui est réclamé ou dû — première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir le second encadré ci-dessus. <em>Yamnaʿūna</em>, racine <em>m-n-ʿ</em> : refuser, retenir, faire obstacle à ce qui est réclamé ou dû — première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 </dl>
 </div>

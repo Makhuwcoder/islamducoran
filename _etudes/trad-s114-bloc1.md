@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 114 (An-Nās), S114:1–6, sourate entière, fichier unique — dernière sourate dans l'ordre du muṣḥaf.** Deux mouvements : ordre donné de déclarer un refuge pris auprès des gens par une triple désignation progressive — Rabb des gens, Malik des gens, Ilāh des gens (1–3) ; contre le mal d'al-waswās al-khannās, qui insinue dans les poitrines des gens, qu'il vienne du jinn ou des gens eux-mêmes (4–6).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — un point de structure refermé, un point lexical central, un point grammatical majeur, aucun crux portant sur une *ṣifa* d'Allaah.** *Point de structure, repris de S113* : cette sourate partage sa formule d'ouverture (*qul aʿūdhu bi-rabbi*) avec S113, qui la précède immédiatement dans l'ordre du muṣḥaf — rapprochement annoncé en S113 : les deux sourates ne partagent que cette seule ouverture, et divergent entièrement par la suite — S113 nomme trois maux extérieurs distincts (*ghāsiq*, *naffāthāt*, *ḥāsid*), tandis que S114 se concentre sur un seul mal, intérieur à l'écoute qu'on lui prête, nommé par deux épithètes réunies (*al-waswās al-khannās*). *Point lexical central (S114:4)* : la racine *kh-n-s* d'*al-khannās* est la même, exactement, que celle d'*al-khunnas* (S81:15), où ce corpus avait déjà signalé par avance que cette racine « reparaît plus loin dans le corpus » sous cette forme précise — renvoi repris ici. *Point grammatical majeur (S114:6)* : deux lectures anciennes sur le rattachement de « *min al-jinnati wa-n-nās* » sont rapportées sans trancher — voir le callout dédié. *Point de prudence (S114:4)* : l'identité exacte d'*al-waswās al-khannās* n'est pas nommée par ce seul texte ; ce Bloc ne l'identifie au shayṭān que par inférence de cohérence intra-coranique, signalée comme telle. Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate — *Rabb*, *Malik*, *Ilāh* sont des désignations constantes déjà établies dans ce corpus.
+**Avertissement de méthode — un point de structure refermé, un point lexical central, un point grammatical majeur, aucun crux portant sur une *ṣifa* d'Allaah.** *Point de structure, repris de S113* : cette sourate partage sa formule d'ouverture (*qul aʿūdhu bi-rabbi*) avec S113, qui la précède immédiatement dans l'ordre du muṣḥaf — rapprochement annoncé en S113 : les deux sourates ne partagent que cette seule ouverture, et divergent entièrement par la suite — S113 nomme trois maux extérieurs distincts (*ghāsiq*, *naffāthāt*, *ḥāsid*), tandis que S114 se concentre sur un seul mal, intérieur à l'écoute qu'on lui prête, nommé par deux épithètes réunies (*al-waswās al-khannās*). *Point lexical central (S114:4)* : la racine *kh-n-s* d'*al-khannās* est la même, exactement, que celle d'*al-khunnas* (S81:15), où ce corpus avait déjà signalé par avance que cette racine « reparaît plus loin dans le corpus » sous cette forme précise — renvoi repris ici. *Point grammatical majeur (S114:6)* : deux lectures anciennes sur le rattachement de « *min al-jinnati wa-n-nās* » sont rapportées sans trancher — voir l'encadré dédié. *Point de prudence (S114:4)* : l'identité exacte d'*al-waswās al-khannās* n'est pas nommée par ce seul texte ; ce Bloc ne l'identifie au shayṭān que par inférence de cohérence intra-coranique, signalée comme telle. Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate — *Rabb*, *Malik*, *Ilāh* sont des désignations constantes déjà établies dans ce corpus.
 
 ### Sommaire du bloc
 
@@ -52,7 +52,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="rabbi-n-nas-s114-1">
 <dt><span class="lex-trl">bi-rabbi n-nās</span></dt>
-<dd><em>Rabb</em>, conservé en translittération conformément à la règle constante de ce corpus. <em>An-nās</em> : les gens, l'humanité prise dans son ensemble — premier des trois termes sur lesquels se referme chacun des trois premiers versets de cette sourate (voir le callout de tête pour la progression <em>Rabb/Malik/Ilāh</em> des gens).</dd>
+<dd><em>Rabb</em>, conservé en translittération conformément à la règle constante de ce corpus. <em>An-nās</em> : les gens, l'humanité prise dans son ensemble — premier des trois termes sur lesquels se referme chacun des trois premiers versets de cette sourate (voir l'encadré de tête pour la progression <em>Rabb/Malik/Ilāh</em> des gens).</dd>
 </div>
 </dl>
 </div>
@@ -76,7 +76,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="malik-n-nas-s114-2">
 <dt><span class="lex-trl">maliki n-nās</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ilah-n-nas-s114-3">
 <dt><span class="lex-trl">ilāhi n-nās</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -124,7 +124,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="waswas-khannas-s114-4">
 <dt><span class="lex-trl">al-waswāsi l-khannās</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -173,7 +173,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jinnati-nas-s114-6">
 <dt><span class="lex-trl">mina l-jinnati wa-n-nās</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

@@ -104,7 +104,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lawlā … fa-yaqūlū</span></dt>
-<dd>voir le callout de méthode ci-dessus, qui traite l'ensemble de ce point de syntaxe.</dd>
+<dd>voir l'encadré de méthode ci-dessus, qui traite l'ensemble de ce point de syntaxe.</dd>
 </div>
 </dl>
 </div>
@@ -132,7 +132,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="sihrani-tazahara-s28">
 <dt><span class="lex-trl">siḥrāni tazāharā</span></dt>
-<dd>*siḥr*, racine *s-ḥ-r*, précédent établi dans ce Bloc même (*siḥrun muftaran*, S28:36, Bloc II) : la sorcellerie. *Taẓāharā*, racine *ẓ-h-r* (forme VI) : se soutenir, se prêter appui l'un à l'autre, dos à dos — première occurrence développée. Voir le callout de méthode ci-dessus pour la variante de lecture et le référent du duel.</dd>
+<dd>*siḥr*, racine *s-ḥ-r*, précédent établi dans ce Bloc même (*siḥrun muftaran*, S28:36, Bloc II) : la sorcellerie. *Taẓāharā*, racine *ẓ-h-r* (forme VI) : se soutenir, se prêter appui l'un à l'autre, dos à dos — première occurrence développée. Voir l'encadré de méthode ci-dessus pour la variante de lecture et le référent du duel.</dd>
 </div>
 </dl>
 </div>

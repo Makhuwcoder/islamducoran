@@ -63,11 +63,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="khaliqun-s56-59">
 <dt><span class="lex-trl">a-antum takhluqūnahu am naḥnu l-khāliqūn</span></dt>
-<dd>premier des quatre parallèles rhétoriques de ce Bloc (voir le callout de structure en tête), construits sur le même schéma : un objet de l'expérience commune, puis l'alternative « est-ce vous, ou bien Nous ? ».</dd>
+<dd>premier des quatre parallèles rhétoriques de ce Bloc (voir l'encadré de structure en tête), construits sur le même schéma : un objet de l'expérience commune, puis l'alternative « est-ce vous, ou bien Nous ? ».</dd>
 </div>
 <div class="lex-entree" id="qaddarna-mawt-s56-60">
 <dt><span class="lex-trl">naḥnu qaddarnā baynakumu l-mawta wa-mā naḥnu bi-masbūqīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nunshiakum-s56-61">
 <dt><span class="lex-trl">ʿalā an nubaddila amthālakum wa-nunshiʾakum fī mā lā taʿlamūn</span></dt>
@@ -107,7 +107,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hutam-tafakkahun-s56-65">
 <dt><span class="lex-trl">la-jaʿalnāhu ḥuṭāman fa-ẕaltum tafakkahūn</span></dt>
-<dd>voir le callout ci-dessus. *Ḥuṭām*, racine *ḥ-ṭ-m* : des débris, une matière broyée, réduite en morceaux secs — sans valeur ni usage.</dd>
+<dd>voir l'encadré ci-dessus. *Ḥuṭām*, racine *ḥ-ṭ-m* : des débris, une matière broyée, réduite en morceaux secs — sans valeur ni usage.</dd>
 </div>
 <div class="lex-entree" id="mughramun-s56-66">
 <dt><span class="lex-trl">innā la-mughramūn</span></dt>
@@ -168,11 +168,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="shajaratuha-s56-72">
 <dt><span class="lex-trl">shajaratahā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="muqwin-s56-73">
 <dt><span class="lex-trl">tadhkiratan wa-matāʿan li-l-muqwīn</span></dt>
-<dd>voir le callout ci-dessus. *Tadhkira*, racine *dh-k-r* : un rappel — ici au sens d'un signe qui porte à la réflexion sur la dépendance humaine, au-delà de son usage immédiat.</dd>
+<dd>voir l'encadré ci-dessus. *Tadhkira*, racine *dh-k-r* : un rappel — ici au sens d'un signe qui porte à la réflexion sur la dépendance humaine, au-delà de son usage immédiat.</dd>
 </div>
 <div class="lex-entree" id="sabbih-azim-s56-74">
 <dt><span class="lex-trl">fa-sabbiḥ bi-smi rabbika l-ʿaẕīm</span></dt>
@@ -204,7 +204,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="mawaqi-nujum-s56-75-76">
 <dt><span class="lex-trl">bi-mawāqiʿi n-nujūm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -232,11 +232,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="kitab-maknun-s56-78">
 <dt><span class="lex-trl">fī kitābin maknūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mutahharun-s56-79">
 <dt><span class="lex-trl">lā yamassuhu illā l-muṭahharūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tanzil-alamin-s56-80">
 <dt><span class="lex-trl">tanzīlun min rabbi l-ʿālamīn</span></dt>
@@ -264,7 +264,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mudhinun-s56-81">
 <dt><span class="lex-trl">a-fa-bi-hādhā l-ḥadīthi antum mudhinūn</span></dt>
-<dd>voir le callout ci-dessus. *Al-ḥadīth* : le discours, le récit — ici désignation du Qurʾān lui-même, par contraste implicite avec tout autre discours.</dd>
+<dd>voir l'encadré ci-dessus. *Al-ḥadīth* : le discours, le récit — ici désignation du Qurʾān lui-même, par contraste implicite avec tout autre discours.</dd>
 </div>
 <div class="lex-entree" id="rizqakum-s56-82">
 <dt><span class="lex-trl">wa-tajʿalūna rizqakum annakum tukadhdhibūn</span></dt>
@@ -292,7 +292,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hulqum-s56-83">
 <dt><span class="lex-trl">idhā balaghati l-ḥulqūm</span></dt>
-<dd>voir le callout ci-dessus. *Al-ḥulqūm*, racine *ḥ-l-q-m*, hapax coranique sous cette forme dans ce corpus : la gorge, le gosier.</dd>
+<dd>voir l'encadré ci-dessus. *Al-ḥulqūm*, racine *ḥ-l-q-m*, hapax coranique sous cette forme dans ce corpus : la gorge, le gosier.</dd>
 </div>
 <div class="lex-entree" id="tanzurun-s56-84">
 <dt><span class="lex-trl">wa-antum ḥīnaʾidhin tanẕurūn</span></dt>
@@ -300,11 +300,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="aqrabu-ilayhi-s56-85">
 <dt><span class="lex-trl">wa-naḥnu aqrabu ilayhi minkum wa-lākin lā tubṣirūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ghayra-madinin-s56-86">
 <dt><span class="lex-trl">fa-lawlā in kuntum ghayra madīnīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tarjiunaha-s56-87">
 <dt><span class="lex-trl">tarjiʿūnahā in kuntum ṣādiqīn</span></dt>

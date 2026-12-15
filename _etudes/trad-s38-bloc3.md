@@ -128,7 +128,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ghassaq-s38-57">
 <dt><span class="lex-trl">ghassāq</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="shaklihi-azwaj-s38-58">
 <dt><span class="lex-trl">min shaklihi azwāj</span></dt>
@@ -162,7 +162,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā marḥaban bihim</span></dt>
-<dd>formule consacrée de refus d'accueil (<em>marḥab</em>, racine <em>r-ḥ-b</em>, la largeur, l'espace accueillant — niée ici). Voir le callout ci-dessus sur l'identité du locuteur.</dd>
+<dd>formule consacrée de refus d'accueil (<em>marḥab</em>, racine <em>r-ḥ-b</em>, la largeur, l'espace accueillant — niée ici). Voir l'encadré ci-dessus sur l'identité du locuteur.</dd>
 </div>
 </dl>
 </div>
@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sikhriyyan</span></dt>
-<dd>voir le callout ci-dessus — même racine <em>s-kh-r</em> qu'en S23:110.</dd>
+<dd>voir l'encadré ci-dessus — même racine <em>s-kh-r</em> qu'en S23:110.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">zāghat ʿanhumu l-abṣār</span></dt>
@@ -358,7 +358,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mala-al-a-la-s38-69">
 <dt><span class="lex-trl">al-malaʾ al-aʿlā</span></dt>
-<dd>voir le callout ci-dessus. Hapax coranique sous cette forme exacte.</dd>
+<dd>voir l'encadré ci-dessus. Hapax coranique sous cette forme exacte.</dd>
 </div>
 </dl>
 </div>
@@ -430,7 +430,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ruhi-s38-72">
 <dt><span class="lex-trl">min rūḥī</span></dt>
-<dd><strong>Précédent exact, mot pour mot</strong>, avec S15:29 — voir le callout d'ouverture de ce mouvement et la note de méthode qui y est posée (même principe que *rūḥ al-qudus*, S2:87, et *rūḥun minhu*, S4:171 : nature non précisée, aucune image corporelle importée).</dd>
+<dd><strong>Précédent exact, mot pour mot</strong>, avec S15:29 — voir l'encadré d'ouverture de ce mouvement et la note de méthode qui y est posée (même principe que *rūḥ al-qudus*, S2:87, et *rūḥun minhu*, S4:171 : nature non précisée, aucune image corporelle importée).</dd>
 </div>
 </dl>
 </div>
@@ -500,11 +500,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="bi-yadayya-s38-75">
 <dt><span class="lex-trl">bi-yadayya</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="alin-s38-75">
 <dt><span class="lex-trl">mina l-ʿālīn</span></dt>
-<dd>racine <em>ʿ-l-w</em> (l'élévation) — ici un participe substantivé pluriel, « ceux qui sont élevés/au-dessus », appliqué à une catégorie d'êtres, non à Allaah : aucune parenté de restriction méthodologique avec *al-Aʿlā* appliqué à Allaah (voir le callout de S38:69, ce Bloc, sur ce même point pour *al-malaʾ al-aʿlā*). **Inférence, non certaine** : la même racine relie ce mot à *al-malaʾ al-aʿlā* (S38:69, ce Bloc) — ce Bloc relève cet écho verbal sans affirmer que le texte identifie Iblīs comme membre de cette assemblée, ce qu'aucun de ces deux versets ne dit explicitement.</dd>
+<dd>racine <em>ʿ-l-w</em> (l'élévation) — ici un participe substantivé pluriel, « ceux qui sont élevés/au-dessus », appliqué à une catégorie d'êtres, non à Allaah : aucune parenté de restriction méthodologique avec *al-Aʿlā* appliqué à Allaah (voir l'encadré de S38:69, ce Bloc, sur ce même point pour *al-malaʾ al-aʿlā*). **Inférence, non certaine** : la même racine relie ce mot à *al-malaʾ al-aʿlā* (S38:69, ce Bloc) — ce Bloc relève cet écho verbal sans affirmer que le texte identifie Iblīs comme membre de cette assemblée, ce qu'aucun de ces deux versets ne dit explicitement.</dd>
 </div>
 </dl>
 </div>
@@ -597,7 +597,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-bi-ʿizzatika</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mukhlasin-s38-83">
 <dt><span class="lex-trl">al-mukhlaṣīn</span></dt>
@@ -625,7 +625,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-l-ḥaqqu wa-l-ḥaqqa aqūl</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="amlaanna-jahannama-s38-85">
 <dt><span class="lex-trl">la-amlaʾanna jahannama … ajmaʿīn</span></dt>

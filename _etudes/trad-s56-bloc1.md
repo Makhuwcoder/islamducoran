@@ -54,7 +54,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="waqia-s56-1">
 <dt><span class="lex-trl">idhā waqaʿati l-wāqiʿah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="kadhiba-s56-2">
 <dt><span class="lex-trl">laysa li-waqʿatihā kādhibah</span></dt>
@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="khafida-rafia-s56-3">
 <dt><span class="lex-trl">khāfiḑatun rāfiʿah</span></dt>
-<dd>voir le callout ci-dessus. Racines *kh-f-ḑ* (abaisser) et *r-f-ʿ* (élever), deux participes actifs posés en parfaite symétrie grammaticale, sans conjonction entre eux.</dd>
+<dd>voir l'encadré ci-dessus. Racines *kh-f-ḑ* (abaisser) et *r-f-ʿ* (élever), deux participes actifs posés en parfaite symétrie grammaticale, sans conjonction entre eux.</dd>
 </div>
 </dl>
 </div>
@@ -136,15 +136,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="maymana-s56-8">
 <dt><span class="lex-trl">aṣḥābu l-maymanah</span></dt>
-<dd>voir le callout ci-dessus. **Point de vigilance signalé** : cette même sourate emploiera plus loin, pour désigner très probablement le même groupe, une expression voisine mais non identique (*aṣḥābu l-yamīn*, même racine *y-m-n*, à une forme nominale différente) — traitement reporté au bloc qui couvrira ce passage, ce Bloc ne fusionnant pas par avance les deux formulations.</dd>
+<dd>voir l'encadré ci-dessus. **Point de vigilance signalé** : cette même sourate emploiera plus loin, pour désigner très probablement le même groupe, une expression voisine mais non identique (*aṣḥābu l-yamīn*, même racine *y-m-n*, à une forme nominale différente) — traitement reporté au bloc qui couvrira ce passage, ce Bloc ne fusionnant pas par avance les deux formulations.</dd>
 </div>
 <div class="lex-entree" id="mashama-s56-9">
 <dt><span class="lex-trl">aṣḥābu l-mashʾamah</span></dt>
-<dd>voir le callout ci-dessus. **Point de vigilance signalé**, de même nature : cette sourate emploiera plus loin une autre expression pour un groupe apparenté (*aṣḥābu sh-shimāl*, racine *sh-m-l*, la main/le côté gauche — racine distincte de *sh-ʾ-m*) ; les deux racines, *sh-ʾ-m* et *sh-m-l*, ne sont pas fusionnées par ce Bloc, qui se limite à relever leur parenté de sens, non de racine.</dd>
+<dd>voir l'encadré ci-dessus. **Point de vigilance signalé**, de même nature : cette sourate emploiera plus loin une autre expression pour un groupe apparenté (*aṣḥābu sh-shimāl*, racine *sh-m-l*, la main/le côté gauche — racine distincte de *sh-ʾ-m*) ; les deux racines, *sh-ʾ-m* et *sh-m-l*, ne sont pas fusionnées par ce Bloc, qui se limite à relever leur parenté de sens, non de racine.</dd>
 </div>
 <div class="lex-entree" id="sabiqun-s56-10">
 <dt><span class="lex-trl">wa-s-sābiqūna s-sābiqūn</span></dt>
-<dd>racine *s-b-q* : précéder, devancer. Voir le callout ci-dessus pour la construction par répétition. **Non-dit** : la nature de cette préséance (dans le temps, dans la foi, dans l'œuvre) n'est pas précisée par ce seul mot.</dd>
+<dd>racine *s-b-q* : précéder, devancer. Voir l'encadré ci-dessus pour la construction par répétition. **Non-dit** : la nature de cette préséance (dans le temps, dans la foi, dans l'œuvre) n'est pas précisée par ce seul mot.</dd>
 </div>
 </dl>
 </div>
@@ -193,7 +193,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="thulla-s56-13">
 <dt><span class="lex-trl">thullatun mina l-awwalīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qalil-akhirin-s56-14">
 <dt><span class="lex-trl">wa-qalīlun mina l-ākhirīn</span></dt>
@@ -221,7 +221,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="surur-mawduna-s56-15">
 <dt><span class="lex-trl">sururin mawḑūnah</span></dt>
-<dd>voir le callout ci-dessus. *Surur*, pluriel de *sarīr* (le siège/lit d'apparat), racine *s-r-r*, extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. *Surur*, pluriel de *sarīr* (le siège/lit d'apparat), racine *s-r-r*, extensivement établie dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="muttakiin-mutaqabilin-s56-16">
 <dt><span class="lex-trl">muttakiʾīna ʿalayhā mutaqābilīn</span></dt>
@@ -249,7 +249,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wildan-mukhalladun-s56-17">
 <dt><span class="lex-trl">wildānun mukhalladūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="akwab-abariq-main-s56-18">
 <dt><span class="lex-trl">bi-akwābin wa-abāriqa wa-kaʾsin min maʿīn</span></dt>
@@ -306,11 +306,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hur-in-s56-22">
 <dt><span class="lex-trl">ḥūrun ʿīn</span></dt>
-<dd>voir le callout ci-dessus. **Non-dit** : ce seul verset ne précise ni la nature, ni l'origine, ni le nombre de ces *ḥūr* — seules les deux qualités nommées par le texte (le trait *ḥūr* et le regard *ʿīn*) sont retenues, dans la même prudence déjà posée dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. **Non-dit** : ce seul verset ne précise ni la nature, ni l'origine, ni le nombre de ces *ḥūr* — seules les deux qualités nommées par le texte (le trait *ḥūr* et le regard *ʿīn*) sont retenues, dans la même prudence déjà posée dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="luluu-maknun-s56-23">
 <dt><span class="lex-trl">ka-amthāli l-luʾluʾi l-maknūn</span></dt>
-<dd>voir le callout ci-dessus. *Maknūn*, racine *k-n-n* (Ibn Fāris : ce qui est tenu caché, mis à couvert, préservé de tout contact) — la comparaison porte sur la préservation et l'intégrité, non sur la couleur ou la forme.</dd>
+<dd>voir l'encadré ci-dessus. *Maknūn*, racine *k-n-n* (Ibn Fāris : ce qui est tenu caché, mis à couvert, préservé de tout contact) — la comparaison porte sur la préservation et l'intégrité, non sur la couleur ou la forme.</dd>
 </div>
 <div class="lex-entree" id="jazaan-s56-24">
 <dt><span class="lex-trl">jazāʾan bimā kānū yaʿmalūn</span></dt>
@@ -338,11 +338,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="laghw-tathim-s56-25">
 <dt><span class="lex-trl">lā yasmaʿūna fīhā laghwan wa-lā taʾthīmā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qilan-salaman-s56-26">
 <dt><span class="lex-trl">illā qīlan salāman salāmā</span></dt>
-<dd>voir le callout ci-dessus. *Salām*, racine *s-l-m*, extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. *Salām*, racine *s-l-m*, extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>

@@ -53,15 +53,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="adbara-layl-s74-33">
 <dt><span class="lex-trl">wa-l-layli idh adbar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="asfara-subh-s74-34">
 <dt><span class="lex-trl">wa-ṣ-ṣubḥi idhā asfar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ihda-l-kubar-s74-35">
 <dt><span class="lex-trl">innahā la-iḥdā l-kubar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taqaddama-taakhkhara-s74-37">
 <dt><span class="lex-trl">li-man shāʾa … yataqaddama aw yataʾakhkhar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -109,11 +109,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rahinah-s74-38">
 <dt><span class="lex-trl">kullu nafsin bimā kasabat rahīnah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ashab-yamin-s74-39">
 <dt><span class="lex-trl">illā aṣḥāba l-yamīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yatasaalun-s74-40">
 <dt><span class="lex-trl">fī jannātin yatasāʾalūn</span></dt>
@@ -141,11 +141,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mujrimin-s74-41">
 <dt><span class="lex-trl">ʿani l-mujrimīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="salakakum-s74-42">
 <dt><span class="lex-trl">mā salakakum fī saqar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -169,23 +169,23 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="musallin-s74-43">
 <dt><span class="lex-trl">lam naku mina l-muṣallīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="miskin-s74-44">
 <dt><span class="lex-trl">nuṭʿimu l-miskīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="khawd-s74-45">
 <dt><span class="lex-trl">nakhūḑu maʿa l-khāʾiḑīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yawm-din-s74-46">
 <dt><span class="lex-trl">nukadhdhibu bi-yawmi d-dīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-yaqin-s74-47">
 <dt><span class="lex-trl">ḥattā atānā l-yaqīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -209,11 +209,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shafaa-s74-48">
 <dt><span class="lex-trl">shafāʿatu sh-shāfiʿīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tadhkira-mudin-s74-49">
 <dt><span class="lex-trl">ʿani t-tadhkirati muʿriḑīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -237,11 +237,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="humur-mustanfira-s74-50">
 <dt><span class="lex-trl">ḥumurun mustanfirah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qaswara-s74-51">
 <dt><span class="lex-trl">min qaswarah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -265,7 +265,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="suhuf-munasharah-s74-52">
 <dt><span class="lex-trl">ṣuḥufan munasharah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -321,11 +321,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="illa-an-yashaa-llah-s74-56">
 <dt><span class="lex-trl">wa mā yadhkurūna illā an yashāʾa llāh</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ahlu-taqwa-maghfira-s74-56">
 <dt><span class="lex-trl">huwa ahlu t-taqwā wa ahlu l-maghfirah</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

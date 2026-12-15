@@ -440,7 +440,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
-<div class="lex-entree"><dt><span class="lex-trl">rusulunā</span></dt><dd>voir le callout de méthode en tête de ce Bloc.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">rusulunā</span></dt><dd>voir l'encadré de méthode en tête de ce Bloc.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">al-bushrā</span></dt><dd>voir S2:97–99 et S3:126 : « l'annonce heureuse ».</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">ḥanīdh</span></dt><dd>racine *ḥ-n-dh* (rôtir sur pierres chauffées).</dd></div>
 </dl>
@@ -621,7 +621,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">yuhraʿūna</span></dt><dd>racine *h-r-ʿ* (se précipiter, être poussé avec hâte).</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">aṭharu</span></dt><dd>voir le callout ci-dessus.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">aṭharu</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">lā tukhzūni</span></dt><dd>même racine que *khizy* (S11:66), ici à la forme verbale : ne pas exposer à la honte.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">ḍayfī</span></dt><dd>racine *ḍ-y-f* (l'hospitalité, l'hôte reçu) ; le thème de l'hospitalité est déjà présent dans la scène du veau rôti offert à Ibrāhīm (S11:69).</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">rajulun rashīd</span></dt><dd>racine *r-sh-d* (voir S2:186 et S2:256 : le *rushd*, la droiture confirmée, distincte de l'égarement).</dd></div>
@@ -642,7 +642,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
-<div class="lex-entree"><dt><span class="lex-trl">mā lanā fī banātika min ḥaqqin</span></dt><dd><strong>Dit / non-dit</strong> : cette réponse confirme que la proposition de Lūṭ (S11:78) ne répondait pas à ce que recherchait son peuple ; elle ne revient pas sur l'identité exacte de *banātī*, et l'on ne tranche donc pas au-delà de ce que ces deux versets, pris ensemble, établissent — voir le callout de S11:78.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">mā lanā fī banātika min ḥaqqin</span></dt><dd><strong>Dit / non-dit</strong> : cette réponse confirme que la proposition de Lūṭ (S11:78) ne répondait pas à ce que recherchait son peuple ; elle ne revient pas sur l'identité exacte de *banātī*, et l'on ne tranche donc pas au-delà de ce que ces deux versets, pris ensemble, établissent — voir l'encadré de S11:78.</dd></div>
 </dl>
 </div>
 
@@ -679,7 +679,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
-<div class="lex-entree"><dt><span class="lex-trl">rusulu rabbika</span></dt><dd>les envoyés se désignent ici eux-mêmes explicitement comme « les *rusul* de ton Rabb », confirmant qu'ils agissent par délégation, sans que le mot *malāʾika* n'apparaisse davantage ici — voir le callout de méthode en tête de ce Bloc.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">rusulu rabbika</span></dt><dd>les envoyés se désignent ici eux-mêmes explicitement comme « les *rusul* de ton Rabb », confirmant qu'ils agissent par délégation, sans que le mot *malāʾika* n'apparaisse davantage ici — voir l'encadré de méthode en tête de ce Bloc.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">ahlika</span></dt><dd>même mot que dans le récit de Nūḥ (S11:40 et S11:45–46), sans qu'aucune restriction de sens n'y soit ici attachée par le texte au-delà de l'exception immédiatement nommée (l'épouse).</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">lā yaltafit</span></dt><dd>racine *l-f-t* (se tourner, tourner le regard en arrière).</dd></div>
 </dl>
@@ -703,7 +703,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">jaʿalnā ʿāliyahā sāfilahā</span></dt><dd>racines *ʿ-l-w*/*s-f-l* — <strong>dit</strong> : un renversement total de la cité est affirmé ; <strong>non-dit</strong> : le mécanisme exact de ce bouleversement n'est pas précisé davantage par ce seul verset.</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">sijjīlin manḍūd</span></dt><dd>*sijjīl* : voir le callout ci-dessus. *Manḍūd*, racine *n-ḍ-d* (empiler, disposer en couches superposées).</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">sijjīlin manḍūd</span></dt><dd>*sijjīl* : voir l'encadré ci-dessus. *Manḍūd*, racine *n-ḍ-d* (empiler, disposer en couches superposées).</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">musawwamatan ʿinda rabbika</span></dt><dd>*musawwamatan* : même racine que *musawwimīn* (S3:124–125 : les *malāʾika* « marqués distinctement »), ici appliquée aux pierres elles-mêmes, marquées pour cette fonction précise. *ʿInda*, appliqué à Allaah, évoque en français un lieu (« auprès de ») : l'expression est conservée en arabe pour écarter toute image spatiale ; elle indique que cette marque relève de Lui, de Son décret.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">wa-mā hiya mina ẓ-ẓālimīna bi-baʿīd</span></dt><dd><strong>Dit</strong> : une portée générale est affirmée — ce type de châtiment n'est pas éloigné, dans le temps ou la possibilité, de tout *ẓālim*, au-delà du seul peuple de Lūṭ. L'identité précise du pronom « elle » (la cité, ou les pierres elles-mêmes) reste une question grammaticale mineure, sans effet sur le sens d'ensemble.</dd></div>
 </dl>

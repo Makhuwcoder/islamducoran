@@ -147,7 +147,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">subḥānahu … taʿālā</span></dt>
-<dd>voir le callout ci-dessus, ainsi que S2:32 et S16:1.</dd>
+<dd>voir l'encadré ci-dessus, ainsi que S2:32 et S16:1.</dd>
 </div>
 </dl>
 </div>
@@ -486,7 +486,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-wasīlata … ayyuhum aqrabu</span></dt>
-<dd>voir le callout ci-dessus. *Ayyuhum aqrabu*, littéralement « lequel d'entre eux est le plus proche » : une forme de concours implicite entre créatures pour leur propre proximité avec Allaah, confirmant leur statut de serviteurs et non de rivaux. Cette proximité n'est pas spatiale.</dd>
+<dd>voir l'encadré ci-dessus. *Ayyuhum aqrabu*, littéralement « lequel d'entre eux est le plus proche » : une forme de concours implicite entre créatures pour leur propre proximité avec Allaah, confirmant leur statut de serviteurs et non de rivaux. Cette proximité n'est pas spatiale.</dd>
 </div>
 </dl>
 </div>
@@ -566,7 +566,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-ruʾyā … fitnatan</span></dt>
-<dd>voir le callout ci-dessus. *Fitna* : l'épreuve, non un simple test neutre.</dd>
+<dd>voir l'encadré ci-dessus. *Fitna* : l'épreuve, non un simple test neutre.</dd>
 </div>
 </dl>
 </div>
@@ -613,7 +613,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">karramta ʿalayya</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-aḥtanikanna</span></dt>
@@ -799,7 +799,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">karramnā</span></dt>
-<dd>voir le callout posé à S17:62 : ce qu'Iblīs relevait avec dépit comme un fait constaté (*karramta ʿalayya*) est ici affirmé directement par Allaah Lui-même, sans opposition entre les deux occurrences.</dd>
+<dd>voir l'encadré posé à S17:62 : ce qu'Iblīs relevait avec dépit comme un fait constaté (*karramta ʿalayya*) est ici affirmé directement par Allaah Lui-même, sans opposition entre les deux occurrences.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">faḍḍalnāhum ʿalā kathīrin mimmā khalaqnā</span></dt>

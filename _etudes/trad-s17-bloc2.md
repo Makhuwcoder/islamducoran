@@ -221,7 +221,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">maghlūlatan ... kulla l-basṭ</span></dt>
-<dd>voir le callout dédié ci-dessus. <strong>Dit</strong> : le texte pose deux excès symétriques — l'avarice totale (la main fermée au point d'être comme enchaînée) et la prodigalité totale (la main entièrement ouverte, sans aucune retenue) — sans légiférer de mesure chiffrée entre les deux.</dd>
+<dd>voir l'encadré dédié ci-dessus. <strong>Dit</strong> : le texte pose deux excès symétriques — l'avarice totale (la main fermée au point d'être comme enchaînée) et la prodigalité totale (la main entièrement ouverte, sans aucune retenue) — sans légiférer de mesure chiffrée entre les deux.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">maḥsūrā</span></dt>
@@ -276,7 +276,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">khashyata imlāq</span></dt>
-<dd>voir le callout dédié ci-dessus. *Imlāq* : racine *m-l-q* (voir S6:151) — la pauvreté extrême, le dénuement.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Imlāq* : racine *m-l-q* (voir S6:151) — la pauvreté extrême, le dénuement.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khiṭʾan kabīrā</span></dt>
@@ -333,7 +333,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">waliyyihi ... sulṭānan ... lā yusrif</span></dt>
-<dd>voir le callout dédié ci-dessus. *Isrāf* (racine *s-r-f*) : l'excès, le dépassement de la juste mesure — distinct du *tabdhīr* (S17:26–27), qui vise spécifiquement la dispersion des biens.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Isrāf* (racine *s-r-f*) : l'excès, le dépassement de la juste mesure — distinct du *tabdhīr* (S17:26–27), qui vise spécifiquement la dispersion des biens.</dd>
 </div>
 </dl>
 </div>

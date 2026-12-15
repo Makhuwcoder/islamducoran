@@ -77,7 +77,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mā lakum min ilāhin ghayruhu</span></dt>
-<dd>formule de tawḥīd qui reviendra, identique, dans l'appel de chacun des quatre *rusul* suivants de ce Bloc (S7:65, S7:73, S7:85) — premier maillon d'une chaîne narrative volontairement répétitive, voir le callout d'ouverture.</dd>
+<dd>formule de tawḥīd qui reviendra, identique, dans l'appel de chacun des quatre *rusul* suivants de ce Bloc (S7:65, S7:73, S7:85) — premier maillon d'une chaîne narrative volontairement répétitive, voir l'encadré d'ouverture.</dd>
 </div>
 </dl>
 </div>
@@ -205,7 +205,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">akhāhum</span></dt>
-<dd>« leur frère » — désigne un lien d'appartenance au même peuple, non une parenté biologique ; formule reprise pour Ṣāliḥ (S7:73) et Shuʿayb (S7:85), absente pour Lūṭ (voir le callout d'ouverture du Bloc) et pour Nūḥ (dont le récit, ouvrant la série, use d'une construction propre, S7:59).</dd>
+<dd>« leur frère » — désigne un lien d'appartenance au même peuple, non une parenté biologique ; formule reprise pour Ṣāliḥ (S7:73) et Shuʿayb (S7:85), absente pour Lūṭ (voir l'encadré d'ouverture du Bloc) et pour Nūḥ (dont le récit, ouvrant la série, use d'une construction propre, S7:59).</dd>
 </div>
 </dl>
 </div>

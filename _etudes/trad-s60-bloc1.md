@@ -161,7 +161,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">illā qawla ibrāhīma li-abīhi … tabarraʾa minhu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbanā ʿalayka tawakkalnā wa-ilayka anabnā wa-ilayka l-maṣīr</span></dt>
@@ -230,7 +230,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lladhīna ʿādaytum minhum</span></dt>
-<dd>racine *ʿ-d-w*, même racine que *ʿaduww* (S60:1–2) et *al-ʿadāwa* (S60:4) de ce même Bloc — voir le callout ci-dessus.</dd>
+<dd>racine *ʿ-d-w*, même racine que *ʿaduww* (S60:1–2) et *al-ʿadāwa* (S60:4) de ce même Bloc — voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -312,7 +312,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-mtaḥinūhunna</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā hunna ḥillun lahum wa-lā hum yaḥillūna lahunna</span></dt>
@@ -389,7 +389,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-buhtānin yaftarīnahu bayna aydīhinna wa-arjulihinna</span></dt>
-<dd>voir le callout ci-dessus. *Buhtān*, la calomnie portée sans fondement ; *yaftarīnahu*, racine *f-r-y*, déjà établie dans ce corpus (« *ifk* », S37:149–153 et *passim*) : inventer de toutes pièces.</dd>
+<dd>voir l'encadré ci-dessus. *Buhtān*, la calomnie portée sans fondement ; *yaftarīnahu*, racine *f-r-y*, déjà établie dans ce corpus (« *ifk* », S37:149–153 et *passim*) : inventer de toutes pièces.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yaʿṣīnaka fī maʿrūfin</span></dt>
@@ -420,11 +420,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tatawallaw qawman ghaḑiba llāhu ʿalayhim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qad yaʾisū mina l-ākhirati</span></dt>
-<dd>racine *y-ʾ-s* : le désespoir, l'abandon de toute attente. **Dit** : le texte attribue ce désespoir, en première instance, au « peuple » visé par l'interdit lui-même — avant que la clôture n'introduise la comparaison débattue (voir le callout ci-dessus).</dd>
+<dd>racine *y-ʾ-s* : le désespoir, l'abandon de toute attente. **Dit** : le texte attribue ce désespoir, en première instance, au « peuple » visé par l'interdit lui-même — avant que la clôture n'introduise la comparaison débattue (voir l'encadré ci-dessus).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aṣḥābi l-qubūr</span></dt>

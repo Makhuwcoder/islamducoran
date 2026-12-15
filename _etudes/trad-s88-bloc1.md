@@ -50,7 +50,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="al-ghashiya-s88-1">
 <dt><span class="lex-trl">ḥadīthu l-ghāshiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -77,7 +77,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khashiatun-amilatun-nasibatun-s88-2">
 <dt><span class="lex-trl">khāshiʿatun … ʿāmilatun nāṣibatun</span></dt>
-<dd><em>Khāshiʿa</em>, racine <em>kh-sh-ʿ</em> : l'humilité, l'inclinaison soumise — ici d'un visage marqué par la contrainte, non d'une humilité volontaire. <em>ʿĀmila</em>, racine <em>ʿ-m-l</em> (travailler, agir), ici au sens d'un labeur incessant. <em>Nāṣiba</em> : voir le callout ci-dessus. <strong>Dit</strong> : le texte associe ce labeur à l'épuisement, sans qu'aucun fruit n'en soit mentionné — contraste implicite avec le labeur satisfait des visages opposés (S88:9, ce Bloc).</dd>
+<dd><em>Khāshiʿa</em>, racine <em>kh-sh-ʿ</em> : l'humilité, l'inclinaison soumise — ici d'un visage marqué par la contrainte, non d'une humilité volontaire. <em>ʿĀmila</em>, racine <em>ʿ-m-l</em> (travailler, agir), ici au sens d'un labeur incessant. <em>Nāṣiba</em> : voir l'encadré ci-dessus. <strong>Dit</strong> : le texte associe ce labeur à l'épuisement, sans qu'aucun fruit n'en soit mentionné — contraste implicite avec le labeur satisfait des visages opposés (S88:9, ce Bloc).</dd>
 </div>
 <div class="lex-entree" id="tasla-naran-hamiyatan-s88-4">
 <dt><span class="lex-trl">taṣlā nāran ḥāmiyah</span></dt>
@@ -89,7 +89,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="darii-s88-6">
 <dt><span class="lex-trl">illā min ḑarīʿ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yusminu-yughni-s88-7">
 <dt><span class="lex-trl">lā yusminu wa-lā yughnī min jūʿ</span></dt>
@@ -129,7 +129,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="laghiyatan-s88-11">
 <dt><span class="lex-trl">lā tasmaʿu fīhā lāghiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="aynun-jariyatun-s88-12">
 <dt><span class="lex-trl">fīhā ʿaynun jāriyah</span></dt>
@@ -177,7 +177,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="nusibat-s88-19">
 <dt><span class="lex-trl">ilā l-jibāli kayfa nuṣibat</span></dt>
-<dd>voir le callout de méthode en tête de ce Bloc pour la racine <em>n-ṣ-b</em>. <strong>Point de cohérence</strong> : l'idée d'un dressement ferme rejoint, sans s'y fondre, celle des montagnes « fermement ancrées » (<em>rawāsī</em>, racine distincte <em>r-s-y</em>) extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré de méthode en tête de ce Bloc pour la racine <em>n-ṣ-b</em>. <strong>Point de cohérence</strong> : l'idée d'un dressement ferme rejoint, sans s'y fondre, celle des montagnes « fermement ancrées » (<em>rawāsī</em>, racine distincte <em>r-s-y</em>) extensivement établie dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="sutihat-s88-20">
 <dt><span class="lex-trl">ilā l-arḑi kayfa suṭiḥat</span></dt>
@@ -209,7 +209,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="musaytir-s88-22">
 <dt><span class="lex-trl">lasta ʿalayhim bi-muṣayṭir</span></dt>
-<dd>voir le callout ci-dessus. Racine quadrilitère <em>s-y-ṭ-r</em> (dominer, exercer une maîtrise absolue et contraignante) ; la graphie avec <em>ṣād</em> (ص) reflète, comme déjà noté dans ce corpus (S52:37), une assimilation emphatique au contact du <em>ṭāʾ</em> qui suit.</dd>
+<dd>voir l'encadré ci-dessus. Racine quadrilitère <em>s-y-ṭ-r</em> (dominer, exercer une maîtrise absolue et contraignante) ; la graphie avec <em>ṣād</em> (ص) reflète, comme déjà noté dans ce corpus (S52:37), une assimilation emphatique au contact du <em>ṭāʾ</em> qui suit.</dd>
 </div>
 </dl>
 </div>
@@ -237,7 +237,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="al-adhab-al-akbar-s88-24">
 <dt><span class="lex-trl">yuʿadhdhibuhu llāhu l-ʿadhāba l-akbar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -265,7 +265,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hisabahum-s88-26">
 <dt><span class="lex-trl">thumma inna ʿalaynā ḥisābahum</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>ḥ-s-b</em> (le compte, le calcul du jugement), extensivement établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>ḥ-s-b</em> (le compte, le calcul du jugement), extensivement établie dans ce corpus.</dd>
 </div>
 </dl>
 </div>

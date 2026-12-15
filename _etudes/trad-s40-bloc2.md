@@ -159,7 +159,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="daqwatun-s40-43">
 <dt><span class="lex-trl">laysa lahu daʿwatun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="maraddana-s40-43">
 <dt><span class="lex-trl">maraddanā ila llāh</span></dt>
@@ -199,7 +199,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ghuduwwan-ashiyyan-s40-46">
 <dt><span class="lex-trl">ghuduwwan wa-ʿashiyyan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -227,7 +227,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="mughnuna-s40-47">
 <dt><span class="lex-trl">mughnūna ʿannā naṣīban</span></dt>
-<dd>voir le callout ci-dessus. Racine *gh-n-y*, forme IV : être de quelque utilité, suffire à écarter un mal — sens distinct de *al-Ghaniyy* (l'autosuffisance d'Allaah), même racine, sujet grammatical différent.</dd>
+<dd>voir l'encadré ci-dessus. Racine *gh-n-y*, forme IV : être de quelque utilité, suffire à écarter un mal — sens distinct de *al-Ghaniyy* (l'autosuffisance d'Allaah), même racine, sujet grammatical différent.</dd>
 </div>
 <div class="lex-entree" id="hakama-s40-48">
 <dt><span class="lex-trl">qad ḥakama bayna l-ʿibād</span></dt>
@@ -255,7 +255,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khazana-s40-49">
 <dt><span class="lex-trl">li-khazanati jahannam</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fa-dau-s40-50">
 <dt><span class="lex-trl">qālū fa-dʿū wa-mā duʿāʾu l-kāfirīna illā fī ḑalāl</span></dt>
@@ -333,7 +333,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="dhanbika-s40-55">
 <dt><span class="lex-trl">wa-staghfir li-dhanbika</span></dt>
-<dd>voir le callout ci-dessus. *Dhanb*, même racine que *ghāfiri dh-dhanbi* (S40:3, Bloc I) : la faute qui est retenue sous ce même mot d'un bout à l'autre du Bloc.</dd>
+<dd>voir l'encadré ci-dessus. *Dhanb*, même racine que *ghāfiri dh-dhanbi* (S40:3, Bloc I) : la faute qui est retenue sous ce même mot d'un bout à l'autre du Bloc.</dd>
 </div>
 <div class="lex-entree" id="ashiyy-ibkar-s40-55">
 <dt><span class="lex-trl">bi-l-ʿashiyyi wa-l-ibkār</span></dt>
@@ -439,7 +439,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="duuni-astajib-s40-60">
 <dt><span class="lex-trl">dʿūnī astajib lakum</span></dt>
-<dd>voir le callout ci-dessus. Racine *j-w-b*, forme X (*istajāba*) : répondre pleinement à un appel.</dd>
+<dd>voir l'encadré ci-dessus. Racine *j-w-b*, forme X (*istajāba*) : répondre pleinement à un appel.</dd>
 </div>
 <div class="lex-entree" id="dakhirin-s40-60">
 <dt><span class="lex-trl">dākhirīn</span></dt>

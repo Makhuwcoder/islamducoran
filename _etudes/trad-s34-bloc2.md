@@ -638,7 +638,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="samiun-qarib-s34">
 <dt><span class="lex-trl">samīʿun qarīb</span></dt>
-<dd>*Samīʿ*, conservé en translittération comme l'ensemble des noms de ce type. *Qarīb* : voir le callout ci-dessus.</dd>
+<dd>*Samīʿ*, conservé en translittération comme l'ensemble des noms de ce type. *Qarīb* : voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -693,7 +693,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tanawush-s34">
 <dt><span class="lex-trl">at-tanāwush</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="makan-baid-s34">
 <dt><span class="lex-trl">min makānin baʿīd</span></dt>

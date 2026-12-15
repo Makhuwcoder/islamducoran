@@ -136,7 +136,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="alimat-nafsun-ahdarat-s81-14">
 <dt><span class="lex-trl">ʿalimat nafsun mā aḥḑarat</span></dt>
-<dd>voir le callout de méthode en tête de la première section de ce Bloc : ce verset est l'apodose de l'ensemble des treize propositions en <em>idhā</em> qui précèdent (S81:1–13). Racine <em>ḥ-ḑ-r</em> (rendre présent, apporter, produire) : chaque âme, indéfinie (<em>nafsun</em>, sans article), prendra connaissance de ce qu'elle a elle-même apporté avec elle — <strong>non-dit</strong> : ce seul verset ne précise pas la nature de ce qui est ainsi « présenté » (actes, intentions, ou les deux), au-delà de l'affirmation que l'âme en prendra pleinement connaissance.</dd>
+<dd>voir l'encadré de méthode en tête de la première section de ce Bloc : ce verset est l'apodose de l'ensemble des treize propositions en <em>idhā</em> qui précèdent (S81:1–13). Racine <em>ḥ-ḑ-r</em> (rendre présent, apporter, produire) : chaque âme, indéfinie (<em>nafsun</em>, sans article), prendra connaissance de ce qu'elle a elle-même apporté avec elle — <strong>non-dit</strong> : ce seul verset ne précise pas la nature de ce qui est ainsi « présenté » (actes, intentions, ou les deux), au-delà de l'affirmation que l'âme en prendra pleinement connaissance.</dd>
 </div>
 </dl>
 </div>
@@ -160,11 +160,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-uqsimu-khunnas-s81-15">
 <dt><span class="lex-trl">fa-lā uqsimu bi-l-khunnas</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jawari-kunnas-s81-16">
 <dt><span class="lex-trl">al-jawāri l-kunnas</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="asasa-s81-17">
 <dt><span class="lex-trl">wa l-layli idhā ʿasʿas</span></dt>
@@ -196,15 +196,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rasul-karim-s81-19">
 <dt><span class="lex-trl">la-qawlu rasūlin karīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dhi-quwwatin-makin-s81-20">
 <dt><span class="lex-trl">dhī quwwatin ʿinda dhī l-ʿarshi makīn</span></dt>
-<dd>voir le callout ci-dessus. <em>Dhī l-ʿarsh</em> : précédent établi dans ce corpus (S17:42 : « <em>ilā dhī l-ʿarshi sabīlā</em> », rendu « vers Ce qui détient le ʿArsh ») — le terme <em>ʿArsh</em> lui-même, conformément à la méthode constante de ce corpus (S7:54, S10:3, S11:7, S13:2), est conservé en translittération plutôt que rendu par « Trône », afin d'écarter toute image de siège ou de lieu.</dd>
+<dd>voir l'encadré ci-dessus. <em>Dhī l-ʿarsh</em> : précédent établi dans ce corpus (S17:42 : « <em>ilā dhī l-ʿarshi sabīlā</em> », rendu « vers Ce qui détient le ʿArsh ») — le terme <em>ʿArsh</em> lui-même, conformément à la méthode constante de ce corpus (S7:54, S10:3, S11:7, S13:2), est conservé en translittération plutôt que rendu par « Trône », afin d'écarter toute image de siège ou de lieu.</dd>
 </div>
 <div class="lex-entree" id="mutaan-thamma-amin-s81-21">
 <dt><span class="lex-trl">muṭāʿin thamma amīn</span></dt>
-<dd>voir le callout ci-dessus. <em>Muṭāʿ</em>, racine <em>ṭ-w-ʿ</em>, participe passif (« obéi ») : ce seul mot pose que cet envoyé reçoit obéissance d'autres que lui — <strong>non-dit</strong> : le texte ne nomme pas de qui cette obéissance est reçue.</dd>
+<dd>voir l'encadré ci-dessus. <em>Muṭāʿ</em>, racine <em>ṭ-w-ʿ</em>, participe passif (« obéi ») : ce seul mot pose que cet envoyé reçoit obéissance d'autres que lui — <strong>non-dit</strong> : le texte ne nomme pas de qui cette obéissance est reçue.</dd>
 </div>
 </dl>
 </div>
@@ -273,7 +273,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ma-tashauna-s81-29">
 <dt><span class="lex-trl">wa mā tashāʾūna illā an yashāʾa llāhu rabbu l-ʿālamīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

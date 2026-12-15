@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ahl-bayt-s33">
 <dt><span class="lex-trl">ahla l-bayti … yuṭahhirakum</span></dt>
-<dd>voir le callout ci-dessus pour le point de méthode. *Ṭahāra*, racine *ṭ-h-r*, déjà rencontrée (*mā zakā … yuzakkī*, racine distincte, S24:21, pour la purification morale ; voir aussi l'étude dédiée sur la *zakāt*) : ici, la construction emphatique *yuṭahhirakum taṭhīrā* (verbe + nom d'action de même racine) insiste sur le caractère total de cette purification.</dd>
+<dd>voir l'encadré ci-dessus pour le point de méthode. *Ṭahāra*, racine *ṭ-h-r*, déjà rencontrée (*mā zakā … yuzakkī*, racine distincte, S24:21, pour la purification morale ; voir aussi l'étude dédiée sur la *zakāt*) : ici, la construction emphatique *yuṭahhirakum taṭhīrā* (verbe + nom d'action de même racine) insiste sur le caractère total de cette purification.</dd>
 </div>
 </dl></div>
 
@@ -411,7 +411,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree" id="zayd-s33">
 <dt><span class="lex-trl">zaydun</span></dt>
-<dd>nom propre, conservé en translittération conformément à l'usage constant pour l'ensemble des noms de personnes. Voir le callout ci-dessus : seule identité nommée par ce verset.</dd>
+<dd>nom propre, conservé en translittération conformément à l'usage constant pour l'ensemble des noms de personnes. Voir l'encadré ci-dessus : seule identité nommée par ce verset.</dd>
 </div>
 <div class="lex-entree" id="watar-s33">
 <dt><span class="lex-trl">qaḑā … waṭaran</span></dt>
@@ -492,7 +492,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">khātama n-nabiyyīna</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl></div>
 
@@ -542,7 +542,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yuṣallī ʿalaykum wa-malāʾikatuhu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mina ẕ-ẕulumāti ila n-nūri</span></dt>
@@ -627,7 +627,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tawakkal ʿala llāhi … wakīlā</span></dt>
-<dd>voir le callout ci-dessus : reprise mot pour mot de la clôture de S33:3 (Bloc I).</dd>
+<dd>voir l'encadré ci-dessus : reprise mot pour mot de la clôture de S33:3 (Bloc I).</dd>
 </div>
 </dl></div>
 

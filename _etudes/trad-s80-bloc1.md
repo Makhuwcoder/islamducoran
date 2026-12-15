@@ -56,7 +56,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="an-jaahu-s80-2">
 <dt><span class="lex-trl">an jāʾahu l-aʿmā</span></dt>
-<dd><em>An</em> causal : « du fait que, parce que ». <em>Al-aʿmā</em> : l'aveugle — précédent établi dans ce corpus pour cette même racine (<em>mā yastawi l-aʿmā wa-l-baṣīr</em>, S40:58). Voir le callout ci-dessus pour le non-dit sur les deux identités en jeu dans ce verset.</dd>
+<dd><em>An</em> causal : « du fait que, parce que ». <em>Al-aʿmā</em> : l'aveugle — précédent établi dans ce corpus pour cette même racine (<em>mā yastawi l-aʿmā wa-l-baṣīr</em>, S40:58). Voir l'encadré ci-dessus pour le non-dit sur les deux identités en jeu dans ce verset.</dd>
 </div>
 </dl>
 </div>
@@ -175,7 +175,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="safara-s80-15">
 <dt><span class="lex-trl">bi-aydī safarah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="kiramin-bararatin-s80-16">
 <dt><span class="lex-trl">kirāmin bararah</span></dt>
@@ -228,7 +228,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nutfa-qaddarahu-s80-19">
 <dt><span class="lex-trl">min nuṭfatin khalaqahu fa-qaddarah</span></dt>
-<dd><em>Nuṭfa</em> : précédent établi dans ce corpus (<em>nuṭfa amshāj</em>, S76:2). Voir le callout ci-dessus pour <em>qaddarahu</em>.</dd>
+<dd><em>Nuṭfa</em> : précédent établi dans ce corpus (<em>nuṭfa amshāj</em>, S76:2). Voir l'encadré ci-dessus pour <em>qaddarahu</em>.</dd>
 </div>
 <div class="lex-entree" id="yassarahu-s80-20">
 <dt><span class="lex-trl">thumma s-sabīla yassarah</span></dt>

@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I — ouverture de la Sourate 13.** Six ensembles. D'abord l'exorde — les lettres séparées *Alif-Lām-Mīm-Rāʾ*, la *rubūbiyya* d'Allaah sur les cieux et la terre, l'*istiwāʾ* sur le *ʿArsh*, et les signes de la terre étendue, des couples et des palmiers d'une même souche (S13:1–4). Puis l'étonnement rejeté devant le déni de la résurrection, les entraves des *kāfirūn*, le châtiment déjà passé sur d'autres peuples, et le rappel que le *nabī* n'est qu'un avertisseur (S13:5–7). Puis la science exhaustive d'Allaah — ce que porte chaque femelle, ce que les matrices retranchent ou ajoutent —, refermée sur *al-Kabīr*, *al-Mutaʿāl* (S13:8–9). Puis l'égalité, devant cette science, de qui dissimule ou déclare sa parole, les *muʿaqqibāt* qui préservent chaque personne par l'ordre d'Allaah, et le principe du changement qui commence par l'intérieur d'un peuple (S13:10–11). Puis l'éclair montré entre crainte et espoir, le tonnerre et les *malāʾika* qui glorifient par crainte de Lui, et la parabole de celui qui tend ses mains vers l'eau sans jamais l'atteindre (S13:12–14). Enfin la prosternation universelle — jusqu'aux ombres —, l'appel rhétorique à l'unicité opposant l'aveugle au voyant, et la double parabole de l'écume emportée et du bien qui demeure (S13:15–18).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — trois points appelant une vigilance particulière.** *(1) S13:2, istiwāʾ ʿalā l-ʿarsh* : même formule que S7:54 (où elle est analysée en détail) et S10:3 ; ce Bloc applique la même lecture idiomatique de pleine possession d'un pouvoir, non spatiale, sans reprendre l'argumentation complète. *(2) S13:9, al-Mutaʿāl* : ce nom appartient à la même racine (*ʿ-l-w*) que *taʿālā* (rendu « transcende », S6:100 et *passim*) et que *al-Aʿlā*, conservé en arabe pour écarter toute connotation de lieu ou de hauteur spatiale à propos d'Allaah. Voir le callout dédié à l'endroit même du verset. *(3) S13:11, muʿaqqibāt* : verset pivot sur l'identité de ces « relayeurs » qui préservent chaque personne par l'ordre d'Allaah, et sur le principe du changement intérieur d'un peuple — voir le callout dédié.
+**Avertissement de méthode — trois points appelant une vigilance particulière.** *(1) S13:2, istiwāʾ ʿalā l-ʿarsh* : même formule que S7:54 (où elle est analysée en détail) et S10:3 ; ce Bloc applique la même lecture idiomatique de pleine possession d'un pouvoir, non spatiale, sans reprendre l'argumentation complète. *(2) S13:9, al-Mutaʿāl* : ce nom appartient à la même racine (*ʿ-l-w*) que *taʿālā* (rendu « transcende », S6:100 et *passim*) et que *al-Aʿlā*, conservé en arabe pour écarter toute connotation de lieu ou de hauteur spatiale à propos d'Allaah. Voir l'encadré dédié à l'endroit même du verset. *(3) S13:11, muʿaqqibāt* : verset pivot sur l'identité de ces « relayeurs » qui préservent chaque personne par l'ordre d'Allaah, et sur le principe du changement intérieur d'un peuple — voir l'encadré dédié.
 
 {:.callout .callout--pivot}
 **Note de méthode — « Ce qui » pour Allaah.** Pour Allaah, l'expression « Celui qui » est remplacée par « Ce qui » — un neutre absolu qu'en français seule la locution « ce qui »/« ce que » peut porter, un pronom comme « celui » désignant grammaticalement une personne. Ce Bloc l'applique dès S13:2 (*Allāhu lladhī rafaʿa* → « Allaah est Ce qui a élevé »). Le pronom ordinaire « Il » reste employé normalement pour les verbes dont Allaah est simplement sujet.
@@ -91,7 +91,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-ghayri ʿamadin tarawnahā</span></dt>
-<dd>voir le callout dédié ci-dessus. *ʿAmad*, pluriel de *ʿimād* : le pilier, le support qui tient une structure élevée.</dd>
+<dd>voir l'encadré dédié ci-dessus. *ʿAmad*, pluriel de *ʿimād* : le pilier, le support qui tient une structure élevée.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">thumma-stawā ʿalā l-ʿarsh</span></dt>
@@ -307,11 +307,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Kabīr</span></dt>
-<dd>racine *k-b-r* : la grandeur qui dépasse toute mesure comparable. Conservé en translittération, par cohérence avec *al-Mutaʿāl* qui le suit immédiatement dans ce même verset (voir le callout dédié ci-dessus).</dd>
+<dd>racine *k-b-r* : la grandeur qui dépasse toute mesure comparable. Conservé en translittération, par cohérence avec *al-Mutaʿāl* qui le suit immédiatement dans ce même verset (voir l'encadré dédié ci-dessus).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Mutaʿāl</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -366,7 +366,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">muʿaqqibātun … min amri llāh</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yughayyiru mā bi-qawmin ḥattā yughayyirū mā bi-anfusihim</span></dt>
@@ -441,7 +441,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">shadīdu l-miḥāl</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -518,7 +518,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Wāḥid, al-Qahhār</span></dt>
-<dd>même traitement qu'en S12:39 (voir le callout qui y est posé) : *al-Wāḥid* rendu par « l'Unique », *al-Qahhār* conservé en translittération.</dd>
+<dd>même traitement qu'en S12:39 (voir l'encadré qui y est posé) : *al-Wāḥid* rendu par « l'Unique », *al-Qahhār* conservé en translittération.</dd>
 </div>
 </dl>
 </div>

@@ -94,7 +94,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ilayhi-masir-s40">
 <dt><span class="lex-trl">lā ilāha illā huwa ilayhi l-maṣīr</span></dt>
-<dd>voir le callout ci-dessus. *Al-maṣīr*, racine *ṣ-y-r* : le point où une chose en vient à aboutir — précédent extensivement établi.</dd>
+<dd>voir l'encadré ci-dessus. *Al-maṣīr*, racine *ṣ-y-r* : le point où une chose en vient à aboutir — précédent extensivement établi.</dd>
 </div>
 </dl>
 </div>
@@ -176,7 +176,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yaḥmilūna l-ʿarsha wa-man ḥawlahu</span></dt>
-<dd>voir le callout ci-dessus. **Non-dit** : l'identité de « ceux qui portent » et de « ceux qui sont autour » n'est pas nommée *malāʾika* par ce seul verset — l'identification aux *malāʾika*, que d'autres passages coraniques permettent par cohérence (voir S69:17), est une inférence, non une affirmation de ce seul verset.</dd>
+<dd>voir l'encadré ci-dessus. **Non-dit** : l'identité de « ceux qui portent » et de « ceux qui sont autour » n'est pas nommée *malāʾika* par ce seul verset — l'identification aux *malāʾika*, que d'autres passages coraniques permettent par cohérence (voir S69:17), est une inférence, non une affirmation de ce seul verset.</dd>
 </div>
 <div class="lex-entree" id="wasiat-s40">
 <dt><span class="lex-trl">rabbanā wasiʿta kulla shayʾin raḥmatan wa-ʿilman</span></dt>
@@ -239,7 +239,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="maqt-s40">
 <dt><span class="lex-trl">la-maqtu llāhi akbaru min maqtikum anfusakum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -321,7 +321,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rafi-darajat-s40">
 <dt><span class="lex-trl">rafīʿu d-darajāti</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">dhū l-ʿarshi</span></dt>
@@ -329,7 +329,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="yulqi-ruh-s40">
 <dt><span class="lex-trl">yulqī r-rūḥa min amrihi ʿalā man yashāʾu min ʿibādihi</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yawm-talaq-s40">
 <dt><span class="lex-trl">yawma t-talāqi</span></dt>
@@ -417,7 +417,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khainat-ayun-s40">
 <dt><span class="lex-trl">khāʾinata l-aʿyuni</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-tukhfi-sudur-s40">
 <dt><span class="lex-trl">mā tukhfi ṣ-ṣudūr</span></dt>
@@ -539,7 +539,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yaktumu-imanahu-s40">
 <dt><span class="lex-trl">yaktumu īmānahu</span></dt>
-<dd>voir le callout ci-dessus. Racine *k-t-m* : cacher, retenir sans dévoiler — première occurrence développée de cette racine appliquée à la dissimulation de la foi elle-même.</dd>
+<dd>voir l'encadré ci-dessus. Racine *k-t-m* : cacher, retenir sans dévoiler — première occurrence développée de cette racine appliquée à la dissimulation de la foi elle-même.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-in yaku kādhiban fa-ʿalayhi kadhibuhu wa-in yaku ṣādiqan yuṣibkum baʿḑu lladhī yaʿidukum</span></dt>

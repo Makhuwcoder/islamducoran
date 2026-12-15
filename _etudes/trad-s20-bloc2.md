@@ -266,11 +266,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">maḥabbatan minnī</span></dt>
-<dd>voir le callout de méthode ci-dessus. Racine *ḥ-b-b*, rendue par « honneur ».</dd>
+<dd>voir l'encadré de méthode ci-dessus. Racine *ḥ-b-b*, rendue par « honneur ».</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿalā ʿaynī</span></dt>
-<dd>voir le callout de méthode ci-dessus. Terme conservé en translittération, comme *bi-aʿyuninā* (S11:37).</dd>
+<dd>voir l'encadré de méthode ci-dessus. Terme conservé en translittération, comme *bi-aʿyuninā* (S11:37).</dd>
 </div>
 </dl>
 </div>

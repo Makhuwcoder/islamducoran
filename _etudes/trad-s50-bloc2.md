@@ -38,7 +38,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Ordre de jeter en Jahannam tout dénégateur obstiné · S50:24–26
 
 {:.callout .callout--pivot}
-**Non-dit — destinataires de l'impératif duel *alqiyā*.** Voir le callout d'avertissement ci-dessus (premier point).
+**Non-dit — destinataires de l'impératif duel *alqiyā*.** Voir l'encadré d'avertissement ci-dessus (premier point).
 
 {% include verset.html
    ref="S.50:24-26"
@@ -52,7 +52,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">alqiyā</span></dt>
-<dd>racine *l-q-y*, impératif duel — « jetez, vous deux ». Voir le callout ci-dessus pour le non-dit sur les destinataires. Même racine qu'*alqā s-samʿ* (v.37 de ce Bloc, « prêter l'oreille ») : deux emplois idiomatiques distincts d'une même racine, non fusionnés.</dd>
+<dd>racine *l-q-y*, impératif duel — « jetez, vous deux ». Voir l'encadré ci-dessus pour le non-dit sur les destinataires. Même racine qu'*alqā s-samʿ* (v.37 de ce Bloc, « prêter l'oreille ») : deux emplois idiomatiques distincts d'une même racine, non fusionnés.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kaffārin ʿanīdin</span></dt>
@@ -82,7 +82,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Le compagnon (qarīnuhu) se défend — nulle dispute, la Parole ne change pas · S50:27–29
 
 {:.callout .callout--pivot}
-**Point de résolution partielle, non certaine — identité du *qarīnuhu*.** Voir le callout d'avertissement ci-dessus (second point) pour l'articulation avec le *qarīnuhu* du v.23 (Bloc I) et les précédents déjà établis (shayṭān-*qarīn*, S43:36–38, Bloc II ; *qarīn* humain dénégateur, S37:51).
+**Point de résolution partielle, non certaine — identité du *qarīnuhu*.** Voir l'encadré d'avertissement ci-dessus (second point) pour l'articulation avec le *qarīnuhu* du v.23 (Bloc I) et les précédents déjà établis (shayṭān-*qarīn*, S43:36–38, Bloc II ; *qarīn* humain dénégateur, S37:51).
 
 {% include verset.html
    ref="S.50:27-29"
@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qarīnuhu … mā aṭghaytuhu</span></dt>
-<dd>voir le callout ci-dessus. *Aṭghaytuhu*, racine *ṭ-gh-y* (même racine que *ṭāghūt*, évité par ailleurs), forme IV causative : « je l'ai poussé à l'excès/à outrepasser la limite » — niée ici par le compagnon qui rejette la responsabilité de l'égarement sur celui qu'il accompagnait.</dd>
+<dd>voir l'encadré ci-dessus. *Aṭghaytuhu*, racine *ṭ-gh-y* (même racine que *ṭāghūt*, évité par ailleurs), forme IV causative : « je l'ai poussé à l'excès/à outrepasser la limite » — niée ici par le compagnon qui rejette la responsabilité de l'égarement sur celui qu'il accompagnait.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā takhtaṣimū</span></dt>
@@ -250,7 +250,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā massanā min lughūb</span></dt>
-<dd>voir le callout ci-dessus. Racine *l-gh-b* : la fatigue consécutive à un effort — hapax coranique sous cette forme. **Dit** : le texte lui-même écarte explicitement toute lecture de la création comme un effort ayant coûté à Allaah.</dd>
+<dd>voir l'encadré ci-dessus. Racine *l-gh-b* : la fatigue consécutive à un effort — hapax coranique sous cette forme. **Dit** : le texte lui-même écarte explicitement toute lecture de la création comme un effort ayant coûté à Allaah.</dd>
 </div>
 </dl>
 </div>
@@ -282,7 +282,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qabla ṭulūʿi sh-shamsi wa-qabla l-ghurūb … wa-mina l-layli … wa-adbāra s-sujūd</span></dt>
-<dd>voir le callout ci-dessus. *Adbāra*, racine *d-b-r* : ce qui suit, les moments qui viennent après — ici appliqué aux prosternations (*sujūd*, racine *s-j-d*, le geste de prosternation lui-même).</dd>
+<dd>voir l'encadré ci-dessus. *Adbāra*, racine *d-b-r* : ce qui suit, les moments qui viennent après — ici appliqué aux prosternations (*sujūd*, racine *s-j-d*, le geste de prosternation lui-même).</dd>
 </div>
 </dl>
 </div>
@@ -306,7 +306,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-munādi … min makānin qarīb</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aṣ-ṣayḥata bi-l-ḥaqq</span></dt>

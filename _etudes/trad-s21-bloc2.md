@@ -65,7 +65,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ratqan … fataqnāhumā</span></dt>
-<dd>voir le callout dédié ci-dessus. Ces deux racines sont distinctes de *khalaqa* (façonner selon une mesure), *faṭara* (faire exister par une ouverture originelle) et *anshaʾa* (faire naître) — et distinctes aussi de *falaqa* (fendre un grain clos de l'intérieur pour en faire sortir la pousse) : *fataqa* suppose deux entités déjà distinctes qui étaient jointes puis séparées, non une chose unique qui s'ouvre de l'intérieur.</dd>
+<dd>voir l'encadré dédié ci-dessus. Ces deux racines sont distinctes de *khalaqa* (façonner selon une mesure), *faṭara* (faire exister par une ouverture originelle) et *anshaʾa* (faire naître) — et distinctes aussi de *falaqa* (fendre un grain clos de l'intérieur pour en faire sortir la pousse) : *fataqa* suppose deux entités déjà distinctes qui étaient jointes puis séparées, non une chose unique qui s'ouvre de l'intérieur.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jaʿalnā mina l-māʾi kulla shayʾin ḥayyin</span></dt>

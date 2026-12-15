@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Qāf</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-majīd</span></dt>
@@ -191,7 +191,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">māʾan mubārakan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-nakhla bāsiqātin</span></dt>
@@ -227,19 +227,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aṣḥābu r-rassi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ikhwānu lūṭin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aṣḥābu l-aykati</span></dt>
-<dd>voir le callout ci-dessus. Racine *ʾ-y-k* : le bosquet, l'enchevêtrement d'arbres touffus.</dd>
+<dd>voir l'encadré ci-dessus. Racine *ʾ-y-k* : le bosquet, l'enchevêtrement d'arbres touffus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qawmu tubbaʿin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ḥaqqa waʿīd</span></dt>
@@ -296,7 +296,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aqrabu ilayhi min ḥabli l-warīd</span></dt>
-<dd>voir le callout ci-dessus. *Ḥabl al-warīd* : la veine jugulaire, terme anatomique précis — aucune portée au-delà de l'image de proximité qu'il sert à exprimer.</dd>
+<dd>voir l'encadré ci-dessus. *Ḥabl al-warīd* : la veine jugulaire, terme anatomique précis — aucune portée au-delà de l'image de proximité qu'il sert à exprimer.</dd>
 </div>
 </dl>
 </div>
@@ -320,7 +320,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-mutalaqqiyāni</span></dt>
-<dd>voir le callout ci-dessus. Racine *l-q-y*, forme VI (réciproque/intensive) : recevoir activement, consigner ce qui vient. Hapax coranique sous cette forme duelle.</dd>
+<dd>voir l'encadré ci-dessus. Racine *l-q-y*, forme VI (réciproque/intensive) : recevoir activement, consigner ce qui vient. Hapax coranique sous cette forme duelle.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā yalfiẕu min qawlin</span></dt>
@@ -381,7 +381,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">sāʾiqun wa-shahīd</span></dt>
-<dd>voir le callout ci-dessus. *Sāʾiq*, racine *s-w-q* : qui pousse, qui mène en avant. *Shahīd*, racine *sh-h-d* : qui témoigne, qui atteste de ce qu'il a constaté — précédent extensivement établi.</dd>
+<dd>voir l'encadré ci-dessus. *Sāʾiq*, racine *s-w-q* : qui pousse, qui mène en avant. *Shahīd*, racine *sh-h-d* : qui témoigne, qui atteste de ce qu'il a constaté — précédent extensivement établi.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kashafnā ʿanka ghiṭāʾaka</span></dt>
@@ -389,7 +389,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qarīnuhu … ʿatīd</span></dt>
-<dd>voir le callout ci-dessus. *Qarīn*, racine *q-r-n* : le compagnon étroitement associé, attaché à quelqu'un.</dd>
+<dd>voir l'encadré ci-dessus. *Qarīn*, racine *q-r-n* : le compagnon étroitement associé, attaché à quelqu'un.</dd>
 </div>
 </dl>
 </div>

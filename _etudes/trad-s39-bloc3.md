@@ -68,7 +68,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="dhunub-jamian-s39-53">
 <dt><span class="lex-trl">yaghfiru dh-dhunūba jamīʿan</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>gh-f-r</em>, extensivement établie (<em>al-Ghafūr</em>, S39:5, Bloc I).</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>gh-f-r</em>, extensivement établie (<em>al-Ghafūr</em>, S39:5, Bloc I).</dd>
 </div>
 </dl>
 </div>
@@ -127,7 +127,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="farrattu-janb-s39-56">
 <dt><span class="lex-trl">mā farraṭtu fī janbi llāhi</span></dt>
-<dd>voir le callout ci-dessus pour <em>janb</em>. Racine <em>f-r-ṭ</em>, même racine qu'en S6:31/38 : la négligence, le manquement à accomplir ce qui devait l'être.</dd>
+<dd>voir l'encadré ci-dessus pour <em>janb</em>. Racine <em>f-r-ṭ</em>, même racine qu'en S6:31/38 : la négligence, le manquement à accomplir ce qui devait l'être.</dd>
 </div>
 <div class="lex-entree" id="sakhirin-s39-56">
 <dt><span class="lex-trl">la-mina s-sākhirīn</span></dt>
@@ -224,7 +224,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kadhabu-ala-s39-60">
 <dt><span class="lex-trl">kadhabū ʿala llāhi</span></dt>
-<dd>même racine <em>k-dh-b</em> et même construction *kadhaba ʿalā* qu'en S39:32 (Bloc II, ce Bloc) — voir le callout déjà posé à cet endroit sur cette famille de formules.</dd>
+<dd>même racine <em>k-dh-b</em> et même construction *kadhaba ʿalā* qu'en S39:32 (Bloc II, ce Bloc) — voir l'encadré déjà posé à cet endroit sur cette famille de formules.</dd>
 </div>
 <div class="lex-entree" id="muswaddatun-s39-60">
 <dt><span class="lex-trl">wujūhuhum muswaddatun</span></dt>
@@ -358,15 +358,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ma-qadaru-s39-67">
 <dt><span class="lex-trl">mā qadarū llāha ḥaqqa qadrihi</span></dt>
-<dd><strong>Précédent exact</strong>, mot pour mot, déjà établi (S6:91). Voir le callout ci-dessus pour la variation de contexte entre les deux occurrences.</dd>
+<dd><strong>Précédent exact</strong>, mot pour mot, déjà établi (S6:91). Voir l'encadré ci-dessus pour la variation de contexte entre les deux occurrences.</dd>
 </div>
 <div class="lex-entree" id="qabda-s39-67">
 <dt><span class="lex-trl">qabḑatuhu … maṭwiyyātun bi-yamīnihi</span></dt>
-<dd>voir l'avertissement de méthode en tête de Bloc et le callout ci-dessus. Racine <em>q-b-ḑ</em> (Ibn Fāris, <em>Maqāyīs al-Lugha</em> : saisir, refermer la main sur une chose, la tenir entièrement) et racine <em>ṭ-w-y</em> (plier, réduire par repli sur soi-même — première occurrence développée de cette racine). <strong>Dit</strong> : le texte affirme une disposition totale et sans reste sur la terre et sur les cieux ; <strong>non-dit</strong> : aucune modalité, aucune forme n'est précisée au-delà de cette affirmation.</dd>
+<dd>voir l'avertissement de méthode en tête de Bloc et l'encadré ci-dessus. Racine <em>q-b-ḑ</em> (Ibn Fāris, <em>Maqāyīs al-Lugha</em> : saisir, refermer la main sur une chose, la tenir entièrement) et racine <em>ṭ-w-y</em> (plier, réduire par repli sur soi-même — première occurrence développée de cette racine). <strong>Dit</strong> : le texte affirme une disposition totale et sans reste sur la terre et sur les cieux ; <strong>non-dit</strong> : aucune modalité, aucune forme n'est précisée au-delà de cette affirmation.</dd>
 </div>
 <div class="lex-entree" id="subhanahu-taala-s39-67">
 <dt><span class="lex-trl">subḥānahu wa-taʿālā ʿammā yushrikūn</span></dt>
-<dd>voir le callout ci-dessus pour le rendu de <em>taʿālā</em>, conforme au précédent déjà établi (S2:32, S16:1, S17:43).</dd>
+<dd>voir l'encadré ci-dessus pour le rendu de <em>taʿālā</em>, conforme au précédent déjà établi (S2:32, S16:1, S17:43).</dd>
 </div>
 </dl>
 </div>
@@ -392,7 +392,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fasaiqa-s39-68">
 <dt><span class="lex-trl">fa-ṣaʿiqa … illā man shāʾa llāhu</span></dt>
-<dd>voir le callout ci-dessus. <strong>Non-dit</strong> : ce seul verset ne nomme pas l'identité de ceux que vise l'exception — ce Bloc n'importe aucune liste pour la combler, conformément au traitement déjà réservé à cette même exception en S27:87.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Non-dit</strong> : ce seul verset ne nomme pas l'identité de ceux que vise l'exception — ce Bloc n'importe aucune liste pour la combler, conformément au traitement déjà réservé à cette même exception en S27:87.</dd>
 </div>
 <div class="lex-entree" id="qiyamun-yanziurun-s39-68">
 <dt><span class="lex-trl">fa-idhā hum qiyāmun yanẕurūn</span></dt>
@@ -451,7 +451,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="siqa-zumaran-s39-71">
 <dt><span class="lex-trl">wa-sīqa lladhīna kafarū … zumaran</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>s-w-q</em> : conduire, pousser devant soi — déjà rencontrée pour la conduite du bétail, ici appliquée à des personnes menées de force.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>s-w-q</em> : conduire, pousser devant soi — déjà rencontrée pour la conduite du bétail, ici appliquée à des personnes menées de force.</dd>
 </div>
 <div class="lex-entree" id="khazanatuha-s39-71">
 <dt><span class="lex-trl">khazanatuhā</span></dt>
@@ -516,7 +516,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hamd-final-s39-75">
 <dt><span class="lex-trl">al-ḥamdu lillāhi rabbi l-ʿālamīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

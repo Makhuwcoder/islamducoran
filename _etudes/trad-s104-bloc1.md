@@ -51,7 +51,7 @@ Sourate mecquoise. Trois mouvements resserrés : malédiction visant tout être 
 </div>
 <div class="lex-entree" id="humazatin-lumazah-s104-1">
 <dt><span class="lex-trl">li-kulli humazatin lumazah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -75,11 +75,11 @@ Sourate mecquoise. Trois mouvements resserrés : malédiction visant tout être 
 <dl class="lexique">
 <div class="lex-entree" id="jamaa-addadahu-s104-2">
 <dt><span class="lex-trl">jamaʿa mālan wa-ʿaddadah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yahsabu-akhladahu-s104-3">
 <dt><span class="lex-trl">yaḥsabu anna mālahu akhladah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -103,11 +103,11 @@ Sourate mecquoise. Trois mouvements resserrés : malédiction visant tout être 
 <dl class="lexique">
 <div class="lex-entree" id="kalla-yunbadhanna-s104-4">
 <dt><span class="lex-trl">kallā la-yunbadhanna fī l-ḥuṭamah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-adraka-huṭamah-s104-5">
 <dt><span class="lex-trl">wa-mā adrāka ma l-ḥuṭamah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -131,11 +131,11 @@ Sourate mecquoise. Trois mouvements resserrés : malédiction visant tout être 
 <dl class="lexique">
 <div class="lex-entree" id="nar-allah-muqadah-s104-6">
 <dt><span class="lex-trl">nāru llāhi l-mūqadah</span></dt>
-<dd>voir le premier et le second callout ci-dessus.</dd>
+<dd>voir le premier et le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tattaliu-afida-s104-7">
 <dt><span class="lex-trl">allatī taṭṭaliʿu ʿala l-afʾidah</span></dt>
-<dd>voir le troisième et le quatrième callout ci-dessus.</dd>
+<dd>voir le troisième et le quatrième encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -159,11 +159,11 @@ Sourate mecquoise. Trois mouvements resserrés : malédiction visant tout être 
 <dl class="lexique">
 <div class="lex-entree" id="musadah-s104-8">
 <dt><span class="lex-trl">innahā ʿalayhim muʾṣadah</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="amad-mumaddadah-s104-9">
 <dt><span class="lex-trl">fī ʿamadin mumaddadah</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

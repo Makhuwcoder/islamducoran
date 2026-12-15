@@ -113,7 +113,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥattā taḑaʿa l-ḥarbu awzārahā</span></dt>
-<dd>racine <em>w-z-r</em>, <em>wizr</em> : le fardeau, la charge pesante — précédent établi (S6:31, <em>awzārahum ʿalā ẕuhūrihim</em>, les fardeaux portés sur le dos). Ici appliqué, par une image de personnification, à la guerre elle-même qui « dépose ses fardeaux » — c'est-à-dire : jusqu'à sa cessation. Voir le callout ci-dessus pour la portée exacte de cette clause temporelle.</dd>
+<dd>racine <em>w-z-r</em>, <em>wizr</em> : le fardeau, la charge pesante — précédent établi (S6:31, <em>awzārahum ʿalā ẕuhūrihim</em>, les fardeaux portés sur le dos). Ici appliqué, par une image de personnification, à la guerre elle-même qui « dépose ses fardeaux » — c'est-à-dire : jusqu'à sa cessation. Voir l'encadré ci-dessus pour la portée exacte de cette clause temporelle.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-yabluwa baʿḑakum bi-baʿḑin</span></dt>
@@ -224,7 +224,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mawlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -273,7 +273,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">qaryatika llatī akhrajatka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kāna ʿalā bayyinatin min rabbihi</span></dt>
@@ -305,7 +305,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mathalu l-jannati</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">māʾin ghayri āsinin</span></dt>
@@ -313,7 +313,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khamrin ladhdhatin li-sh-shāribīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">māʾan ḥamīman fa-qaṭṭaʿa amʿāʾahum</span></dt>
@@ -345,7 +345,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mādhā qāla ānifan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṭabaʿa llāhu ʿalā qulūbihim</span></dt>
@@ -427,7 +427,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">sūratun muḥkamatun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fī qulūbihim maraḑun</span></dt>
@@ -525,7 +525,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qulūbin aqfāluhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -578,7 +578,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tawaffathumu l-malāʾikatu yaḑribūna wujūhahum wa-adbārahum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">askhaṭa llāha wa-karihū riḑwānahu</span></dt>
@@ -622,7 +622,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">l-mujāhidīna minkum wa-ṣ-ṣābirīna</span></dt>
-<dd>racine <em>j-h-d</em> (l'effort intense, l'acharnement soutenu — précédent établi, S4:95) et racine <em>ṣ-b-r</em> (l'endurance ferme face à l'épreuve — précédent établi, S8:65–66) ; voir le callout ci-dessus pour <em>naʿlama</em>.</dd>
+<dd>racine <em>j-h-d</em> (l'effort intense, l'acharnement soutenu — précédent établi, S4:95) et racine <em>ṣ-b-r</em> (l'endurance ferme face à l'épreuve — précédent établi, S8:65–66) ; voir l'encadré ci-dessus pour <em>naʿlama</em>.</dd>
 </div>
 </dl>
 </div>
@@ -741,7 +741,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">laʿibun wa-lahwun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-yuḥfikum tabkhalū</span></dt>

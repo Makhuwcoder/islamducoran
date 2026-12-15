@@ -83,7 +83,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="jalda">
 <dt><span class="lex-trl">fa-jlidū … jaldatin</span></dt>
-<dd>racine *j-l-d* (*jild* : la peau). Ibn Manẕūr (*Lisān al-ʿArab*) : frapper sur la peau, flageller. Voir le callout dédié ci-dessus : ce terme, précis et sans ambiguïté, est la seule peine que ce verset — et l'ensemble du corpus coranique — nomme pour la *zinā*.</dd>
+<dd>racine *j-l-d* (*jild* : la peau). Ibn Manẕūr (*Lisān al-ʿArab*) : frapper sur la peau, flageller. Voir l'encadré dédié ci-dessus : ce terme, précis et sans ambiguïté, est la seule peine que ce verset — et l'ensemble du corpus coranique — nomme pour la *zinā*.</dd>
 </div>
 <div class="lex-entree" id="rafa">
 <dt><span class="lex-trl">raʾfatun</span></dt>
@@ -119,7 +119,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nakaha">
 <dt><span class="lex-trl">yankiḥu / yankiḥuhā</span></dt>
-<dd>racine *n-k-ḥ*, précédent déjà établi (*balaghu n-nikāḥ*, S4:6 ; *ʿuqdatu n-nikāḥ*, S2:235–236) : l'union conjugale. Voir le callout dédié ci-dessus pour la double valeur, descriptive ou prescriptive, que ce verbe porte ici.</dd>
+<dd>racine *n-k-ḥ*, précédent déjà établi (*balaghu n-nikāḥ*, S4:6 ; *ʿuqdatu n-nikāḥ*, S2:235–236) : l'union conjugale. Voir l'encadré dédié ci-dessus pour la double valeur, descriptive ou prescriptive, que ce verbe porte ici.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mushrikatan / mushrikun</span></dt>
@@ -127,7 +127,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥurrima dhālika ʿalā l-muʾminīn</span></dt>
-<dd>racine *ḥ-r-m* (interdire, rendre inaccessible). <strong>Non-dit</strong> : voir le callout dédié ci-dessus — l'antécédent exact de *dhālika* (« cela ») n'est pas nommé par ce seul verset.</dd>
+<dd>racine *ḥ-r-m* (interdire, rendre inaccessible). <strong>Non-dit</strong> : voir l'encadré dédié ci-dessus — l'antécédent exact de *dhālika* (« cela ») n'est pas nommé par ce seul verset.</dd>
 </div>
 </dl>
 </div>
@@ -271,7 +271,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lawlā</span></dt>
-<dd>voir le callout dédié ci-dessus pour l'ellipse de l'apodose.</dd>
+<dd>voir l'encadré dédié ci-dessus pour l'ellipse de l'apodose.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">faḑl</span></dt>

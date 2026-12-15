@@ -52,7 +52,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yusabbiḥu lillāhi mā fi s-samāwāti wa-mā fi l-arḑi</span></dt>
-<dd>racine <em>s-b-ḥ</em>, extensivement établie dans ce corpus : s'écarter, se tenir à l'écart de toute imperfection. Voir le callout ci-dessus pour la variante grammaticale et la construction propre à ce verset.</dd>
+<dd>racine <em>s-b-ḥ</em>, extensivement établie dans ce corpus : s'écarter, se tenir à l'écart de toute imperfection. Voir l'encadré ci-dessus pour la variante grammaticale et la construction propre à ce verset.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lahu l-mulku wa-lahu l-ḥamdu</span></dt>
@@ -98,7 +98,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">huwa lladhī khalaqakum … kāfirun … muʾminun</span></dt>
-<dd>voir le callout ci-dessus. Conformément à la règle constante de ce corpus, la relative substantivée <em>al-ladhī</em> appliquée à Allaah est rendue par « Ce qui » — le neutre absolu déjà noté à ses premières occurrences dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Conformément à la règle constante de ce corpus, la relative substantivée <em>al-ladhī</em> appliquée à Allaah est rendue par « Ce qui » — le neutre absolu déjà noté à ses premières occurrences dans ce corpus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khalaqa … bi-l-ḥaqqi</span></dt>
@@ -142,7 +142,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-dhāqū wabāla amrihim</span></dt>
-<dd>racine <em>w-b-l</em> : la conséquence lourde, funeste, d'un acte — <strong>non-dit</strong> : ce seul verset ne nomme aucun des peuples visés, se limitant au principe général déjà esquissé par le callout ci-dessus.</dd>
+<dd>racine <em>w-b-l</em> : la conséquence lourde, funeste, d'un acte — <strong>non-dit</strong> : ce seul verset ne nomme aucun des peuples visés, se limitant au principe général déjà esquissé par l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">a-basharun yahdūnanā</span></dt>
@@ -193,7 +193,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-n-nūri lladhī anzalnā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -227,7 +227,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yawmu t-taghābun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yukaffir ʿanhu sayyiʾātihi</span></dt>
@@ -277,11 +277,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mā aṣāba min muṣībatin illā bi-idhni llāh</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yahdi qalbahu</span></dt>
-<dd>voir le callout ci-dessus pour le pendant exact de structure avec S61:5.</dd>
+<dd>voir l'encadré ci-dessus pour le pendant exact de structure avec S61:5.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-innamā ʿalā rasūlinā l-balāghu l-mubīn</span></dt>
@@ -328,7 +328,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innamā amwālukum wa-awlādukum fitnatun … ʿindahu ajrun ʿaẕīm</span></dt>
-<dd>voir le callout ci-dessus pour le précédent exact S8:28 et la distinction avec S63:9. <em>ʿInda</em>, méthode constante de ce corpus : une proximité d'autorité et de disposition, non une localisation spatiale.</dd>
+<dd>voir l'encadré ci-dessus pour le précédent exact S8:28 et la distinction avec S63:9. <em>ʿInda</em>, méthode constante de ce corpus : une proximité d'autorité et de disposition, non une localisation spatiale.</dd>
 </div>
 </dl>
 </div>
@@ -359,7 +359,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ttaqu llāha mā staṭaʿtum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">shuḥḥa nafsihi</span></dt>

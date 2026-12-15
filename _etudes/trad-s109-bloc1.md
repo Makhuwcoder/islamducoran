@@ -55,7 +55,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ya-ayyuha-l-kafirun-s109-1">
 <dt><span class="lex-trl">yā ayyuhā l-kāfirūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -79,7 +79,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-abudu-s109-2">
 <dt><span class="lex-trl">lā aʿbudu mā taʿbudūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -103,7 +103,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wa-la-antum-abiduna-s109-3">
 <dt><span class="lex-trl">wa-lā antum ʿābidūna mā aʿbud</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -127,7 +127,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wa-la-ana-abidun-s109-4">
 <dt><span class="lex-trl">wa-lā anā ʿābidun mā ʿabadtum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -151,7 +151,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wa-la-antum-abiduna-s109-5">
 <dt><span class="lex-trl">wa-lā antum ʿābidūna mā aʿbud</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -175,7 +175,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="lakum-dinukum-wa-liya-din-s109-6">
 <dt><span class="lex-trl">lakum dīnukum wa-liya dīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

@@ -635,7 +635,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="amana-s33">
 <dt><span class="lex-trl">al-amānata</span></dt>
-<dd>voir le callout ci-dessus. Racine *ʾ-m-n*, extensivement établie depuis S2:283/S4:58 : ce qui est confié, la charge de confiance. Conservé en translittération avec majuscule, ce seul emploi au singulier défini désignant une réalité que le texte ne détaille pas davantage.</dd>
+<dd>voir l'encadré ci-dessus. Racine *ʾ-m-n*, extensivement établie depuis S2:283/S4:58 : ce qui est confié, la charge de confiance. Conservé en translittération avec majuscule, ce seul emploi au singulier défini désignant une réalité que le texte ne détaille pas davantage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ashfaqna minhā</span></dt>

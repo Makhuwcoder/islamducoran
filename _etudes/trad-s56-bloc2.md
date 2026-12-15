@@ -48,7 +48,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ashab-yamin-s56-27">
 <dt><span class="lex-trl">aṣḥābu l-yamīn</span></dt>
-<dd>voir le callout ci-dessus pour la résolution du renvoi laissé en attente depuis S56:8. *Yamīn*, racine *y-m-n*, extensivement établie dans ce corpus (le serment, la main droite) — même racine que *maymana* (S56:8), sous une forme nominale directe plutôt que substantivée. **Non-dit** : ce seul mot ne précise pas davantage, au-delà du côté nommé, la nature de ce qui distingue cette catégorie des Rapprochés du Bloc I — la suite immédiate de cette section (S56:28–37) en donne le contenu.</dd>
+<dd>voir l'encadré ci-dessus pour la résolution du renvoi laissé en attente depuis S56:8. *Yamīn*, racine *y-m-n*, extensivement établie dans ce corpus (le serment, la main droite) — même racine que *maymana* (S56:8), sous une forme nominale directe plutôt que substantivée. **Non-dit** : ce seul mot ne précise pas davantage, au-delà du côté nommé, la nature de ce qui distingue cette catégorie des Rapprochés du Bloc I — la suite immédiate de cette section (S56:28–37) en donne le contenu.</dd>
 </div>
 </dl>
 </div>
@@ -72,7 +72,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sidr-makhdud-s56-28">
 <dt><span class="lex-trl">sidrin makhḑūd</span></dt>
-<dd>voir le callout ci-dessus. *Sidr* : le jujubier, arbre connu de l'auditoire, habituellement épineux et peu généreux en ombre à l'état sauvage.</dd>
+<dd>voir l'encadré ci-dessus. *Sidr* : le jujubier, arbre connu de l'auditoire, habituellement épineux et peu généreux en ombre à l'état sauvage.</dd>
 </div>
 <div class="lex-entree" id="talh-mandud-s56-29">
 <dt><span class="lex-trl">ṭalḥin manḑūd</span></dt>
@@ -120,7 +120,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="anshana-s56-35">
 <dt><span class="lex-trl">innā anshaʾnāhunna inshāʾan</span></dt>
-<dd>voir le callout ci-dessus. Racine *n-sh-ʾ* : faire naître, faire surgir à l'existence — construction par *mafʿūl muṭlaq* (*inshāʾan* reprenant le verbe), procédé d'intensification déjà rencontré dans ce corpus (S56:4–5, Bloc I). **Dit** : le texte insiste sur le caractère propre, distinct, de cette venue à l'existence. **Non-dit** : la nature exacte de cette distinction (nouvelle création sans antécédent terrestre, ou re-création d'un être ayant déjà existé) n'est pas précisée par ce seul mot.</dd>
+<dd>voir l'encadré ci-dessus. Racine *n-sh-ʾ* : faire naître, faire surgir à l'existence — construction par *mafʿūl muṭlaq* (*inshāʾan* reprenant le verbe), procédé d'intensification déjà rencontré dans ce corpus (S56:4–5, Bloc I). **Dit** : le texte insiste sur le caractère propre, distinct, de cette venue à l'existence. **Non-dit** : la nature exacte de cette distinction (nouvelle création sans antécédent terrestre, ou re-création d'un être ayant déjà existé) n'est pas précisée par ce seul mot.</dd>
 </div>
 <div class="lex-entree" id="abkaran-s56-36">
 <dt><span class="lex-trl">fa-jaʿalnāhunna abkārā</span></dt>
@@ -156,7 +156,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="thulla-thulla-s56-39-40">
 <dt><span class="lex-trl">thullatun... wa-thullatun...</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -177,7 +177,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ashab-shimal-s56-41">
 <dt><span class="lex-trl">aṣḥābu sh-shimāl</span></dt>
-<dd>voir le callout d'ouverture de ce Bloc pour la résolution du renvoi laissé en attente depuis S56:9. Racine *sh-m-l* : le côté/la main gauche — à distinguer de *sh-ʾ-m* (S56:9, le mauvais augure), racine différente.</dd>
+<dd>voir l'encadré d'ouverture de ce Bloc pour la résolution du renvoi laissé en attente depuis S56:9. Racine *sh-m-l* : le côté/la main gauche — à distinguer de *sh-ʾ-m* (S56:9, le mauvais augure), racine différente.</dd>
 </div>
 <div class="lex-entree" id="samum-s56-42">
 <dt><span class="lex-trl">fī samūmin wa-ḥamīm</span></dt>
@@ -217,7 +217,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hinth-s56-46">
 <dt><span class="lex-trl">yuṣirrūna ʿalā l-ḥinthi l-ʿaẕīm</span></dt>
-<dd>voir le callout ci-dessus. *Yuṣirrūn*, racine *ṣ-r-r*, forme IV : persister obstinément, sans relâche.</dd>
+<dd>voir l'encadré ci-dessus. *Yuṣirrūn*, racine *ṣ-r-r*, forme IV : persister obstinément, sans relâche.</dd>
 </div>
 <div class="lex-entree" id="turaban-wa-izaman-s56-47-48">
 <dt><span class="lex-trl">a-idhā mitnā wa-kunnā turāban wa-ʿiẕāman...</span></dt>
@@ -286,7 +286,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="shurb-him-s56-55">
 <dt><span class="lex-trl">fa-shāribūna shurba l-hīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nuzul-din-s56-56">
 <dt><span class="lex-trl">hādhā nuzuluhum yawma d-dīn</span></dt>

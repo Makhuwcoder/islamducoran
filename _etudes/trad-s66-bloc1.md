@@ -54,7 +54,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lima tuḥarrimu mā aḥalla llāhu laka</span></dt>
-<dd>racines <em>ḥ-r-m</em> (l'interdiction, la mise hors d'atteinte) et <em>ḥ-l-l</em> (le dénouement, l'ouverture, ce qui devient accessible) — voir le callout ci-dessus et l'étude <a href="/etudes/halal-haram/">Ḥalāl et Ḥarām dans le Coran</a>. <strong>Non-dit</strong> : l'objet précis de l'interdiction que le nabī s'était imposée n'est à aucun moment nommé par ce texte.</dd>
+<dd>racines <em>ḥ-r-m</em> (l'interdiction, la mise hors d'atteinte) et <em>ḥ-l-l</em> (le dénouement, l'ouverture, ce qui devient accessible) — voir l'encadré ci-dessus et l'étude <a href="/etudes/halal-haram/">Ḥalāl et Ḥarām dans le Coran</a>. <strong>Non-dit</strong> : l'objet précis de l'interdiction que le nabī s'était imposée n'est à aucun moment nommé par ce texte.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tabtaghī marḑāta azwājika</span></dt>
@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-llāhu ghafūrun raḥīm</span></dt>
-<dd>doublet de Noms extensivement établi dans ce corpus — voir le callout ci-dessus pour sa portée à cet endroit précis : un rappel suivi du pardon, non l'annonce d'une faute grave.</dd>
+<dd>doublet de Noms extensivement établi dans ce corpus — voir l'encadré ci-dessus pour sa portée à cet endroit précis : un rappel suivi du pardon, non l'annonce d'une faute grave.</dd>
 </div>
 </dl>
 </div>
@@ -86,7 +86,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">faraḑa … taḥillata aymānikum</span></dt>
-<dd>voir le callout ci-dessus. <em>Faraḑa</em>, racine <em>f-r-ḑ</em> : fixer, rendre obligatoire par une détermination précise — même racine que <em>farḑ</em> (l'obligation fixée), déjà établie dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Faraḑa</em>, racine <em>f-r-ḑ</em> : fixer, rendre obligatoire par une détermination précise — même racine que <em>farḑ</em> (l'obligation fixée), déjà établie dans ce corpus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-llāhu mawlākum</span></dt>
@@ -201,7 +201,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">waqūduhā n-nāsu wa-l-ḥijāratu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">malāʾikatun ghilāẕun shidādun</span></dt>
@@ -254,7 +254,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tawbatan naṣūḥan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yukaffira ʿankum sayyiʾātikum</span></dt>
@@ -262,7 +262,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yukhzī … nūruhum yasʿā bayna aydīhim wa-bi-aymānihim</span></dt>
-<dd>voir le callout ci-dessus pour l'idiome <em>bayna aydīhim</em>. <em>Yukhzī</em>, racine <em>kh-z-y</em> : couvrir de honte publique, humilier devant autrui.</dd>
+<dd>voir l'encadré ci-dessus pour l'idiome <em>bayna aydīhim</em>. <em>Yukhzī</em>, racine <em>kh-z-y</em> : couvrir de honte publique, humilier devant autrui.</dd>
 </div>
 </dl>
 </div>
@@ -286,7 +286,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jāhidi l-kuffāra wa-l-munāfiqīna wa-ghluẕ ʿalayhim</span></dt>
-<dd>voir le callout ci-dessus. <em>Ghluẕ</em>, même racine <em>gh-l-ẕ</em> que <em>ghilāẕ</em> appliqué aux malāʾika gardiens du Feu (S66:6, ce Bloc).</dd>
+<dd>voir l'encadré ci-dessus. <em>Ghluẕ</em>, même racine <em>gh-l-ẕ</em> que <em>ghilāẕ</em> appliqué aux malāʾika gardiens du Feu (S66:6, ce Bloc).</dd>
 </div>
 </dl>
 </div>
@@ -313,15 +313,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-khānatāhumā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿabdayni min ʿibādinā ṣāliḥayni</span></dt>
-<dd>voir le callout ci-dessus. Formule de structure déjà rencontrée dans ce corpus (S18:65, déjà publiée : <em>ʿabdan min ʿibādinā</em>), mais ici l'identité des deux serviteurs est donnée par le co-texte immédiat (« l'épouse de Nūḥ et l'épouse de Lūṭ ») — à la différence de S18:65, où elle ne l'était pas.</dd>
+<dd>voir l'encadré ci-dessus. Formule de structure déjà rencontrée dans ce corpus (S18:65, déjà publiée : <em>ʿabdan min ʿibādinā</em>), mais ici l'identité des deux serviteurs est donnée par le co-texte immédiat (« l'épouse de Nūḥ et l'épouse de Lūṭ ») — à la différence de S18:65, où elle ne l'était pas.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-lam yughniyā ʿanhumā mina llāhi shayʾan</span></dt>
-<dd>racine <em>gh-n-y</em> (être suffisant, ici au sens d'être de quelque utilité) — voir le callout ci-dessus pour le principe de responsabilité individuelle qu'il pose.</dd>
+<dd>racine <em>gh-n-y</em> (être suffisant, ici au sens d'être de quelque utilité) — voir l'encadré ci-dessus pour le principe de responsabilité individuelle qu'il pose.</dd>
 </div>
 </dl>
 </div>
@@ -374,7 +374,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-nafakhnā fīhi min rūḥinā</span></dt>
-<dd>voir le callout ci-dessus pour la variation grammaticale du pronom par rapport à S21:91. <em>Rūḥ</em> : le texte ne précise pas davantage, ici non plus, la nature de ce <em>rūḥ</em> — même prudence déjà posée dans ce corpus pour chaque emploi de ce terme appliqué à une action d'Allaah (S26:193, déjà publiée, entre autres).</dd>
+<dd>voir l'encadré ci-dessus pour la variation grammaticale du pronom par rapport à S21:91. <em>Rūḥ</em> : le texte ne précise pas davantage, ici non plus, la nature de ce <em>rūḥ</em> — même prudence déjà posée dans ce corpus pour chaque emploi de ce terme appliqué à une action d'Allaah (S26:193, déjà publiée, entre autres).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣaddaqat bi-kalimāti rabbihā wa-kutubihi</span></dt>

@@ -57,7 +57,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-uqsimu-s75-1">
 <dt><span class="lex-trl">lā uqsimu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qiyama-s75-1">
 <dt><span class="lex-trl">yawm al-qiyāma</span></dt>
@@ -118,7 +118,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="amamahu-s75-5">
 <dt><span class="lex-trl">amāmahu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -171,7 +171,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="jumia-shams-qamar-s75-9">
 <dt><span class="lex-trl">jumiʿa sh-shamsu wa-l-qamar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mafarr-s75-10">
 <dt><span class="lex-trl">ayna l-mafarr</span></dt>
@@ -253,7 +253,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-tuharrik-s75-16">
 <dt><span class="lex-trl">lā tuḥarrik bihi lisānaka li-taʿjala bih</span></dt>
-<dd>racine <em>ḥ-r-k</em> (mouvoir) et <em>ʿ-j-l</em> (hâter) — voir le callout ci-dessus. <strong>Dit</strong> : un ordre de retenue face à un empressement à répéter aussitôt ce qui est en cours de révélation.</dd>
+<dd>racine <em>ḥ-r-k</em> (mouvoir) et <em>ʿ-j-l</em> (hâter) — voir l'encadré ci-dessus. <strong>Dit</strong> : un ordre de retenue face à un empressement à répéter aussitôt ce qui est en cours de révélation.</dd>
 </div>
 <div class="lex-entree" id="jamahu-wa-quranahu-s75-17">
 <dt><span class="lex-trl">jamʿahu wa-qurʾānah</span></dt>
@@ -265,7 +265,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="bayanahu-s75-19">
 <dt><span class="lex-trl">thumma inna ʿalaynā bayānah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -318,7 +318,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ila-rabbiha-nazirah-s75-23">
 <dt><span class="lex-trl">ilā rabbihā nāẕirah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -371,7 +371,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="man-raq-s75-27">
 <dt><span class="lex-trl">man rāq</span></dt>
-<dd>voir le callout ci-dessus, y compris pour le signe du <em>sakta</em> qui suit ce mot.</dd>
+<dd>voir l'encadré ci-dessus, y compris pour le signe du <em>sakta</em> qui suit ce mot.</dd>
 </div>
 <div class="lex-entree" id="firaq-s75-28">
 <dt><span class="lex-trl">wa-ẕanna annahu l-firāq</span></dt>
@@ -419,7 +419,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="awla-laka-s75-34">
 <dt><span class="lex-trl">awlā laka fa-awlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -459,7 +459,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="qadirin-yuhyiya-mawta-s75-40">
 <dt><span class="lex-trl">bi-qādirin ʿalā an yuḥyiya l-mawtā</span></dt>
-<dd>voir le callout ci-dessus pour l'inclusio. Même racine <em>q-d-r</em> que S75:4, ce Bloc — la question qui ouvrait la sourate (le rassemblement des os) et celle qui la referme (la vie rendue aux morts) sont ainsi nouées par ce même terme de capacité.</dd>
+<dd>voir l'encadré ci-dessus pour l'inclusio. Même racine <em>q-d-r</em> que S75:4, ce Bloc — la question qui ouvrait la sourate (le rassemblement des os) et celle qui la referme (la vie rendue aux morts) sont ainsi nouées par ce même terme de capacité.</dd>
 </div>
 </dl>
 </div>

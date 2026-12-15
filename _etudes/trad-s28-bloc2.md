@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc II.** Ce Bloc poursuit directement la fuite de Mūsā hors d'Égypte qui refermait le Bloc I. Il ouvre sur l'arrivée à Madyan : le point d'eau, les deux femmes qui retiennent leurs bêtes, l'abreuvement, puis le retour de l'une d'elles pour l'inviter chez son père, la proposition de mariage contre un service de huit à dix ans, et l'accord scellé devant Allaah pris comme garant (S28:22–28). Vient ensuite l'épisode du feu aperçu près du Ṭūr au terme de ce séjour : l'appel, l'auto-désignation d'Allaah, le bâton devenu *jānn*, la main blanchie, les deux preuves données pour Firʿawn, la crainte de Mūsā d'être tué pour l'homme qu'il a frappé, et l'envoi de Hārūn comme soutien (S28:29–35). Le Bloc se referme sur la confrontation avec Firʿawn : l'accusation de sorcellerie, la réponse de Mūsā, la proclamation de Firʿawn se posant comme seul *ilāh*, son projet de tour avec Hāmān, l'orgueil sans droit, l'engloutissement dans le *yamm*, la condition faite à ce peuple devenu *aʾimma* appelant au Feu, et la clôture par le don du *Kitāb* à Mūsā (S28:36–43).
 
 {:.callout .callout--pivot}
-**Point théologiquement sensible — S28:30, l'appel « depuis l'arbre », dans « le lieu béni ».** Ce verset rapporte un appel (*nūdiya*, à la forme passive) suivi d'une auto-désignation sans aucune ambiguïté de référent (« c'est Moi, en vérité — Allaah, Rabb des *ʿālamīn* ») — à la différence de S27:8, où le pronom *man* laissait plusieurs lectures possibles sur l'identité de ce qui était béni. Ici, l'identité de qui parle n'est pas en cause : c'est la **construction locative qui entoure l'appel** qui appelle la même prudence méthodologique. Voir le callout dédié posé à cet endroit précis (S28:30, ce Bloc) : ce Bloc n'affirme à aucun moment qu'Allaah Se trouverait Lui-même, spatialement, contenu dans cet arbre ou dans ce lieu — les compléments de lieu qui précèdent l'appel (« depuis le flanc de la vallée… dans le lieu béni… depuis l'arbre ») qualifient grammaticalement l'endroit d'où Mūsā perçut l'appel, non une localisation d'Allaah Lui-même.
+**Point théologiquement sensible — S28:30, l'appel « depuis l'arbre », dans « le lieu béni ».** Ce verset rapporte un appel (*nūdiya*, à la forme passive) suivi d'une auto-désignation sans aucune ambiguïté de référent (« c'est Moi, en vérité — Allaah, Rabb des *ʿālamīn* ») — à la différence de S27:8, où le pronom *man* laissait plusieurs lectures possibles sur l'identité de ce qui était béni. Ici, l'identité de qui parle n'est pas en cause : c'est la **construction locative qui entoure l'appel** qui appelle la même prudence méthodologique. Voir l'encadré dédié posé à cet endroit précis (S28:30, ce Bloc) : ce Bloc n'affirme à aucun moment qu'Allaah Se trouverait Lui-même, spatialement, contenu dans cet arbre ou dans ce lieu — les compléments de lieu qui précèdent l'appel (« depuis le flanc de la vallée… dans le lieu béni… depuis l'arbre ») qualifient grammaticalement l'endroit d'où Mūsā perçut l'appel, non une localisation d'Allaah Lui-même.
 
 ### Sommaire du bloc
 
@@ -152,7 +152,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-qaṣṣa ʿalayhi l-qaṣaṣa</span></dt>
-<dd>voir le callout dédié ci-dessus. **Non-dit** : ce seul verset ne détaille pas le contenu exact de ce *qaṣaṣ* rapporté par Mūsā à son hôte — le texte n'en précise que l'effet sur l'auditeur (la parole rassurante qui suit), sans qu'aucun contenu détaillé ne soit importé au-delà de ce que le lecteur connaît déjà par le Bloc précédent (S28:15–21).</dd>
+<dd>voir l'encadré dédié ci-dessus. **Non-dit** : ce seul verset ne détaille pas le contenu exact de ce *qaṣaṣ* rapporté par Mūsā à son hôte — le texte n'en précise que l'effet sur l'auditeur (la parole rassurante qui suit), sans qu'aucun contenu détaillé ne soit importé au-delà de ce que le lecteur connaît déjà par le Bloc précédent (S28:15–21).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā takhaf najawta mina l-qawmi ẕ-ẕālimīn</span></dt>
@@ -276,7 +276,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.28:30 · L'appel depuis l'arbre, dans le lieu béni — « Je suis Allaah, Rabb des ʿālamīn »
 
 {:.callout .callout--pivot}
-**Point théologiquement sensible — prudence maximale.** Ce verset rapporte un appel (*nūdiya*, forme passive) dont trois compléments de lieu précèdent le contenu rapporté : « depuis le flanc droit de la vallée (*min shāṭiʾi l-wādi l-aymani*) », « dans le lieu béni (*fi l-buqʿati l-mubārakati*) », « depuis l'arbre (*mina sh-shajarati*) ». **Ce que la grammaire affirme** : ces trois compléments qualifient le verbe *nūdiya* lui-même — ils décrivent d'où provenait, pour Mūsā, le son de cet appel qu'il perçut à cet endroit précis — exactement comme on dirait, de toute voix humaine entendue de loin, qu'elle « vient de » tel rocher ou de tel bosquet sans que cela ne contienne spatialement la personne qui parle au sens d'un corps logé à cet endroit. **Ce qu'aucune lecture retenue par ce Bloc n'affirme, et ne doit jamais affirmer** : que Allaah Se trouverait Lui-même, spatialement, contenu dans cet arbre ou enclos dans ce lieu — une telle lecture installerait une localisation corporelle d'Allaah, strictement exclue par la méthode de cette étude (voir le traitement constant de l'*istiwāʾ ʿalā l-ʿarsh*, S7:54, et le callout dédié à la construction très proche de S27:8). La suite immédiate du verset — l'auto-désignation à la première personne, sans aucun support local (« c'est Moi, en vérité — Allaah, Rabb des *ʿālamīn* ») — confirme cette lecture : c'est la parole elle-même qui identifie qui s'adresse à Mūsā, non une présence circonscrite dans l'arbre ou le lieu. **Point lexical annexe, sans ambiguïté celui-ci** : l'adjectif *al-mubāraka* (« béni »), qui qualifie ici le lieu lui-même (*al-buqʿa*), est la forme II ordinaire de la racine *b-r-k* — distincte de *tabāraka*, forme VI réservée exclusivement à Allaah (voir l'étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/)) ; un lieu, un moment ou une chose peuvent être dits *mubārak(a)* sans que cela ne pose la question propre à *tabāraka*, qui ne s'applique jamais qu'à Allaah Lui-même.
+**Point théologiquement sensible — prudence maximale.** Ce verset rapporte un appel (*nūdiya*, forme passive) dont trois compléments de lieu précèdent le contenu rapporté : « depuis le flanc droit de la vallée (*min shāṭiʾi l-wādi l-aymani*) », « dans le lieu béni (*fi l-buqʿati l-mubārakati*) », « depuis l'arbre (*mina sh-shajarati*) ». **Ce que la grammaire affirme** : ces trois compléments qualifient le verbe *nūdiya* lui-même — ils décrivent d'où provenait, pour Mūsā, le son de cet appel qu'il perçut à cet endroit précis — exactement comme on dirait, de toute voix humaine entendue de loin, qu'elle « vient de » tel rocher ou de tel bosquet sans que cela ne contienne spatialement la personne qui parle au sens d'un corps logé à cet endroit. **Ce qu'aucune lecture retenue par ce Bloc n'affirme, et ne doit jamais affirmer** : que Allaah Se trouverait Lui-même, spatialement, contenu dans cet arbre ou enclos dans ce lieu — une telle lecture installerait une localisation corporelle d'Allaah, strictement exclue par la méthode de cette étude (voir le traitement constant de l'*istiwāʾ ʿalā l-ʿarsh*, S7:54, et l'encadré dédié à la construction très proche de S27:8). La suite immédiate du verset — l'auto-désignation à la première personne, sans aucun support local (« c'est Moi, en vérité — Allaah, Rabb des *ʿālamīn* ») — confirme cette lecture : c'est la parole elle-même qui identifie qui s'adresse à Mūsā, non une présence circonscrite dans l'arbre ou le lieu. **Point lexical annexe, sans ambiguïté celui-ci** : l'adjectif *al-mubāraka* (« béni »), qui qualifie ici le lieu lui-même (*al-buqʿa*), est la forme II ordinaire de la racine *b-r-k* — distincte de *tabāraka*, forme VI réservée exclusivement à Allaah (voir l'étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/)) ; un lieu, un moment ou une chose peuvent être dits *mubārak(a)* sans que cela ne pose la question propre à *tabāraka*, qui ne s'applique jamais qu'à Allaah Lui-même.
 
 {% include verset.html
    ref="S.28:30"
@@ -294,7 +294,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-buqʿati l-mubārakati … sh-shajarati</span></dt>
-<dd>voir le callout de méthode ci-dessus, qui traite l'ensemble de ce point.</dd>
+<dd>voir l'encadré de méthode ci-dessus, qui traite l'ensemble de ce point.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innī anā llāhu rabbu l-ʿālamīn</span></dt>
@@ -351,7 +351,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ḍmum ilayka janāḥaka mina r-rahbi</span></dt>
-<dd>voir le callout de méthode ci-dessus. *Rahb*, racine *r-h-b* : la frayeur, l'effroi — à distinguer de *khawf* (la crainte ordinaire, très largement établie) par un degré d'intensité propre à cette racine, selon Ibn Fāris (*Maqāyīs al-Lugha*). Première occurrence développée.</dd>
+<dd>voir l'encadré de méthode ci-dessus. *Rahb*, racine *r-h-b* : la frayeur, l'effroi — à distinguer de *khawf* (la crainte ordinaire, très largement établie) par un degré d'intensité propre à cette racine, selon Ibn Fāris (*Maqāyīs al-Lugha*). Première occurrence développée.</dd>
 </div>
 <div class="lex-entree" id="burhan-s28">
 <dt><span class="lex-trl">burhānāni</span></dt>
@@ -369,7 +369,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.28:33 · La crainte de Mūsā — « j'ai tué une âme parmi eux »
 
 {:.callout .callout--pivot}
-**Point de transparence — Mūsā nomme lui-même son acte par le verbe *qatala*.** Voir le callout de méthode posé en S28:15 (Bloc I) : ce verset de narration avait soigneusement évité le verbe *qatala* pour l'acte de Mūsā, employant à la place une construction idiomatique (*wakazahu fa-qaḍā ʿalayhi*) qui ne nommait ni l'intention ni la nature exacte de l'acte. Ici, en revanche, c'est Mūsā lui-même, dans sa propre prière, qui emploie sans détour le verbe *qataltu* (« j'ai tué ») — le même verbe que celui employé par son accusateur en S28:19 (Bloc I, *qatalta nafsan bi-l-amsi*). Ce Bloc nomme ce rapprochement sans en tirer de conclusion supplémentaire sur l'intention de Mūsā au moment des faits : ce que ce verset affirme, c'est que Mūsā assume désormais, dans sa propre parole adressée à son Rabb, la responsabilité pleine de cet acte — une reconnaissance cohérente avec son repentir déjà exprimé en S28:16 (Bloc I, *ẓalamtu nafsī*).
+**Point de transparence — Mūsā nomme lui-même son acte par le verbe *qatala*.** Voir l'encadré de méthode posé en S28:15 (Bloc I) : ce verset de narration avait soigneusement évité le verbe *qatala* pour l'acte de Mūsā, employant à la place une construction idiomatique (*wakazahu fa-qaḍā ʿalayhi*) qui ne nommait ni l'intention ni la nature exacte de l'acte. Ici, en revanche, c'est Mūsā lui-même, dans sa propre prière, qui emploie sans détour le verbe *qataltu* (« j'ai tué ») — le même verbe que celui employé par son accusateur en S28:19 (Bloc I, *qatalta nafsan bi-l-amsi*). Ce Bloc nomme ce rapprochement sans en tirer de conclusion supplémentaire sur l'intention de Mūsā au moment des faits : ce que ce verset affirme, c'est que Mūsā assume désormais, dans sa propre parole adressée à son Rabb, la responsabilité pleine de cet acte — une reconnaissance cohérente avec son repentir déjà exprimé en S28:16 (Bloc I, *ẓalamtu nafsī*).
 
 {% include verset.html
    ref="S.28:33"
@@ -383,7 +383,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">qataltu minhum nafsan</span></dt>
-<dd>voir le callout de méthode ci-dessus, qui expose l'ensemble du point.</dd>
+<dd>voir l'encadré de méthode ci-dessus, qui expose l'ensemble du point.</dd>
 </div>
 </dl>
 </div>
@@ -491,7 +491,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mā ʿalimtu lakum min ilāhin ghayrī</span></dt>
-<dd>voir le callout de méthode ci-dessus. *Ilāh* conservé en translittération, conformément à l'usage constant.</dd>
+<dd>voir l'encadré de méthode ci-dessus. *Ilāh* conservé en translittération, conformément à l'usage constant.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-awqid lī … ʿala ṭ-ṭīni</span></dt>
@@ -584,7 +584,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aʾimmatan yadʿūna ila n-nāri</span></dt>
-<dd>voir le callout de méthode ci-dessus, qui traite l'ensemble de ce point.</dd>
+<dd>voir l'encadré de méthode ci-dessus, qui traite l'ensemble de ce point.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">laʿnatan</span></dt>

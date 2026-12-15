@@ -83,7 +83,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">laylatin mubārakatin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innā kunnā mundhirīn</span></dt>
@@ -148,7 +148,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">in kuntum mūqinīn</span></dt>
-<dd>racine *y-q-n* : la certitude pleinement établie — voir le callout ci-dessus pour le précédent exact.</dd>
+<dd>racine *y-q-n* : la certitude pleinement établie — voir l'encadré ci-dessus pour le précédent exact.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā ilāha illā huwa yuḥyī wa yumītu</span></dt>
@@ -188,7 +188,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-dukhānin mubīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaghshā n-nās</span></dt>
@@ -262,11 +262,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">innakum ʿāʾidūn</span></dt>
-<dd>racine *ʿ-w-d* : revenir, retourner à un état antérieur — voir le callout ci-dessus.</dd>
+<dd>racine *ʿ-w-d* : revenir, retourner à un état antérieur — voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-baṭshata l-kubrā</span></dt>
-<dd>racine *b-ṭ-sh* — Ibn Fāris (*Maqāyīs al-Lugha*) : la saisie violente, la poigne qui frappe avec force ; précédent établi (S43:8 : « *ashadda minhum baṭshan* »). Voir le callout ci-dessus pour la portée non tranchée de ce « jour ».</dd>
+<dd>racine *b-ṭ-sh* — Ibn Fāris (*Maqāyīs al-Lugha*) : la saisie violente, la poigne qui frappe avec force ; précédent établi (S43:8 : « *ashadda minhum baṭshan* »). Voir l'encadré ci-dessus pour la portée non tranchée de ce « jour ».</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innā muntaqimūn</span></dt>
@@ -326,11 +326,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innī lakum rasūlun amīn</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā taʿlū ʿalā llāh</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sulṭānin mubīn</span></dt>
@@ -390,11 +390,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-asri bi-ʿibādī laylan</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa truki l-baḥra rahwan</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jundun mughraqūn</span></dt>
@@ -481,7 +481,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innahu kāna ʿāliyan mina l-musrifīn</span></dt>
-<dd>racine *ʿ-l-w*, même racine que *taʿlū* (v.19, ce Bloc, voir le callout dédié) — précédent exact déjà établi pour ce même qualificatif appliqué à Firʿawn (S10:83 : « *la-ʿālin fi l-arḑi* », « dominateur sur la terre ») : une forme ordinaire de domination humaine usurpée, à ne jamais confondre avec le Nom *al-ʿAliyy* ou l'adjectif *al-Aʿlā* appliqués à Allaah. *Al-musrifīn* : racine *s-r-f*, ceux qui outrepassent la mesure — précédent extensivement établi (S10:83, S21:9, S26:151, et passim). **Point de structure** : Firʿawn se trouve ainsi, par cette seule qualification, convaincu d'avoir commis exactement l'écart que Mūsā lui avait interdit (*lā taʿlū ʿalā llāh*, v.19, ce Bloc) — voir le callout dédié à cet endroit.</dd>
+<dd>racine *ʿ-l-w*, même racine que *taʿlū* (v.19, ce Bloc, voir l'encadré dédié) — précédent exact déjà établi pour ce même qualificatif appliqué à Firʿawn (S10:83 : « *la-ʿālin fi l-arḑi* », « dominateur sur la terre ») : une forme ordinaire de domination humaine usurpée, à ne jamais confondre avec le Nom *al-ʿAliyy* ou l'adjectif *al-Aʿlā* appliqués à Allaah. *Al-musrifīn* : racine *s-r-f*, ceux qui outrepassent la mesure — précédent extensivement établi (S10:83, S21:9, S26:151, et passim). **Point de structure** : Firʿawn se trouve ainsi, par cette seule qualification, convaincu d'avoir commis exactement l'écart que Mūsā lui avait interdit (*lā taʿlū ʿalā llāh*, v.19, ce Bloc) — voir l'encadré dédié à cet endroit.</dd>
 </div>
 </dl>
 </div>
@@ -505,7 +505,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa laqadi khtarnāhum ʿalā ʿilmin ʿalā l-ʿālamīn</span></dt>
-<dd>voir le callout ci-dessus. *al-ʿĀlamīn* : conservé en translittération, précédent extensivement établi. **Non-dit** : ce seul verset ne précise pas la nature exacte ni l'étendue de cette élection au-dessus des *ʿālamīn* (sur quels peuples précisément, pour quelle durée).</dd>
+<dd>voir l'encadré ci-dessus. *al-ʿĀlamīn* : conservé en translittération, précédent extensivement établi. **Non-dit** : ce seul verset ne précise pas la nature exacte ni l'étendue de cette élection au-dessus des *ʿālamīn* (sur quels peuples précisément, pour quelle durée).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā fīhi balāʾun mubīn</span></dt>

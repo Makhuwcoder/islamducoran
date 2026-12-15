@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="awha-s99-5">
 <dt><span class="lex-trl">bi-anna rabbaka awḥā lahā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -153,11 +153,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mithqal-dharra-s99-7">
 <dt><span class="lex-trl">fa-man yaʿmal mithqāla dharratin khayran yarahu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mithqal-dharra-s99-8">
 <dt><span class="lex-trl">wa-man yaʿmal mithqāla dharratin sharran yarahu</span></dt>
-<dd>voir le callout ci-dessus. <strong>Point de structure</strong> : répétition exacte de la construction du verset précédent, seul le terme <em>khayr</em>/<em>sharr</em> et son pronom de rappel différant — symétrie qui porte, par sa seule forme, l'exhaustivité du compte annoncé.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Point de structure</strong> : répétition exacte de la construction du verset précédent, seul le terme <em>khayr</em>/<em>sharr</em> et son pronom de rappel différant — symétrie qui porte, par sa seule forme, l'exhaustivité du compte annoncé.</dd>
 </div>
 </dl>
 </div>

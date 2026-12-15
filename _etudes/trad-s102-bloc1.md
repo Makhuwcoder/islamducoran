@@ -50,11 +50,11 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <dl class="lexique">
 <div class="lex-entree" id="alhakum-takathur-s102-1">
 <dt><span class="lex-trl">alhākumu t-takāthur</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="zurtum-maqabir-s102-2">
 <dt><span class="lex-trl">ḥattā zurtumu l-maqābir</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -78,7 +78,7 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <dl class="lexique">
 <div class="lex-entree" id="kalla-sawfa-talamun-s102-3-4">
 <dt><span class="lex-trl">kallā sawfa taʿlamūn (×2)</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -102,7 +102,7 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <dl class="lexique">
 <div class="lex-entree" id="law-talamuna-ilm-yaqin-s102-5">
 <dt><span class="lex-trl">law taʿlamūna ʿilma l-yaqīn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -129,11 +129,11 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <dl class="lexique">
 <div class="lex-entree" id="latarawunna-jahim-s102-6">
 <dt><span class="lex-trl">la-tarawunna l-jaḥīm</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ayna-yaqin-s102-7">
 <dt><span class="lex-trl">ʿayna l-yaqīn</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -157,7 +157,7 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <dl class="lexique">
 <div class="lex-entree" id="latusalunna-naim-s102-8">
 <dt><span class="lex-trl">la-tusʾalunna … ʿani n-naʿīm</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

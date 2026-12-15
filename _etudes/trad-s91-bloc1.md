@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure de la sourate 91 (Ash-Shams), S91:1–15, sourate entière, fichier unique.** Trois mouvements. D'abord un serment sextuple construit sur une seule et même figure grammaticale (wa- + nom + proposition en *idhā*) : le soleil et son éclat montant, la lune quand elle le suit, le jour quand il le dévoile, la nuit quand elle l'enveloppe (1–4) — puis le ciel et ce qui l'a édifié, la terre et ce qui l'a aplanie, une âme et ce qui l'a mise en ordre exact (5–7). Puis le sommet du Bloc : cette âme reçoit en elle-même la perception de son dévoiement et de sa taqwā (8) ; a atteint le *falāḥ* qui l'a purifiée, a échoué qui l'a enfouie (9–10). Enfin l'illustration historique : Thamūd démentit par sa propre transgression, quand se leva le plus malheureux d'entre eux ; le rasūl d'Allaah les avertit au sujet de la chamelle d'Allaah et de son tour d'abreuvement ; ils le démentirent et la mutilèrent ; leur Rabb les anéantit totalement à cause de leur faute, et égalisa [la rétribution] sans exception ; et Il ne redoute pas sa suite (11–15).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode — un point de grammaire structurant (le pronom *mā* aux v.5–7), un point majeur de prudence théologique (v.8, le rapport entre inspiration et liberté), deux points de lecture non tranchés (v.14 *fa-sawwāhā* ; v.15 le sujet de *lā yakhāfu*), aucun autre crux distinct.** *Premier point* : S91:1–4, le serment est ici construit par la seule particule *wa-* (serment direct), à distinguer de la construction *lā uqsimu* déjà traitée dans l'étude dédiée de ce corpus (citée à propos de S86, S89, S90) — ce Bloc ne fusionne pas les deux figures. *Deuxième point*, grammatical : S91:5–7, le pronom *mā* (« ce qui »/« ce que ») qui introduit chacun des trois serments suivants admet deux lectures grammaticales anciennes, rapportées sans trancher — voir le callout dédié. *Troisième point*, le plus sensible : S91:8, *fa-alhamahā fujūrahā wa-taqwāhā* — ce Bloc rapporte ce que le texte affirme (une perception déposée dans l'âme elle-même) sans trancher, au-delà de ce seul verset, le rapport entre cette disposition et la liberté humaine affirmée par les v.9–10 qui suivent immédiatement — aucune position de type *jabr* (contrainte) ou *qadar* (débat scolastique postérieur) n'est importée. *Quatrième point* : S91:14, *fa-sawwāhā* — deux lectures rapportées sans trancher sur son référent exact. *Cinquième point* : S91:15, *wa-lā yakhāfu ʿuqbāhā* — deux lectures rapportées sur le sujet grammatical de la négation, chacune compatible avec l'absence de toute qualification affective attribuée à Allaah.
+**Avertissement de méthode — un point de grammaire structurant (le pronom *mā* aux v.5–7), un point majeur de prudence théologique (v.8, le rapport entre inspiration et liberté), deux points de lecture non tranchés (v.14 *fa-sawwāhā* ; v.15 le sujet de *lā yakhāfu*), aucun autre crux distinct.** *Premier point* : S91:1–4, le serment est ici construit par la seule particule *wa-* (serment direct), à distinguer de la construction *lā uqsimu* déjà traitée dans l'étude dédiée de ce corpus (citée à propos de S86, S89, S90) — ce Bloc ne fusionne pas les deux figures. *Deuxième point*, grammatical : S91:5–7, le pronom *mā* (« ce qui »/« ce que ») qui introduit chacun des trois serments suivants admet deux lectures grammaticales anciennes, rapportées sans trancher — voir l'encadré dédié. *Troisième point*, le plus sensible : S91:8, *fa-alhamahā fujūrahā wa-taqwāhā* — ce Bloc rapporte ce que le texte affirme (une perception déposée dans l'âme elle-même) sans trancher, au-delà de ce seul verset, le rapport entre cette disposition et la liberté humaine affirmée par les v.9–10 qui suivent immédiatement — aucune position de type *jabr* (contrainte) ou *qadar* (débat scolastique postérieur) n'est importée. *Quatrième point* : S91:14, *fa-sawwāhā* — deux lectures rapportées sans trancher sur son référent exact. *Cinquième point* : S91:15, *wa-lā yakhāfu ʿuqbāhā* — deux lectures rapportées sur le sujet grammatical de la négation, chacune compatible avec l'absence de toute qualification affective attribuée à Allaah.
 
 ### Sommaire du bloc
 
@@ -140,7 +140,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ma-banaha-s91-5">
 <dt><span class="lex-trl">wa-s-samāʾi wa-mā banāhā</span></dt>
-<dd>voir le callout ci-dessus pour les deux lectures de <em>mā</em>. Racine <em>b-n-y</em> : bâtir, édifier — même racine déjà rencontrée dans ce corpus (S79:27 : <em>a-antum ashaddu khalqan ami s-samāʾu banāhā</em>, où l'agent, non nommé par ce seul passage non plus, était identifié par le fil du discours comme Allaah).</dd>
+<dd>voir l'encadré ci-dessus pour les deux lectures de <em>mā</em>. Racine <em>b-n-y</em> : bâtir, édifier — même racine déjà rencontrée dans ce corpus (S79:27 : <em>a-antum ashaddu khalqan ami s-samāʾu banāhā</em>, où l'agent, non nommé par ce seul passage non plus, était identifié par le fil du discours comme Allaah).</dd>
 </div>
 </dl>
 </div>
@@ -186,7 +186,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ma-sawwaha-s91-7">
 <dt><span class="lex-trl">wa-mā sawwāhā</span></dt>
-<dd>racine <em>s-w-y</em>, extensivement établie dans ce corpus (S87:2 : <em>khalaqa fa-sawwā</em>, « a créé, puis a mis en ordre exact » ; S79:28 : <em>rafaʿa samkahā fa-sawwāhā</em>) : mettre en ordre, rendre exact et équilibré dans toutes ses parties. Voir le callout ci-dessus pour les deux lectures de <em>mā</em>.</dd>
+<dd>racine <em>s-w-y</em>, extensivement établie dans ce corpus (S87:2 : <em>khalaqa fa-sawwā</em>, « a créé, puis a mis en ordre exact » ; S79:28 : <em>rafaʿa samkahā fa-sawwāhā</em>) : mettre en ordre, rendre exact et équilibré dans toutes ses parties. Voir l'encadré ci-dessus pour les deux lectures de <em>mā</em>.</dd>
 </div>
 </dl>
 </div>
@@ -210,7 +210,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="alhamaha-s91-8">
 <dt><span class="lex-trl">fa-alhamahā fujūrahā wa-taqwāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -234,7 +234,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="zakkaha-dassaha-s91-9-10">
 <dt><span class="lex-trl">qad aflaḥa man zakkāhā — wa-qad khāba man dassāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -258,15 +258,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taghwaha-s91-11">
 <dt><span class="lex-trl">kadhdhabat thamūdu bi-ṭaghwāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="inbaatha-ashqaha-s91-12">
 <dt><span class="lex-trl">idhi nbaʿatha ashqāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="naqat-allah-suqyaha-s91-13">
 <dt><span class="lex-trl">rasūlu llāhi … nāqata llāhi wa-suqyāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -294,11 +294,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="damdama-sawwaha-s91-14b">
 <dt><span class="lex-trl">fa-damdama ʿalayhim rabbuhum bi-dhanbihim fa-sawwāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="la-yakhafu-uqbaha-s91-15">
 <dt><span class="lex-trl">wa-lā yakhāfu ʿuqbāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

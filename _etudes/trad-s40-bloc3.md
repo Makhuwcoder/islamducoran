@@ -87,7 +87,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tufakun-s40-62">
 <dt><span class="lex-trl">fa-annā tuʾfakūn … kadhālika yuʾfaku</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yajhadun-s40-63">
 <dt><span class="lex-trl">bi-āyāti llāhi yajḥadūn</span></dt>
@@ -130,11 +130,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tabaraka-s40-64">
 <dt><span class="lex-trl">fa-tabāraka llāhu rabbu l-ʿālamīn</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-hayy-s40-65">
 <dt><span class="lex-trl">huwa l-ḥayyu</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mukhlisina-din-s40-65">
 <dt><span class="lex-trl">fa-dʿūhu mukhliṣīna lahu d-dīna</span></dt>
@@ -187,7 +187,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="turab-nutfa-alaqa-s40-67">
 <dt><span class="lex-trl">min turābin … min nuṭfatin … min ʿalaqatin</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="shuyukh-s40-67">
 <dt><span class="lex-trl">li-takūnū shuyūkhan</span></dt>
@@ -223,7 +223,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yusrafun-s40-69">
 <dt><span class="lex-trl">annā yuṣrafūn</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>ṣ-r-f</em>, précédent établi (S39:6, Bloc I : <em>fa-annā tuṣrafūn</em>).</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>ṣ-r-f</em>, précédent établi (S39:6, Bloc I : <em>fa-annā tuṣrafūn</em>).</dd>
 </div>
 <div class="lex-entree" id="fasawfa-yalamun-s40-70">
 <dt><span class="lex-trl">fa-sawfa yaʿlamūn</span></dt>
@@ -251,7 +251,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="aghlal-salasil-s40-71">
 <dt><span class="lex-trl">al-aghlālu fī aʿnāqihim wa-s-salāsilu</span></dt>
-<dd>voir le callout ci-dessus. <em>As-salāsil</em>, racine <em>s-l-s-l</em> : la chaîne formée d'anneaux successifs — première occurrence développée de cette racine dans cette traduction.</dd>
+<dd>voir l'encadré ci-dessus. <em>As-salāsil</em>, racine <em>s-l-s-l</em> : la chaîne formée d'anneaux successifs — première occurrence développée de cette racine dans cette traduction.</dd>
 </div>
 <div class="lex-entree" id="yushabun-s40-71">
 <dt><span class="lex-trl">yusḥabūn</span></dt>
@@ -287,7 +287,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="dallu-anna-s40-74">
 <dt><span class="lex-trl">qālū ḑallū ʿannā bal lam nakun nadʿū min qablu shayʾan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yudillu-s40-74">
 <dt><span class="lex-trl">kadhālika yuḑillu llāhu l-kāfirīn</span></dt>
@@ -340,7 +340,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fasbir-s40-77">
 <dt><span class="lex-trl">fa-ṣbir inna waʿda llāhi ḥaqqun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="natawaffayannaka-s40-77">
 <dt><span class="lex-trl">aw natawaffayannaka</span></dt>
@@ -397,7 +397,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="anam-s40-79">
 <dt><span class="lex-trl">al-anʿāma li-tarkabū minhā wa-minhā taʾkulūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="haja-suduri-s40-80">
 <dt><span class="lex-trl">ḥājatan fī ṣudūrikum</span></dt>
@@ -429,7 +429,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="asiru-fi-l-ard-s40-82">
 <dt><span class="lex-trl">afa-lam yasīrū fi l-arḑi … ʿāqibatu lladhīna min qablihim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-aghna-anhum-s40-82">
 <dt><span class="lex-trl">fa-mā aghnā ʿanhum mā kānū yaksibūn</span></dt>
@@ -457,7 +457,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="farihu-ilm-s40-83">
 <dt><span class="lex-trl">fariḥū bimā ʿindahum mina l-ʿilmi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="haqa-bihim-s40-83">
 <dt><span class="lex-trl">wa-ḥāqa bihim mā kānū bihi yastahziʾūn</span></dt>
@@ -485,7 +485,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="lam-yanfauhum-imanuhum-s40-85">
 <dt><span class="lex-trl">fa-lam yaku yanfaʿuhum īmānuhum lammā raʾaw baʾsanā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sunnat-allah-s40-85">
 <dt><span class="lex-trl">sunnata llāhi llatī qad khalat fī ʿibādihi</span></dt>

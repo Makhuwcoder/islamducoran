@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 85 (Al-Burūj), S85:1–22, sourate entière.** Quatre mouvements. D'abord un triple serment — le ciel doté de ses hautes demeures (*al-burūj*), le jour promis, un témoin et ce qui est attesté — introduisant la malédiction des compagnons de la tranchée (*aṣḥāb al-ukhdūd*), assis au bord du feu copieusement alimenté, témoins eux-mêmes de ce qu'ils faisaient aux croyants ; leur seul grief contre ces derniers étant leur foi en Allaah, al-ʿAzīz, al-Ḥamīd, Ce qui détient la royauté des cieux et de la terre (S85:1–9). Puis les deux destinées strictement opposées : le châtiment de Jahannam et de l'Embrasement pour qui a éprouvé par le feu les croyants et les croyantes sans ensuite revenir (*tawba*), les jardins et la grande réussite pour qui a cru et agi droitement (S85:10–11). Puis cinq affirmations centrées sur ce que l'on peut dire d'Allaah : la saisie soudaine de ton Rabb, Ce qui initie et répète, al-Ghafūr, al-Wadūd, Ce qui détient le ʿArsh, al-Majīd, Ce qui accomplit pleinement ce qu'Il veut (S85:12–16). Enfin le rappel bref de l'histoire des armées de Firʿawn et de Thamūd, le constat que les dénégateurs persistent malgré cela dans le déni, l'affirmation qu'Allaah les cerne entièrement, et la clôture sur ce Qurʾān lui-même, plein de noblesse, dans une Tablette préservée (S85:17–22).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode.** (1) *S85:1, al-burūj* : hapax de portée (le pluriel ne revient que trois fois dans le Coran, dont deux fois pour le ciel) — non-dit maintenu sur son référent précis au-delà du sens premier de la racine (voir le callout dédié) ; aucune identification à un système astronomique déterminé n'est importée. (2) *S85:4, al-ukhdūd* : non-dit total sur l'identité historique, le lieu et la date de cet épisode — ce Bloc s'en tient à ce que le texte affirme lui-même, sans récit extérieur. (3) *S85:12, baṭsh* : racine distincte de *akhdh* (S11:102), rendue par le même mot français faute de meilleure solution — voir la note dédiée, qui signale cette distinction sans la fusionner. (4) *S85:14–15, al-Wadūd/al-Majīd* : deux noms dont le traitement accomplit des points de méthode explicitement annoncés comme en attente dans ce corpus (S11:90 pour *Wadūd* ; S50:1 pour la distinction *majīd*-qualifiant-le-Qurʾān/*Majīd*-qualifiant-Allaah) — voir les notes dédiées. (5) *S85:20, min warāʾihim* : préposition de lieu appliquée à Allaah, traitée avec la même prudence que les autres occurrences de ce type dans ce corpus — non locative. (6) *S85:22, lawḥ maḥfūẕ* : hapax de cette exacte formule dans tout le Coran — non-dit maintenu sur la nature précise de cette Tablette, au-delà de l'affirmation de sa préservation. Aucun crux théologique majeur distinct de ces points de prudence lexicale n'est signalé dans cette sourate.
+**Avertissement de méthode.** (1) *S85:1, al-burūj* : hapax de portée (le pluriel ne revient que trois fois dans le Coran, dont deux fois pour le ciel) — non-dit maintenu sur son référent précis au-delà du sens premier de la racine (voir l'encadré dédié) ; aucune identification à un système astronomique déterminé n'est importée. (2) *S85:4, al-ukhdūd* : non-dit total sur l'identité historique, le lieu et la date de cet épisode — ce Bloc s'en tient à ce que le texte affirme lui-même, sans récit extérieur. (3) *S85:12, baṭsh* : racine distincte de *akhdh* (S11:102), rendue par le même mot français faute de meilleure solution — voir la note dédiée, qui signale cette distinction sans la fusionner. (4) *S85:14–15, al-Wadūd/al-Majīd* : deux noms dont le traitement accomplit des points de méthode explicitement annoncés comme en attente dans ce corpus (S11:90 pour *Wadūd* ; S50:1 pour la distinction *majīd*-qualifiant-le-Qurʾān/*Majīd*-qualifiant-Allaah) — voir les notes dédiées. (5) *S85:20, min warāʾihim* : préposition de lieu appliquée à Allaah, traitée avec la même prudence que les autres occurrences de ce type dans ce corpus — non locative. (6) *S85:22, lawḥ maḥfūẕ* : hapax de cette exacte formule dans tout le Coran — non-dit maintenu sur la nature précise de cette Tablette, au-delà de l'affirmation de sa préservation. Aucun crux théologique majeur distinct de ces points de prudence lexicale n'est signalé dans cette sourate.
 
 ### Sommaire du bloc
 
@@ -51,15 +51,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="burūj-s85-1">
 <dt><span class="lex-trl">dhāti l-burūj</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mawud-s85-2">
 <dt><span class="lex-trl">al-yawmi l-mawʿūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="shahid-mashhud-s85-3">
 <dt><span class="lex-trl">shāhidin wa-mashhūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -83,19 +83,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qutila-s85-4">
 <dt><span class="lex-trl">qutila aṣḥābu l-ukhdūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="waqud-s85-5">
 <dt><span class="lex-trl">an-nāri dhāti l-waqūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="quud-s85-6">
 <dt><span class="lex-trl">idh hum ʿalayhā quʿūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="shuhud-s85-7">
 <dt><span class="lex-trl">wa-hum ʿalā mā yafʿalūna bi-l-muʾminīna shuhūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -119,19 +119,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="naqamu-s85-8">
 <dt><span class="lex-trl">wa-mā naqamū minhum</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="aziz-hamid-s85-8b">
 <dt><span class="lex-trl">al-ʿazīzi l-ḥamīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="alladhi-lahu-mulk-s85-9">
 <dt><span class="lex-trl">alladhī lahu mulku s-samāwāti wa-l-arḑ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="shahid-s85-9">
 <dt><span class="lex-trl">wa-llāhu ʿalā kulli shayʾin shahīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -155,15 +155,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fatanu-s85-10">
 <dt><span class="lex-trl">fatanū l-muʾminīna wa-l-muʾmināt</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tawba-s85-10b">
 <dt><span class="lex-trl">thumma lam yatūbū</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="hariq-s85-10c">
 <dt><span class="lex-trl">ʿadhābu jahannama wa-ʿadhābu l-ḥarīq</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fawz-kabir-s85-11">
 <dt><span class="lex-trl">jannātun tajrī min taḥtihā l-anhār … al-fawzu l-kabīr</span></dt>
@@ -191,23 +191,23 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="batsh-s85-12">
 <dt><span class="lex-trl">inna baṭsha rabbika la-shadīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yubdiu-yuidu-s85-13">
 <dt><span class="lex-trl">innahu huwa yubdiʾu wa-yuʿīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ghafur-wadud-s85-14">
 <dt><span class="lex-trl">al-Ghafūru l-Wadūd</span></dt>
-<dd>voir le callout ci-dessus. <em>Ghafūr</em> : voir S6:165/S41:32 et parallèles, extensivement établi dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Ghafūr</em> : voir S6:165/S41:32 et parallèles, extensivement établi dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="dhu-arsh-majid-s85-15">
 <dt><span class="lex-trl">dhū l-ʿarshi l-majīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="faal-s85-16">
 <dt><span class="lex-trl">faʿʿālun li-mā yurīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -231,15 +231,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hadith-junud-s85-17">
 <dt><span class="lex-trl">ḥadīthu l-junūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="firawn-thamud-s85-18">
 <dt><span class="lex-trl">Firʿawna wa-Thamūd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="takdhib-s85-19">
 <dt><span class="lex-trl">bali lladhīna kafarū fī takdhīb</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -263,7 +263,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="waraihim-muhit-s85-20">
 <dt><span class="lex-trl">min warāʾihim muḥīṭ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -287,11 +287,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="quran-majid-s85-21">
 <dt><span class="lex-trl">bal huwa qurʾānun majīd</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="lawh-mahfuz-s85-22">
 <dt><span class="lex-trl">fī lawḥin maḥfūẕ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

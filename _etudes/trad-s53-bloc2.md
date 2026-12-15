@@ -198,7 +198,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">allā taziru wāziratun wizra ukhrā</span></dt>
-<dd>**Précédent exact**, mot pour mot, déjà établi pour ce même principe de responsabilité strictement individuelle (S35:18, Bloc I ; S39:7). Voir le callout de méthode en tête de cette section pour la construction grammaticale qui porte ce verset.</dd>
+<dd>**Précédent exact**, mot pour mot, déjà établi pour ce même principe de responsabilité strictement individuelle (S35:18, Bloc I ; S39:7). Voir l'encadré de méthode en tête de cette section pour la construction grammaticale qui porte ce verset.</dd>
 </div>
 </dl>
 </div>
@@ -423,7 +423,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">tatamārā</span></dt>
-<dd>racine *m-r-y* — même racine que *tumārūnahu* (S53:12, Bloc I : « disputer avec lui sur ce qu'il voit »). Ce verset referme, par la question rhétorique, toute l'énumération ouverte au v.36 (voir le callout de méthode en tête de cette section).</dd>
+<dd>racine *m-r-y* — même racine que *tumārūnahu* (S53:12, Bloc I : « disputer avec lui sur ce qu'il voit »). Ce verset referme, par la question rhétorique, toute l'énumération ouverte au v.36 (voir l'encadré de méthode en tête de cette section).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ālāʾi rabbika</span></dt>

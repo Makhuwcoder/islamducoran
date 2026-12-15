@@ -193,7 +193,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="amr-s30-25">
 <dt><span class="lex-trl">an taqūma s-samāʾu wa-l-arḑu bi-amrihi</span></dt>
-<dd>*al-amr*, voir le callout posé sur ce même terme en <a href="/etudes/trad-s30-bloc1/#amr-s30">S30:4, Bloc I</a> : l'affaire ou le commandement souverain. **Dit** : ce verset applique ce même terme à la tenue même du ciel et de la terre — leur subsistance elle-même est posée comme relevant de cet *amr*, sans que ce seul mot ne développe davantage la nature de ce maintien.</dd>
+<dd>*al-amr*, voir l'encadré posé sur ce même terme en <a href="/etudes/trad-s30-bloc1/#amr-s30">S30:4, Bloc I</a> : l'affaire ou le commandement souverain. **Dit** : ce verset applique ce même terme à la tenue même du ciel et de la terre — leur subsistance elle-même est posée comme relevant de cet *amr*, sans que ce seul mot ne développe davantage la nature de ce maintien.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">daʿākum daʿwatan … takhrujūn</span></dt>
@@ -244,11 +244,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yabdaʾu l-khalqa thumma yuʿīduhu</span></dt>
-<dd>**Cohérence intra-Bloc** : reprise exacte de S30:11 (Bloc I) — ce verset ajoute, à ce même principe, la précision sur l'*ahwan* et la comparaison sans égale, voir le callout ci-dessus.</dd>
+<dd>**Cohérence intra-Bloc** : reprise exacte de S30:11 (Bloc I) — ce verset ajoute, à ce même principe, la précision sur l'*ahwan* et la comparaison sans égale, voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="aalaa-s30-27">
 <dt><span class="lex-trl">al-mathal al-aʿlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ʿazīz, al-ḥakīm</span></dt>
@@ -338,15 +338,15 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="fitra-s30">
 <dt><span class="lex-trl">fiṭrata llāhi llatī faṭara n-nāsa ʿalayhā</span></dt>
-<dd>voir le callout de méthode en tête de ce Bloc.</dd>
+<dd>voir l'encadré de méthode en tête de ce Bloc.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tabdīla li-khalqi llāhi</span></dt>
-<dd>voir le callout de méthode en tête de ce Bloc.</dd>
+<dd>voir l'encadré de méthode en tête de ce Bloc.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ad-dīnu l-qayyimu</span></dt>
-<dd>voir le callout de méthode en tête de ce Bloc. **Dit, transition** : le constat final sur l'ignorance de la plupart des gens reprend, mot pour mot, la clôture de S30:6 (Bloc I).</dd>
+<dd>voir l'encadré de méthode en tête de ce Bloc. **Dit, transition** : le constat final sur l'ignorance de la plupart des gens reprend, mot pour mot, la clôture de S30:6 (Bloc I).</dd>
 </div>
 </dl>
 </div>
@@ -547,7 +547,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-lā yarbū ʿinda llāhi</span></dt>
-<dd>voir le callout ci-dessus pour *ʿinda llāhi*. **Dit** : le texte pose une opposition stricte entre deux registres de croissance — celle, apparente, du *ribā* dans les biens humains, et son absence totale dans le registre d'évaluation d'Allaah.</dd>
+<dd>voir l'encadré ci-dessus pour *ʿinda llāhi*. **Dit** : le texte pose une opposition stricte entre deux registres de croissance — celle, apparente, du *ribā* dans les biens humains, et son absence totale dans le registre d'évaluation d'Allaah.</dd>
 </div>
 <div class="lex-entree" id="mudifun-s30">
 <dt><span class="lex-trl">al-muḑʿifūn</span></dt>

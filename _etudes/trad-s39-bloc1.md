@@ -192,7 +192,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="min-nafsin-wahidatin-s39-6">
 <dt><span class="lex-trl">min nafsin wāḥidatin … zawjahā</span></dt>
-<dd>voir le callout ci-dessus. <strong>Non-dit</strong> : ce verset ne nomme ni le premier être ni l'épouse qui en est issue — il affirme seulement le principe d'une origine unique et partagée, sans y attacher aucun récit.</dd>
+<dd>voir l'encadré ci-dessus. <strong>Non-dit</strong> : ce verset ne nomme ni le premier être ni l'épouse qui en est issue — il affirme seulement le principe d'une origine unique et partagée, sans y attacher aucun récit.</dd>
 </div>
 <div class="lex-entree" id="thamaniyata-azwaj-s39-6">
 <dt><span class="lex-trl">thamāniyata azwāj</span></dt>
@@ -232,7 +232,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="rida-s39-7">
 <dt><span class="lex-trl">lā yarḑā … yarḑahu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="wazira-wizr-s39-7">
 <dt><span class="lex-trl">wa-lā taziru wāziratun wizra ukhrā</span></dt>
@@ -424,7 +424,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khasiru-s39-15">
 <dt><span class="lex-trl">khasirū anfusahum wa-ahlīhim</span></dt>
-<dd>racine <em>kh-s-r</em>, extensivement établie. Voir le callout ci-dessus pour la portée de l'impératif qui précède. <strong>Dit</strong> : la perte véritable que ce verset nomme n'est pas d'ordre matériel, mais la perte de soi-même et des siens — <strong>non-dit</strong> : ce seul verset ne précise pas le mécanisme par lequel les « siens » seraient perdus avec soi.</dd>
+<dd>racine <em>kh-s-r</em>, extensivement établie. Voir l'encadré ci-dessus pour la portée de l'impératif qui précède. <strong>Dit</strong> : la perte véritable que ce verset nomme n'est pas d'ordre matériel, mais la perte de soi-même et des siens — <strong>non-dit</strong> : ce seul verset ne précise pas le mécanisme par lequel les « siens » seraient perdus avec soi.</dd>
 </div>
 </dl>
 </div>
@@ -609,7 +609,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mutashabih-mathani-s39-23">
 <dt><span class="lex-trl">kitāban mutashābihan mathāniya</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="taqshairru-s39-23">
 <dt><span class="lex-trl">taqshaʿirru minhu julūdu … thumma talīnu</span></dt>
@@ -702,7 +702,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ghayra-iwaj-s39-28">
 <dt><span class="lex-trl">ghayra dhī ʿiwajin</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>ʿ-w-j</em> : la courbure, le détour, la déviation par rapport à une ligne droite — première occurrence développée de cette racine.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>ʿ-w-j</em> : la courbure, le détour, la déviation par rapport à une ligne droite — première occurrence développée de cette racine.</dd>
 </div>
 </dl>
 </div>
@@ -728,11 +728,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mutashakisun-s39-29">
 <dt><span class="lex-trl">shurakāʾu mutashākisūna</span></dt>
-<dd>racine <em>sh-k-s</em> : la discorde acharnée, l'opposition qui ne cède pas — hapax coranique sous cette forme. Première occurrence de cette racine. Voir le callout ci-dessus pour la racine <em>sh-r-k</em> de <em>shurakāʾ</em>.</dd>
+<dd>racine <em>sh-k-s</em> : la discorde acharnée, l'opposition qui ne cède pas — hapax coranique sous cette forme. Première occurrence de cette racine. Voir l'encadré ci-dessus pour la racine <em>sh-r-k</em> de <em>shurakāʾ</em>.</dd>
 </div>
 <div class="lex-entree" id="salaman-s39-29">
 <dt><span class="lex-trl">rajulan salaman li-rajulin</span></dt>
-<dd>racine <em>s-l-m</em>, voir le callout ci-dessus — ici au sens concret d'une appartenance entière, sans indivision ni dispute.</dd>
+<dd>racine <em>s-l-m</em>, voir l'encadré ci-dessus — ici au sens concret d'une appartenance entière, sans indivision ni dispute.</dd>
 </div>
 </dl>
 </div>

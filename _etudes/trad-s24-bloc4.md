@@ -54,11 +54,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nur-s24">
 <dt><span class="lex-trl">Nūru s-samāwāti wa-l-arḍi</span></dt>
-<dd>racine *n-w-r* : chez les lexicographes classiques, ce qui rend une chose visible, manifeste — ce qui dissipe l'obscurité et permet de distinguer une forme d'une autre. Voir le callout dédié ci-dessus pour la méthode retenue : *Nūr* conservé en translittération, non traduit par « la Lumière », qui installerait une identification avec le phénomène physique.</dd>
+<dd>racine *n-w-r* : chez les lexicographes classiques, ce qui rend une chose visible, manifeste — ce qui dissipe l'obscurité et permet de distinguer une forme d'une autre. Voir l'encadré dédié ci-dessus pour la méthode retenue : *Nūr* conservé en translittération, non traduit par « la Lumière », qui installerait une identification avec le phénomène physique.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mathal</span></dt>
-<dd>précédent extensivement établi (S2:17, S13:17, parmi d'autres) : l'image comparative, l'exemple frappé pour rendre une réalité saisissable. Voir le callout dédié : c'est ce mot même qui marque, dans ce verset, le passage d'une qualification directe à une image développée.</dd>
+<dd>précédent extensivement établi (S2:17, S13:17, parmi d'autres) : l'image comparative, l'exemple frappé pour rendre une réalité saisissable. Voir l'encadré dédié : c'est ce mot même qui marque, dans ce verset, le passage d'une qualification directe à une image développée.</dd>
 </div>
 <div class="lex-entree" id="mishkah-s24">
 <dt><span class="lex-trl">mishkāh</span></dt>
@@ -90,7 +90,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yahdī llāhu li-nūrihi man yashāʾu</span></dt>
-<dd>voir le callout dédié ci-dessus : c'est cette clause qui arrime explicitement, à l'intérieur même du verset, le *nūr* d'Allaah à la *hidāya* — la guidance qu'Il accorde à qui Il veut.</dd>
+<dd>voir l'encadré dédié ci-dessus : c'est cette clause qui arrime explicitement, à l'intérieur même du verset, le *nūr* d'Allaah à la *hidāya* — la guidance qu'Il accorde à qui Il veut.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaḑribu llāhu l-amthāla li-n-nāsi</span></dt>
@@ -239,7 +239,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-man lam yajʿali llāhu lahu nūran fa-mā lahu min nūr</span></dt>
-<dd>**Cohérence intra-coranique.** Reprend directement le fil ouvert en S24:35 (ce Bloc, voir le callout dédié) : le *nūr* n'est pas une propriété ambiante que chacun posséderait par nature, mais ce qu'Allaah assigne (*yajʿal*) à qui Il veut — l'absence de ce *nūr* assigné laisse l'homme, par cette image, dans des ténèbres sans recours, qu'il s'y trouve ou non au sens propre.</dd>
+<dd>**Cohérence intra-coranique.** Reprend directement le fil ouvert en S24:35 (ce Bloc, voir l'encadré dédié) : le *nūr* n'est pas une propriété ambiante que chacun posséderait par nature, mais ce qu'Allaah assigne (*yajʿal*) à qui Il veut — l'absence de ce *nūr* assigné laisse l'homme, par cette image, dans des ténèbres sans recours, qu'il s'y trouve ou non au sens propre.</dd>
 </div>
 </dl>
 </div>

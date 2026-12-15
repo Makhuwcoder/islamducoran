@@ -146,7 +146,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="jasad-s38-34">
 <dt><span class="lex-trl">jasadan</span></dt>
-<dd>racine <em>j-s-d</em> : un corps, une forme corporelle — sans indication, dans ce seul mot, d'un être vivant ou inerte, humain ou autre. Voir le callout ci-dessus pour ce que ce verset affirme et n'affirme pas de son identité.</dd>
+<dd>racine <em>j-s-d</em> : un corps, une forme corporelle — sans indication, dans ce seul mot, d'un être vivant ou inerte, humain ou autre. Voir l'encadré ci-dessus pour ce que ce verset affirme et n'affirme pas de son identité.</dd>
 </div>
 </dl>
 </div>
@@ -359,7 +359,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="dighthan-la-tahnath-s38-44">
 <dt><span class="lex-trl">ḑighthan … lā taḥnath</span></dt>
-<dd><em>ḑighth</em>, racine <em>ḑ-gh-th</em> : une poignée de brins, de tiges fines réunies en faisceau — hapax coranique sous cette forme. <em>Taḥnath</em>, racine <em>ḥ-n-th</em> : rompre un serment, s'en écarter. Voir le callout ci-dessus.</dd>
+<dd><em>ḑighth</em>, racine <em>ḑ-gh-th</em> : une poignée de brins, de tiges fines réunies en faisceau — hapax coranique sous cette forme. <em>Taḥnath</em>, racine <em>ḥ-n-th</em> : rompre un serment, s'en écarter. Voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="sabiran-nima-abd-awwab-s38-44">
 <dt><span class="lex-trl">ṣābiran … niʿma l-ʿabdu … awwāb</span></dt>

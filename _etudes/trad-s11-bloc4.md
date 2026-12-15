@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wadūd</span></dt>
-<dd>voir le callout de méthode ci-dessus. Conservé en translittération.</dd>
+<dd>voir l'encadré de méthode ci-dessus. Conservé en translittération.</dd>
 </div>
 </dl>
 </div>
@@ -643,7 +643,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">illā mā shāʾa rabbuka</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -664,7 +664,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">illā mā shāʾa rabbuka</span></dt>
-<dd>même clause d'exception que S11:107 — appliquée ici symétriquement aux heureux, sans plus de précision que le texte n'en donne pour l'une ou l'autre issue ; voir le callout de méthode ci-dessus.</dd>
+<dd>même clause d'exception que S11:107 — appliquée ici symétriquement aux heureux, sans plus de précision que le texte n'en donne pour l'une ou l'autre issue ; voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ghayra majdhūdh</span></dt>

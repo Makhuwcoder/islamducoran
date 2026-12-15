@@ -126,7 +126,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="lahw-hadith-s31">
 <dt><span class="lex-trl">lahwa l-ḥadīth</span></dt>
-<dd>voir le callout de méthode ci-dessus. *Lahw*, racine *l-h-w* : ce qui occupe et détourne sans portée durable. *Ḥadīth*, racine *ḥ-d-th* : la parole, le discours, le récit — au sens générique du mot dans la langue, et non le *ḥadīth* prophétique au sens technique que ce terme prendra par ailleurs dans l'usage postérieur.</dd>
+<dd>voir l'encadré de méthode ci-dessus. *Lahw*, racine *l-h-w* : ce qui occupe et détourne sans portée durable. *Ḥadīth*, racine *ḥ-d-th* : la parole, le discours, le récit — au sens générique du mot dans la langue, et non le *ḥadīth* prophétique au sens technique que ce terme prendra par ailleurs dans l'usage postérieur.</dd>
 </div>
 </dl>
 </div>
@@ -642,11 +642,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-baḥru yamudduhu min baʿdihi sabʿatu abḥurin</span></dt>
-<dd>racine *m-d-d* : alimenter, prolonger, seconder — même racine que *midād* (l'encre) et *madad* (le renfort) en S18:109 (déjà publiée, voir le callout ci-dessus). **Point de grammaire** : ce verset ne nomme pas explicitement l'« encre » (*midād*) comme le fait S18:109 — la mer y est seulement « secondée » par sept autres mers, le rôle d'encre restant implicite dans la comparaison d'ensemble avec les calames.</dd>
+<dd>racine *m-d-d* : alimenter, prolonger, seconder — même racine que *midād* (l'encre) et *madad* (le renfort) en S18:109 (déjà publiée, voir l'encadré ci-dessus). **Point de grammaire** : ce verset ne nomme pas explicitement l'« encre » (*midād*) comme le fait S18:109 — la mer y est seulement « secondée » par sept autres mers, le rôle d'encre restant implicite dans la comparaison d'ensemble avec les calames.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mā nafidat kalimātu llāh</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>

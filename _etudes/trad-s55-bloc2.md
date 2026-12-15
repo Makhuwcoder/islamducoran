@@ -54,7 +54,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="thaqalan-s55-31">
 <dt><span class="lex-trl">ayyuha th-thaqalān</span></dt>
-<dd>racine *th-q-l* (le poids, la charge) — *thaqalān*, duel substantivé : littéralement « les deux [porteurs] de poids », ou « les deux charges ». Terme dont l'emploi, sous cette forme exacte, est propre à ce seul verset dans le Qurʾān. Voir le callout ci-dessus pour son identification, par le texte lui-même, au jinn et aux humains (S55:33) — les deux catégories de créatures auxquelles le Qurʾān s'adresse conjointement depuis le premier refrain de cette sourate (S55:13, Bloc I).</dd>
+<dd>racine *th-q-l* (le poids, la charge) — *thaqalān*, duel substantivé : littéralement « les deux [porteurs] de poids », ou « les deux charges ». Terme dont l'emploi, sous cette forme exacte, est propre à ce seul verset dans le Qurʾān. Voir l'encadré ci-dessus pour son identification, par le texte lui-même, au jinn et aux humains (S55:33) — les deux catégories de créatures auxquelles le Qurʾān s'adresse conjointement depuis le premier refrain de cette sourate (S55:13, Bloc I).</dd>
 </div>
 </dl>
 </div>
@@ -75,7 +75,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yā maʿshara l-jinni wa-l-ins</span></dt>
-<dd>*Maʿshar*, racine *ʿ-sh-r* : l'assemblée, le groupe rassemblé — voir le callout ci-dessus pour l'identification d'*ath-thaqalān* par cette apposition.</dd>
+<dd>*Maʿshar*, racine *ʿ-sh-r* : l'assemblée, le groupe rassemblé — voir l'encadré ci-dessus pour l'identification d'*ath-thaqalān* par cette apposition.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tanfudhū … min aqṭāri s-samāwāti wa-l-arḑi</span></dt>
@@ -107,11 +107,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">shuwāẕun min nār</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nuhas-s55-35">
 <dt><span class="lex-trl">nuḥās</span></dt>
-<dd>voir le callout ci-dessus — crux lexical non tranché.</dd>
+<dd>voir l'encadré ci-dessus — crux lexical non tranché.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-lā tantaṣirān</span></dt>
@@ -143,7 +143,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wardatan-dihan-s55-37">
 <dt><span class="lex-trl">wardatan ka-d-dihān</span></dt>
-<dd>voir le callout ci-dessus — crux lexical non tranché.</dd>
+<dd>voir l'encadré ci-dessus — crux lexical non tranché.</dd>
 </div>
 </dl>
 </div>
@@ -167,7 +167,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-yusal-s55-39">
 <dt><span class="lex-trl">lā yusʾalu ʿan dhanbihi</span></dt>
-<dd>voir le callout ci-dessus. *Dhanb* : précédent extensivement établi dans ce corpus (la faute).</dd>
+<dd>voir l'encadré ci-dessus. *Dhanb* : précédent extensivement établi dans ce corpus (la faute).</dd>
 </div>
 </dl>
 </div>
@@ -188,7 +188,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yuʿrafu l-mujrimūna bi-sīmāhum</span></dt>
-<dd>*Sīmā*, racine *s-w-m*/*w-s-m* : le signe, la marque distinctive — précédent extensivement établi dans ce corpus (S2:273 ; S7:46/48 ; S47:29 ; S48:29), où ce même terme désigne tantôt une marque de reconnaissance favorable, tantôt, comme ici, une marque qui livre l'identité de celui qui la porte sans qu'il ait à être questionné — voir le callout de S55:39 ci-dessus pour ce rapprochement.</dd>
+<dd>*Sīmā*, racine *s-w-m*/*w-s-m* : le signe, la marque distinctive — précédent extensivement établi dans ce corpus (S2:273 ; S7:46/48 ; S47:29 ; S48:29), où ce même terme désigne tantôt une marque de reconnaissance favorable, tantôt, comme ici, une marque qui livre l'identité de celui qui la porte sans qu'il ait à être questionné — voir l'encadré de S55:39 ci-dessus pour ce rapprochement.</dd>
 </div>
 <div class="lex-entree" id="nawasi-s55-41">
 <dt><span class="lex-trl">fa-yuʾkhadhu bi-n-nawāṣī wa-l-aqdām</span></dt>

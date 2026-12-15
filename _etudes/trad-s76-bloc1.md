@@ -64,11 +64,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="hal-ata-s76-1">
 <dt><span class="lex-trl">hal atā … ḥīnun mina d-dahr</span></dt>
-<dd>voir le callout ci-dessus. <em>Ad-dahr</em> : précédent établi dans ce corpus (S45:24), conservé en translittération.</dd>
+<dd>voir l'encadré ci-dessus. <em>Ad-dahr</em> : précédent établi dans ce corpus (S45:24), conservé en translittération.</dd>
 </div>
 <div class="lex-entree" id="shayan-madhkuran-s76-1">
 <dt><span class="lex-trl">lam yakun shayʾan madhkūrā</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>dh-k-r</em> (mentionner, nommer) — même racine que <em>tadhkirah</em> (S76:29, ce Bloc).</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>dh-k-r</em> (mentionner, nommer) — même racine que <em>tadhkirah</em> (S76:29, ce Bloc).</dd>
 </div>
 </dl>
 </div>
@@ -95,11 +95,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="nutfa-amshaj-s76-2">
 <dt><span class="lex-trl">nuṭfatin amshāj … nabtalīhi</span></dt>
-<dd>voir le premier callout ci-dessus. <em>Nabtalīhi</em>, racine <em>b-l-w</em> (forme VIII) : éprouver, mettre à l'épreuve — <strong>dit</strong> : cette épreuve est posée comme concomitante à la création elle-même, sans qu'aucune modalité n'en soit davantage précisée par ce seul verset.</dd>
+<dd>voir le premier encadré ci-dessus. <em>Nabtalīhi</em>, racine <em>b-l-w</em> (forme VIII) : éprouver, mettre à l'épreuve — <strong>dit</strong> : cette épreuve est posée comme concomitante à la création elle-même, sans qu'aucune modalité n'en soit davantage précisée par ce seul verset.</dd>
 </div>
 <div class="lex-entree" id="samian-basiran-s76-2">
 <dt><span class="lex-trl">samīʿan baṣīran</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="hadaynahu-sabil-shakir-kafur-s76-3">
 <dt><span class="lex-trl">hadaynāhu s-sabīla immā shākiran wa-immā kafūrā</span></dt>
@@ -151,11 +151,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="abrar-s76-5">
 <dt><span class="lex-trl">inna l-abrāra</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="kaas-mizaj-kafur-s76-5">
 <dt><span class="lex-trl">kaʾsin kāna mizājuhā kāfūrā</span></dt>
-<dd>voir le second callout ci-dessus. <em>Mizāj</em>, racine <em>m-z-j</em> : le mélange, la composition d'une boisson — première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir le second encadré ci-dessus. <em>Mizāj</em>, racine <em>m-z-j</em> : le mélange, la composition d'une boisson — première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 <div class="lex-entree" id="ibad-allah-yufajjirunaha-s76-6">
 <dt><span class="lex-trl">ʿaynan … ʿibādu llāhi yufajjirūnahā tafjīrā</span></dt>
@@ -211,11 +211,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ala-hubbihi-s76-8">
 <dt><span class="lex-trl">yuṭʿimūna ṭ-ṭaʿāma ʿalā ḥubbihi</span></dt>
-<dd>voir le premier callout ci-dessus. <em>Miskīn</em>, <em>yatīm</em>, <em>asīr</em> : le pauvre, l'orphelin, le captif — trois catégories déjà rencontrées séparément dans ce corpus (<em>al-miskīn</em>, S68:24/S69:34). <strong>Point de vigilance signalé, non fusionné</strong> : <em>asīr</em> (le captif, racine <em>ʾ-s-r</em>, ce qui est lié/retenu) partage sa racine avec <em>asrahum</em> (S76:28, ce Bloc, « leur structure [corporelle] affermie ») — deux applications distinctes de la même racine (une catégorie sociale de personne retenue, et la cohésion physique du corps humain lui-même), que ce Bloc ne fusionne pas.</dd>
+<dd>voir le premier encadré ci-dessus. <em>Miskīn</em>, <em>yatīm</em>, <em>asīr</em> : le pauvre, l'orphelin, le captif — trois catégories déjà rencontrées séparément dans ce corpus (<em>al-miskīn</em>, S68:24/S69:34). <strong>Point de vigilance signalé, non fusionné</strong> : <em>asīr</em> (le captif, racine <em>ʾ-s-r</em>, ce qui est lié/retenu) partage sa racine avec <em>asrahum</em> (S76:28, ce Bloc, « leur structure [corporelle] affermie ») — deux applications distinctes de la même racine (une catégorie sociale de personne retenue, et la cohésion physique du corps humain lui-même), que ce Bloc ne fusionne pas.</dd>
 </div>
 <div class="lex-entree" id="li-wajhi-llah-s76-9">
 <dt><span class="lex-trl">li-wajhi llāh</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jazaan-shukuran-s76-9">
 <dt><span class="lex-trl">lā nurīdu minkum jazāʾan wa-lā shukūrā</span></dt>
@@ -305,7 +305,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="qaddaruha-taqdiran-s76-16">
 <dt><span class="lex-trl">qaddarūhā taqdīrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -379,7 +379,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="raayta-thamma-s76-20">
 <dt><span class="lex-trl">wa-idhā raʾayta thamma raʾayta naʿīman wa-mulkan kabīrā</span></dt>
-<dd>voir le callout ci-dessus. <em>Naʿīm</em> : la félicité, le bien-être plein — précédent extensivement établi dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Naʿīm</em> : la félicité, le bien-être plein — précédent extensivement établi dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -411,7 +411,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="saqahum-rabbuhum-tahur-s76-21">
 <dt><span class="lex-trl">saqāhum rabbuhum sharāban ṭahūrā</span></dt>
-<dd>voir le callout ci-dessus. <em>Ṭahūr</em>, racine <em>ṭ-h-r</em> (purifier), forme intensive : une boisson qui purifie — premier emploi de cette forme précise appliquée à une boisson dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Ṭahūr</em>, racine <em>ṭ-h-r</em> (purifier), forme intensive : une boisson qui purifie — premier emploi de cette forme précise appliquée à une boisson dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -435,7 +435,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sayukum-mashkuran-s76-22">
 <dt><span class="lex-trl">kāna saʿyukum mashkūrā</span></dt>
-<dd>voir le callout ci-dessus. <em>Saʿy</em>, racine <em>s-ʿ-y</em> : l'effort, la démarche active — première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. <em>Saʿy</em>, racine <em>s-ʿ-y</em> : l'effort, la démarche active — première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 </dl>
 </div>
@@ -534,7 +534,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="baddalna-amthalahum-s76-28">
 <dt><span class="lex-trl">baddalnā amthālahum tabdīlā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -579,7 +579,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ma-tashauna-illa-s76-30">
 <dt><span class="lex-trl">wa-mā tashāʾūna illā an yashāʾa llāh</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="alim-hakim-s76-30">
 <dt><span class="lex-trl">inna llāha kāna ʿalīman ḥakīmā</span></dt>

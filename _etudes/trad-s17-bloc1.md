@@ -75,11 +75,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿabdihi</span></dt>
-<dd>racine *ʿ-b-d* : le serviteur, celui qui se tient dans la ʿibāda. <strong>Non-dit</strong> : ce seul mot ne nomme personne — voir le callout de méthode ci-dessus sur l'identité de ce ʿabd.</dd>
+<dd>racine *ʿ-b-d* : le serviteur, celui qui se tient dans la ʿibāda. <strong>Non-dit</strong> : ce seul mot ne nomme personne — voir l'encadré de méthode ci-dessus sur l'identité de ce ʿabd.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-masjidi l-ḥarāmi ... al-masjidi l-aqṣā</span></dt>
-<dd>*Al-Masjid al-Ḥarām* : voir S8:34, S9:28. *Al-Aqṣā*, superlatif de la racine *q-ṣ-w* (être éloigné) : « le plus éloigné » — une désignation relative au premier sanctuaire nommé, non un nom propre de lieu en lui-même. Voir le callout de méthode ci-dessus.</dd>
+<dd>*Al-Masjid al-Ḥarām* : voir S8:34, S9:28. *Al-Aqṣā*, superlatif de la racine *q-ṣ-w* (être éloigné) : « le plus éloigné » — une désignation relative au premier sanctuaire nommé, non un nom propre de lieu en lui-même. Voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bāraknā ḥawlahu</span></dt>
@@ -368,7 +368,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ṭāʾirahu fī ʿunuqihi</span></dt>
-<dd>voir le callout dédié ci-dessus. <strong>Dit</strong> : ce qui est attaché n'est confié à aucun intermédiaire ni tiré d'aucun signe extérieur — il est fixé « à son cou », c'est-à-dire porté par la personne elle-même, en continuité directe avec le principe posé en S17:15 (ce Bloc).</dd>
+<dd>voir l'encadré dédié ci-dessus. <strong>Dit</strong> : ce qui est attaché n'est confié à aucun intermédiaire ni tiré d'aucun signe extérieur — il est fixé « à son cou », c'est-à-dire porté par la personne elle-même, en continuité directe avec le principe posé en S17:15 (ce Bloc).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kitāban yalqāhu manshūrā</span></dt>
@@ -444,7 +444,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">amarnā mutrafīhā</span></dt>
-<dd>voir le callout dédié ci-dessus. *Mutraf* : racine *t-r-f*, celui à qui l'aisance matérielle a été donnée en abondance.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Mutraf* : racine *t-r-f*, celui à qui l'aisance matérielle a été donnée en abondance.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ḥaqqa ʿalayhā l-qawlu</span></dt>

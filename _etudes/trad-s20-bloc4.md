@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc IV.** Six ensembles. D'abord la révélation de l'Exode : l'ordre de partir de nuit avec les *ʿibād*, le chemin sec tracé dans la mer, la poursuite de Firʿawn et sa noyade sans plus de détail que le texte n'en donne (S20:77–79). Puis le rappel du bienfait accordé aux Banū Isrāʾīl une fois sauvés — le rendez-vous au flanc du Ṭūr, le *mann* et la *salwā* — suivi de l'avertissement contre la transgression et de la promesse faite à qui revient, croit et se maintient dans la guidance (S20:80–82). Puis le dialogue bref entre Allaah et Mūsā à son arrivée en avance sur son peuple : la question de la hâte, la réponse de Mūsā, et l'annonce de l'épreuve déjà survenue par as-Sāmirī (S20:83–85). Puis le retour de Mūsā en colère, son reproche à son peuple, le récit du veau fabriqué et adoré, et la question rhétorique sur son impuissance (S20:86–89). Puis le dialogue entre Mūsā et Hārūn : l'avertissement que Hārūn avait déjà donné, la réponse du peuple resté dévoué au veau, le reproche de Mūsā à son frère, et la défense de Hārūn (S20:90–94). Enfin la confrontation directe avec as-Sāmirī — sa confession énigmatique sur la trace du *rasūl* —, la sentence prononcée contre lui et contre le veau, et la clôture sur l'unicité d'Allaah, qui embrasse toute chose en connaissance (S20:95–98).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — S20:96.** La confession d'as-Sāmirī : « J'ai perçu ce qu'ils n'ont pas perçu ; j'ai donc pris une poignée de la trace du *rasūl*, puis je l'ai jetée. » C'est l'un des passages les plus resserrés et les plus elliptiques de tout le Coran : le texte ne nomme ni le *rasūl* dont il est question, ni la nature exacte de cette « trace » (*athar*), ni le mécanisme qui relierait ce geste au corps du veau devenu sonore (*khuwār*, déjà rapporté au verset 88, avant même cette confession). Une partie importante de la tradition exégétique comble cette ellipse par un récit distinct du texte — une poussière prise sous le sabot de la monture de l'ange Jibrīl —, récit qu'aucun élément de ce passage, ni d'aucun autre verset du Coran, ne vient corroborer. Ce Bloc isole strictement ce que le texte affirme lui-même et n'importe pas ce récit non textuel : voir le callout détaillé à l'endroit même de ce verset.
+**Avertissement de méthode — S20:96.** La confession d'as-Sāmirī : « J'ai perçu ce qu'ils n'ont pas perçu ; j'ai donc pris une poignée de la trace du *rasūl*, puis je l'ai jetée. » C'est l'un des passages les plus resserrés et les plus elliptiques de tout le Coran : le texte ne nomme ni le *rasūl* dont il est question, ni la nature exacte de cette « trace » (*athar*), ni le mécanisme qui relierait ce geste au corps du veau devenu sonore (*khuwār*, déjà rapporté au verset 88, avant même cette confession). Une partie importante de la tradition exégétique comble cette ellipse par un récit distinct du texte — une poussière prise sous le sabot de la monture de l'ange Jibrīl —, récit qu'aucun élément de ce passage, ni d'aucun autre verset du Coran, ne vient corroborer. Ce Bloc isole strictement ce que le texte affirme lui-même et n'importe pas ce récit non textuel : voir l'encadré détaillé à l'endroit même de ce verset.
 
 ### Sommaire du bloc
 
@@ -365,7 +365,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-nasiya</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -540,7 +540,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">athari r-rasūli</span></dt>
-<dd>voir le callout dédié ci-dessus. *Athar*, même mot exact que S20:84, ce Bloc (les traces de pas du peuple de Mūsā) ; *rasūl*, terme très largement employé pour désigner un envoyé porteur d'un message, mais ici sans référent nommé dans ce passage.</dd>
+<dd>voir l'encadré dédié ci-dessus. *Athar*, même mot exact que S20:84, ce Bloc (les traces de pas du peuple de Mūsā) ; *rasūl*, terme très largement employé pour désigner un envoyé porteur d'un message, mais ici sans référent nommé dans ce passage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nabadhtuhā</span></dt>

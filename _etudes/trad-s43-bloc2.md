@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="nuqayyid-qarin-s43-36">
 <dt><span class="lex-trl">nuqayyiḑ lahu shayṭānan fa-huwa lahu qarīn</span></dt>
-<dd>voir le callout ci-dessus. *Qarīn*, racine *q-r-n* : ce qui est étroitement joint, inséparable — précédent établi (S37:51 : *qarīn* humain dénégateur de la résurrection ; S41:25, *quranāʾ*). Ici le *qarīn* est nommément un shayṭān.</dd>
+<dd>voir l'encadré ci-dessus. *Qarīn*, racine *q-r-n* : ce qui est étroitement joint, inséparable — précédent établi (S37:51 : *qarīn* humain dénégateur de la résurrection ; S41:25, *quranāʾ*). Ici le *qarīn* est nommément un shayṭān.</dd>
 </div>
 <div class="lex-entree" id="mashriqayn-s43-38">
 <dt><span class="lex-trl">buʿda l-mashriqayni</span></dt>
@@ -157,7 +157,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fastamsik-s43-43">
 <dt><span class="lex-trl">fa-stamsik bi-l-ladhī ūḥiya ilayka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="dhikr-s43-44">
 <dt><span class="lex-trl">wa innahu la-dhikrun laka wa li-qawmika</span></dt>
@@ -256,7 +256,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mulk-misr-s43-51">
 <dt><span class="lex-trl">a-laysa lī mulku miṣra</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mahin-la-yakadu-yubin-s43-52">
 <dt><span class="lex-trl">mahīnun wa lā yakādu yubīn</span></dt>
@@ -338,7 +338,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="duriba-mathalan-s43-57">
 <dt><span class="lex-trl">lammā ḑuriba bnu maryama mathalan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yasiddun-s43-57">
 <dt><span class="lex-trl">idhā qawmuka minhu yaṣiddūn</span></dt>
@@ -412,7 +412,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="innahu-ilm-sa-a-s43-61">
 <dt><span class="lex-trl">wa innahu la-ʿilmun li-s-sāʿati</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tamtarunna-s43-61">
 <dt><span class="lex-trl">fa-lā tamtarunna bihā</span></dt>

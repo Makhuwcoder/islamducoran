@@ -44,7 +44,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">waṣṣalnā … al-qawl</span></dt>
-<dd>voir le callout dédié ci-dessus. *Al-qawl*, « la Parole » : terme déjà rencontré à plusieurs reprises pour désigner le discours révélé dans son ensemble (S23:68).</dd>
+<dd>voir l'encadré dédié ci-dessus. *Al-qawl*, « la Parole » : terme déjà rencontré à plusieurs reprises pour désigner le discours révélé dans son ensemble (S23:68).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yatadhakkarūn</span></dt>
@@ -172,7 +172,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man aḥbabta</span></dt>
-<dd>voir le callout dédié ci-dessus.</dd>
+<dd>voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>

@@ -48,7 +48,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kawthar-s108-1">
 <dt><span class="lex-trl">al-kawthar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ataynaka-s108-1">
 <dt><span class="lex-trl">innā aʿṭaynāka</span></dt>
@@ -80,7 +80,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="wanhar-s108-2">
 <dt><span class="lex-trl">wa-nḥar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -104,11 +104,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shaniaka-s108-3">
 <dt><span class="lex-trl">inna shāniʾaka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="abtar-s108-3">
 <dt><span class="lex-trl">huwa l-abtar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

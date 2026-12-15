@@ -115,7 +115,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">faḑlu llāhi … raḥmatuhu</span></dt>
-<dd>*faḑl* (racine *f-ḑ-l*, déjà établie — S24:10, Bloc I de cette sourate) : ce qui excède la stricte mesure attendue. <strong>Point de grammaire</strong> : à la différence de S24:10 et S24:20 (ce Bloc), l'apodose de ce *lawlā* est ici explicitement énoncée (*la-massakum*, « vous aurait touchés ») — voir le callout dédié ci-dessus.</dd>
+<dd>*faḑl* (racine *f-ḑ-l*, déjà établie — S24:10, Bloc I de cette sourate) : ce qui excède la stricte mesure attendue. <strong>Point de grammaire</strong> : à la différence de S24:10 et S24:20 (ce Bloc), l'apodose de ce *lawlā* est ici explicitement énoncée (*la-massakum*, « vous aurait touchés ») — voir l'encadré dédié ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="afadtum">
 <dt><span class="lex-trl">afaḑtum fīhi</span></dt>
@@ -250,7 +250,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lawlā … (apodose non dite)</span></dt>
-<dd>voir le callout dédié ci-dessus (S24:12–13) : cette occurrence reprend exactement la construction de S24:10 (Bloc I de cette sourate) — *lawlā* suivi d'un nom, sans que la conséquence de la protase ne soit énoncée. Le Bloc se referme ainsi par la même formule qui l'ouvrait (S24:10), sur un silence structurel que cette méthode ne comble pas.</dd>
+<dd>voir l'encadré dédié ci-dessus (S24:12–13) : cette occurrence reprend exactement la construction de S24:10 (Bloc I de cette sourate) — *lawlā* suivi d'un nom, sans que la conséquence de la protase ne soit énoncée. Le Bloc se referme ainsi par la même formule qui l'ouvrait (S24:10), sur un silence structurel que cette méthode ne comble pas.</dd>
 </div>
 <div class="lex-entree" id="raouf-s24">
 <dt><span class="lex-trl">Raʾūf</span></dt>

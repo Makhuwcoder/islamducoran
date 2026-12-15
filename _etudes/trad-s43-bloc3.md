@@ -104,7 +104,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ya-ibadi-s43-68">
 <dt><span class="lex-trl">yā ʿibādi</span></dt>
-<dd>voir le callout ci-dessus. Vocatif à la forme elliptique (*ḥadhf al-yāʾ* : le *yāʾ* du pronom possessif « Mes » est omis à l'écrit tout en restant entendu, construction classique très fréquente en finale de verset). **Dit** : adresse directe d'Allaah aux croyants, non un récit rapporté sur eux.</dd>
+<dd>voir l'encadré ci-dessus. Vocatif à la forme elliptique (*ḥadhf al-yāʾ* : le *yāʾ* du pronom possessif « Mes » est omis à l'écrit tout en restant entendu, construction classique très fréquente en finale de verset). **Dit** : adresse directe d'Allaah aux croyants, non un récit rapporté sur eux.</dd>
 </div>
 <div class="lex-entree" id="muslimin-s43-69">
 <dt><span class="lex-trl">wa kānū muslimīn</span></dt>
@@ -220,7 +220,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="malik-s43-77">
 <dt><span class="lex-trl">yā māliku</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="liyaqdi-makithun-s43-77">
 <dt><span class="lex-trl">li-yaqḑi ʿalaynā rabbuka … innakum mākithūn</span></dt>
@@ -277,7 +277,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="in-kana-walad-s43-81">
 <dt><span class="lex-trl">in kāna li-r-raḥmāni waladun fa-anā awwalu l-ʿābidīn</span></dt>
-<dd>voir le callout ci-dessus. *Walad* (racine *w-l-d*, engendrement) — même terme déjà écarté pour Allaah (S4:171, S6:101).</dd>
+<dd>voir l'encadré ci-dessus. *Walad* (racine *w-l-d*, engendrement) — même terme déjà écarté pour Allaah (S4:171, S6:101).</dd>
 </div>
 </dl>
 </div>
@@ -329,7 +329,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Crux majeur de tanẕīh — ilāh au ciel, ilāh sur terre · S43:84
 
 {:.callout .callout--pivot}
-**Crux majeur signalé, prudence maximale — S43:84, cohérence stricte exigée avec le tanẕīh de S42:11.** **Ce que la grammaire pose** : la phrase est construite sur un seul sujet (*huwa*, « Lui ») suivi de deux propositions prédicatives parallèles introduites chacune par *fī* (« dans/sur ») — *fī s-samāʾi ilāhun* (« dans le ciel, ilāh ») et *fī l-arḑi ilāhun* (« sur la terre, ilāh »). **Dit, par la grammaire elle-même** : ce n'est pas « un ilāh dans le ciel ET un autre ilāh sur la terre » — un seul sujet (*huwa*) porte les deux prédications, ce qui exclut structurellement toute lecture en deux *ālihah* distincts ; cette lecture serait d'ailleurs directement contredite par l'affirmation d'unicité absolue déjà établie à de multiples reprises (*ilāhun wāḥid*, S4:171, S16:51, S21:108, etc.). **Point de méthode déterminant, conformément à la règle constante d'exclure toute expression de lieu pour Allaah (voir S42:11, callout dédié, et le traitement de *al-Aʿlā*/*al-ʿAliyy* ailleurs)** : la préposition *fī* ne situe pas ici Allaah dans un lieu physique (« à l'intérieur du ciel », « à l'intérieur de la terre ») ; elle marque la portée de ce qui est affirmé par le prédicat *ilāhun* — Lui seul est reconnu comme ilāh, et cela est également vrai en tout point du ciel et en tout point de la terre, sans restriction ni partage, et non une position spatiale qui Lui serait assignée. **Non-dit** : ce verset ne précise par lui-même ni mécanisme ni modalité au-delà de cette universalité affirmée. Ce Bloc retient cette lecture comme la seule cohérente avec l'ensemble du travail et avec le tanẕīh explicite de S42:11, sans toutefois clore la question : point de méthode maintenu, de sensibilité théologique extrême (risque de lecture spatiale/anthropomorphique si mal rendu), non tranché de façon définitive dans l'étude publiée. **Point de méthode, relative substantivée *al-ladhī*** : conformément à la règle constante, la construction *huwa l-ladhī* appliquée à Allaah est rendue par « Ce qui » — le neutre absolu —, jamais par « Lui qui » ni « Celui qui ».
+**Crux majeur signalé, prudence maximale — S43:84, cohérence stricte exigée avec le tanẕīh de S42:11.** **Ce que la grammaire pose** : la phrase est construite sur un seul sujet (*huwa*, « Lui ») suivi de deux propositions prédicatives parallèles introduites chacune par *fī* (« dans/sur ») — *fī s-samāʾi ilāhun* (« dans le ciel, ilāh ») et *fī l-arḑi ilāhun* (« sur la terre, ilāh »). **Dit, par la grammaire elle-même** : ce n'est pas « un ilāh dans le ciel ET un autre ilāh sur la terre » — un seul sujet (*huwa*) porte les deux prédications, ce qui exclut structurellement toute lecture en deux *ālihah* distincts ; cette lecture serait d'ailleurs directement contredite par l'affirmation d'unicité absolue déjà établie à de multiples reprises (*ilāhun wāḥid*, S4:171, S16:51, S21:108, etc.). **Point de méthode déterminant, conformément à la règle constante d'exclure toute expression de lieu pour Allaah (voir S42:11, encadré dédié, et le traitement de *al-Aʿlā*/*al-ʿAliyy* ailleurs)** : la préposition *fī* ne situe pas ici Allaah dans un lieu physique (« à l'intérieur du ciel », « à l'intérieur de la terre ») ; elle marque la portée de ce qui est affirmé par le prédicat *ilāhun* — Lui seul est reconnu comme ilāh, et cela est également vrai en tout point du ciel et en tout point de la terre, sans restriction ni partage, et non une position spatiale qui Lui serait assignée. **Non-dit** : ce verset ne précise par lui-même ni mécanisme ni modalité au-delà de cette universalité affirmée. Ce Bloc retient cette lecture comme la seule cohérente avec l'ensemble du travail et avec le tanẕīh explicite de S42:11, sans toutefois clore la question : point de méthode maintenu, de sensibilité théologique extrême (risque de lecture spatiale/anthropomorphique si mal rendu), non tranché de façon définitive dans l'étude publiée. **Point de méthode, relative substantivée *al-ladhī*** : conformément à la règle constante, la construction *huwa l-ladhī* appliquée à Allaah est rendue par « Ce qui » — le neutre absolu —, jamais par « Lui qui » ni « Celui qui ».
 
 {% include verset.html
    ref="S.43:84"
@@ -343,7 +343,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fi-s-sama-ilah-s43-84">
 <dt><span class="lex-trl">fi s-samāʾi ilāhun wa fi l-arḑi ilāhun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="hakim-alim-s43-84">
 <dt><span class="lex-trl">wa huwa l-Ḥakīmu l-ʿAlīm</span></dt>
@@ -396,7 +396,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shafaa-s43-86">
 <dt><span class="lex-trl">ash-shafāʿata illā man shahida bi-l-ḥaqqi wa hum yaʿlamūn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -445,7 +445,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qilihi-s43-88">
 <dt><span class="lex-trl">wa qīlihi yā rabbi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

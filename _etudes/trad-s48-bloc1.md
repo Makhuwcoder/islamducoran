@@ -64,7 +64,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fataḥnā laka fatḥan mubīnan</span></dt>
-<dd>voir le callout ci-dessus. <em>Mubīnan</em>, racine *b-y-n* : précédent extensivement établi (« manifeste, qui rend clairement distinct »).</dd>
+<dd>voir l'encadré ci-dessus. <em>Mubīnan</em>, racine *b-y-n* : précédent extensivement établi (« manifeste, qui rend clairement distinct »).</dd>
 </div>
 </dl>
 </div>
@@ -93,7 +93,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">naṣran ʿazīzan</span></dt>
-<dd>racine *n-ṣ-r* (le secours) qualifié par *ʿazīz* (racine *ʿ-z-z* : la force qui ne peut être surmontée, l'inattaquable) — mot distinct de *fatḥ* (v.1, ce Bloc), déjà signalé au callout d'ouverture.</dd>
+<dd>racine *n-ṣ-r* (le secours) qualifié par *ʿazīz* (racine *ʿ-z-z* : la force qui ne peut être surmontée, l'inattaquable) — mot distinct de *fatḥ* (v.1, ce Bloc), déjà signalé à l'encadré d'ouverture.</dd>
 </div>
 </dl>
 </div>
@@ -208,11 +208,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tuʿazzirūhu wa-tuwaqqirūhu</span></dt>
-<dd>voir le callout ci-dessus. *ʿAzzara*, racine *ʿ-z-z/ʿ-z-r* — précédent établi (S7:157 : « le soutenir avec force »). *Waqqara*, racine *w-q-r* — Ibn Fāris (*Maqāyīs al-Lugha*) : *al-waqār*, la gravité, la dignité posée ; hapax coranique sous cette forme verbale, rendu par un registre de respect et de déférence, sans mot d'affect.</dd>
+<dd>voir l'encadré ci-dessus. *ʿAzzara*, racine *ʿ-z-z/ʿ-z-r* — précédent établi (S7:157 : « le soutenir avec force »). *Waqqara*, racine *w-q-r* — Ibn Fāris (*Maqāyīs al-Lugha*) : *al-waqār*, la gravité, la dignité posée ; hapax coranique sous cette forme verbale, rendu par un registre de respect et de déférence, sans mot d'affect.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tusabbiḥūhu bukratan wa-aṣīlan</span></dt>
-<dd>voir le callout ci-dessus. *Bukratan wa-aṣīlan* : précédent établi (formule récurrente pour désigner les deux extrémités du jour).</dd>
+<dd>voir l'encadré ci-dessus. *Bukratan wa-aṣīlan* : précédent établi (formule récurrente pour désigner les deux extrémités du jour).</dd>
 </div>
 </dl>
 </div>
@@ -236,11 +236,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yubāyiʿūnaka … yubāyiʿūna llāha</span></dt>
-<dd>racine *b-y-ʿ* : voir le callout ci-dessus — le même champ lexical du marché, de la transaction conclue, que S9:111, ici appliqué à l'engagement pris envers le rasūl puis identifié à un engagement envers Allaah Lui-même.</dd>
+<dd>racine *b-y-ʿ* : voir l'encadré ci-dessus — le même champ lexical du marché, de la transaction conclue, que S9:111, ici appliqué à l'engagement pris envers le rasūl puis identifié à un engagement envers Allaah Lui-même.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yadu llāhi fawqa aydīhim</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man nakatha … man awfā</span></dt>
@@ -380,7 +380,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">laysa ʿalā l-aʿmā ḥarajun …</span></dt>
-<dd>voir le callout ci-dessus. **Non-dit** : ce seul verset, isolé de son contexte (combat/engagement), ne précise pas à quelle obligation précise cette dispense se rattache — ce Bloc rapporte la formule telle qu'elle se présente ici.</dd>
+<dd>voir l'encadré ci-dessus. **Non-dit** : ce seul verset, isolé de son contexte (combat/engagement), ne précise pas à quelle obligation précise cette dispense se rattache — ce Bloc rapporte la formule telle qu'elle se présente ici.</dd>
 </div>
 </dl>
 </div>
@@ -404,7 +404,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">raḍiya llāhu ʿani l-muʾminīna</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">taḥta sh-shajarati</span></dt>
@@ -412,7 +412,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fatḥan qarīban</span></dt>
-<dd>voir le callout de S48:1 pour le choix de rendu de la racine *f-t-ḥ*. *Qarīban* (proche) qualifie ici le degré de cette ouverture, distinct du *fatḥan mubīnan* (manifeste) du v.1 — ce Bloc ne comble pas cette distinction par une chronologie empruntée à l'extérieur du texte.</dd>
+<dd>voir l'encadré de S48:1 pour le choix de rendu de la racine *f-t-ḥ*. *Qarīban* (proche) qualifie ici le degré de cette ouverture, distinct du *fatḥan mubīnan* (manifeste) du v.1 — ce Bloc ne comble pas cette distinction par une chronologie empruntée à l'extérieur du texte.</dd>
 </div>
 </dl>
 </div>
@@ -486,7 +486,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-baṭni makkata</span></dt>
-<dd>voir le callout ci-dessus. *Baṭn*, racine *b-ṭ-n* : littéralement « le ventre » — par extension topographique attestée dans les dictionnaires classiques, la dépression, le creux d'une vallée ou d'un terrain.</dd>
+<dd>voir l'encadré ci-dessus. *Baṭn*, racine *b-ṭ-n* : littéralement « le ventre » — par extension topographique attestée dans les dictionnaires classiques, la dépression, le creux d'une vallée ou d'un terrain.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aẕfarakum ʿalayhim</span></dt>
@@ -543,7 +543,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ḥamiyyata ḥamiyyata l-jāhiliyyati</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">anzala llāhu sakīnatahu</span></dt>
@@ -580,7 +580,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jaʿala min dūni dhālika fatḥan qarīban</span></dt>
-<dd>voir le callout de S48:1. Troisième occurrence de la racine *f-t-ḥ* dans ce Bloc, reprenant le degré « proche » déjà employé au v.18.</dd>
+<dd>voir l'encadré de S48:1. Troisième occurrence de la racine *f-t-ḥ* dans ce Bloc, reprenant le degré « proche » déjà employé au v.18.</dd>
 </div>
 </dl>
 </div>
@@ -604,7 +604,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-l-hudā wa-dīni l-ḥaqqi li-yuẕhirahu ʿalā d-dīni kullihi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -640,7 +640,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ka-zarʿin akhraja shaṭʾahu fa-āzarahu fa-staghlaẕa fa-stawā ʿalā sūqihi</span></dt>
-<dd>*zarʿ*, racine *z-r-ʿ* : la semence, la culture. *Shaṭʾ*, racine *sh-ṭ-ʾ* — Ibn Manẕūr (*Lisān al-ʿArab*) : la pousse naissante, le rejeton tendre d'une plante — hapax coranique. *Āzara*, racine *ʾ-z-r* : voir le callout ci-dessus. *Staghlaẕa*, racine *gh-l-ẕ* : s'épaissir, devenir robuste — hapax coranique sous cette forme. *Sūq*, racine *s-w-q* : la tige, le tronc de la plante — à distinguer, par simple homonymie, de l'emploi anatomique du même mot (la jambe) déjà rencontré ailleurs (S38:33) ; deux emplois distincts, non fusionnés.</dd>
+<dd>*zarʿ*, racine *z-r-ʿ* : la semence, la culture. *Shaṭʾ*, racine *sh-ṭ-ʾ* — Ibn Manẕūr (*Lisān al-ʿArab*) : la pousse naissante, le rejeton tendre d'une plante — hapax coranique. *Āzara*, racine *ʾ-z-r* : voir l'encadré ci-dessus. *Staghlaẕa*, racine *gh-l-ẕ* : s'épaissir, devenir robuste — hapax coranique sous cette forme. *Sūq*, racine *s-w-q* : la tige, le tronc de la plante — à distinguer, par simple homonymie, de l'emploi anatomique du même mot (la jambe) déjà rencontré ailleurs (S38:33) ; deux emplois distincts, non fusionnés.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yuʿjibu z-zurrāʿa li-yaghīẕa bihimu l-kuffāra</span></dt>

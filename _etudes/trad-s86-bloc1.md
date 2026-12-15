@@ -44,10 +44,10 @@ methode: "Dit / Non-dit / Inférence"
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
-<div class="lex-entree" id="tariq-s86-1"><dt><span class="lex-trl">wa-ṭ-ṭāriq</span></dt><dd>voir le callout ci-dessus.</dd></div>
+<div class="lex-entree" id="tariq-s86-1"><dt><span class="lex-trl">wa-ṭ-ṭāriq</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
 <div class="lex-entree" id="adraka-s86-2"><dt><span class="lex-trl">wa-mā adrāka mā ṭ-ṭāriq</span></dt><dd>racine <em>d-r-y</em> (savoir par expérience directe) — formule d'intensification rhétorique extensivement établie dans ce corpus (S69:1–3, S74:27, S77:14, S80:3, S82:17–18), employée pour une réalité présentée comme dépassant la simple nomination.</dd></div>
-<div class="lex-entree" id="najm-thaqib-s86-3"><dt><span class="lex-trl">an-najmu ath-thāqib</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="nafs-hafiz-s86-4"><dt><span class="lex-trl">in kullu nafsin lammā ʿalayhā ḥāfiẕ</span></dt><dd>voir le callout ci-dessus. <em>Nafs</em> : « âme », rendu de façon constante dans ce corpus (S74:38, S75:2, S76:3 et <em>passim</em>).</dd></div>
+<div class="lex-entree" id="najm-thaqib-s86-3"><dt><span class="lex-trl">an-najmu ath-thāqib</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="nafs-hafiz-s86-4"><dt><span class="lex-trl">in kullu nafsin lammā ʿalayhā ḥāfiẕ</span></dt><dd>voir l'encadré ci-dessus. <em>Nafs</em> : « âme », rendu de façon constante dans ce corpus (S74:38, S75:2, S76:3 et <em>passim</em>).</dd></div>
 </dl></div>
 
 ---
@@ -66,9 +66,9 @@ methode: "Dit / Non-dit / Inférence"
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree" id="yanzur-insan-s86-5"><dt><span class="lex-trl">fa-l-yanẕuri l-insānu mimma khuliq</span></dt><dd>racine <em>n-ẕ-r</em> (regarder, considérer) — invitation à l'observation de sa propre origine, non simple affirmation descriptive.</dd></div>
-<div class="lex-entree" id="dafiq-s86-6"><dt><span class="lex-trl">māʾin dāfiq</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="sulb-taraib-s86-7"><dt><span class="lex-trl">min bayni ṣ-ṣulbi wa-t-tarāʾib</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="rajihi-qadir-s86-8"><dt><span class="lex-trl">innahu ʿalā rajʿihi la-qādir</span></dt><dd>voir le callout ci-dessus. <em>Qādir</em>, racine <em>q-d-r</em> : la capacité, la mesure exacte — précédent établi dans ce corpus (<em>qādirīna</em>, S75:4).</dd></div>
+<div class="lex-entree" id="dafiq-s86-6"><dt><span class="lex-trl">māʾin dāfiq</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="sulb-taraib-s86-7"><dt><span class="lex-trl">min bayni ṣ-ṣulbi wa-t-tarāʾib</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="rajihi-qadir-s86-8"><dt><span class="lex-trl">innahu ʿalā rajʿihi la-qādir</span></dt><dd>voir l'encadré ci-dessus. <em>Qādir</em>, racine <em>q-d-r</em> : la capacité, la mesure exacte — précédent établi dans ce corpus (<em>qādirīna</em>, S75:4).</dd></div>
 </dl></div>
 
 ---
@@ -86,8 +86,8 @@ methode: "Dit / Non-dit / Inférence"
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
-<div class="lex-entree" id="tubla-sarair-s86-9"><dt><span class="lex-trl">yawma tublā s-sarāʾir</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="quwwa-nasir-s86-10"><dt><span class="lex-trl">fa-mā lahu min quwwatin wa-lā nāṣir</span></dt><dd>voir le callout ci-dessus.</dd></div>
+<div class="lex-entree" id="tubla-sarair-s86-9"><dt><span class="lex-trl">yawma tublā s-sarāʾir</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="quwwa-nasir-s86-10"><dt><span class="lex-trl">fa-mā lahu min quwwatin wa-lā nāṣir</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
 </dl></div>
 
 ---
@@ -105,10 +105,10 @@ methode: "Dit / Non-dit / Inférence"
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
-<div class="lex-entree" id="dhat-rajii-s86-11"><dt><span class="lex-trl">wa-s-samāʾi dhāti r-rajʿ</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="dhat-sadi-s86-12"><dt><span class="lex-trl">wa-l-arḑi dhāti ṣ-ṣadʿ</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="qawl-fasl-s86-13"><dt><span class="lex-trl">innahu la-qawlun faṣl</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="hazl-s86-14"><dt><span class="lex-trl">wa-mā huwa bi-l-hazl</span></dt><dd>voir le callout ci-dessus.</dd></div>
+<div class="lex-entree" id="dhat-rajii-s86-11"><dt><span class="lex-trl">wa-s-samāʾi dhāti r-rajʿ</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="dhat-sadi-s86-12"><dt><span class="lex-trl">wa-l-arḑi dhāti ṣ-ṣadʿ</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="qawl-fasl-s86-13"><dt><span class="lex-trl">innahu la-qawlun faṣl</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="hazl-s86-14"><dt><span class="lex-trl">wa-mā huwa bi-l-hazl</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
 </dl></div>
 
 ---
@@ -126,8 +126,8 @@ methode: "Dit / Non-dit / Inférence"
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
-<div class="lex-entree" id="kayd-s86-15-16"><dt><span class="lex-trl">innahum yakīdūna kaydā — wa-akīdu kaydā</span></dt><dd>voir le callout ci-dessus.</dd></div>
-<div class="lex-entree" id="mahhil-amhilhum-ruwayda-s86-17"><dt><span class="lex-trl">fa-mahhili l-kāfirīna amhilhum ruwaydā</span></dt><dd>voir le callout ci-dessus.</dd></div>
+<div class="lex-entree" id="kayd-s86-15-16"><dt><span class="lex-trl">innahum yakīdūna kaydā — wa-akīdu kaydā</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
+<div class="lex-entree" id="mahhil-amhilhum-ruwayda-s86-17"><dt><span class="lex-trl">fa-mahhili l-kāfirīna amhilhum ruwaydā</span></dt><dd>voir l'encadré ci-dessus.</dd></div>
 </dl></div>
 
 ---

@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc II.** Six ensembles. D'abord la création de l'humain à partir d'une argile sonore (*ṣalṣāl*), et celle du *jānn*, avant lui, à partir du feu du *samūm* (S15:26–27). Puis le récit complet de l'ordre de prosternation donné aux *malāʾika* devant l'humain façonné et animé du *rūḥ* d'Allaah, le refus d'Iblīs, l'interrogation qui lui est adressée, son raisonnement, la sentence qui le bannit, et la malédiction posée sur lui jusqu'au jour de la rétribution (S15:28–35). Puis sa demande de délai, accordée jusqu'à un moment connu (S15:36–38). Puis le programme d'égarement qu'il déclare vouloir mener sur terre, l'exemption des serviteurs qu'Allaah rend purs, la réponse d'Allaah qui pose cette exemption comme un engagement qui Lui incombe, et la limite de tout pouvoir d'Iblīs, restreint à qui le suivra librement parmi les égarés (S15:39–42). Puis *jahannam*, son rendez-vous fixé et ses sept portes, chacune recevant une part déterminée (S15:43–44). Enfin la *janna* promise aux *muttaqīn* — jardins et sources, entrée en paix et en sécurité, rancœur arrachée des poitrines, fraternité, et absence de toute fatigue et de toute expulsion (S15:45–48).
 
 {:.callout .callout--pivot}
-**Note de méthode — quatre points de continuité.** *(1) S15:28–34, le récit de la prosternation et du refus d'Iblīs* : ce récit reprend, avec des variantes lexicales mineures signalées à leur place, la trame de S2:34 (Bloc II de la Sourate 2) et surtout de S7:11–18 (Bloc I de la Sourate 7), où la même prudence méthodologique est appliquée à la parole d'Iblīs imputant à Allaah la cause de son égarement — ce Bloc applique cette même prudence à S15:39 (*bimā aghwaytanī*), formule identique à S7:16. *(2) S15:29, wa-nafakhtu fīhi min rūḥī* : même racine et même prudence de traduction que pour *rūḥ al-qudus* (S2:87) et *rūḥun minhu* (S4:171) — le texte ne précise pas la nature de ce *rūḥ*, et toute identification à une entité déterminée excède ce que ces versets disent ; ce principe est appliqué ici à l'insufflation en l'humain. *(3) S15:36–38, la demande de délai* : quasi mot pour mot S7:14–15 (*anẓirnī … al-munẓarīn*). *(4) S15:45, al-muttaqīn* : conservé en translittération — voir l'étude [Al-Muttaqūn ne signifie pas « les pieux »](/etudes/muttaqun/), qui établit que la racine *w-q-y* désigne une action active de mise à l'abri, non un état de piété rituelle. **Un point de méthode documenté en note à son emplacement** : S15:41, *hādhā ṣirāṭun ʿalayya mustaqīm* — la préposition *ʿalā* y est lue au sens d'obligation/garantie (« ce qui M'incombe »), non au sens directionnel (« qui mène à Moi »), afin d'éviter toute lecture spatiale impliquant qu'Allaah serait un point d'arrivée localisable ; voir le callout dédié à cet endroit.
+**Note de méthode — quatre points de continuité.** *(1) S15:28–34, le récit de la prosternation et du refus d'Iblīs* : ce récit reprend, avec des variantes lexicales mineures signalées à leur place, la trame de S2:34 (Bloc II de la Sourate 2) et surtout de S7:11–18 (Bloc I de la Sourate 7), où la même prudence méthodologique est appliquée à la parole d'Iblīs imputant à Allaah la cause de son égarement — ce Bloc applique cette même prudence à S15:39 (*bimā aghwaytanī*), formule identique à S7:16. *(2) S15:29, wa-nafakhtu fīhi min rūḥī* : même racine et même prudence de traduction que pour *rūḥ al-qudus* (S2:87) et *rūḥun minhu* (S4:171) — le texte ne précise pas la nature de ce *rūḥ*, et toute identification à une entité déterminée excède ce que ces versets disent ; ce principe est appliqué ici à l'insufflation en l'humain. *(3) S15:36–38, la demande de délai* : quasi mot pour mot S7:14–15 (*anẓirnī … al-munẓarīn*). *(4) S15:45, al-muttaqīn* : conservé en translittération — voir l'étude [Al-Muttaqūn ne signifie pas « les pieux »](/etudes/muttaqun/), qui établit que la racine *w-q-y* désigne une action active de mise à l'abri, non un état de piété rituelle. **Un point de méthode documenté en note à son emplacement** : S15:41, *hādhā ṣirāṭun ʿalayya mustaqīm* — la préposition *ʿalā* y est lue au sens d'obligation/garantie (« ce qui M'incombe »), non au sens directionnel (« qui mène à Moi »), afin d'éviter toute lecture spatiale impliquant qu'Allaah serait un point d'arrivée localisable ; voir l'encadré dédié à cet endroit.
 
 ### Sommaire du bloc
 
@@ -145,7 +145,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rūḥī</span></dt>
-<dd>voir le callout ci-dessus. Racine *r-w-ḥ* — conservé en translittération.</dd>
+<dd>voir l'encadré ci-dessus. Racine *r-w-ḥ* — conservé en translittération.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sājidīn</span></dt>
@@ -370,7 +370,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bimā aghwaytanī</span></dt>
-<dd>voir le callout ci-dessus — mot pour mot S7:16.</dd>
+<dd>voir l'encadré ci-dessus — mot pour mot S7:16.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-uzayyinanna</span></dt>
@@ -419,7 +419,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣirāṭun … ʿalayya</span></dt>
-<dd>voir le callout ci-dessus. *Ṣirāṭ* (cf. *aṣ-ṣirāṭ al-mustaqīm*, S1) — ici employé dans un sens dérivé, non comme le chemin que suit un marcheur, mais comme l'engagement même qu'Allaah pose et garantit. À distinguer de son emploi dans la bouche d'Iblīs (S7:16 : *ṣirāṭaka l-mustaqīm*, « Ton chemin droit », visé comme lieu de son embuscade) — ici c'est Allaah qui parle, et le mot désigne la fermeté de Sa propre garantie, non un chemin extérieur à Lui.</dd>
+<dd>voir l'encadré ci-dessus. *Ṣirāṭ* (cf. *aṣ-ṣirāṭ al-mustaqīm*, S1) — ici employé dans un sens dérivé, non comme le chemin que suit un marcheur, mais comme l'engagement même qu'Allaah pose et garantit. À distinguer de son emploi dans la bouche d'Iblīs (S7:16 : *ṣirāṭaka l-mustaqīm*, « Ton chemin droit », visé comme lieu de son embuscade) — ici c'est Allaah qui parle, et le mot désigne la fermeté de Sa propre garantie, non un chemin extérieur à Lui.</dd>
 </div>
 </dl>
 </div>

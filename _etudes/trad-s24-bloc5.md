@@ -63,7 +63,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā ulāʾika bi-l-muʾminīn</span></dt>
-<dd><strong>Dit</strong> : le texte conclut par une négation directe et nommée — non un jugement sur une intention cachée, mais une constatation tirée de la conduite qui vient d'être décrite (dire avoir cru, puis se détourner du jugement, S24:48–49). Voir le callout dédié ci-dessus.</dd>
+<dd><strong>Dit</strong> : le texte conclut par une négation directe et nommée — non un jugement sur une intention cachée, mais une constatation tirée de la conduite qui vient d'être décrite (dire avoir cru, puis se détourner du jugement, S24:48–49). Voir l'encadré dédié ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -124,7 +124,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hayf-s24">
 <dt><span class="lex-trl">an yaḥīfa llāhu ʿalayhim wa-rasūluhu</span></dt>
-<dd>racine *ḥ-y-f* : chez les lexicographes classiques, dévier de la ligne droite dans un jugement, pencher injustement d'un côté. Voir le callout dédié ci-dessus : le texte pose cette hypothèse pour la rejeter, non pour l'affirmer — un principe déjà rencontré sous une autre formulation (S3:108 : « *wa-mā llāhu yurīdu ẓulman li-l-ʿālamīn* »).</dd>
+<dd>racine *ḥ-y-f* : chez les lexicographes classiques, dévier de la ligne droite dans un jugement, pencher injustement d'un côté. Voir l'encadré dédié ci-dessus : le texte pose cette hypothèse pour la rejeter, non pour l'affirmer — un principe déjà rencontré sous une autre formulation (S3:108 : « *wa-mā llāhu yurīdu ẓulman li-l-ʿālamīn* »).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ẑālimūn</span></dt>
@@ -437,7 +437,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">buyūti aʿmāmikum … akhwālikum</span></dt>
-<dd>voir le callout dédié ci-dessus pour le contraste avec S24:31 (Bloc III de cette sourate).</dd>
+<dd>voir l'encadré dédié ci-dessus pour le contraste avec S24:31 (Bloc III de cette sourate).</dd>
 </div>
 <div class="lex-entree" id="mafatih-s24">
 <dt><span class="lex-trl">mā malaktum mafātiḥahu</span></dt>
@@ -508,7 +508,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">duʿāʾa r-rasūli … ka-duʿāʾi baʿḑikum baʿḑan</span></dt>
-<dd>voir le callout dédié ci-dessus pour les deux lectures possibles.</dd>
+<dd>voir l'encadré dédié ci-dessus pour les deux lectures possibles.</dd>
 </div>
 <div class="lex-entree" id="qad-yalamu-s24">
 <dt><span class="lex-trl">qad yaʿlamu llāhu</span></dt>

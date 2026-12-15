@@ -117,7 +117,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-awwalu wa-l-ākhiru wa-ẕ-ẕāhiru wa-l-bāṭinu</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-kulli shayʾin ʿalīm</span></dt>
@@ -148,7 +148,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khalaqa-sitta-s57">
 <dt><span class="lex-trl">khalaqa s-samāwāti wa-l-arḑa fī sittati ayyāmin thumma-stawā ʿalā l-ʿarshi</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yaliju-yakhruju-s57-4">
 <dt><span class="lex-trl">yaʿlamu mā yaliju fi l-arḑi … wa-mā yaʿruju fīhā</span></dt>
@@ -156,7 +156,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="maakum-ayna-s57-4">
 <dt><span class="lex-trl">wa-huwa maʿakum ayna mā kuntum</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -293,7 +293,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="fath-note-s57-10">
 <dt><span class="lex-trl">min qabli l-fatḥi</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-kullan waʿada llāhu l-ḥusnā</span></dt>
@@ -623,7 +623,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hadid-note-s57-25">
 <dt><span class="lex-trl">wa-anzalnā l-ḥadīda</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man yanṣuruhu wa-rusulahu bi-l-ghaybi</span></dt>
@@ -676,7 +676,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rahbaniyya-note-s57-27">
 <dt><span class="lex-trl">rahbāniyyatan ibtadaʿūhā … illā btighāʾa riḑwāni llāh</span></dt>
-<dd>voir le callout ci-dessus. *Ibtadaʿa*, racine *b-d-ʿ* : inventer, introduire du nouveau — même racine que *al-bidʿ* (S46:9 : « je ne suis pas une nouveauté parmi les rusul »).</dd>
+<dd>voir l'encadré ci-dessus. *Ibtadaʿa*, racine *b-d-ʿ* : inventer, introduire du nouveau — même racine que *al-bidʿ* (S46:9 : « je ne suis pas une nouveauté parmi les rusul »).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-mā raʿawhā ḥaqqa riʿāyatihā</span></dt>
@@ -723,7 +723,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yad-faDl-note-s57-29">
 <dt><span class="lex-trl">anna l-faḑla bi-yadi llāh</span></dt>
-<dd>voir le callout ci-dessus. **Point de clôture de la sourate** : la même racine *f-ḑ-l* (la grâce surabondante) referme ainsi la sourate sur le mot même qui ouvrait l'appel du v.21 (*faḑlu llāh*) et clôturait le v.24 (*dhu l-faḑli l-ʿaẕīm*).</dd>
+<dd>voir l'encadré ci-dessus. **Point de clôture de la sourate** : la même racine *f-ḑ-l* (la grâce surabondante) referme ainsi la sourate sur le mot même qui ouvrait l'appel du v.21 (*faḑlu llāh*) et clôturait le v.24 (*dhu l-faḑli l-ʿaẕīm*).</dd>
 </div>
 </dl>
 </div>

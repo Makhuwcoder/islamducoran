@@ -65,7 +65,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="saffat-s37-1">
 <dt><span class="lex-trl">wa-ṣ-ṣāffāti ṣaffā</span></dt>
-<dd>serment introductif (*qasam*) — voir l'étude déjà citée <a href="/etudes/qassam-la-uqsimu/">Le qassam coranique — lā uqsimu</a>, qui porte sur la variante négative de cette formule (*lā uqsimu*) ; ce verset emploie la forme directe, sans négation, déjà rencontrée pour un serment par le Qurʾān lui-même (S36:2, Bloc I, *wa-l-Qurʾāni l-Ḥakīm*). *Ṣāff*, racine *ṣ-f-f* (Ibn Fāris, *Maqāyīs al-Lugha* : ranger en ligne, aligner côte à côte) — participe actif féminin pluriel, substantivé (« ce qui s'aligne en rangs »), suivi de son nom d'action à l'accusatif (*ṣaffan*, « d'un alignement », renforçant le verbe par le même radical). **Non-dit, point majeur signalé d'emblée** : ni ce verset ni les deux suivants ne nomment ce qui s'aligne ainsi — voir le callout de méthode en tête de ce Bloc. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
+<dd>serment introductif (*qasam*) — voir l'étude déjà citée <a href="/etudes/qassam-la-uqsimu/">Le qassam coranique — lā uqsimu</a>, qui porte sur la variante négative de cette formule (*lā uqsimu*) ; ce verset emploie la forme directe, sans négation, déjà rencontrée pour un serment par le Qurʾān lui-même (S36:2, Bloc I, *wa-l-Qurʾāni l-Ḥakīm*). *Ṣāff*, racine *ṣ-f-f* (Ibn Fāris, *Maqāyīs al-Lugha* : ranger en ligne, aligner côte à côte) — participe actif féminin pluriel, substantivé (« ce qui s'aligne en rangs »), suivi de son nom d'action à l'accusatif (*ṣaffan*, « d'un alignement », renforçant le verbe par le même radical). **Non-dit, point majeur signalé d'emblée** : ni ce verset ni les deux suivants ne nomment ce qui s'aligne ainsi — voir l'encadré de méthode en tête de ce Bloc. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
 </div>
 </dl>
 </div>
@@ -107,7 +107,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taliyat-s37-3">
 <dt><span class="lex-trl">fa-t-tāliyāti dhikrā</span></dt>
-<dd>racine *t-l-w* : suivre, succéder, et par extension réciter — la *tilāwa* (la récitation) portant en elle l'idée d'une succession ordonnée, un mot amenant le suivant. *Dhikr*, racine *dh-k-r* : le rappel, la mention — déjà établi comme désignation du Qurʾān lui-même (S36:11, Bloc I, *man ittabaʿa dh-dhikr*). **Non-dit** : ce seul verset ne précise pas si « un rappel » désigne ici le Qurʾān nommément, ou tout rappel récité en général ; ce Bloc ne tranche pas entre ces deux portées. Troisième et dernier terme du serment — voir le callout de méthode en tête de ce Bloc pour l'absence d'identité donnée aux trois participes.</dd>
+<dd>racine *t-l-w* : suivre, succéder, et par extension réciter — la *tilāwa* (la récitation) portant en elle l'idée d'une succession ordonnée, un mot amenant le suivant. *Dhikr*, racine *dh-k-r* : le rappel, la mention — déjà établi comme désignation du Qurʾān lui-même (S36:11, Bloc I, *man ittabaʿa dh-dhikr*). **Non-dit** : ce seul verset ne précise pas si « un rappel » désigne ici le Qurʾān nommément, ou tout rappel récité en général ; ce Bloc ne tranche pas entre ces deux portées. Troisième et dernier terme du serment — voir l'encadré de méthode en tête de ce Bloc pour l'absence d'identité donnée aux trois participes.</dd>
 </div>
 </dl>
 </div>
@@ -153,7 +153,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="mashariq-s37-5">
 <dt><span class="lex-trl">rabbu l-mashāriq</span></dt>
-<dd>racine *sh-r-q* (le lever, l'orient) — pluriel *al-mashāriq*, « les orients » : les points de lever successifs du soleil tout au long de l'année, non un lieu unique. Première occurrence développée de cette racine, sous cette forme plurielle précise. **Non-dit** : ce seul verset ne mentionne pas « les occidents » (*al-maghārib*) en parallèle. **Renvoi lexical** : la forme plurielle réunissant les deux (*rabbi l-mashāriqi wa-l-maghāribi*) apparaît en S70:40–41, dont le callout de méthode signale lui-même, en miroir exact, ce pluriel isolé de S37:5 comme sa contrepartie « sans *maghārib* correspondant » — ce Bloc n'importe, au-delà de ce renvoi, aucune autre précision que ce seul verset ne fournit pas.</dd>
+<dd>racine *sh-r-q* (le lever, l'orient) — pluriel *al-mashāriq*, « les orients » : les points de lever successifs du soleil tout au long de l'année, non un lieu unique. Première occurrence développée de cette racine, sous cette forme plurielle précise. **Non-dit** : ce seul verset ne mentionne pas « les occidents » (*al-maghārib*) en parallèle. **Renvoi lexical** : la forme plurielle réunissant les deux (*rabbi l-mashāriqi wa-l-maghāribi*) apparaît en S70:40–41, dont l'encadré de méthode signale lui-même, en miroir exact, ce pluriel isolé de S37:5 comme sa contrepartie « sans *maghārib* correspondant » — ce Bloc n'importe, au-delà de ce renvoi, aucune autre précision que ce seul verset ne fournit pas.</dd>
 </div>
 </dl>
 </div>
@@ -577,7 +577,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sultan-s37-30">
 <dt><span class="lex-trl">mā kāna lanā ʿalaykum min sulṭān</span></dt>
-<dd>voir le callout ci-dessus. *Sulṭān*, racine *s-l-ṭ* : l'autorité contraignante, le pouvoir de forcer. **Cohérence intra-coranique, précédent de méthode déjà établi** : cette même dénégation d'autorité revient, presque mot pour mot, à chaque fois qu'est rencontrée la question de la responsabilité partagée entre instigateurs et instigués (S30:35, « nulle autorité pour justifier le *shirk* » ; S34:21, Iblīs lui-même : « nulle autorité sur eux »). Ce Bloc retient la même prudence déjà posée à ces deux endroits, sans la rouvrir ici.</dd>
+<dd>voir l'encadré ci-dessus. *Sulṭān*, racine *s-l-ṭ* : l'autorité contraignante, le pouvoir de forcer. **Cohérence intra-coranique, précédent de méthode déjà établi** : cette même dénégation d'autorité revient, presque mot pour mot, à chaque fois qu'est rencontrée la question de la responsabilité partagée entre instigateurs et instigués (S30:35, « nulle autorité pour justifier le *shirk* » ; S34:21, Iblīs lui-même : « nulle autorité sur eux »). Ce Bloc retient la même prudence déjà posée à ces deux endroits, sans la rouvrir ici.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qawman ṭāghīn</span></dt>
@@ -606,7 +606,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="aghwaynakum-ghawin-s37-32">
 <dt><span class="lex-trl">fa-aghwaynākum innā kunnā ghāwīn</span></dt>
-<dd>racine *gh-w-y*, forme IV causative (*aghwā*, pousser à l'erreur, faire dévier) et forme I (*ghawā*, être dans l'erreur) — voir le callout de méthode en tête de cette section pour la tension, non tranchée par ce seul passage, entre cette instigation reconnue et l'absence d'autorité contraignante affirmée au verset précédent. **Dit** : les deux formes verbales sont réunies dans le même verset — ceux qui ont égaré les autres étaient eux-mêmes, par leur propre aveu, déjà égarés, sans qu'aucune cause ultérieure ne leur soit attribuée par ce seul énoncé.</dd>
+<dd>racine *gh-w-y*, forme IV causative (*aghwā*, pousser à l'erreur, faire dévier) et forme I (*ghawā*, être dans l'erreur) — voir l'encadré de méthode en tête de cette section pour la tension, non tranchée par ce seul passage, entre cette instigation reconnue et l'absence d'autorité contraignante affirmée au verset précédent. **Dit** : les deux formes verbales sont réunies dans le même verset — ceux qui ont égaré les autres étaient eux-mêmes, par leur propre aveu, déjà égarés, sans qu'aucune cause ultérieure ne leur soit attribuée par ce seul énoncé.</dd>
 </div>
 </dl>
 </div>

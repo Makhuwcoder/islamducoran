@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II.** Le Bloc s'ouvre sur l'installation de Yūsuf en Égypte, chez celui qui l'a acheté et qui recommande à sa femme de lui réserver un séjour digne — le texte y voit un affermissement voulu par Allaah, qui lui enseignera aussi l'aboutissement des récits déjà annoncé au Bloc I ; puis, une fois Yūsuf parvenu à sa pleine maturité, le don du *ḥukm* et de l'*ʿilm* (S12:21–22). Vient ensuite l'épisode central de la tentation : la femme de la maison cherche à le détourner de lui-même, il s'y refuse au nom de ce qu'il nomme « rabbī » — un point de méthode s'impose ici (voir le callout dédié) —, la scène de la course à la porte, la chemise déchirée par-derrière comme preuve matérielle, le témoignage qui tranche selon le sens de la déchirure, et le jugement du maître de maison, qui reconnaît la manœuvre des femmes et demande pardon pour son épouse (S12:23–29). Le Bloc se poursuit avec la rumeur qui circule dans la cité, l'assemblée organisée par la femme pour confondre ses détractrices, l'émerveillement de celles-ci à la vue de Yūsuf, puis sa confrontation avec elle et la menace explicite de prison si Yūsuf ne se plie pas à ce qu'elle exige (S12:30–32). Le Bloc se referme sur la prière de Yūsuf, qui préfère la prison à la faute, la réponse d'Allaah qui détourne de lui la manœuvre des femmes, et la décision — prise par d'autres que par Yūsuf lui-même — de l'emprisonner malgré les signes déjà vus (S12:33–35).
+**Structure du Bloc II.** Le Bloc s'ouvre sur l'installation de Yūsuf en Égypte, chez celui qui l'a acheté et qui recommande à sa femme de lui réserver un séjour digne — le texte y voit un affermissement voulu par Allaah, qui lui enseignera aussi l'aboutissement des récits déjà annoncé au Bloc I ; puis, une fois Yūsuf parvenu à sa pleine maturité, le don du *ḥukm* et de l'*ʿilm* (S12:21–22). Vient ensuite l'épisode central de la tentation : la femme de la maison cherche à le détourner de lui-même, il s'y refuse au nom de ce qu'il nomme « rabbī » — un point de méthode s'impose ici (voir l'encadré dédié) —, la scène de la course à la porte, la chemise déchirée par-derrière comme preuve matérielle, le témoignage qui tranche selon le sens de la déchirure, et le jugement du maître de maison, qui reconnaît la manœuvre des femmes et demande pardon pour son épouse (S12:23–29). Le Bloc se poursuit avec la rumeur qui circule dans la cité, l'assemblée organisée par la femme pour confondre ses détractrices, l'émerveillement de celles-ci à la vue de Yūsuf, puis sa confrontation avec elle et la menace explicite de prison si Yūsuf ne se plie pas à ce qu'elle exige (S12:30–32). Le Bloc se referme sur la prière de Yūsuf, qui préfère la prison à la faute, la réponse d'Allaah qui détourne de lui la manœuvre des femmes, et la décision — prise par d'autres que par Yūsuf lui-même — de l'emprisonner malgré les signes déjà vus (S12:33–35).
 
 ### Sommaire du bloc
 
@@ -64,7 +64,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">taʾwīli l-aḥādīth</span></dt>
-<dd>même expression qu'en S12:6 (Bloc I) — voir le callout de méthode qui y est posé : « l'aboutissement des récits », jamais « l'interprétation ».</dd>
+<dd>même expression qu'en S12:6 (Bloc I) — voir l'encadré de méthode qui y est posé : « l'aboutissement des récits », jamais « l'interprétation ».</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-llāhu ghālibun ʿalā amrihi</span></dt>
@@ -135,7 +135,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innahu rabbī aḥsana mathwāya</span></dt>
-<dd>voir le callout de méthode ci-dessus pour l'identité de *rabbī*. *Mathwāya*, même terme et même racine qu'en S12:21 (ce Bloc) — l'écho est volontaire et sert d'indice principal à la première lecture retenue.</dd>
+<dd>voir l'encadré de méthode ci-dessus pour l'identité de *rabbī*. *Mathwāya*, même terme et même racine qu'en S12:21 (ce Bloc) — l'écho est volontaire et sert d'indice principal à la première lecture retenue.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yufliḥu ẓ-ẓālimūn</span></dt>
@@ -163,11 +163,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">hammat bihi / hamma bihā</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">burhāna rabbihi</span></dt>
-<dd>*burhān*, racine *b-r-h* — voir l'étude dédiée *Hātu burhānakum*, qui établit la traduction « preuve » (« apportez votre preuve », S2:111/S27:64), reprise ici à l'identique. Ici, *rabbihi* ne fait l'objet d'aucune ambiguïté grammaticale — contrairement à S12:23 (voir le callout dédié) —, le verset étant énoncé du point de vue du narrateur, non de Yūsuf lui-même : « Rabb » désigne ici Allaah sans réserve.</dd>
+<dd>*burhān*, racine *b-r-h* — voir l'étude dédiée *Hātu burhānakum*, qui établit la traduction « preuve » (« apportez votre preuve », S2:111/S27:64), reprise ici à l'identique. Ici, *rabbihi* ne fait l'objet d'aucune ambiguïté grammaticale — contrairement à S12:23 (voir l'encadré dédié) —, le verset étant énoncé du point de vue du narrateur, non de Yūsuf lui-même : « Rabb » désigne ici Allaah sans réserve.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-naṣrifa ʿanhu s-sūʾa wa-l-faḥshāʾa</span></dt>
@@ -361,7 +361,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-staʿṣama</span></dt>
-<dd>racine *ʿ-ṣ-m* (se protéger, résister fermement), forme X réflexive ; **dit** : le texte affirme sans ambiguïté, à ce stade du récit, la fermeté du refus de Yūsuf, contrastant avec la construction plus prudente de S12:24 (voir le callout de méthode dédié).</dd>
+<dd>racine *ʿ-ṣ-m* (se protéger, résister fermement), forme X réflexive ; **dit** : le texte affirme sans ambiguïté, à ce stade du récit, la fermeté du refus de Yūsuf, contrastant avec la construction plus prudente de S12:24 (voir l'encadré de méthode dédié).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aṣ-ṣāghirīn</span></dt>
@@ -388,7 +388,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbi</span></dt>
-<dd>ici, aucune ambiguïté grammaticale : il s'agit d'une invocation directe adressée à Allaah — contraste explicite avec la construction de S12:23 (voir le callout de méthode dédié).</dd>
+<dd>ici, aucune ambiguïté grammaticale : il s'agit d'une invocation directe adressée à Allaah — contraste explicite avec la construction de S12:23 (voir l'encadré de méthode dédié).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">as-sijnu aḥabbu ilayya</span></dt>

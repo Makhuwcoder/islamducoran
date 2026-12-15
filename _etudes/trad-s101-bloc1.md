@@ -47,11 +47,11 @@ Sourate mecquoise. Trois mouvements resserrés : triple nomination d'*al-Qāriʿ
 <dl class="lexique">
 <div class="lex-entree" id="al-qariah-s101-1">
 <dt><span class="lex-trl">al-Qāriʿah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ma-adraka-s101-3">
 <dt><span class="lex-trl">wa mā adrāka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -78,11 +78,11 @@ Sourate mecquoise. Trois mouvements resserrés : triple nomination d'*al-Qāriʿ
 <dl class="lexique">
 <div class="lex-entree" id="farash-mabthuth-s101-4">
 <dt><span class="lex-trl">ka-l-farāshi l-mabthūth</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ihn-manfush-s101-5">
 <dt><span class="lex-trl">ka-l-ʿihni l-manfūsh</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -109,11 +109,11 @@ Sourate mecquoise. Trois mouvements resserrés : triple nomination d'*al-Qāriʿ
 <dl class="lexique">
 <div class="lex-entree" id="thaqulat-mawazinuhu-s101-6">
 <dt><span class="lex-trl">thaqulat mawāzīnuhu</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="isha-radiya-s101-7">
 <dt><span class="lex-trl">fī ʿīshatin rāḑiyah</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -137,11 +137,11 @@ Sourate mecquoise. Trois mouvements resserrés : triple nomination d'*al-Qāriʿ
 <dl class="lexique">
 <div class="lex-entree" id="khaffat-mawazinuhu-s101-8">
 <dt><span class="lex-trl">khaffat mawāzīnuhu</span></dt>
-<dd>construction strictement symétrique, par la racine <em>kh-f-f</em> (la légèreté), de <em>thaqulat mawāzīnuhu</em> (S101:6, ce Bloc) — voir le premier callout de S101:6–7 pour le précédent intra-coranique de <em>mawāzīn</em>.</dd>
+<dd>construction strictement symétrique, par la racine <em>kh-f-f</em> (la légèreté), de <em>thaqulat mawāzīnuhu</em> (S101:6, ce Bloc) — voir le premier encadré de S101:6–7 pour le précédent intra-coranique de <em>mawāzīn</em>.</dd>
 </div>
 <div class="lex-entree" id="ummuhu-hawiyah-s101-9">
 <dt><span class="lex-trl">fa-ummuhu hāwiyah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -168,11 +168,11 @@ Sourate mecquoise. Trois mouvements resserrés : triple nomination d'*al-Qāriʿ
 <dl class="lexique">
 <div class="lex-entree" id="ma-hiyah-s101-10">
 <dt><span class="lex-trl">wa mā adrāka mā hiyah</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="nar-hamiyah-s101-11">
 <dt><span class="lex-trl">nārun ḥāmiyah</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

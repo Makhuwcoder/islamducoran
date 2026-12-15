@@ -132,7 +132,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qalbayni-jawf-s33">
 <dt><span class="lex-trl">min qalbayni fī jawfihi</span></dt>
-<dd>voir le callout ci-dessus. *Jawf*, racine *j-w-f* (Ibn Fāris, *Maqāyīs al-Lugha*) : le creux, l'intérieur d'un corps — ici la cavité thoracique. **Dit** : le texte pose, comme première impossibilité, celle d'une duplicité physique de l'organe lui-même. **Non-dit** : ce seul verset ne précise pas si cette image vise, au-delà du sens physique le plus immédiat, une double allégeance ou une double loyauté intérieure déjà évoquée au verset précédent (S33:1, ce Bloc, les *munāfiqūn*) — lecture possible par rapprochement de contexte, que ce Bloc signale sans la trancher comme affirmée par ce seul verset.</dd>
+<dd>voir l'encadré ci-dessus. *Jawf*, racine *j-w-f* (Ibn Fāris, *Maqāyīs al-Lugha*) : le creux, l'intérieur d'un corps — ici la cavité thoracique. **Dit** : le texte pose, comme première impossibilité, celle d'une duplicité physique de l'organe lui-même. **Non-dit** : ce seul verset ne précise pas si cette image vise, au-delà du sens physique le plus immédiat, une double allégeance ou une double loyauté intérieure déjà évoquée au verset précédent (S33:1, ce Bloc, les *munāfiqūn*) — lecture possible par rapprochement de contexte, que ce Bloc signale sans la trancher comme affirmée par ce seul verset.</dd>
 </div>
 <div class="lex-entree" id="zihar-s33">
 <dt><span class="lex-trl">tuẕāhirūna minhunna</span></dt>
@@ -207,7 +207,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="azwajuhu-ummahatuhum-s33">
 <dt><span class="lex-trl">wa-azwājuhu ummahātuhum</span></dt>
-<dd>voir le callout ci-dessus pour la lecture retenue par ce Bloc.</dd>
+<dd>voir l'encadré ci-dessus pour la lecture retenue par ce Bloc.</dd>
 </div>
 <div class="lex-entree" id="ulu-arham-s33">
 <dt><span class="lex-trl">ulū l-arḥām</span></dt>
@@ -289,7 +289,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">junūdun … junūdan lam tarawhā</span></dt>
-<dd>voir le callout ci-dessus. *Junūd*, racine *j-n-d* : les armées, les troupes assemblées — même mot employé pour les deux camps dans ce seul verset, l'un vu, l'autre non.</dd>
+<dd>voir l'encadré ci-dessus. *Junūd*, racine *j-n-d* : les armées, les troupes assemblées — même mot employé pour les deux camps dans ce seul verset, l'un vu, l'autre non.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rīḥan</span></dt>

@@ -62,7 +62,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muddaththir-s74-1">
 <dt><span class="lex-trl">al-muddaththir</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -86,7 +86,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="qum-fa-andhir-s74-2">
 <dt><span class="lex-trl">qum fa-andhir</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -110,7 +110,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kabbir-s74-3">
 <dt><span class="lex-trl">fa-kabbir</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="thiyab-tahhir-s74-4">
 <dt><span class="lex-trl">thiyābaka fa-ṭahhir</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -158,7 +158,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rujz-s74-5">
 <dt><span class="lex-trl">ar-rujz</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -182,7 +182,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tamnun-tastakthir-s74-6">
 <dt><span class="lex-trl">lā tamnun tastakthir</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -227,11 +227,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="naqur-s74-8">
 <dt><span class="lex-trl">an-nāqūr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="asir-yasir-s74-9">
 <dt><span class="lex-trl">yawmun ʿasīr … ghayru yasīr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -255,19 +255,19 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="wahidan-s74-11">
 <dt><span class="lex-trl">khalaqtu waḥīdā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="malan-mamdudan-s74-12">
 <dt><span class="lex-trl">mālan mamdūdā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="banina-shuhudan-s74-13">
 <dt><span class="lex-trl">banīna shuhūdā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mahhadtu-tamhidan-s74-14">
 <dt><span class="lex-trl">mahhadtu lahu tamhīdā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -333,7 +333,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="saud-s74-17">
 <dt><span class="lex-trl">sa-urhiquhu ṣaʿūdā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -357,11 +357,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fakkara-qaddara-s74-18">
 <dt><span class="lex-trl">fakkara wa qaddar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="qutila-kayfa-qaddara-s74-19">
 <dt><span class="lex-trl">fa-qutila kayfa qaddar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -385,11 +385,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="abasa-basara-s74-22">
 <dt><span class="lex-trl">ʿabasa wa basar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="adbara-istakbara-s74-23">
 <dt><span class="lex-trl">adbara wa stakbar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -434,7 +434,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="saqar-s74-26">
 <dt><span class="lex-trl">saqar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -479,15 +479,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="la-tubqi-tadhar-s74-28">
 <dt><span class="lex-trl">lā tubqī wa lā tadhar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="lawwaha-s74-29">
 <dt><span class="lex-trl">lawwāḥatun li-l-bashar</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="tisata-ashar-s74-30">
 <dt><span class="lex-trl">ʿalayhā tisʿata ʿashar</span></dt>
-<dd>voir le callout ci-dessus ; référent explicité en S74:31.</dd>
+<dd>voir l'encadré ci-dessus ; référent explicité en S74:31.</dd>
 </div>
 </dl>
 </div>
@@ -520,23 +520,23 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ashab-an-nar-s74-31">
 <dt><span class="lex-trl">aṣḥāba n-nāri illā malāʾikah</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fitna-s74-31">
 <dt><span class="lex-trl">ʿiddatahum illā fitnatan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yastayqina-maradun-s74-31">
 <dt><span class="lex-trl">li-yastayqina … fī qulūbihim maraḑun</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yudillu-yahdi-s74-31">
 <dt><span class="lex-trl">yuḑillu llāhu man yashāʾu wa yahdī man yashāʾ</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="junud-s74-31">
 <dt><span class="lex-trl">junūda rabbika</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

@@ -244,7 +244,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khalaqnāhu bi-qadar</span></dt>
-<dd>racine <em>q-d-r</em>. <strong>Point de méthode important, voir le callout en tête de ce Bloc</strong> : ce verset affirme que toute chose créée reçoit une mesure, une proportion déterminée — son objet immédiat porte sur la nature même de la création (grandeurs, propriétés, durées), non directement sur le décret touchant les actes et choix humains, question plus spécifique restée, elle, non tranchée ailleurs (famille de cruxes qadar déjà signalée, en tête de ce Bloc). Les deux ne sont pas fusionnés ici.</dd>
+<dd>racine <em>q-d-r</em>. <strong>Point de méthode important, voir l'encadré en tête de ce Bloc</strong> : ce verset affirme que toute chose créée reçoit une mesure, une proportion déterminée — son objet immédiat porte sur la nature même de la création (grandeurs, propriétés, durées), non directement sur le décret touchant les actes et choix humains, question plus spécifique restée, elle, non tranchée ailleurs (famille de cruxes qadar déjà signalée, en tête de ce Bloc). Les deux ne sont pas fusionnés ici.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā amrunā illā wāḥidatun ka-lamḥin bi-l-baṣar</span></dt>

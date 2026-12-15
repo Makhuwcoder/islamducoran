@@ -53,15 +53,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sharaha-sadr-s94-1">
 <dt><span class="lex-trl">a-lam nashraḥ laka ṣadraka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="wadana-wizr-s94-2">
 <dt><span class="lex-trl">waḑaʿnā ʿanka wizraka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="anqada-zahr-s94-3">
 <dt><span class="lex-trl">al-ladhī anqaḑa ẕahraka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="rafana-dhikr-s94-4">
 <dt><span class="lex-trl">rafaʿnā laka dhikraka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -109,7 +109,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="maa-usri-yusra-s94-5">
 <dt><span class="lex-trl">fa-inna maʿa l-ʿusri yusrā (×2)</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -136,11 +136,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="faraghta-fansab-s94-7">
 <dt><span class="lex-trl">fa-idhā faraghta fa-nṣab</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="ila-rabbika-fa-rghab-s94-8">
 <dt><span class="lex-trl">wa ilā rabbika fa-rghab</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

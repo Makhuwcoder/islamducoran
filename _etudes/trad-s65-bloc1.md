@@ -50,11 +50,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yā ayyuhā n-nabiyyu … idhā ṭallaqtum</span></dt>
-<dd>voir le premier callout ci-dessus pour la bascule grammaticale du singulier au pluriel.</dd>
+<dd>voir le premier encadré ci-dessus pour la bascule grammaticale du singulier au pluriel.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ṭalliqūhunna li-ʿiddatihinna / wa-aḥṣū l-ʿiddata</span></dt>
-<dd>voir le second callout ci-dessus. <em>ʿIdda</em>, racine <em>ʿ-d-d</em> (compter) : précédent établi dans ce corpus (S2:228), conservé en translittération comme là.</dd>
+<dd>voir le second encadré ci-dessus. <em>ʿIdda</em>, racine <em>ʿ-d-d</em> (compter) : précédent établi dans ce corpus (S2:228), conservé en translittération comme là.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tukhrijūhunna min buyūtihinna … fāḥishatin mubayyinatin</span></dt>
@@ -116,7 +116,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-kulli shayʾin qadrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -154,7 +154,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-l-lāʾī lam yaḥiḑna</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ulātu l-aḥmāli ajaluhunna an yaḑaʿna ḥamlahunn</span></dt>
@@ -216,7 +216,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man qudira ʿalayhi rizquhu … illā mā ātāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">baʿda ʿusrin yusrā</span></dt>
@@ -316,7 +316,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">khalaqa sabʿa samāwātin wa-mina l-arḑi mithlahunn</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yatanazzalu l-amru baynahunn</span></dt>

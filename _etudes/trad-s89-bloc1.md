@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc unique — Sourate 89 (Al-Fajr), S89:1–30, sourate entière, fichier unique.** Quatre mouvements. D'abord un serment quadruple — l'aube (*al-fajr*, qui donne son nom à la sourate), dix nuits non identifiées par le texte, le pair et l'impair, la nuit dans son cours — suivi d'une question rhétorique sur sa portée pour quiconque possède le discernement (*ḥijr*) (1–5). Puis un rappel de quatre peuples/figures déjà châtiés — ʿĀd et Iram aux colonnes, Thamūd qui taillèrent le roc, Firʿawn détenteur des pieux —, tous coupables d'avoir transgressé et multiplié le désordre, d'où un châtiment déversé par un Rabb assurément à l'affût (6–14). Puis un diagnostic en deux temps : le raisonnement erroné de l'humain, qui lit la richesse comme un honneur reçu et la restriction comme une humiliation infligée par son Rabb (15–16), aussitôt démenti (*kallā*) par le rappel de ses manquements réels — orphelin non honoré, pauvre non nourri, héritage englouti, richesses aimées sans mesure (17–20). Puis la scène du Jour : la terre broyée, [ce que l'on peut dire de] ton Rabb qui vient avec l'ange rang après rang — **point de méthode majeur, voir avertissement ci-dessous** —, Jahannam amenée, l'humain se souvenant trop tard, le regret exprimé, un châtiment et un lien sans équivalent ce jour-là (21–26) ; clôture sur l'âme apaisée (*an-nafs al-muṭmaʾinna*), rappelée vers son Rabb, agréant et agréée, puis admise parmi les *ʿibād* d'Allaah et dans Son Jardin, en parole directement attribuée à Allaah (27–30).
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode.** (1) *S89:2, layālin ʿashr* : non-dit total sur l'identité de ces dix nuits — le texte ne les nomme ni ne les situe, aucune identification calendaire n'est importée. (2) *S89:3, ash-shafʿ wa-l-watr* : lecture par mérisme (le pair et l'impair couvrant, par leur seule opposition, la totalité de ce qui se compte) retenue comme la plus strictement fondée sur ce seul texte ; d'autres identifications circulent dans la littérature exégétique (jours précis, structure rituelle) mais excèdent ce que ce seul couple de mots établit par lui-même — non importées. (3) *S89:7, Iram dhāti l-ʿimād* : non-dit, deux lectures rapportées sans trancher (nom de lieu/de cité, ou désignation d'un ancêtre/d'une tribu ; colonnes architecturales ou stature humaine élevée). (4) *S89:10, Firʿawnu dhi l-awtād* : précédent déjà établi dans ce corpus (S38:12) — deux lectures rapportées sans trancher (instrument de contrainte/supplice, ou image de puissance et de stabilité du pouvoir). (5) **S89:22, wa-jāʾa rabbuka — point le plus sensible de ce Bloc, nécessitant une validation préalable prioritaire**, au même titre que S27:8/S28:30/S30:30/S65:4/S74:31/S74:56/S75 (point de méthode). Voir le callout dédié à cet endroit. (6) *S89:28, irjiʿī ilā rabbiki* : la préposition *ilā* (vers) n'est pas lue comme un déplacement spatial de l'âme vers un lieu, conformément au principe déjà appliqué dans ce corpus aux prépositions susceptibles de suggérer un lieu pour Allaah. Aucun autre crux théologique majeur distinct de ces points n'est signalé dans cette sourate.
+**Avertissement de méthode.** (1) *S89:2, layālin ʿashr* : non-dit total sur l'identité de ces dix nuits — le texte ne les nomme ni ne les situe, aucune identification calendaire n'est importée. (2) *S89:3, ash-shafʿ wa-l-watr* : lecture par mérisme (le pair et l'impair couvrant, par leur seule opposition, la totalité de ce qui se compte) retenue comme la plus strictement fondée sur ce seul texte ; d'autres identifications circulent dans la littérature exégétique (jours précis, structure rituelle) mais excèdent ce que ce seul couple de mots établit par lui-même — non importées. (3) *S89:7, Iram dhāti l-ʿimād* : non-dit, deux lectures rapportées sans trancher (nom de lieu/de cité, ou désignation d'un ancêtre/d'une tribu ; colonnes architecturales ou stature humaine élevée). (4) *S89:10, Firʿawnu dhi l-awtād* : précédent déjà établi dans ce corpus (S38:12) — deux lectures rapportées sans trancher (instrument de contrainte/supplice, ou image de puissance et de stabilité du pouvoir). (5) **S89:22, wa-jāʾa rabbuka — point le plus sensible de ce Bloc, nécessitant une validation préalable prioritaire**, au même titre que S27:8/S28:30/S30:30/S65:4/S74:31/S74:56/S75 (point de méthode). Voir l'encadré dédié à cet endroit. (6) *S89:28, irjiʿī ilā rabbiki* : la préposition *ilā* (vers) n'est pas lue comme un déplacement spatial de l'âme vers un lieu, conformément au principe déjà appliqué dans ce corpus aux prépositions susceptibles de suggérer un lieu pour Allaah. Aucun autre crux théologique majeur distinct de ces points n'est signalé dans cette sourate.
 
 ### Sommaire du bloc
 
@@ -199,7 +199,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="mirsad-s89-14">
 <dt><span class="lex-trl">la-bi-l-mirṣād</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -227,7 +227,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="akramahu-ahanani-s89-15-16">
 <dt><span class="lex-trl">akramahu … ahānani</span></dt>
-<dd>deux racines antonymes : <em>k-r-m</em> (honorer, traiter avec dignité) et <em>h-w-n</em> (humilier, traiter comme chose de peu de poids). Voir le callout ci-dessus : ce couple de verbes, mis dans la bouche de l'humain, sera repris et retourné contre lui au verset suivant (<em>tukrimūna</em>, même racine <em>k-r-m</em>, S89:17, ce Bloc) — un écho de racine volontaire, qui porte toute la charge rhétorique de la réfutation.</dd>
+<dd>deux racines antonymes : <em>k-r-m</em> (honorer, traiter avec dignité) et <em>h-w-n</em> (humilier, traiter comme chose de peu de poids). Voir l'encadré ci-dessus : ce couple de verbes, mis dans la bouche de l'humain, sera repris et retourné contre lui au verset suivant (<em>tukrimūna</em>, même racine <em>k-r-m</em>, S89:17, ce Bloc) — un écho de racine volontaire, qui porte toute la charge rhétorique de la réfutation.</dd>
 </div>
 <div class="lex-entree" id="qadara-rizqahu-s89-16">
 <dt><span class="lex-trl">fa-qadara ʿalayhi rizqahu</span></dt>
@@ -252,11 +252,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kalla-s89-17">
 <dt><span class="lex-trl">kallā</span></dt>
-<dd>particule de démenti catégorique — voir le callout ci-dessus (S89:15–16) sur ce qu'elle réfute précisément.</dd>
+<dd>particule de démenti catégorique — voir l'encadré ci-dessus (S89:15–16) sur ce qu'elle réfute précisément.</dd>
 </div>
 <div class="lex-entree" id="tukrimuna-yatim-s89-17">
 <dt><span class="lex-trl">lā tukrimūna l-yatīm</span></dt>
-<dd><em>Al-yatīm</em>, racine <em>y-t-m</em> : l'orphelin, déjà rencontré séparément dans ce corpus. Voir le callout ci-dessus pour l'écho volontaire de racine (<em>k-r-m</em>) avec la parole prêtée à l'humain aux versets précédents.</dd>
+<dd><em>Al-yatīm</em>, racine <em>y-t-m</em> : l'orphelin, déjà rencontré séparément dans ce corpus. Voir l'encadré ci-dessus pour l'écho volontaire de racine (<em>k-r-m</em>) avec la parole prêtée à l'humain aux versets précédents.</dd>
 </div>
 <div class="lex-entree" id="tahaddduna-s89-18">
 <dt><span class="lex-trl">lā taḥāḑḑūna</span></dt>
@@ -330,7 +330,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jaa-rabbuka-s89-22">
 <dt><span class="lex-trl">wa-jāʾa rabbuka</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="al-malak-s89-22">
 <dt><span class="lex-trl">wa-l-malaku</span></dt>
@@ -359,7 +359,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jia-bi-jahannam-s89-23">
 <dt><span class="lex-trl">wa-jīʾa … bi-jahannama</span></dt>
-<dd>même racine que <em>jāʾa</em> au verset précédent, mais à la forme passive, construite avec <em>bi-</em> (« venir avec », au passif : « être amené ») — un agent non nommé amène Jahannam. Voir le callout de méthode au verset précédent pour le rapprochement de structure, non fusionné, entre ces deux occurrences successives de la même racine.</dd>
+<dd>même racine que <em>jāʾa</em> au verset précédent, mais à la forme passive, construite avec <em>bi-</em> (« venir avec », au passif : « être amené ») — un agent non nommé amène Jahannam. Voir l'encadré de méthode au verset précédent pour le rapprochement de structure, non fusionné, entre ces deux occurrences successives de la même racine.</dd>
 </div>
 <div class="lex-entree" id="anna-dhikra-s89-23">
 <dt><span class="lex-trl">wa-annā lahu dh-dhikrā</span></dt>
@@ -437,7 +437,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="irjii-ila-rabbiki-s89-28">
 <dt><span class="lex-trl">irjiʿī ilā rabbiki</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>r-j-ʿ</em> : revenir, faire retour — extensivement établie dans ce corpus pour la destination finale de toute chose.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>r-j-ʿ</em> : revenir, faire retour — extensivement établie dans ce corpus pour la destination finale de toute chose.</dd>
 </div>
 <div class="lex-entree" id="radiya-mardiyya-s89-28">
 <dt><span class="lex-trl">rāḑiyatan marḑiyyah</span></dt>

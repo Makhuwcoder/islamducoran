@@ -57,7 +57,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tuqaddimū bayna yadayi llāhi wa-rasūlihi</span></dt>
-<dd>voir le callout ci-dessus. Racine *q-d-m* (forme II, mettre en avant, faire précéder) appliquée à l'idiome *bayna yaday*.</dd>
+<dd>voir l'encadré ci-dessus. Racine *q-d-m* (forme II, mettre en avant, faire précéder) appliquée à l'idiome *bayna yaday*.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ttaqū llāha</span></dt>
@@ -118,7 +118,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">min warāʾi l-ḥujurāti</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aktharuhum lā yaʿqilūn</span></dt>
@@ -179,7 +179,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥabbaba ilaykumu l-īmāna wa-zayyanahu fī qulūbikum</span></dt>
-<dd>voir le callout ci-dessus. *Zayyana*, racine *z-y-n* : parer, embellir — précédent établi (S48:12, Bloc unique : *zuyyina dhālika fī qulūbikum*, employé là en sens négatif ; ici en sens positif, appliqué à l'*īmān*).</dd>
+<dd>voir l'encadré ci-dessus. *Zayyana*, racine *z-y-n* : parer, embellir — précédent établi (S48:12, Bloc unique : *zuyyina dhālika fī qulūbikum*, employé là en sens négatif ; ici en sens positif, appliqué à l'*īmān*).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">karraha ilaykumu l-kufra wa-l-fusūqa wa-l-ʿiṣyān</span></dt>
@@ -297,7 +297,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yaghtab baʿḑukum baʿḑan</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">a-yuḥibbu aḥadukum an yaʾkula laḥma akhīhi maytan</span></dt>
@@ -325,15 +325,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">min dhakarin wa-unthā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jaʿalnākum shuʿūban wa-qabāʾila li-taʿārafū</span></dt>
-<dd>voir le callout ci-dessus. *Shaʿb*, racine *sh-ʿ-b* : le groupement le plus vaste, qui se divise à son tour en *qabāʾil* (tribus, racine *q-b-l*). Première occurrence développée de l'une et l'autre racine en ce sens précis.</dd>
+<dd>voir l'encadré ci-dessus. *Shaʿb*, racine *sh-ʿ-b* : le groupement le plus vaste, qui se divise à son tour en *qabāʾil* (tribus, racine *q-b-l*). Première occurrence développée de l'une et l'autre racine en ce sens précis.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">inna akramakum ʿinda llāhi atqākum</span></dt>
-<dd>voir le callout ci-dessus. *Akram*, racine *k-r-m* (la générosité, la dignité qui place au-dessus) — première occurrence développée de cette racine appliquée à un critère de classement humain.</dd>
+<dd>voir l'encadré ci-dessus. *Akram*, racine *k-r-m* (la générosité, la dignité qui place au-dessus) — première occurrence développée de cette racine appliquée à un critère de classement humain.</dd>
 </div>
 </dl>
 </div>
@@ -361,7 +361,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lam tuʾminū wa-lākin qūlū aslamnā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yalitkum min aʿmālikum shayʾan</span></dt>

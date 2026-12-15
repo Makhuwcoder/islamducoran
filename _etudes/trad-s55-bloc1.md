@@ -60,7 +60,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-Raḥmān</span></dt>
-<dd>voir le callout ci-dessus. **Dit** : ce Nom, qui donne son nom à toute la sourate, est ici repris hors de la formule fixe d'ouverture, employé seul comme sujet grammatical des trois actes qui suivent — une occurrence distincte de son emploi dans la *basmala* elle-même, bien que de même racine et de même sens (*r-ḥ-m*, l'englobement général de la *raḥma*).</dd>
+<dd>voir l'encadré ci-dessus. **Dit** : ce Nom, qui donne son nom à toute la sourate, est ici repris hors de la formule fixe d'ouverture, employé seul comme sujet grammatical des trois actes qui suivent — une occurrence distincte de son emploi dans la *basmala* elle-même, bien que de même racine et de même sens (*r-ḥ-m*, l'englobement général de la *raḥma*).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khalaqa l-insān</span></dt>
@@ -321,7 +321,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wajhu rabbika</span></dt>
-<dd>voir le callout ci-dessus. **Point de structure signalé d'emblée** : cette même formule, à l'identique (*dhū l-jalāli wa-l-ikrām*), referme toute la sourate à son dernier verset (S55:78, hors de ce Bloc) — une inclusio qui encadre l'ensemble du texte sur cette seule affirmation de permanence.</dd>
+<dd>voir l'encadré ci-dessus. **Point de structure signalé d'emblée** : cette même formule, à l'identique (*dhū l-jalāli wa-l-ikrām*), referme toute la sourate à son dernier verset (S55:78, hors de ce Bloc) — une inclusio qui encadre l'ensemble du texte sur cette seule affirmation de permanence.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">dhū l-jalāli wa-l-ikrām</span></dt>
@@ -355,7 +355,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kulla yawmin huwa fī shaʾn</span></dt>
-<dd>voir le callout ci-dessus. *Shaʾn*, racine *sh-ʾ-n* : l'affaire, ce dont on s'occupe, ce qui requiert disposition — première occurrence développée de cette racine dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. *Shaʾn*, racine *sh-ʾ-n* : l'affaire, ce dont on s'occupe, ce qui requiert disposition — première occurrence développée de cette racine dans ce corpus.</dd>
 </div>
 </dl>
 </div>

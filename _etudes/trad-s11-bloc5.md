@@ -285,7 +285,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:119"
    ar="إِلَّا مَنْ رَحِمَ رَبُّكَ ۚ وَلِذَٰلِكَ خَلَقَهُمْ ۗ وَتَمَّتْ كَلِمَةُ رَبِّكَ لَأَمْلَأَنَّ جَهَنَّمَ مِنَ الْجِنَّةِ وَالنَّاسِ أَجْمَعِينَ"
    trl="Illā man raḥima rabbuka wa-li-dhālika khalaqahum wa-tammat kalimatu rabbika la-amlaʾanna jahannama mina l-jinnati wa-n-nāsi ajmaʿīn"
-   trad="sauf celui à qui ton Rabb a accordé la *raḥma* — et c'est pour cela [voir le callout ci-dessus sur les deux lectures possibles] qu'Il les a créés — et la parole de ton Rabb s'est accomplie : « J'emplirai certes *Jahannam* de *jinn* et d'humains, tous ensemble. »"
+   trad="sauf celui à qui ton Rabb a accordé la *raḥma* — et c'est pour cela [voir l'encadré ci-dessus sur les deux lectures possibles] qu'Il les a créés — et la parole de ton Rabb s'est accomplie : « J'emplirai certes *Jahannam* de *jinn* et d'humains, tous ensemble. »"
 %}
 
 <div class="notes-lexicales">
@@ -301,11 +301,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">illā man raḥima rabbuka … wa-li-dhālika khalaqahum</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-tammat kalimatu rabbika</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-amlaʾanna jahannama mina l-jinnati wa-n-nāsi ajmaʿīn</span></dt>

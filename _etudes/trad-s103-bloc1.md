@@ -47,11 +47,11 @@ Sourate mecquoise. Deux mouvements strictement enchaînés dans une seule pério
 <dl class="lexique">
 <div class="lex-entree" id="al-asr-s103-1">
 <dt><span class="lex-trl">wa-l-ʿaṣr</span></dt>
-<dd>voir le premier callout ci-dessus.</dd>
+<dd>voir le premier encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="lafi-khusr-s103-2">
 <dt><span class="lex-trl">inna l-insāna la-fī khusr</span></dt>
-<dd>voir le second callout ci-dessus.</dd>
+<dd>voir le second encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -75,7 +75,7 @@ Sourate mecquoise. Deux mouvements strictement enchaînés dans une seule pério
 <dl class="lexique">
 <div class="lex-entree" id="tawasaw-haqq-sabr-s103-3">
 <dt><span class="lex-trl">wa-tawāṣaw bi-l-ḥaqqi wa-tawāṣaw bi-ṣ-ṣabr</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>

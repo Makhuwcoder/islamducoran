@@ -153,7 +153,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">dābbatan mina l-arḍi</span></dt>
-<dd>voir le callout ci-dessus. Racine *d-b-b*, conservée en translittération : ce Bloc ne lui substitue aucun équivalent français (« bête », « animal », « créature ») qui préciserait, au-delà de ce que porte la racine elle-même, une nature que le texte ne fixe pas.</dd>
+<dd>voir l'encadré ci-dessus. Racine *d-b-b*, conservée en translittération : ce Bloc ne lui substitue aucun équivalent français (« bête », « animal », « créature ») qui préciserait, au-delà de ce que porte la racine elle-même, une nature que le texte ne fixe pas.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tukallimuhum</span></dt>
@@ -310,7 +310,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">taḥsabuhā jāmidatan wa-hiya tamurru marra s-saḥāb</span></dt>
-<dd>voir le callout ci-dessus. *Jāmida*, racine *j-m-d* (ce qui est figé, solidifié) — première occurrence. *Tamurru marra s-saḥāb* : accusatif interne (*marra*, « d'un passage »), construction intensive déjà rencontrée sous une forme voisine (*yansifuhā … nasfan*, S20:105).</dd>
+<dd>voir l'encadré ci-dessus. *Jāmida*, racine *j-m-d* (ce qui est figé, solidifié) — première occurrence. *Tamurru marra s-saḥāb* : accusatif interne (*marra*, « d'un passage »), construction intensive déjà rencontrée sous une forme voisine (*yansifuhā … nasfan*, S20:105).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣunʿa llāhi lladhī atqana kulla shayʾin</span></dt>

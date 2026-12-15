@@ -49,15 +49,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="banaha-s79-27">
 <dt><span class="lex-trl">a-antum ashaddu khalqan ami s-samāʾu banāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="samkaha-sawwaha-s79-28">
 <dt><span class="lex-trl">rafaʿa samkahā fa-sawwāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="aghtasha-duhaha-s79-29">
 <dt><span class="lex-trl">wa-aghṭasha laylahā wa-akhraja ḑuḥāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -81,15 +81,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="dahaha-s79-30">
 <dt><span class="lex-trl">wa-l-arḑa baʿda dhālika daḥāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="maaha-margaha-s79-31">
 <dt><span class="lex-trl">akhraja minhā māʾahā wa-marʿāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="arsaha-s79-32">
 <dt><span class="lex-trl">wa-l-jibāla arsāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mataan-anamikum-s79-33">
 <dt><span class="lex-trl">matāʿan lakum wa-li-anʿāmikum</span></dt>
@@ -117,15 +117,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tammat-kubra-s79-34">
 <dt><span class="lex-trl">fa-idhā jāʾati ṭ-ṭāmmatu l-kubrā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="yatadhakkaru-saa-s79-35">
 <dt><span class="lex-trl">yawma yatadhakkaru l-insānu mā saʿā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="burrizat-jahim-s79-36">
 <dt><span class="lex-trl">wa-burrizati l-jaḥīmu li-man yarā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -149,15 +149,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tagha-s79-37">
 <dt><span class="lex-trl">fa-ammā man ṭaghā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="athara-dunya-s79-38">
 <dt><span class="lex-trl">wa-āthara l-ḥayāta d-dunyā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jahim-mawa-s79-39">
 <dt><span class="lex-trl">fa-inna l-jaḥīma hiya l-maʾwā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -181,11 +181,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="khafa-maqama-rabbihi-s79-40">
 <dt><span class="lex-trl">wa-ammā man khāfa maqāma rabbihi wa-nahā n-nafsa ʿani l-hawā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="jannah-mawa-s79-41">
 <dt><span class="lex-trl">fa-inna l-jannata hiya l-maʾwā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -195,7 +195,7 @@ methode: "Dit / Non-dit / Inférence"
 ## L'Heure : son ancrage, sa mention, son terme, l'avertissement — clôture de la sourate · S79:42–46
 
 {:.callout .callout--pivot}
-**Cohérence intra-coranique exacte — ayyāna mursāhā, formule déjà rencontrée.** Formule identique, mot pour mot, à une question déjà rapportée dans ce corpus au sujet de l'Heure (S7:187 : « *yasʾalūnaka ʿani s-sāʿati ayyāna mursāhā* »). **Point de structure, écho de racine non fusionné** : *mursāhā* reprend ici la racine *r-s-w* déjà rencontrée dans ce même Bloc pour l'ancrage des montagnes (S79:32, *arsāhā*) — un sens concret là, un sens appliqué au temps ici (le moment où l'Heure « vient s'ancrer », survient de façon stable et irrévocable) ; ce Bloc relève l'écho sans le fusionner. **Point de grammaire — fīma anta min dhikrāhā, construction idiomatique.** *Fīma* (*fī* + *mā* interrogatif, élidé) + *anta min dhikrāhā* : littéralement « en quoi es-tu, de sa mention ? ». **Parallèle grammatical intra-coranique** : cette construction par « *min* » pour signifier l'absence de part, de responsabilité ou de compétence sur une chose, se retrouve ailleurs dans ce corpus sous une forme proche (S3:128 : « *laysa laka mina l-amri shayʾ* », tu n'as, de cette affaire, aucune part) — ce Bloc rapporte ce parallèle de structure grammaticale, sans en déduire un sens qui ne serait pas celui, direct, de ce verset : la question de la connaissance exacte de l'Heure échappe à la compétence du destinataire de l'adresse. **Point de structure, écho de racine non fusionné** : *muntahāhā* (v.44) reprend la racine *n-h-y* déjà rencontrée au verset 40 de ce Bloc (*nahā*, retenir) — voir le callout du passage précédent. **Point lexical, bouclage de toute la sourate — ʿashiyyatan aw ḑuḥāhā.** *ʿAshiyyah* : le soir, la fin du jour. *Ḑuḥā* : la clarté du matin déjà levée — même mot qu'au v.29 de ce Bloc (« *akhraja ḑuḥāhā* », à propos de l'aurore du ciel), ici appliqué à la durée perçue du séjour terrestre : un soir, ou son lendemain matin — refermant ainsi toute la sourate sur le mot même par lequel s'ouvrait la description des signes de la création.
+**Cohérence intra-coranique exacte — ayyāna mursāhā, formule déjà rencontrée.** Formule identique, mot pour mot, à une question déjà rapportée dans ce corpus au sujet de l'Heure (S7:187 : « *yasʾalūnaka ʿani s-sāʿati ayyāna mursāhā* »). **Point de structure, écho de racine non fusionné** : *mursāhā* reprend ici la racine *r-s-w* déjà rencontrée dans ce même Bloc pour l'ancrage des montagnes (S79:32, *arsāhā*) — un sens concret là, un sens appliqué au temps ici (le moment où l'Heure « vient s'ancrer », survient de façon stable et irrévocable) ; ce Bloc relève l'écho sans le fusionner. **Point de grammaire — fīma anta min dhikrāhā, construction idiomatique.** *Fīma* (*fī* + *mā* interrogatif, élidé) + *anta min dhikrāhā* : littéralement « en quoi es-tu, de sa mention ? ». **Parallèle grammatical intra-coranique** : cette construction par « *min* » pour signifier l'absence de part, de responsabilité ou de compétence sur une chose, se retrouve ailleurs dans ce corpus sous une forme proche (S3:128 : « *laysa laka mina l-amri shayʾ* », tu n'as, de cette affaire, aucune part) — ce Bloc rapporte ce parallèle de structure grammaticale, sans en déduire un sens qui ne serait pas celui, direct, de ce verset : la question de la connaissance exacte de l'Heure échappe à la compétence du destinataire de l'adresse. **Point de structure, écho de racine non fusionné** : *muntahāhā* (v.44) reprend la racine *n-h-y* déjà rencontrée au verset 40 de ce Bloc (*nahā*, retenir) — voir l'encadré du passage précédent. **Point lexical, bouclage de toute la sourate — ʿashiyyatan aw ḑuḥāhā.** *ʿAshiyyah* : le soir, la fin du jour. *Ḑuḥā* : la clarté du matin déjà levée — même mot qu'au v.29 de ce Bloc (« *akhraja ḑuḥāhā* », à propos de l'aurore du ciel), ici appliqué à la durée perçue du séjour terrestre : un soir, ou son lendemain matin — refermant ainsi toute la sourate sur le mot même par lequel s'ouvrait la description des signes de la création.
 
 {% include verset.html
    ref="S.79:42-46"
@@ -209,15 +209,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ayyana-mursaha-s79-42">
 <dt><span class="lex-trl">yasʾalūnaka ʿani s-sāʿati ayyāna mursāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="fima-dhikraha-s79-43">
 <dt><span class="lex-trl">fīma anta min dhikrāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="muntahaha-s79-44">
 <dt><span class="lex-trl">ilā rabbika muntahāhā</span></dt>
-<dd>voir le callout ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus.</dd>
 </div>
 <div class="lex-entree" id="mundhir-yakhshaha-s79-45">
 <dt><span class="lex-trl">innamā anta mundhiru man yakhshāhā</span></dt>
@@ -225,7 +225,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ashiyyatan-duhaha-s79-46">
 <dt><span class="lex-trl">ka-annahum yawma yarawnahā lam yalbathū illā ʿashiyyatan aw ḑuḥāhā</span></dt>
-<dd>voir le callout ci-dessus. Racine <em>l-b-th</em> : demeurer, séjourner — première occurrence développée dans ce corpus.</dd>
+<dd>voir l'encadré ci-dessus. Racine <em>l-b-th</em> : demeurer, séjourner — première occurrence développée dans ce corpus.</dd>
 </div>
 </dl>
 </div>

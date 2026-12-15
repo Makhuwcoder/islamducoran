@@ -178,7 +178,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">la-nukaffiranna ʿanhum sayyiʾātihim</span></dt>
-<dd>voir le callout de méthode ci-dessus.</dd>
+<dd>voir l'encadré de méthode ci-dessus.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aḥsana lladhī kānū yaʿmalūn</span></dt>
@@ -214,7 +214,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-tushrika bī mā laysa laka bihi ʿilmun</span></dt>
-<dd>*shirk*, racine *sh-r-k*, extensivement établi (étude dédiée [Le shirk dans le Coran](/etudes/shirk/)) — conservé en translittération, le verbe rendu par « associer ». *ʿIlm*, précédent établi par contraste avec le *ẕann* (S24:12–13 : « *ẕanna … bi-anfusihim khayran* », la présomption, distincte du savoir assuré). **Dit** : la limite posée à l'obéissance tient précisément à l'absence de tout fondement connu (*ʿilm*) pour ce qui serait associé à Allaah — voir le callout de méthode ci-dessus.</dd>
+<dd>*shirk*, racine *sh-r-k*, extensivement établi (étude dédiée [Le shirk dans le Coran](/etudes/shirk/)) — conservé en translittération, le verbe rendu par « associer ». *ʿIlm*, précédent établi par contraste avec le *ẕann* (S24:12–13 : « *ẕanna … bi-anfusihim khayran* », la présomption, distincte du savoir assuré). **Dit** : la limite posée à l'obéissance tient précisément à l'absence de tout fondement connu (*ʿilm*) pour ce qui serait associé à Allaah — voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>
@@ -261,7 +261,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-idhā ūdhiya fi llāhi … ka-ʿadhābi llāh</span></dt>
-<dd>voir le callout ci-dessus. *Ūdhiya*, racine *ʾ-dh-y* : subir un tort, une nuisance — première occurrence développée de cette racine.</dd>
+<dd>voir l'encadré ci-dessus. *Ūdhiya*, racine *ʾ-dh-y* : subir un tort, une nuisance — première occurrence développée de cette racine.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-yaqūlunna innā kunnā maʿakum</span></dt>
@@ -293,7 +293,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-munāfiqīn</span></dt>
-<dd>racine *n-f-q* — Ibn Manẓūr (*Lisān al-ʿArab*) : *an-nāfiqāʾ*, l'une des issues cachées du terrier du rongeur, par laquelle il s'échappe sans être vu lorsque l'entrée principale est menacée — d'où *an-nifāq*, la sortie dissimulée, l'écart entre ce qui est montré et ce qui est tenu caché. Voir le callout ci-dessus pour la portée de cette première occurrence nommée. **Dit, cohérence intra-Bloc** : ce verset reprend, mot pour mot, la même construction (*la-yaʿlamanna llāhu*) que S29:3 (ce Bloc, « *fa-la-yaʿlamanna llāhu lladhīna ṣadaqū wa-la-yaʿlamanna l-kādhibīn* ») — substituant, au couple véridique/menteur, le couple croyant/*munāfiq* : un même principe de distinction rendue manifeste par l'épreuve, appliqué deux fois dans ce seul Bloc.</dd>
+<dd>racine *n-f-q* — Ibn Manẓūr (*Lisān al-ʿArab*) : *an-nāfiqāʾ*, l'une des issues cachées du terrier du rongeur, par laquelle il s'échappe sans être vu lorsque l'entrée principale est menacée — d'où *an-nifāq*, la sortie dissimulée, l'écart entre ce qui est montré et ce qui est tenu caché. Voir l'encadré ci-dessus pour la portée de cette première occurrence nommée. **Dit, cohérence intra-Bloc** : ce verset reprend, mot pour mot, la même construction (*la-yaʿlamanna llāhu*) que S29:3 (ce Bloc, « *fa-la-yaʿlamanna llāhu lladhīna ṣadaqū wa-la-yaʿlamanna l-kādhibīn* ») — substituant, au couple véridique/menteur, le couple croyant/*munāfiq* : un même principe de distinction rendue manifeste par l'épreuve, appliqué deux fois dans ce seul Bloc.</dd>
 </div>
 </dl>
 </div>
@@ -321,7 +321,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā hum bi-ḥāmilīna min khaṭāyāhum min shayʾin</span></dt>
-<dd>voir le callout de grammaire ci-dessus.</dd>
+<dd>voir l'encadré de grammaire ci-dessus.</dd>
 </div>
 </dl>
 </div>
