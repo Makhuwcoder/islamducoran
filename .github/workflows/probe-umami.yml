@@ -6,23 +6,26 @@ jobs:
   probe:
     runs-on: ubuntu-24.04
     steps:
-      - name: Sonde 4
+      - name: Sonde 5
         run: |
           python3 - <<'PY'
-          import json, urllib.request, time
+          import json, re, urllib.request, time
           B="https://cloud.umami.is/analytics/eu"
-          def get(p, tok=None):
-              h={"User-Agent":"Mozilla/5.0"}
-              if tok: h["x-umami-share-token"]=tok
+          UA={"User-Agent":"Mozilla/5.0"}
+          def get(p, h=None):
               try:
-                  with urllib.request.urlopen(urllib.request.Request(B+p,headers=h),timeout=30) as r: return r.status, r.read().decode()
-              except urllib.error.HTTPError as e: return e.code, e.read().decode()[:200]
-          s,b=get("/api/share/wsC65b99JnTdUcpi"); d=json.loads(b)
-          print("::notice::clés share:", {k:(type(v).__name__ if k in("token",) else v) for k,v in d.items() if k!="parameters"})
-          tok=d.get("token"); wid=d.get("websiteId") or d.get("entityId") or d.get("id")
+                  with urllib.request.urlopen(urllib.request.Request(B+p,headers={**UA,**(h or {})}),timeout=30) as r: return r.status, r.read().decode()
+              except urllib.error.HTTPError as e: return e.code, e.read().decode()[:160]
+          html=get("/share/wsC65b99JnTdUcpi")[1]
+          found=set()
+          for s in sorted(set(re.findall(r'/analytics/eu/_next/static/[^"\']*\.js',html))):
+              t=urllib.request.urlopen(urllib.request.Request("https://cloud.umami.is"+s,headers=UA),timeout=30).read().decode("utf8","replace")
+              for m in re.finditer(r'.{80}(?:x-umami|umami-share|Authorization).{100}',t):
+                  found.add(m.group(0).replace("\n"," "))
+          for f in list(found)[:8]: print("::notice::chunk:", f)
+          d=json.loads(get("/api/share/wsC65b99JnTdUcpi")[1]); tok=d["token"]; wid=d["websiteId"]
           now=int(time.time()*1000); q=f"startAt={now-30*86400000}&endAt={now}"
-          for p in (f"/api/websites/{wid}/stats?{q}", f"/api/websites/{wid}/pageviews?{q}&unit=day&timezone=Europe/Paris",
-                    f"/api/websites/{wid}/metrics?{q}&type=path&limit=5", f"/api/websites/{wid}/metrics?{q}&type=event",
-                    f"/api/websites/{wid}/event-data/values?{q}&event=Lecture&propertyName=document"):
-              c,t=get(p,tok); print("::notice::", p.split("?")[0], "->", c, t[:260].replace("\n"," "))
+          for name,h in (("x-umami-share-token",{"x-umami-share-token":tok}),("bearer",{"Authorization":"Bearer "+tok}),
+                         ("token+context",{"x-umami-share-token":tok,"x-umami-share-context":"1"}),("share-id",{"x-umami-share-token":"wsC65b99JnTdUcpi"})):
+              c,t=get(f"/api/websites/{wid}/stats?{q}",h); print("::notice::",name,"->",c,t[:200].replace("\n"," "))
           PY
