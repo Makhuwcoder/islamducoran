@@ -2658,3 +2658,34 @@ details.etude-dl[open] > summary.etude-dl__titre { margin-bottom: .5rem; }
 .nouv__type--correction { background: #8a3b1d; }
 .nouv__type--modification { background: #1f5a4a; }
 .nouv__res { display: block; margin-top: .2rem; font-size: .95rem; color: var(--texte3); }
+
+/* ── Page /frequentation/ ── */
+.freq__tete { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: flex-end; margin-bottom: 1.2rem; }
+.freq__sur { font-family: var(--font-titre); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: #7a5a14; }
+.freq__h1 { font-family: var(--font-titre); font-size: 2rem; margin: .3rem 0; color: #3a2808; }
+.freq__sous { margin: 0; color: var(--texte3); }
+.freq__periodes { display: flex; gap: .5rem; flex-wrap: wrap; }
+.freq__periodes button { min-height: 44px; padding: 0 1.1rem; font-size: 1rem; font-weight: 600; cursor: pointer; border: 1px solid var(--or2); border-radius: 6px; background: var(--bg4); color: #3a2808; }
+.freq__periodes button.is-on { background: #3a2808; color: #f6e9c4; }
+.freq__vide { padding: 1.2rem; background: var(--bg4); border: 1px solid var(--bg5); border-radius: 8px; }
+.freq__kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .8rem; margin-bottom: 1rem; }
+.freq__kpi { background: var(--bg4); border: 1px solid var(--bg5); border-radius: 8px; padding: .9rem 1rem; display: flex; flex-direction: column; gap: .2rem; }
+.freq__kpi span { font-family: var(--font-titre); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: #6b4f10; }
+.freq__kpi b { font-size: 2rem; line-height: 1.1; color: #2a1d08; }
+.freq__carte { background: var(--bg4); border: 1px solid var(--bg5); border-radius: 8px; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+.freq__ct { font-family: var(--font-titre); font-size: .95rem; font-weight: 700; color: #3a2808; margin-bottom: .6rem; }
+.freq__ct small { font-weight: 400; color: var(--texte3); margin-left: .6rem; }
+.freq__leg { float: right; font-family: var(--font-corps); font-weight: 500; font-size: .95rem; }
+.freq__leg i { display: inline-block; width: 18px; height: 4px; margin: 0 .3rem 3px .8rem; }
+#freq-svg { width: 100%; height: auto; }
+.freq__tw { overflow-x: auto; }
+.freq__t { width: 100%; border-collapse: collapse; min-width: 520px; }
+.freq__t th { text-align: right; font-family: var(--font-titre); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: #6b4f10; padding: .5rem; border-bottom: 2px solid #9a7324; }
+.freq__t th:first-child, .freq__t td:first-child { text-align: left; }
+.freq__t td { text-align: right; padding: .55rem .5rem; border-bottom: 1px solid var(--bg5); }
+.freq__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+.freq__grille .freq__carte { margin-bottom: 0; }
+.freq__lig { display: flex; justify-content: space-between; gap: .5rem; margin-top: .5rem; }
+.freq__bar { height: 8px; background: var(--bg5); border-radius: 3px; margin-top: 3px; }
+.freq__bar i { display: block; height: 8px; border-radius: 3px; background: #9a7324; }
+.freq__maj { margin-top: 1rem; font-size: .9rem; color: var(--texte3); }

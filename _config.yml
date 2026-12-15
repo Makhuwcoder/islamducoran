@@ -34,6 +34,8 @@ defaults:
 
 # Mesure d'audience (Umami Cloud)
 umami_website_id: "2df4177b-fbbe-4757-b530-c59062d26d7c"
+# Identifiant du lien de partage public Umami (https://cloud.umami.is/share/<ID>/...) — alimente la page /frequentation/
+umami_share_id: ""
 # Inscription aux nouveautés par e-mail (URL d'action du formulaire Brevo) — vide = bloc masqué
 abonnement_form_url: ""
 
@@ -65,6 +67,8 @@ nav_items:
     url: "/assistant/"
   - title: "Baraa"
     url: "/baraa/"
+  - title: "Fréquentation"
+    url: "/frequentation/"
 
 # Sidebar verticale
 nav_sidebar:
