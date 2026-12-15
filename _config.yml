@@ -32,8 +32,8 @@ defaults:
     values:
       layout: "etude"
 
-# Mesure d'audience (Plausible) — laisser vide tant que le compte n'est pas créé
-plausible_domain: ""
+# Mesure d'audience (Umami Cloud)
+umami_website_id: "2df4177b-fbbe-4757-b530-c59062d26d7c"
 # Inscription aux nouveautés par e-mail (URL d'action du formulaire Brevo) — vide = bloc masqué
 abonnement_form_url: ""
 

@@ -1,6 +1,6 @@
-/* Événements de mesure (Plausible, sans cookie). Chargé seulement si plausible_domain est renseigné. */
+/* Événements de mesure (Umami Cloud, sans cookie). Chargé seulement si umami_website_id est renseigné. */
 (function () {
-  function track(n, p) { try { if (window.plausible) window.plausible(n, { props: p }); } catch (e) {} }
+  function track(n, p) { try { if (window.umami) window.umami.track(n, p); } catch (e) {} }
   window.idcTrack = track;
 
   // Recherche interne : termes saisis et absence de résultat
@@ -16,15 +16,21 @@
     }, 1500);
   });
 
-  // Profondeur de lecture : 25 / 50 / 75 / 100 %
+  // Profondeur de lecture : 50 et 100 % (peu d'événements, pour rester sous le plafond gratuit)
   var done = {};
   function onScroll() {
     var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
     if (max < 400) return;
     var pct = Math.round((h.scrollTop / max) * 100);
-    [25, 50, 75, 100].forEach(function (s) {
+    [50, 100].forEach(function (s) {
       if (pct >= s && !done[s]) { done[s] = 1; track('Profondeur', { page: location.pathname, seuil: s + '%' }); }
     });
   }
+  // Liens externes cliqués
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.hostname === location.hostname || !/^https?:$/.test(a.protocol)) return;
+    track('Lien externe', { destination: a.hostname });
+  });
   window.addEventListener('scroll', onScroll, { passive: true });
 })();
