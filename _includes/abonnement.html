@@ -1,16 +1,22 @@
-<div class="abo no-print">
-  <div class="abo__titre">Être informé des nouveautés</div>
-  <p class="abo__txt">Nouvelles études, sourates ajoutées, corrections et modifications de traduction.
-    <a href="{{ '/nouveautes/' | relative_url }}">Voir le journal des nouveautés</a> ·
-    <a href="{{ '/nouveautes.xml' | relative_url }}">Flux RSS</a></p>
+<section class="abo no-print" aria-labelledby="abo-titre">
+  <div class="abo__col">
+    <h2 class="abo__titre" id="abo-titre">Être informé des nouveautés</h2>
+    <p class="abo__txt">Recevez un message à chaque nouvelle étude, sourate ajoutée, correction ou modification de traduction.</p>
+    <div class="abo__liens">
+      <a class="abo__lien" href="{{ '/nouveautes/' | relative_url }}">Voir le journal des nouveautés</a>
+      <a class="abo__lien abo__lien--2" href="{{ '/nouveautes.xml' | relative_url }}">Suivre par flux RSS</a>
+    </div>
+  </div>
   {% if site.abonnement_form_url != "" %}
   <form class="abo__form" action="{{ site.abonnement_form_url }}" method="POST">
     <label class="abo__lab" for="abo-email">Votre adresse e-mail</label>
-    <input id="abo-email" class="abo__in" type="email" name="EMAIL" required autocomplete="email" placeholder="adresse@exemple.fr">
-    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-    <input type="hidden" name="locale" value="fr">
-    <button class="abo__btn" type="submit">S'inscrire</button>
+    <div class="abo__champs">
+      <input id="abo-email" class="abo__in" type="email" name="EMAIL" required autocomplete="email" placeholder="Votre adresse e-mail">
+      <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <input type="hidden" name="locale" value="fr">
+      <button class="abo__btn" type="submit">S'inscrire</button>
+    </div>
     <p class="abo__rgpd">Un e-mail de confirmation vous sera envoyé. Désinscription possible à tout moment depuis chaque message. Votre adresse sert uniquement à vous envoyer ces nouveautés.</p>
   </form>
   {% endif %}
-</div>
+</section>

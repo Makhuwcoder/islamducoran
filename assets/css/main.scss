@@ -2643,14 +2643,20 @@ details.etude-dl[open] > summary.etude-dl__titre { margin-bottom: .5rem; }
 .tdd__opt:hover { background: rgba(201,168,76,.3); }
 
 /* ── Abonnement et nouveautés ── */
-.abo { max-width: 760px; margin: 0 auto 1.4rem; padding: 1rem 1.2rem; background: rgba(201,168,76,.14); border: 1px solid var(--or2); border-radius: 8px; text-align: left; }
-.abo__titre { font-family: var(--font-titre); font-size: 1rem; letter-spacing: .06em; color: #3a2808; margin-bottom: .3rem; }
-.abo__txt { margin: 0 0 .6rem; font-size: 1rem; }
-.abo__form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.site-footer .abo { display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; align-items: center; justify-content: space-between; max-width: 900px; margin: 0 auto 1.6rem; padding: 1.4rem 1.6rem; background: #f3ead2; border: 1px solid var(--or2); border-left: 5px solid var(--or2); border-radius: 8px; text-align: left; text-transform: none; letter-spacing: normal; opacity: 1; color: #2a1d08; }
+.site-footer .abo * { text-transform: none; letter-spacing: normal; }
+.abo__col { flex: 1 1 320px; min-width: 0; }
+.site-footer .abo__titre { font-family: var(--font-titre); font-size: 1.15rem; letter-spacing: .04em; text-transform: uppercase; color: #3a2808; margin: 0 0 .5rem; border: 0; padding: 0; }
+.site-footer .abo__txt { margin: 0 0 .9rem; font-family: var(--font-corps); font-size: 1.05rem; line-height: 1.5; color: #2a1d08; }
+.abo__liens { display: flex; flex-wrap: wrap; gap: .6rem; }
+.site-footer .abo__lien { display: inline-block; padding: .55rem 1rem; font-family: var(--font-corps); font-size: 1rem; font-weight: 600; color: #3a2808; text-decoration: none; border: 1px solid var(--or2); border-radius: 6px; background: transparent; }
+.site-footer .abo__lien:hover { background: rgba(201,168,76,.3); }
+.abo__form { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: .5rem; }
 .abo__lab { position: absolute; left: -9999px; }
-.abo__in { flex: 1 1 240px; min-height: 44px; padding: 0 .8rem; font-size: 1rem; background: var(--bg); border: 1px solid var(--bg5); border-radius: 6px; color: var(--texte); }
-.abo__btn { min-height: 44px; padding: 0 1.4rem; font-family: var(--font-titre); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: var(--or2); border: 0; border-radius: 6px; cursor: pointer; }
-.abo__rgpd { flex-basis: 100%; margin: 0; font-size: .85rem; color: var(--texte3); }
+.abo__champs { display: flex; flex-wrap: wrap; gap: .5rem; }
+.abo__in { flex: 1 1 220px; min-height: 48px; padding: 0 .9rem; font-size: 1.05rem; font-family: var(--font-corps); background: #fff; border: 1px solid #8a7440; border-radius: 6px; color: #2a1d08; }
+.site-footer .abo__btn { min-height: 48px; padding: 0 1.4rem; font-family: var(--font-titre); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: #3a2808; border: 0; border-radius: 6px; cursor: pointer; }
+.site-footer .abo__rgpd { margin: 0; font-family: var(--font-corps); font-size: .85rem; line-height: 1.4; color: #5a4420; }
 .nouv { list-style: none; padding: 0; margin: 1rem 0; }
 .nouv__item { padding: .7rem 0; border-bottom: 1px solid var(--bg5); font-size: 1rem; }
 .nouv__date { color: var(--texte3); margin-right: .5rem; }
