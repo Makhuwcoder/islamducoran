@@ -7,7 +7,7 @@ categorie_slug: "eschatologie"
 order: 7
 racine: "ق-و-م · ب-ع-ث · ح-ش-ر · ف-ص-ل"
 racine_ar: "ٱلْيَوْمُ ٱلْآخِرُ"
-date: 2026-12-15
+date: 2026-12-14
 description: "Étude exhaustive du corpus coranique sur le Jour dernier : les noms du Jour, le déclenchement (savoir exclusif, imminence, Cri, souffle dans le Ṣūr), le déroulement (bouleversement cosmique, sortie des tombes, rassemblement, station, livres, témoins, balance, arrêt) et la séparation des situations parmi les créatures (trois catégories de S.56, main droite et main gauche, visages, deux convois). Le texte est confronté à lui-même ; le dit, le non-dit et les inférences sont distingués."
 ---
 
