@@ -3,7 +3,7 @@
 Ne fait jamais échouer le build : en cas d'erreur, la page affiche « données en cours de collecte »."""
 import json, re, sys, time, datetime, urllib.request, urllib.error, urllib.parse, yaml
 
-BASE = "https://cloud.umami.is"
+BASE = "https://cloud.umami.is/analytics/eu"
 cfg = yaml.safe_load(open("_config.yml", encoding="utf8"))
 SHARE = (cfg.get("umami_share_id") or "").strip()
 OUT = "_data/frequentation.json"
@@ -12,7 +12,7 @@ if not SHARE:
 
 def get(path, token=None, **params):
     url = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
-    req = urllib.request.Request(url, headers={"User-Agent": "islamducoran-stats", **({"x-umami-share-token": token} if token else {})})
+    req = urllib.request.Request(url, headers={"User-Agent": "islamducoran-stats", **({"x-umami-share-token": token, "x-umami-share-context": "1"} if token else {})})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.loads(r.read().decode("utf8"))
