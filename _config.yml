@@ -83,6 +83,9 @@ nav_sidebar:
       - title: "Sources lexicographiques"
         url: "/sources-lexicographiques/"
         ar: "الْمَصَادِر"
+      - title: "Fréquentation"
+        url: "/frequentation/"
+        ar: "الزِّيَارَات"
   - group: "La methode"
     items:
       - title: "Methode"
