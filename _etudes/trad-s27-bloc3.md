@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yufsidūna … lā yuṣliḥūn</span></dt>
-<dd>couple *f-s-d*/*ṣ-l-ḥ*, opposé terme à terme — étude dédiée [fasad-mufsidun.md](/etudes/fasad-mufsidun/), déjà établie (S5:33, S7:103, S27:12/14, Bloc I de cette sourate). **Dit** : le texte ne se contente pas de nommer le trouble qu'ils causent (*yufsidūna*), il ajoute explicitement qu'ils ne le corrigent pas non plus (*lā yuṣliḥūn*) — une double caractérisation, non une simple redite.</dd>
+<dd>couple <em>f-s-d</em>/<em>ṣ-l-ḥ</em>, opposé terme à terme — étude dédiée <a href="/etudes/fasad-mufsidun/">fasad-mufsidun.md</a>, déjà établie (S5:33, S7:103, S27:12/14, Bloc I de cette sourate). **Dit** : le texte ne se contente pas de nommer le trouble qu'ils causent (<em>yufsidūna</em>), il ajoute explicitement qu'ils ne le corrigent pas non plus (<em>lā yuṣliḥūn</em>) — une double caractérisation, non une simple redite.</dd>
 </div>
 </dl>
 </div>

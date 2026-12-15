@@ -321,8 +321,8 @@ Ce passage fait l'objet d'une étude dédiée et approfondie, qui confronte les 
 </div>
 </dl>
 <div class="notes-lexicales__synthese">
-<p><strong>Ce que le texte dit :</strong> voir l'étude dédiée pour le détail arithmétique du seuil condamné et l'identification systématique du créancier comme sujet de l'interdiction.</p>
-<p><strong>Ce que le texte ne dit pas :</strong> le texte ne fixe pas de taux plancher séparant explicitement ce qui est ribā de ce qui ne l'est pas en-deçà du seuil qu'il condamne (point développé dans l'étude dédiée).</p>
+<p><strong>Ce que le texte dit :</strong> voir l'étude dédiée <a href="/etudes/riba/">Ar-Ribā</a> pour le détail arithmétique du seuil condamné et l'identification systématique du créancier comme sujet de l'interdiction.</p>
+<p><strong>Ce que le texte ne dit pas :</strong> le texte ne fixe pas de taux plancher séparant explicitement ce qui est ribā de ce qui ne l'est pas en-deçà du seuil qu'il condamne (point développé dans l'étude dédiée <a href="/etudes/riba/">Ar-Ribā</a>).</p>
 </div>
 </div>
 

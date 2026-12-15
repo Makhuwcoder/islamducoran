@@ -57,7 +57,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Alif-Lām-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante retenue, aucun sens n'est attribué à ces trois lettres d'ouverture. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *Quran.com*/*quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites : la *basmala* d'ouverture n'est pas répétée dans le champ `ar=` du premier verset de chaque sourate.</dd>
+<dd>lettres séparées (<em>ḥurūf muqaṭṭaʿāt</em>) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante retenue, aucun sens n'est attribué à ces trois lettres d'ouverture. Le texte arabe de ce verset est donné ici sans la <em>basmala</em> qui le précède dans le support consulté (API <em>Quran.com</em>/<em>quran-api</em>, édition <em>ara-quransimple</em>) — convention déjà appliquée pour l'ensemble des sourates traduites : la <em>basmala</em> d'ouverture n'est pas répétée dans le champ `ar=` du premier verset de chaque sourate.</dd>
 </div>
 </dl>
 </div>
@@ -334,7 +334,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">taqūmu s-sāʿatu</span></dt>
-<dd>*as-Sāʿa*, extensivement établie → voir l'étude dédiée [L'Heure et ses signes](/etudes/heure-signes/). Reprise encore au verset suivant (S30:14, ce Bloc).</dd>
+<dd><em>as-Sāʿa</em>, extensivement établie → voir l'étude dédiée <a href="/etudes/heure-signes/">L'Heure et ses signes</a>. Reprise encore au verset suivant (S30:14, ce Bloc).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yublisu l-mujrimūn</span></dt>
@@ -467,7 +467,7 @@ methode: "Dit / Non-dit / Inférence"
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yukhriju l-ḥayya mina l-mayyiti wa-yukhriju l-mayyita mina l-ḥayyi</span></dt>
-<dd>racines *ḥ-y-y* et *m-w-t*, étudiées en détail dans l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/). **Non-dit** : ce seul verset ne précise pas la nature exacte de ces deux mouvements inverses — ni s'il désigne uniquement le cycle du vivant biologique (la graine morte dont sort la plante vivante, et inversement), ni s'il vise d'emblée, par l'image, la résurrection elle-même ; la clause finale du même verset (*wa-kadhālika tukhrajūn*) applique cependant explicitement ce même mouvement à la sortie des hommes hors de la mort.</dd>
+<dd>racines <em>ḥ-y-y</em> et <em>m-w-t</em>, étudiées en détail dans l'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a>. **Non-dit** : ce seul verset ne précise pas la nature exacte de ces deux mouvements inverses — ni s'il désigne uniquement le cycle du vivant biologique (la graine morte dont sort la plante vivante, et inversement), ni s'il vise d'emblée, par l'image, la résurrection elle-même ; la clause finale du même verset (<em>wa-kadhālika tukhrajūn</em>) applique cependant explicitement ce même mouvement à la sortie des hommes hors de la mort.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-yuḥyī l-arḑa baʿda mawtihā … wa-kadhālika tukhrajūn</span></dt>

@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rasūlun amīn … fa-ttaqū llāha wa-aṭīʿūn</span></dt>
-<dd>reprise à l'identique de la formule déjà établie pour Nūḥ, Hūd et Ṣāliḥ (S26:107–108/125–126/142–144, Blocs IV-V de cette sourate) ; voir les notes déjà données à cet endroit sur *amīn* (distinct de la particule liturgique *āmīn*, voir l'étude dédiée [Que savons-nous réellement du mot Āmīn ?](/etudes/amin-mot/)), non reprises ici.</dd>
+<dd>reprise à l'identique de la formule déjà établie pour Nūḥ, Hūd et Ṣāliḥ (S26:107–108/125–126/142–144, Blocs IV-V de cette sourate) ; voir les notes déjà données à cet endroit sur <em>amīn</em> (distinct de la particule liturgique <em>āmīn</em>, voir l'étude dédiée <a href="/etudes/amin-mot/">Que savons-nous réellement du mot Āmīn ?</a>), non reprises ici.</dd>
 </div>
 </dl>
 </div>
@@ -106,7 +106,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mā asʾalukum ʿalayhi min ajr … rabbi l-ʿālamīn</span></dt>
-<dd>reprise à l'identique du refrain structurel déjà établi pour Nūḥ, Hūd et Ṣāliḥ (S26:109/127/145, Blocs IV-V) — voir la note déjà donnée à cet endroit, dont le renvoi à l'étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/), non reprise ici.</dd>
+<dd>reprise à l'identique du refrain structurel déjà établi pour Nūḥ, Hūd et Ṣāliḥ (S26:109/127/145, Blocs IV-V) — voir la note déjà donnée à cet endroit, dont le renvoi à l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, non reprise ici.</dd>
 </div>
 </dl>
 </div>
@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tadharūna mā khalaqa lakum rabbukum min azwājikum</span></dt>
-<dd>racine *dh-r* (laisser, délaisser) — première occurrence développée. **Dit** : le second volet du reproche, construit en miroir du premier par la conjonction *wa* (« et »), porte sur le délaissement de ce que le Rabb a créé pour eux « de leurs épouses » (*azwāj*, déjà établi comme terme couvrant à la fois le lien conjugal et, par extension, l'appariement en général — étude dédiée [Femmes et hommes](/etudes/femmes-hommes/), déjà mobilisée au Bloc I de cette même sourate pour S26:7). **Non-dit** : ce seul verset ne précise pas davantage la nature exacte de ce qui est délaissé au-delà de cette mise en regard des deux volets du reproche.</dd>
+<dd>racine <em>dh-r</em> (laisser, délaisser) — première occurrence développée. **Dit** : le second volet du reproche, construit en miroir du premier par la conjonction <em>wa</em> (« et »), porte sur le délaissement de ce que le Rabb a créé pour eux « de leurs épouses » (<em>azwāj</em>, déjà établi comme terme couvrant à la fois le lien conjugal et, par extension, l'appariement en général — étude dédiée <a href="/etudes/femmes-hommes/">Femmes et hommes</a>, déjà mobilisée au Bloc I de cette même sourate pour S26:7). **Non-dit** : ce seul verset ne précise pas davantage la nature exacte de ce qui est délaissé au-delà de cette mise en regard des deux volets du reproche.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qawmun ʿādūn</span></dt>
@@ -361,7 +361,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā taʿthaw fi l-arḍi mufsidīn</span></dt>
-<dd>précédent exact, mot pour mot, déjà établi pour ce même récit (S11:85) ; voir l'étude dédiée [Fasād et mufsidūn](/etudes/fasad-mufsidun/).</dd>
+<dd>précédent exact, mot pour mot, déjà établi pour ce même récit (S11:85) ; voir l'étude dédiée <a href="/etudes/fasad-mufsidun/">Fasād et mufsidūn</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-jibillata l-awwalīn</span></dt>

@@ -64,7 +64,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-muʾminūn</span></dt>
-<dd>racine *ʾ-m-n*, précédent établi (étude dédiée [La définition du croyant selon le Coran](/etudes/definition-croyant/), qui traite nommément ce passage, S23:1–11, parmi les textes rassemblant les critères du *muʾmin*) — conservé en translittération, jamais « croyant » dans le corps même du *trad*.</dd>
+<dd>racine <em>ʾ-m-n</em>, précédent établi (étude dédiée <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>, qui traite nommément ce passage, S23:1–11, parmi les textes rassemblant les critères du <em>muʾmin</em>) — conservé en translittération, jamais « croyant » dans le corps même du <em>trad</em>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aflaḥa … al-falāḥ</span></dt>
@@ -76,7 +76,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khāshiʿūn</span></dt>
-<dd>racine *kh-sh-ʿ*, précédent établi (S17:109, qui renvoie nommément à ce même verset ; voir l'étude dédiée [Le rituel de la Ṣalāt dans le Coran](/etudes/salat-rituel/)) : l'abaissement conjoint du corps et du cœur, distinct de la seule crainte (*khawf*) — une disposition d'ensemble, non une émotion isolée. Conservé en translittération, faute d'un mot français unique qui couvre ce double registre ; rendu ailleurs par « recueillement » dans l'étude dédiée, à titre de glose, non de traduction retenue pour le corps du texte.</dd>
+<dd>racine <em>kh-sh-ʿ</em>, précédent établi (S17:109, qui renvoie nommément à ce même verset ; voir l'étude dédiée <a href="/etudes/salat-rituel/">Le rituel de la Ṣalāt dans le Coran</a>) : l'abaissement conjoint du corps et du cœur, distinct de la seule crainte (<em>khawf</em>) — une disposition d'ensemble, non une émotion isolée. Conservé en translittération, faute d'un mot français unique qui couvre ce double registre ; rendu ailleurs par « recueillement » dans l'étude dédiée, à titre de glose, non de traduction retenue pour le corps du texte.</dd>
 </div>
 </dl>
 </div>
@@ -122,7 +122,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">li-z-zakāti fāʿilūn</span></dt>
-<dd>*zakāt*, précédent établi (étude dédiée [La simplicité de la Zakāt](/etudes/zakat/)) — conservé en translittération. **Point de construction** : le texte n'emploie pas ici le verbe habituel *ātā* (faire parvenir, S2:43 et *passim*) mais *faʿala* (agir, accomplir) suivi de la préposition *li-* — une construction plus large que le seul versement, que ce Bloc rend par « agissent », sans réduire par avance le sens à la seule remise matérielle que *ātā* désignait ailleurs.</dd>
+<dd><em>zakāt</em>, précédent établi (étude dédiée <a href="/etudes/zakat/">La simplicité de la Zakāt</a>) — conservé en translittération. **Point de construction** : le texte n'emploie pas ici le verbe habituel <em>ātā</em> (faire parvenir, S2:43 et <em>passim</em>) mais <em>faʿala</em> (agir, accomplir) suivi de la préposition <em>li-</em> — une construction plus large que le seul versement, que ce Bloc rend par « agissent », sans réduire par avance le sens à la seule remise matérielle que <em>ātā</em> désignait ailleurs.</dd>
 </div>
 </dl>
 </div>
@@ -315,7 +315,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-tabāraka llāhu aḥsanu l-khāliqīn</span></dt>
-<dd>précédent exact, mot pour mot, déjà établi (étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/), qui cite nommément ce verset) — *tabāraka*, forme VI, conservée en translittération : une forme que la langue classique réserve à Allaah seul (Ibn Manẓūr : *tabāraka llāhu, taʿālā wa-taqaddasa* — Ses bienfaits se sont multipliés et ont crû en excédant). Rendu, conformément à ce précédent, par « *Tabāraka* Allaah — Ce qui est le meilleur des créateurs », sans glose supplémentaire par souci de constance.</dd>
+<dd>précédent exact, mot pour mot, déjà établi (étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>, qui cite nommément ce verset) — <em>tabāraka</em>, forme VI, conservée en translittération : une forme que la langue classique réserve à Allaah seul (Ibn Manẓūr : <em>tabāraka llāhu, taʿālā wa-taqaddasa</em> — Ses bienfaits se sont multipliés et ont crû en excédant). Rendu, conformément à ce précédent, par « <em>Tabāraka</em> Allaah — Ce qui est le meilleur des créateurs », sans glose supplémentaire par souci de constance.</dd>
 </div>
 </dl>
 </div>
@@ -620,7 +620,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">munzalan mubārakan</span></dt>
-<dd>*mubārak*, forme II, précédent établi (étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/)) — le participe passif, celui dans lequel la baraka a été placée par un agent extérieur, par contraste exact avec *tabāraka* (S23:14, ce Bloc), la forme réservée à Allaah seul comme source. Conservé en translittération. **Dit, cohérence intra-Bloc** : ce même Bloc fait ainsi se répondre les deux formes de la même racine *b-r-k* — Allaah source de *baraka* (*tabāraka*, S23:14) et le lieu que Nūḥ demande à recevoir comme récepteur de cette même *baraka* (*mubārak*, ici).</dd>
+<dd><em>mubārak</em>, forme II, précédent établi (étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>) — le participe passif, celui dans lequel la baraka a été placée par un agent extérieur, par contraste exact avec <em>tabāraka</em> (S23:14, ce Bloc), la forme réservée à Allaah seul comme source. Conservé en translittération. **Dit, cohérence intra-Bloc** : ce même Bloc fait ainsi se répondre les deux formes de la même racine <em>b-r-k</em> — Allaah source de <em>baraka</em> (<em>tabāraka</em>, S23:14) et le lieu que Nūḥ demande à recevoir comme récepteur de cette même <em>baraka</em> (<em>mubārak</em>, ici).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khayru l-munzilīn</span></dt>

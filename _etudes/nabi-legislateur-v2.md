@@ -15,7 +15,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ## I · Ce que le Coran dit de la mission du nabī
 
-{% include verset.html ref="Sourate Al-Māʾida · 5:67 — Le tablīgh comme obligation totale" ar="يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ ۖ وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ" trl="*Yā ayyuha r-rasūlu **balligh** mā unzila ilayka min rabbika · wa-in lam tafʿal fa-mā ballaghta risālatahu*" trad="Ô Rasūl, **transmets** ce qui a été descendu vers toi de ton Seigneur. Si tu ne le fais pas, tu n'as pas transmis Sa mission." %}
+{% include verset.html ref="Sourate Al-Māʾida · 5:67 — Le tablīgh comme obligation totale" ar="يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ ۖ وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ" trl="*Yā ayyuha r-rasūlu **balligh** mā unzila ilayka min rabbika · wa-in lam tafʿal fa-mā ballaghta risālatahu*" trad="Ô Rasūl, **transmets** ce qui a été descendu vers toi de ton Seigneur. Si tu ne le fais pas, tu n'as pas transmis Son Message." %}
 
 {% include verset.html ref="Sourate Al-Aʿlā · 88:21–22 — Définition coraniques de la mission" ar="فَذَكِّرْ إِنَّمَا أَنتَ مُذَكِّرٌ ۝ لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ" trl="*Fa-dhakkir · **innamā anta mudhakkir** · **lasta ʿalayhim bi-muṣayṭir***" trad="Rappelle — **tu n'es qu'un mudhakkir**. **Tu n'es pas sur eux un muṣayṭir**." %}
 

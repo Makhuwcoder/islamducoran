@@ -229,12 +229,16 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:164"
    ar="إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَٱلْفُلْكِ ٱلَّتِى تَجْرِى فِى ٱلْبَحْرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٍ فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٍ وَتَصْرِيفِ ٱلرِّيَٰحِ وَٱلسَّحَابِ ٱلْمُسَخَّرِ بَيْنَ ٱلسَّمَآءِ وَٱلْأَرْضِ لَءَايَٰتٍ لِّقَوْمٍ يَعْقِلُونَ"
    trl="Inna fī khalqi l-samāwāti wa-l-arḍi wa-khtilāfi l-layli wa-l-nahāri wa-l-fulki llatī tajrī fī l-baḥri bi-mā yanfaʿu l-nāsa wa-mā anzala llāhu mina l-samāʾi min māʾin fa-aḥyā bihi l-arḍa baʿda mawtihā wa-baththa fīhā min kulli dābbatin wa-taṣrīfi l-riyāḥi wa-l-saḥābi l-musakhkhari bayna l-samāʾi wa-l-arḍi la-āyātin li-qawmin yaʿqilūn"
-   trad="Dans la création des cieux et de la terre, l'alternance de la nuit et du jour, les embarcations qui voguent sur la mer avec ce qui profite aux humains, ce qu'Allaah a fait descendre du ciel comme eau — par laquelle Il fait revivre la terre après sa mort et y répand toute espèce de dābba — et la circulation des vents et les nuages assujettis entre le ciel et la terre : assurément des āyāt pour un peuple qui raisonne."
+   trad="Assurément, dans la création des cieux et de la terre, l'alternance de la nuit et du jour, les embarcations qui voguent sur la mer avec ce qui profite aux humains, ce qu'Allaah a fait descendre du ciel comme eau — par laquelle Il fait revivre la terre après sa mort et y répand toute espèce de dābba — et la circulation des vents et les nuages assujettis entre le ciel et la terre : (Assurément, dans ces exemples qui viennent d'être cités) il y a des āyāt pour un peuple qui raisonne."
 %}
 
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
+<div class="lex-entree" id="note-trad-2-164">
+<dt><span class="lex-trl">Note de traduction — répétition ajoutée en français</span></dt>
+<dd>En arabe, ce verset est une seule longue phrase : la particule <em>inna</em> (« assurément ») ouvre l'énumération (« dans la création des cieux et de la terre… »), puis l'attribut — <em>la-āyātin</em>, « des āyāt » — n'arrive qu'à la toute fin, après neuf phénomènes cités. L'arabe tient ce fil sans difficulté grâce à sa structure grammaticale (l'attribut est placé avant son sujet, introduit par <em>la-</em>) ; le français, lui, ne peut pas : en suivant l'ordre arabe mot à mot, le lecteur arrive au bout de l'énumération sans plus savoir de quoi l'on parle. La traduction rappelle donc, entre parenthèses, <strong>« (Assurément, dans ces exemples qui viennent d'être cités) »</strong> avant « il y a des āyāt pour un peuple qui raisonne ». Cette reprise est <strong>un ajout du français</strong>, signalé comme tel par les parenthèses : elle ne correspond à aucun mot supplémentaire du texte arabe et ne modifie pas son sens ; elle sert uniquement à ne pas perdre le fil du propos.</dd>
+</div>
 <div class="lex-entree">
 <dt><span class="lex-ar">يَعْقِلُون</span><span class="lex-trl">yaʿqilūn</span></dt>
 <dd>racine ʿ-q-l : attacher, entraver, lier. L'ʿaql est la faculté qui « lie » les causes et les effets, qui enchaîne les raisonnements. Les āyāt de la création ne parlent qu'à ceux qui exercent cette faculté — non à ceux qui se contentent de voir sans lier.</dd>

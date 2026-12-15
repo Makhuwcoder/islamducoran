@@ -65,7 +65,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ṭā-Sīn</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante, aucun sens n'est attribué à ces deux lettres d'ouverture.</dd>
+<dd>lettres séparées (<em>ḥurūf muqaṭṭaʿāt</em>) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante, aucun sens n'est attribué à ces deux lettres d'ouverture.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">āyātu l-qurʾāni wa-kitābin mubīn</span></dt>
@@ -373,7 +373,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-mufsidīn</span></dt>
-<dd>racine *f-s-d* — étude dédiée [fasad-mufsidun.md](/etudes/fasad-mufsidun/), déjà établie (S5:33, S7:103).</dd>
+<dd>racine <em>f-s-d</em> — étude dédiée <a href="/etudes/fasad-mufsidun/">fasad-mufsidun.md</a>, déjà établie (S5:33, S7:103).</dd>
 </div>
 </dl>
 </div>

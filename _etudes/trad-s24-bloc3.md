@@ -63,7 +63,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="zaka-s24">
 <dt><span class="lex-trl">mā zakā … yuzakkī</span></dt>
-<dd>racine *z-k-w*, même racine que *zakāt* (étude dédiée [La simplicité de la Zakāt](/etudes/zakat/)) — la croissance par purification. **Fil lexical intra-Bloc** : ce même radical revient deux fois encore dans ce Bloc, au comparatif *azkā* (S24:28, S24:30) — un fil continu entre la purification matérielle (*zakāt*) et la purification morale de l'individu, que ce Bloc tisse sans les confondre : ici, c'est Allaah seul qui purifie qui Il veut, non un acte humain qui purifierait par lui-même.</dd>
+<dd>racine <em>z-k-w</em>, même racine que <em>zakāt</em> (étude dédiée <a href="/etudes/zakat/">La simplicité de la Zakāt</a>) — la croissance par purification. **Fil lexical intra-Bloc** : ce même radical revient deux fois encore dans ce Bloc, au comparatif <em>azkā</em> (S24:28, S24:30) — un fil continu entre la purification matérielle (<em>zakāt</em>) et la purification morale de l'individu, que ce Bloc tisse sans les confondre : ici, c'est Allaah seul qui purifie qui Il veut, non un acte humain qui purifierait par lui-même.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">Samīʿ, ʿAlīm</span></dt>
@@ -354,7 +354,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ayyuha-muminun-s24">
 <dt><span class="lex-trl">tūbū ilā llāhi jamīʿan ayyuhā l-muʾminūn</span></dt>
-<dd>**Point de grammaire — le masculin générique.** Bien que ce verset s'adresse presque entièrement aux *muʾmināt*, sa clôture revient au pluriel masculin *al-muʾminūn* — conformément à la règle de grammaire arabe classique selon laquelle le masculin pluriel est la forme non marquée, générique, valable pour tout groupe mixte (voir l'étude dédiée [Le Coran s'adresse-t-il aux seuls hommes ?](/etudes/coran-seuls-hommes/), *al-mudhakkar ash-shāmil*, le masculin englobant) : cet appel final au *tawba* collectif inclut, par cette même règle, les femmes qui viennent d'être nommément interpellées tout au long du verset.</dd>
+<dd>**Point de grammaire — le masculin générique.** Bien que ce verset s'adresse presque entièrement aux <em>muʾmināt</em>, sa clôture revient au pluriel masculin <em>al-muʾminūn</em> — conformément à la règle de grammaire arabe classique selon laquelle le masculin pluriel est la forme non marquée, générique, valable pour tout groupe mixte (voir l'étude dédiée <a href="/etudes/coran-seuls-hommes/">Le Coran s'adresse-t-il aux seuls hommes ?</a>, <em>al-mudhakkar ash-shāmil</em>, le masculin englobant) : cet appel final au <em>tawba</em> collectif inclut, par cette même règle, les femmes qui viennent d'être nommément interpellées tout au long du verset.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tufliḥūn</span></dt>
@@ -381,11 +381,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ayāmā</span></dt>
-<dd>pluriel d'*ayyim*, racine *ʾ-y-m* : la personne sans conjoint — terme non genré, qui couvre aussi bien l'homme que la femme sans lien conjugal. Rendu ici par « personnes sans conjoint », conformément au précédent déjà posé pour ce même verset dans l'étude dédiée [L'Esclavage dans le Coran](/etudes/esclavage/), qui traite nommément ce passage.</dd>
+<dd>pluriel d'<em>ayyim</em>, racine <em>ʾ-y-m</em> : la personne sans conjoint — terme non genré, qui couvre aussi bien l'homme que la femme sans lien conjugal. Rendu ici par « personnes sans conjoint », conformément au précédent déjà posé pour ce même verset dans l'étude dédiée <a href="/etudes/esclavage/">L'Esclavage dans le Coran</a>, qui traite nommément ce passage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿibādikum wa-imāʾikum</span></dt>
-<dd>*ʿabd*/*ʿibād* (captif, serviteur en servitude) et *amā*/*imāʾ* (captive) : précédent établi, étude dédiée [L'Esclavage dans le Coran](/etudes/esclavage/), qui relève que l'impératif *ankiḥū* est prescriptif et inclut explicitement les personnes en servitude — la pauvreté y est nommée et explicitement écartée comme obstacle au mariage.</dd>
+<dd><em>ʿabd</em>/<em>ʿibād</em> (captif, serviteur en servitude) et <em>amā</em>/<em>imāʾ</em> (captive) : précédent établi, étude dédiée <a href="/etudes/esclavage/">L'Esclavage dans le Coran</a>, qui relève que l'impératif <em>ankiḥū</em> est prescriptif et inclut explicitement les personnes en servitude — la pauvreté y est nommée et explicitement écartée comme obstacle au mariage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">Wāsiʿ, ʿAlīm</span></dt>
@@ -410,11 +410,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="kitab-mukataba-s24">
 <dt><span class="lex-trl">yabtaghūna l-kitāba … fa-kātibūhum</span></dt>
-<dd>*kātaba*, forme III de la racine *k-t-b* : action réciproque entre deux parties, contracter mutuellement par écrit. Précédent établi, étude dédiée [L'Esclavage dans le Coran](/etudes/esclavage/), qui traite nommément ce verset : la *mukātaba* est la convention de rachat par laquelle le captif s'engage à rembourser sa liberté, et le détenteur à la lui reconnaître au terme de cet engagement. **Dit, inversion remarquable** (même étude) : « *wa-ātūhum min māli llāhi lladhī ātākum* » impose au détenteur de contribuer lui-même, financièrement, à l'affranchissement de la personne qu'il détient.</dd>
+<dd><em>kātaba</em>, forme III de la racine <em>k-t-b</em> : action réciproque entre deux parties, contracter mutuellement par écrit. Précédent établi, étude dédiée <a href="/etudes/esclavage/">L'Esclavage dans le Coran</a>, qui traite nommément ce verset : la <em>mukātaba</em> est la convention de rachat par laquelle le captif s'engage à rembourser sa liberté, et le détenteur à la lui reconnaître au terme de cet engagement. **Dit, inversion remarquable** (même étude) : « <em>wa-ātūhum min māli llāhi lladhī ātākum</em> » impose au détenteur de contribuer lui-même, financièrement, à l'affranchissement de la personne qu'il détient.</dd>
 </div>
 <div class="lex-entree" id="bigha-ikrah-s24">
 <dt><span class="lex-trl">al-bighāʾ … taḥaṣṣunan … ikrāhihinna</span></dt>
-<dd>précédent établi, même étude dédiée [L'Esclavage dans le Coran](/etudes/esclavage/), qui traite nommément ce verset clause par clause : l'impératif négatif *lā tukrihū* est une prohibition directe et sans gradation ; *in aradna taḥaṣṣunan* reconnaît explicitement que les captives ont une volonté propre ; *li-tabtaghū ʿaraḑa l-ḥayāti d-dunyā* nomme le mobile économique de la contrainte. **Non-dit** (même étude) : le cas d'une captive qui n'exprime plus sa volonté de résistance n'est pas couvert par cette formulation — c'est un silence du texte, non une permission.</dd>
+<dd>précédent établi, même étude dédiée <a href="/etudes/esclavage/">L'Esclavage dans le Coran</a>, qui traite nommément ce verset clause par clause : l'impératif négatif <em>lā tukrihū</em> est une prohibition directe et sans gradation ; <em>in aradna taḥaṣṣunan</em> reconnaît explicitement que les captives ont une volonté propre ; <em>li-tabtaghū ʿaraḑa l-ḥayāti d-dunyā</em> nomme le mobile économique de la contrainte. **Non-dit** (même étude) : le cas d'une captive qui n'exprime plus sa volonté de résistance n'est pas couvert par cette formulation — c'est un silence du texte, non une permission.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yastaʿfifi … Ghafūr, Raḥīm</span></dt>

@@ -52,7 +52,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Alif-Lām-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante , aucun sens n'est attribué à ces deux lettres d'ouverture. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *Quran.com*/*quran-api*, édition *ara-quransimple*) : conformément à la convention déjà appliquée pour l'ensemble des sourates traduites (S10, S20 à S28), la *basmala* d'ouverture n'est pas répétée dans le champ `ar=` du premier verset de chaque sourate.</dd>
+<dd>lettres séparées (<em>ḥurūf muqaṭṭaʿāt</em>) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante , aucun sens n'est attribué à ces deux lettres d'ouverture. Le texte arabe de ce verset est donné ici sans la <em>basmala</em> qui le précède dans le support consulté (API <em>Quran.com</em>/<em>quran-api</em>, édition <em>ara-quransimple</em>) : conformément à la convention déjà appliquée pour l'ensemble des sourates traduites (S10, S20 à S28), la <em>basmala</em> d'ouverture n'est pas répétée dans le champ `ar=` du premier verset de chaque sourate.</dd>
 </div>
 </dl>
 </div>
@@ -214,7 +214,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-tushrika bī mā laysa laka bihi ʿilmun</span></dt>
-<dd>*shirk*, racine *sh-r-k*, extensivement établi (étude dédiée [Le shirk dans le Coran](/etudes/shirk/)) — conservé en translittération, le verbe rendu par « associer ». *ʿIlm*, précédent établi par contraste avec le *ẕann* (S24:12–13 : « *ẕanna … bi-anfusihim khayran* », la présomption, distincte du savoir assuré). **Dit** : la limite posée à l'obéissance tient précisément à l'absence de tout fondement connu (*ʿilm*) pour ce qui serait associé à Allaah — voir l'encadré de méthode ci-dessus.</dd>
+<dd><em>shirk</em>, racine <em>sh-r-k</em>, extensivement établi (étude dédiée <a href="/etudes/shirk/">Le shirk dans le Coran</a>) — conservé en translittération, le verbe rendu par « associer ». <em>ʿIlm</em>, précédent établi par contraste avec le <em>ẕann</em> (S24:12–13 : « <em>ẕanna … bi-anfusihim khayran</em> », la présomption, distincte du savoir assuré). **Dit** : la limite posée à l'obéissance tient précisément à l'absence de tout fondement connu (<em>ʿilm</em>) pour ce qui serait associé à Allaah — voir l'encadré de méthode ci-dessus.</dd>
 </div>
 </dl>
 </div>

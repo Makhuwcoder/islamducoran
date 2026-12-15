@@ -110,7 +110,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yuḥyī wa-yumītu</span></dt>
-<dd>racines *ḥ-y-y* et *m-w-t*, étudiées en détail dans l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/) : la *ḥayāh* comme perception active et mouvement propre, le *mawt* comme suspension de cette activité, non comme anéantissement. Ce même couple de racines reparaît, appliqué à la scène même de la mort, en S23:99–100, ce Bloc — voir l'encadré dédié à cet endroit.</dd>
+<dd>racines <em>ḥ-y-y</em> et <em>m-w-t</em>, étudiées en détail dans l'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a> : la <em>ḥayāh</em> comme perception active et mouvement propre, le <em>mawt</em> comme suspension de cette activité, non comme anéantissement. Ce même couple de racines reparaît, appliqué à la scène même de la mort, en S23:99–100, ce Bloc — voir l'encadré dédié à cet endroit.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ikhtilāf al-layl wa-n-nahār</span></dt>
@@ -179,7 +179,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">asāṭīru l-awwalīn</span></dt>
-<dd>précédent établi (S6:25, S16:24 ; étude dédiée [Ummī — l'illettrisme du nabī](/etudes/ummi-illettre/), qui cite S25:5 pour cette même formule) : l'accusation récurrente que le message ne serait que récits fabuleux hérités des générations passées.</dd>
+<dd>précédent établi (S6:25, S16:24 ; étude dédiée <a href="/etudes/ummi-illettre/">Ummī — l'illettrisme du nabī</a>, qui cite S25:5 pour cette même formule) : l'accusation récurrente que le message ne serait que récits fabuleux hérités des générations passées.</dd>
 </div>
 </dl>
 </div>
@@ -462,7 +462,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbi rjiʿūni</span></dt>
-<dd><strong>Non-dit</strong> : ce seul verset ne précise pas le destinataire exact de cet impératif au pluriel — un pluriel de respect adressé à Allaah, ou une adresse implicite aux anges chargés de cette reprise. L'étude dédiée citée ci-dessus ne tranche pas davantage.</dd>
+<dd><strong>Non-dit</strong> : ce seul verset ne précise pas le destinataire exact de cet impératif au pluriel — un pluriel de respect adressé à Allaah, ou une adresse implicite aux anges chargés de cette reprise. L'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a> ne tranche pas davantage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kallā … innahā kalimatun huwa qāʾiluhā</span></dt>
@@ -470,7 +470,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min warāʾihim barzakhun ilā yawmi yubʿathūn</span></dt>
-<dd>voir l'encadré dédié ci-dessus et l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/), qui traite nommément ce passage.</dd>
+<dd>voir l'encadré dédié ci-dessus et l'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a>, qui traite nommément ce passage.</dd>
 </div>
 </dl>
 </div>

@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ahl-bayt-s33">
 <dt><span class="lex-trl">ahla l-bayti … yuṭahhirakum</span></dt>
-<dd>voir l'encadré ci-dessus pour le point de méthode. *Ṭahāra*, racine *ṭ-h-r*, déjà rencontrée (*mā zakā … yuzakkī*, racine distincte, S24:21, pour la purification morale ; voir aussi l'étude dédiée sur la *zakāt*) : ici, la construction emphatique *yuṭahhirakum taṭhīrā* (verbe + nom d'action de même racine) insiste sur le caractère total de cette purification.</dd>
+<dd>voir l'encadré ci-dessus pour le point de méthode. *Ṭahāra*, racine *ṭ-h-r*, déjà rencontrée (*mā zakā … yuzakkī*, racine distincte, S24:21, pour la purification morale ; voir aussi l'étude dédiée <a href="/etudes/zakat/">La simplicité de la Zakāt</a>) : ici, la construction emphatique *yuṭahhirakum taṭhīrā* (verbe + nom d'action de même racine) insiste sur le caractère total de cette purification.</dd>
 </div>
 </dl></div>
 

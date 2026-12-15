@@ -78,7 +78,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="zaytuna-s24">
 <dt><span class="lex-trl">shajaratin mubārakatin zaytūnatin lā sharqiyyatin wa-lā gharbiyyatin</span></dt>
-<dd>*mubāraka*, racine *b-r-k*, précédent établi (étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/)) : ce qui porte en soi une croissance et un surplus de bienfait — ici appliqué à l'arbre, non à Allaah. *Zaytūna* (l'olivier). **Dit** : le texte qualifie cet arbre par une double négation de position (« ni orientale ni occidentale »). **Non-dit** : ce seul verset ne précise pas davantage la portée exacte de cette négation ; la lecture agronomique la plus directement rattachée à l'image développée par le reste du verset — un arbre dégagé, exposé au soleil levant comme au soleil couchant, ce qui produit, selon les lexicographes, l'huile la plus pure et la plus claire — est celle que ce Bloc retient en priorité, sans exclure que des lectures ultérieures aient prolongé cette image au-delà du seul registre lexical.</dd>
+<dd><em>mubāraka</em>, racine <em>b-r-k</em>, précédent établi (étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>) : ce qui porte en soi une croissance et un surplus de bienfait — ici appliqué à l'arbre, non à Allaah. <em>Zaytūna</em> (l'olivier). **Dit** : le texte qualifie cet arbre par une double négation de position (« ni orientale ni occidentale »). **Non-dit** : ce seul verset ne précise pas davantage la portée exacte de cette négation ; la lecture agronomique la plus directement rattachée à l'image développée par le reste du verset — un arbre dégagé, exposé au soleil levant comme au soleil couchant, ce qui produit, selon les lexicographes, l'huile la plus pure et la plus claire — est celle que ce Bloc retient en priorité, sans exclure que des lectures ultérieures aient prolongé cette image au-delà du seul registre lexical.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yakādu zaytuhā yuḑīʾu wa-law lam tamsashu nārun</span></dt>
@@ -291,7 +291,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-maṣīr</span></dt>
-<dd>précédent établi ([S2:285, *al-maṣīr*](/etudes/trad-s2-bloc13/#masir) : racine *ṣ-y-r*, le devenir, le point d'aboutissement) — même terme repris ici à l'identique.</dd>
+<dd>précédent établi (<a href="/etudes/trad-s2-bloc13/#masir">S2:285, <em>al-maṣīr</em></a> : racine <em>ṣ-y-r</em>, le devenir, le point d'aboutissement) — même terme repris ici à l'identique.</dd>
 </div>
 </dl>
 </div>
@@ -405,7 +405,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ṣirāṭin mustaqīm</span></dt>
-<dd>précédent extensivement établi dès son étude fondatrice ([trad-s1-al-talab](/etudes/trad-s1-al-talab/) : « *ihdinā ṣ-ṣirāṭa l-mustaqīm* ») — même expression reprise ici à l'identique, cette fois comme constat plutôt que comme demande.</dd>
+<dd>précédent extensivement établi dès son étude fondatrice (<a href="/etudes/trad-s1-al-talab/">trad-s1-al-talab</a> : « <em>ihdinā ṣ-ṣirāṭa l-mustaqīm</em> ») — même expression reprise ici à l'identique, cette fois comme constat plutôt que comme demande.</dd>
 </div>
 </dl>
 </div>

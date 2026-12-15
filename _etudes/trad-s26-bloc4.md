@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rasūlun amīn</span></dt>
-<dd>racine *ʾ-m-n* : la sécurité, la fiabilité qui met à l'abri de toute crainte — d'où *amīn*, celui en qui l'on peut placer sa confiance sans risque de trahison. Précédent direct déjà établi pour le même qualificatif appliqué à un *rasūl* (*nāṣiḥun amīn*, S7:68, pour Hūd) ; **point de transparence**, ce même mot *amīn* (« digne de confiance », adjectif coranique attesté) est à distinguer strictement de la particule liturgique *āmīn* (absente du Coran, voir l'étude dédiée [Que savons-nous réellement du mot Āmīn ?](/etudes/amin-mot/)) — deux mots sans aucun rapport au-delà d'une ressemblance graphique.</dd>
+<dd>racine <em>ʾ-m-n</em> : la sécurité, la fiabilité qui met à l'abri de toute crainte — d'où <em>amīn</em>, celui en qui l'on peut placer sa confiance sans risque de trahison. Précédent direct déjà établi pour le même qualificatif appliqué à un <em>rasūl</em> (<em>nāṣiḥun amīn</em>, S7:68, pour Hūd) ; **point de transparence**, ce même mot <em>amīn</em> (« digne de confiance », adjectif coranique attesté) est à distinguer strictement de la particule liturgique <em>āmīn</em> (absente du Coran, voir l'étude dédiée <a href="/etudes/amin-mot/">Que savons-nous réellement du mot Āmīn ?</a>) — deux mots sans aucun rapport au-delà d'une ressemblance graphique.</dd>
 </div>
 </dl>
 </div>
@@ -106,7 +106,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ttaqū llāha wa-aṭīʿūn</span></dt>
-<dd>**Refrain structurel.** Cette double injonction revient, à l'identique, dans chacun des cinq récits de cette série (ici répétée deux fois pour Nūḥ ; reprise pour Hūd, S26:126/131, ce Bloc ; puis pour Ṣāliḥ, Lūṭ, Shuʿayb, hors de ce Bloc). **Point de méthode :** l'obéissance demandée (*aṭīʿūn*, « obéissez-moi ») suit directement, et non en alternative, la *taqwā* d'Allaah — le texte ne pose pas ce *rasūl* comme une source de norme indépendante de ce qu'il transmet ; voir l'étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/), qui établit ce principe pour l'ensemble du corpus coranique.</dd>
+<dd>**Refrain structurel.** Cette double injonction revient, à l'identique, dans chacun des cinq récits de cette série (ici répétée deux fois pour Nūḥ ; reprise pour Hūd, S26:126/131, ce Bloc ; puis pour Ṣāliḥ, Lūṭ, Shuʿayb, hors de ce Bloc). **Point de méthode :** l'obéissance demandée (<em>aṭīʿūn</em>, « obéissez-moi ») suit directement, et non en alternative, la <em>taqwā</em> d'Allaah — le texte ne pose pas ce <em>rasūl</em> comme une source de norme indépendante de ce qu'il transmet ; voir l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, qui établit ce principe pour l'ensemble du corpus coranique.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ajr</span></dt>
@@ -168,7 +168,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nadhīrun mubīn</span></dt>
-<dd>précédent déjà établi, où cette même désignation est posée comme l'un des titres par lesquels le texte qualifie tout *nabī* — non celui de législateur (voir l'étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/), qui cite nommément S15:89).</dd>
+<dd>précédent déjà établi, où cette même désignation est posée comme l'un des titres par lesquels le texte qualifie tout <em>nabī</em> — non celui de législateur (voir l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, qui cite nommément S15:89).</dd>
 </div>
 </dl>
 </div>
@@ -189,7 +189,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-marjūmīn</span></dt>
-<dd>racine *r-j-m* : jeter des pierres, frapper par projection. **Point de transparence, sans portée juridique.** Cette même racine se retrouve au cœur du débat traité par l'étude dédiée [La Lapidation](/etudes/lapidation/), qui établit que la seule peine coranique prévue pour la *zinā* est la flagellation, et non la lapidation. Ce Bloc relève que l'emploi de *r-j-m* en ce verset n'a aucun rapport avec ce débat juridique : il s'agit ici d'une menace de violence collective proférée par le peuple de Nūḥ contre lui, non d'une peine légiférée par le texte — un même mot, deux registres que ce Bloc ne confond pas.</dd>
+<dd>racine <em>r-j-m</em> : jeter des pierres, frapper par projection. **Point de transparence, sans portée juridique.** Cette même racine se retrouve au cœur du débat traité par l'étude dédiée <a href="/etudes/lapidation/">La Lapidation</a>, qui établit que la seule peine coranique prévue pour la <em>zinā</em> est la flagellation, et non la lapidation. Ce Bloc relève que l'emploi de <em>r-j-m</em> en ce verset n'a aucun rapport avec ce débat juridique : il s'agit ici d'une menace de violence collective proférée par le peuple de Nūḥ contre lui, non d'une peine légiférée par le texte — un même mot, deux registres que ce Bloc ne confond pas.</dd>
 </div>
 </dl>
 </div>

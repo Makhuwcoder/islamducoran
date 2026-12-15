@@ -33,7 +33,7 @@ Ibn Fāris (*Maqāyīs*, racine ر-س-ل) : *aṣl wāḥid yadullu ʿalā l-inb
 
 {% include verset.html ref="Sourate Al-Naḥl · 16:36 — Un rasūl dans chaque communauté" ar="وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَّسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ" trl="*Wa-laqad baʿathnā **fī kulli ummatin rasūlan** : ani uʿbudū llāha wa-jtanibū ṭ-ṭāghūt*" trad="Nous avons envoyé **dans chaque communauté un rasūl** : « Servez Allaah et écartez-vous du ṭāghūt. »" %}
 
-{% include verset.html ref="Sourate Al-Māʾida · 5:67 — Le tablīgh comme essence de la risāla" ar="يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ ۖ وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ" trl="*Yā ayyuha r-rasūlu **balligh** mā unzila ilayka min rabbika · wa-in lam tafʿal fa-mā ballaghta risālatahu*" trad="Ô Rasūl, **transmets** ce qui a été descendu vers toi de ton Seigneur. Si tu ne le fais pas, tu n'as pas transmis Sa mission." %}
+{% include verset.html ref="Sourate Al-Māʾida · 5:67 — Le tablīgh comme essence de la risāla" ar="يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ ۖ وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ" trl="*Yā ayyuha r-rasūlu **balligh** mā unzila ilayka min rabbika · wa-in lam tafʿal fa-mā ballaghta risālatahu*" trad="Ô Rasūl, **transmets** ce qui a été descendu vers toi de ton Seigneur. Si tu ne le fais pas, tu n'as pas transmis Son Message." %}
 
 {% include callout.html type="dit" label="Définition textuelle du rasūl" content="Le rasūl est envoyé par Allaah avec une mission précise (risāla) vers une communauté identifiée. Sa fonction essentielle est la transmission intégrale (tablīgh). Il se présente explicitement comme tel, est accompagné de signes (āyāt), proclame l'unicité, et fait face au rejet (takdhīb)." %}
 

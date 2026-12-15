@@ -63,7 +63,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Ṭā-Sīn-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/), qui répertorie déjà nommément cette combinaison : elle n'apparaît, dans tout le Coran, qu'ici et en ouverture de la Sourate 28 (Al-Qaṣaṣ), les deux fois suivie de la même formule déictique (« voilà les *āyāt* du Kitāb explicite », S26:2, ce Bloc). Conformément à la règle constante, aucun sens n'est attribué à ces trois lettres — le texte les donne en position d'ouverture, et ce Bloc s'en tient à cette observation. Ces trois lettres donnent aussi son nom traditionnel à la sourate (*ash-Shuʿarāʾ*, « les poètes », mot qui n'apparaît qu'au tout dernier verset de la sourate, S26:224, hors du périmètre de ce Bloc).</dd>
+<dd>lettres séparées (<em>ḥurūf muqaṭṭaʿāt</em>) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>, qui répertorie déjà nommément cette combinaison : elle n'apparaît, dans tout le Coran, qu'ici et en ouverture de la Sourate 28 (Al-Qaṣaṣ), les deux fois suivie de la même formule déictique (« voilà les <em>āyāt</em> du Kitāb explicite », S26:2, ce Bloc). Conformément à la règle constante, aucun sens n'est attribué à ces trois lettres — le texte les donne en position d'ouverture, et ce Bloc s'en tient à cette observation. Ces trois lettres donnent aussi son nom traditionnel à la sourate (<em>ash-Shuʿarāʾ</em>, « les poètes », mot qui n'apparaît qu'au tout dernier verset de la sourate, S26:224, hors du périmètre de ce Bloc).</dd>
 </div>
 </dl>
 </div>
@@ -193,7 +193,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">zawjin karīm</span></dt>
-<dd>*zawj*, racine *z-w-j* : ce qui s'associe à autre chose pour former une paire (voir l'étude [Femmes et hommes](/etudes/femmes-hommes/), qui traite ce terme pour le couple humain, S4:1, déjà publiée). **Point de langue** : ici, *zawj* ne désigne pas un conjoint humain, mais une espèce végétale — le mot couvre, dans l'usage coranique, toute paire ou catégorie appariée, humaine ou non ; ce Bloc rend donc ce sens botanique par « espèce » plutôt que par « conjoint ». *Karīm*, racine *k-r-m* : ce qui est noble, généreux en son genre — première occurrence développée de cette racine appliquée à des plantes.</dd>
+<dd><em>zawj</em>, racine <em>z-w-j</em> : ce qui s'associe à autre chose pour former une paire (voir l'étude <a href="/etudes/femmes-hommes/">Femmes et hommes</a>, qui traite ce terme pour le couple humain, S4:1, déjà publiée). **Point de langue** : ici, <em>zawj</em> ne désigne pas un conjoint humain, mais une espèce végétale — le mot couvre, dans l'usage coranique, toute paire ou catégorie appariée, humaine ou non ; ce Bloc rend donc ce sens botanique par « espèce » plutôt que par « conjoint ». <em>Karīm</em>, racine <em>k-r-m</em> : ce qui est noble, généreux en son genre — première occurrence développée de cette racine appliquée à des plantes.</dd>
 </div>
 </dl>
 </div>
@@ -355,7 +355,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-wahaba lī rabbī ḥukman wa-jaʿalanī mina l-mursalīn</span></dt>
-<dd>*ḥukm*, conservé en translittération — précédent établi, voir l'étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/) ; S12:22, S21:79 : une décision qui s'impose, la capacité de trancher avec exactitude, non le seul « jugement » judiciaire. **Dit** : le texte présente ce don comme postérieur à la fuite de Mūsā, et comme ce qui accompagne directement son établissement parmi les *mursalūn* — sans que ce seul verset ne précise la nature exacte de ce que ce *ḥukm* lui a permis de trancher.</dd>
+<dd><em>ḥukm</em>, conservé en translittération — précédent établi, voir l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a> ; S12:22, S21:79 : une décision qui s'impose, la capacité de trancher avec exactitude, non le seul « jugement » judiciaire. **Dit** : le texte présente ce don comme postérieur à la fuite de Mūsā, et comme ce qui accompagne directement son établissement parmi les <em>mursalūn</em> — sans que ce seul verset ne précise la nature exacte de ce que ce <em>ḥukm</em> lui a permis de trancher.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">niʿmatun tamunnuhā ʿalayya … an ʿabbadta banī isrāʾīl</span></dt>
@@ -403,7 +403,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mūqinīn</span></dt>
-<dd>racine *y-q-n* (*al-yaqīn*, la certitude qui ne laisse place à aucun doute) — voir l'étude dédiée [Al-ʿIlm — La saisie certaine du réel](/etudes/ilm-ulama/), qui établit déjà ce terme comme la connaissance certaine, opposée au *ẕann* (la simple conjecture). **Dit** : Mūsā répond en désignant l'étendue de la maîtrise de ce Rabb (les cieux, la terre et ce qui est entre eux), et conditionne l'accès à cette évidence à une disposition intérieure (chercher la certitude), non à une démonstration qu'il imposerait.</dd>
+<dd>racine <em>y-q-n</em> (<em>al-yaqīn</em>, la certitude qui ne laisse place à aucun doute) — voir l'étude dédiée <a href="/etudes/ilm-ulama/">Al-ʿIlm — La saisie certaine du réel</a>, qui établit déjà ce terme comme la connaissance certaine, opposée au <em>ẕann</em> (la simple conjecture). **Dit** : Mūsā répond en désignant l'étendue de la maîtrise de ce Rabb (les cieux, la terre et ce qui est entre eux), et conditionne l'accès à cette évidence à une disposition intérieure (chercher la certitude), non à une démonstration qu'il imposerait.</dd>
 </div>
 </dl>
 </div>

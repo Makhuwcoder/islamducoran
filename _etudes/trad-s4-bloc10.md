@@ -290,7 +290,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">kallama llāhu mūsā taklīmā</span></dt>
-<dd>racine <em>k-l-m</em> à la forme II (*kallama*), renforcée par le complément absolu (*taklīmā*) qui insiste sur la réalité directe de l'acte, sans détailler par quel moyen. <strong>Non-dit</strong> : le texte ne précise pas ici la modalité de cette parole. <strong>Note de cohérence intra-coranique</strong> : le même verbe est déjà employé en *[S2:253](/etudes/trad-s2-bloc10/#kallama)*, mais sans y nommer le *rasūl* concerné (« l'un des *rusul*, non nommé ») — ce verset-ci lève cette réserve en identifiant explicitement Mūsā.</dd>
+<dd>racine <em>k-l-m</em> à la forme II (<em>kallama</em>), renforcée par le complément absolu (<em>taklīmā</em>) qui insiste sur la réalité directe de l'acte, sans détailler par quel moyen. <strong>Non-dit</strong> : le texte ne précise pas ici la modalité de cette parole. <strong>Note de cohérence intra-coranique</strong> : le même verbe est déjà employé en *<a href="/etudes/trad-s2-bloc10/#kallama">S2:253</a>*, mais sans y nommer le <em>rasūl</em> concerné (« l'un des <em>rusul</em>, non nommé ») — ce verset-ci lève cette réserve en identifiant explicitement Mūsā.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥujja</span></dt>
@@ -393,7 +393,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="kalima">
 <dt><span class="lex-trl">kalima</span></dt>
-<dd>racine <em>k-l-m</em> : la parole, le mot prononcé ou envoyé. Première occurrence du terme conservé tel quel en translittération dans le corpus : la même désignation d'ʿĪsā est déjà rapportée en S3:45–46 (Bloc II de Sourate 3), mais y est rendue en français (« une parole venue de Lui ») sans y être conservée comme terme arabe. Le terme y désigne également, dans un tout autre emploi, une *[parole commune](/etudes/trad-s3-bloc3/#kalima-sawa)* (*kalimatin sawāʾin*, S3:64) entre gens du Livre et croyants — un sens distinct de celui retenu ici pour ʿĪsā. <strong>Non-dit</strong> : voir l'avertissement de méthode ci-dessus — ce seul verset ne développe pas davantage le contenu de cette désignation.</dd>
+<dd>racine <em>k-l-m</em> : la parole, le mot prononcé ou envoyé. Première occurrence du terme conservé tel quel en translittération dans le corpus : la même désignation d'ʿĪsā est déjà rapportée en S3:45–46 (Bloc II de Sourate 3), mais y est rendue en français (« une parole venue de Lui ») sans y être conservée comme terme arabe. Le terme y désigne également, dans un tout autre emploi, une *<a href="/etudes/trad-s3-bloc3/#kalima-sawa">parole commune</a>* (<em>kalimatin sawāʾin</em>, S3:64) entre gens du Livre et croyants — un sens distinct de celui retenu ici pour ʿĪsā. <strong>Non-dit</strong> : voir l'avertissement de méthode ci-dessus — ce seul verset ne développe pas davantage le contenu de cette désignation.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">alqāhā</span></dt>

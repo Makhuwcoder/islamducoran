@@ -227,7 +227,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥizba llāh</span></dt>
-<dd>racine *ḥ-z-b*. **Note de cohérence intra-coranique — un même mot, deux polarités.** L'étude [Le Shirk](/etudes/shirk/) établit, à partir de S30:31–32, une lecture négative de cette racine : *ḥizb* y désigne une faction issue de la division du *dīn*, qualifiée de *shirk*. Ici, la même racine est employée positivement, pour nommer le groupe uni par la *walāya* envers Allaah, Son *rasūl* et les croyants. **Dit** : le texte ne condamne donc pas le regroupement (*ḥizb*) en tant que tel — ce qu'il condamne ailleurs, c'est la division du *dīn* en factions rivales ; ce qu'il nomme ici positivement, c'est un groupement défini par l'objet unique de sa *walāya*. La racine ne change pas de sens ; c'est l'objet de l'allégeance qui détermine, dans chaque emploi, sa polarité.</dd>
+<dd>racine <em>ḥ-z-b</em>. **Note de cohérence intra-coranique — un même mot, deux polarités.** L'étude <a href="/etudes/shirk/">Le Shirk</a> établit, à partir de S30:31–32, une lecture négative de cette racine : <em>ḥizb</em> y désigne une faction issue de la division du <em>dīn</em>, qualifiée de <em>shirk</em>. Ici, la même racine est employée positivement, pour nommer le groupe uni par la <em>walāya</em> envers Allaah, Son <em>rasūl</em> et les croyants. **Dit** : le texte ne condamne donc pas le regroupement (<em>ḥizb</em>) en tant que tel — ce qu'il condamne ailleurs, c'est la division du <em>dīn</em> en factions rivales ; ce qu'il nomme ici positivement, c'est un groupement défini par l'objet unique de sa <em>walāya</em>. La racine ne change pas de sens ; c'est l'objet de l'allégeance qui détermine, dans chaque emploi, sa polarité.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ghālibūn</span></dt>
@@ -374,7 +374,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaktumūn</span></dt>
-<dd>racine *k-t-m* (étude dédiée *Kitmān et bayān*, S3:71 également) : la dissimulation active, non une simple omission.</dd>
+<dd>racine *k-t-m* (étude dédiée <a href="/etudes/kitman-bayyan/"><em>Kitmān et bayān</em></a>, S3:71 également) : la dissimulation active, non une simple omission.</dd>
 </div>
 </dl>
 </div>

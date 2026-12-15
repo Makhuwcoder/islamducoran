@@ -76,7 +76,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">أَضْعَـٰفًا مُّضَـٰعَفَةً</span><span class="lex-trl">aḍʿāfan muḍāʿafatan</span></dt>
-<dd>racine ḍ-ʿ-f (redoublement/multiplication) répétée deux fois par intensification — des multiples redoublés, sans que ce verset ne fixe de proportion chiffrée précise (voir l'étude dédiée pour l'analyse complète du seuil).</dd>
+<dd>racine ḍ-ʿ-f (redoublement/multiplication) répétée deux fois par intensification — des multiples redoublés, sans que ce verset ne fixe de proportion chiffrée précise (voir l'étude dédiée <a href="/etudes/riba/">Ar-Ribā</a> pour l'analyse complète du seuil).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">ٱلْكَـٰظِمِينَ ٱلْغَيْظَ</span><span class="lex-trl">al-kāẓimīna l-ghayẓ</span></dt>

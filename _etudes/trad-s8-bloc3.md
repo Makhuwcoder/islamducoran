@@ -445,7 +445,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">aʿiddū / quwwatin / ribāṭi l-khayl / turhibūna bihi</span></dt>
-<dd>ce verset est traité dans l'étude <em>« Le fasād et les mufsidūn »</em>, dont le point établi est repris ici : *turhibūna* (racine *r-h-b*, inspirer la crainte, forme IV) est un participe circonstanciel (*ḥāl*) qui décrit l'effet accompagnant l'action principale (la préparation défensive), non un commandement autonome — le texte ne dit pas « terrorisez », il dit « préparez-vous », d'où résulte un effet dissuasif. **Dit** : le texte distingue explicitement deux catégories d'ennemis visés par cet effet dissuasif — un ennemi connu (« l'ennemi d'Allaah et votre ennemi ») et « d'autres, en dehors d'eux », que les destinataires du verset ne connaissent pas mais qu'Allaah connaît — sans nommer davantage cette seconde catégorie dans ce seul verset.</dd>
+<dd>ce verset est traité dans l'étude <a href="/etudes/fasad-mufsidun/"><em>« Le fasād et les mufsidūn »</em></a>, dont le point établi est repris ici : *turhibūna* (racine *r-h-b*, inspirer la crainte, forme IV) est un participe circonstanciel (*ḥāl*) qui décrit l'effet accompagnant l'action principale (la préparation défensive), non un commandement autonome — le texte ne dit pas « terrorisez », il dit « préparez-vous », d'où résulte un effet dissuasif. **Dit** : le texte distingue explicitement deux catégories d'ennemis visés par cet effet dissuasif — un ennemi connu (« l'ennemi d'Allaah et votre ennemi ») et « d'autres, en dehors d'eux », que les destinataires du verset ne connaissent pas mais qu'Allaah connaît — sans nommer davantage cette seconde catégorie dans ce seul verset.</dd>
 </div>
 </dl>
 </div>
@@ -541,7 +541,7 @@ methode: "Dit / Non-dit / Inférence"
 %}
 
 {:.callout .callout--pivot}
-**Point de méthode — S8:65–66, takhfīf et non naskh.** **Dit** : le texte lui-même qualifie le passage d'une proportion (un pour dix) à une autre (un pour deux) par le verbe *khaffafa* (« Allaah a allégé »), et rattache explicitement cet allègement à une connaissance affirmée d'« une faiblesse » (*ḍaʿf*) en eux. **Point de vocabulaire signalé, non théologique** : ce terme, *takhfīf* (allègement), est distinct de celui de *naskh* (abrogation ; voir l'étude dédiée) — le texte présente ici lui-même l'ajustement d'une prescription comme un allègement explicitement motivé, non comme le remplacement silencieux d'une règle par une autre. **Non-dit** : ce seul passage ne précise pas si la première proportion (un contre dix) demeure une norme disponible en cas de capacité équivalente, ou si elle est purement et simplement remplacée par la seconde — question de portée juridique qui déborde l'analyse linguistique de ce seul texte.
+**Point de méthode — S8:65–66, takhfīf et non naskh.** **Dit** : le texte lui-même qualifie le passage d'une proportion (un pour dix) à une autre (un pour deux) par le verbe *khaffafa* (« Allaah a allégé »), et rattache explicitement cet allègement à une connaissance affirmée d'« une faiblesse » (*ḍaʿf*) en eux. **Point de vocabulaire signalé, non théologique** : ce terme, *takhfīf* (allègement), est distinct de celui de *naskh* (abrogation ; voir l'étude dédiée [Le Naskh](/etudes/naskh/)) — le texte présente ici lui-même l'ajustement d'une prescription comme un allègement explicitement motivé, non comme le remplacement silencieux d'une règle par une autre. **Non-dit** : ce seul passage ne précise pas si la première proportion (un contre dix) demeure une norme disponible en cas de capacité équivalente, ou si elle est purement et simplement remplacée par la seconde — question de portée juridique qui déborde l'analyse linguistique de ce seul texte.
 
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
@@ -701,7 +701,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fitnatun fi l-arḍi wa-fasādun kabīr</span></dt>
-<dd>*fasād*, racine *f-s-d* : voir l'étude <em>« Le fasād et les mufsidūn »</em> — la sortie hors de l'équilibre, hors de la juste mesure. **Dit** : le texte relie explicitement l'absence de la distinction de *walāya* posée au verset précédent (S8:72) à un risque de *fitna* et de *fasād* à grande échelle — sans détailler, dans ce seul verset, le mécanisme précis de ce lien.</dd>
+<dd>*fasād*, racine *f-s-d* : voir l'étude <a href="/etudes/fasad-mufsidun/"><em>« Le fasād et les mufsidūn »</em></a> — la sortie hors de l'équilibre, hors de la juste mesure. **Dit** : le texte relie explicitement l'absence de la distinction de *walāya* posée au verset précédent (S8:72) à un risque de *fitna* et de *fasād* à grande échelle — sans détailler, dans ce seul verset, le mécanisme précis de ce lien.</dd>
 </div>
 </dl>
 </div>
@@ -724,7 +724,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-muʾminūna ḥaqqan</span></dt>
-<dd>voir l'étude <em>« La définition du croyant selon le Coran »</em>, qui traite S8:2–4 : la même formule, *al-muʾminūna ḥaqqan* (« les *muʾminūn*, en toute vérité »), y indique « un degré de réalité de la foi ». Traduction reprise à l'identique. **Point de cohérence intra-sourate** : cette même sourate emploie ainsi deux fois la formule — en son ouverture (S8:2–4, pour les qualités intérieures de la foi) et en sa clôture presque complète (ce verset, pour l'engagement extérieur de l'*hijra* et du *jihād*) — un effet de bouclage entre les deux emplois, signalé par souci de transparence, sans que ce Bloc ne tranche la question de leur articulation exacte au-delà de ce que chacun des deux passages affirme pour son propre compte.</dd>
+<dd>voir l'étude <a href="/etudes/definition-croyant/"><em>« La définition du croyant selon le Coran »</em></a>, qui traite S8:2–4 : la même formule, *al-muʾminūna ḥaqqan* (« les *muʾminūn*, en toute vérité »), y indique « un degré de réalité de la foi ». Traduction reprise à l'identique. **Point de cohérence intra-sourate** : cette même sourate emploie ainsi deux fois la formule — en son ouverture (S8:2–4, pour les qualités intérieures de la foi) et en sa clôture presque complète (ce verset, pour l'engagement extérieur de l'*hijra* et du *jihād*) — un effet de bouclage entre les deux emplois, signalé par souci de transparence, sans que ce Bloc ne tranche la question de leur articulation exacte au-delà de ce que chacun des deux passages affirme pour son propre compte.</dd>
 </div>
 </dl>
 </div>

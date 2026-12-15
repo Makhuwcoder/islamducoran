@@ -250,7 +250,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥukman</span></dt>
-<dd>racine *ḥ-k-m* : voir, pour l'analyse complète de cette racine, le Bloc I de cette sourate (S26:21) et l'étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/), qui établit que le *ḥukm* n'appartient qu'à Allaah. **Point de méthode :** ici, Ibrāhīm ne revendique pas un *ḥukm* de son propre chef — il le demande (*hab lī*, « accorde-moi ») comme un don que seul son Rabb peut lui faire, ce qui est cohérent avec ce principe plutôt que contraire à lui : le *ḥukm* reste ce que le Rabb seul dispense, y compris à un nabī.</dd>
+<dd>racine <em>ḥ-k-m</em> : voir, pour l'analyse complète de cette racine, le Bloc I de cette sourate (S26:21) et l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, qui établit que le <em>ḥukm</em> n'appartient qu'à Allaah. **Point de méthode :** ici, Ibrāhīm ne revendique pas un <em>ḥukm</em> de son propre chef — il le demande (<em>hab lī</em>, « accorde-moi ») comme un don que seul son Rabb peut lui faire, ce qui est cohérent avec ce principe plutôt que contraire à lui : le <em>ḥukm</em> reste ce que le Rabb seul dispense, y compris à un nabī.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">alḥiqnī bi-ṣ-ṣāliḥīn</span></dt>
@@ -492,11 +492,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-mā lanā min shāfiʿīn</span></dt>
-<dd>racine *sh-f-ʿ*. → Voir l'étude dédiée [La shafāʿa dans le Coran](/etudes/shafaa/), qui traite déjà nommément ce verset (26:100) parmi les constats des gens du Feu : la racine ne porte pas, dans son sens premier, l'idée de plaidoirie ou de défense, mais celle de se joindre à, de former une paire avec. Ce Bloc conserve donc *shāfiʿīn* en translittération plutôt que « intercesseurs », conformément à cette étude : les gens du Feu constatent ici l'absence de qui se joindrait à eux, non l'absence d'un avocat.</dd>
+<dd>racine <em>sh-f-ʿ</em>. → Voir l'étude dédiée <a href="/etudes/shafaa/">La shafāʿa dans le Coran</a>, qui traite déjà nommément ce verset (26:100) parmi les constats des gens du Feu : la racine ne porte pas, dans son sens premier, l'idée de plaidoirie ou de défense, mais celle de se joindre à, de former une paire avec. Ce Bloc conserve donc <em>shāfiʿīn</em> en translittération plutôt que « intercesseurs », conformément à cette étude : les gens du Feu constatent ici l'absence de qui se joindrait à eux, non l'absence d'un avocat.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-lā ṣadīqin ḥamīm</span></dt>
-<dd>**Précédent exact, cohérence intra-coranique.** Ce même couple — l'absence de *ḥamīm* (ami chaleureux, intime) et de *shafīʿ* — se retrouve, dans le même ordre inversé, en S40:18 (*mā li-ẓ-ẕālimīna min ḥamīmin wa-lā shafīʿin yuṭāʿ*, cité dans l'étude [La shafāʿa dans le Coran](/etudes/shafaa/)) : une formule qui revient, pour qualifier le même dénuement. Racine *ḥ-m-m* : la chaleur intense — ici appliquée, par image, à la dévotion d'un ami proche ; **point de transparence**, cette racine qualifie ailleurs dans le Coran l'eau bouillante du châtiment (hors du périmètre de ce Bloc) — un même noyau de sens (la chaleur), deux registres entièrement distincts, que ce Bloc ne fusionne pas.</dd>
+<dd>**Précédent exact, cohérence intra-coranique.** Ce même couple — l'absence de <em>ḥamīm</em> (ami chaleureux, intime) et de <em>shafīʿ</em> — se retrouve, dans le même ordre inversé, en S40:18 (<em>mā li-ẓ-ẕālimīna min ḥamīmin wa-lā shafīʿin yuṭāʿ</em>, cité dans l'étude <a href="/etudes/shafaa/">La shafāʿa dans le Coran</a>) : une formule qui revient, pour qualifier le même dénuement. Racine <em>ḥ-m-m</em> : la chaleur intense — ici appliquée, par image, à la dévotion d'un ami proche ; **point de transparence**, cette racine qualifie ailleurs dans le Coran l'eau bouillante du châtiment (hors du périmètre de ce Bloc) — un même noyau de sens (la chaleur), deux registres entièrement distincts, que ce Bloc ne fusionne pas.</dd>
 </div>
 </dl>
 </div>

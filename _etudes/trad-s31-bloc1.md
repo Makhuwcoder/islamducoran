@@ -61,7 +61,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Alif-Lām-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante retenue, aucun sens n'est attribué à ces trois lettres d'ouverture. Le texte arabe de ce verset est donné ici sans la *basmala* qui le précède dans le support consulté (API *Quran.com*/*quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
+<dd>lettres séparées (<em>ḥurūf muqaṭṭaʿāt</em>) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante retenue, aucun sens n'est attribué à ces trois lettres d'ouverture. Le texte arabe de ce verset est donné ici sans la <em>basmala</em> qui le précède dans le support consulté (API <em>Quran.com</em>/<em>quran-api</em>, édition <em>ara-quransimple</em>) — convention déjà appliquée pour l'ensemble des sourates traduites.</dd>
 </div>
 <div class="lex-entree" id="hakim-kitab-s31">
 <dt><span class="lex-trl">al-Kitābi l-Ḥakīm</span></dt>
@@ -304,7 +304,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="shirk-s31-13">
 <dt><span class="lex-trl">lā tushrik bi-llāhi … inna sh-shirka la-ẕulmun ʿaẕīm</span></dt>
-<dd>*shirk*, racine *sh-r-k*, extensivement établie → voir l'étude dédiée [Le Shirk dans le Coran](/etudes/shirk/) : attribuer à autre chose une part dans ce qui revient exclusivement à Allaah — conservé en translittération, le verbe rendu par « associer »/« commettre le *shirk* ». *Ẕulm*, racine *ẕ-l-m* : placer une chose hors de sa juste place — le *shirk* est ici qualifié d'injustice par excellence, « immense » (*ʿaẕīm*), sans qu'aucune autre qualification ne soit ajoutée par ce seul verset.</dd>
+<dd><em>shirk</em>, racine <em>sh-r-k</em>, extensivement établie → voir l'étude dédiée <a href="/etudes/shirk/">Le Shirk dans le Coran</a> : attribuer à autre chose une part dans ce qui revient exclusivement à Allaah — conservé en translittération, le verbe rendu par « associer »/« commettre le <em>shirk</em> ». <em>Ẕulm</em>, racine <em>ẕ-l-m</em> : placer une chose hors de sa juste place — le <em>shirk</em> est ici qualifié d'injustice par excellence, « immense » (<em>ʿaẕīm</em>), sans qu'aucune autre qualification ne soit ajoutée par ce seul verset.</dd>
 </div>
 </dl>
 </div>

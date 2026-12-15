@@ -324,7 +324,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="shirk">
 <dt><span class="lex-trl">shirk</span></dt>
-<dd>racine *sh-r-k* : associer, partager une même part entre plusieurs. Ibn Fāris (Maqāyīs al-Lugha) : *al-shirka* — le fait d'être copropriétaire, associé dans une chose avec un autre. Le *shirk* désigne ici l'acte d'assigner à Allaah un associé, une part partagée dans ce qui Lui est propre. Cf. *[andād](/etudes/trad-s2-bloc1/#andad)* (S.2:22) : la même idée, sous un autre angle lexical — les équivalents assignés. Conservé en translittération : « polythéisme » restreint le terme à un cadre théologique construit après coup ; « association » (calque direct de la racine) reste possible mais est ici évité pour garder l'unité terminologique avec les autres occurrences du terme.</dd>
+<dd>racine <em>sh-r-k</em> : associer, partager une même part entre plusieurs. Ibn Fāris (Maqāyīs al-Lugha) : <em>al-shirka</em> — le fait d'être copropriétaire, associé dans une chose avec un autre. Le <em>shirk</em> désigne ici l'acte d'assigner à Allaah un associé, une part partagée dans ce qui Lui est propre. Cf. *<a href="/etudes/trad-s2-bloc1/#andad">andād</a>* (S.2:22) : la même idée, sous un autre angle lexical — les équivalents assignés. Conservé en translittération : « polythéisme » restreint le terme à un cadre théologique construit après coup ; « association » (calque direct de la racine) reste possible mais est ici évité pour garder l'unité terminologique avec les autres occurrences du terme.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">« … et plus encore que ceux qui ont commis le shirk »</span></dt>

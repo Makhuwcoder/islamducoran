@@ -241,7 +241,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique"><div class="lex-entree">
 <dt><span class="lex-trl">lā yushrikūn</span></dt>
-<dd>racine *sh-r-k*, précédent établi (étude dédiée [Le shirk dans le Coran](/etudes/shirk/)) — conservé en translittération sous forme nominale (*shirk*) ; le verbe est ici rendu par « n'associent rien ».</dd>
+<dd>racine <em>sh-r-k</em>, précédent établi (étude dédiée <a href="/etudes/shirk/">Le shirk dans le Coran</a>) — conservé en translittération sous forme nominale (<em>shirk</em>) ; le verbe est ici rendu par « n'associent rien ».</dd>
 </div></dl>
 </div>
 
@@ -527,7 +527,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">la-fasadati s-samāwātu wa-l-arḍu</span></dt>
-<dd>racine *f-s-d*, précédent établi (étude dédiée [Fasād et mufsidūn](/etudes/fasad-mufsidun/)) — la corruption, le dérèglement d'un ordre.</dd>
+<dd>racine <em>f-s-d</em>, précédent établi (étude dédiée <a href="/etudes/fasad-mufsidun/">Fasād et mufsidūn</a>) — la corruption, le dérèglement d'un ordre.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-dhikrihim … ʿan dhikrihim muʿriḍūn</span></dt>

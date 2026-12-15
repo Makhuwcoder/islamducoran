@@ -54,7 +54,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">Alif-Lām-Mīm</span></dt>
-<dd>lettres séparées (*ḥurūf muqaṭṭaʿāt*) — voir l'étude dédiée [Les Muqaṭṭaʿāt](/etudes/trad-muqattaat/). Conformément à la règle constante retenue, aucun sens n'est attribué à ces trois lettres d'ouverture.</dd>
+<dd>lettres séparées (<em>ḥurūf muqaṭṭaʿāt</em>) — voir l'étude dédiée <a href="/etudes/trad-muqattaat/">Les Muqaṭṭaʿāt</a>. Conformément à la règle constante retenue, aucun sens n'est attribué à ces trois lettres d'ouverture.</dd>
 </div>
 <div class="lex-entree" id="rayb-s32">
 <dt><span class="lex-trl">lā rayba fīhi</span></dt>

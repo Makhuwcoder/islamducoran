@@ -450,7 +450,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hātū burhānakum</span></dt>
-<dd>précédent exact, mot pour mot, déjà établi par l'étude dédiée [Hātū burhānakum](/etudes/hatu-burhanakum/) : l'exigence d'une preuve effective, non d'une simple affirmation.</dd>
+<dd>précédent exact, mot pour mot, déjà établi par l'étude dédiée <a href="/etudes/hatu-burhanakum/">Hātū burhānakum</a> : l'exigence d'une preuve effective, non d'une simple affirmation.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḑalla ʿanhum mā kānū yaftarūn</span></dt>
@@ -517,7 +517,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tabghi l-fasāda … lā yuḥibbu l-mufsidīn</span></dt>
-<dd>*fasād*, extensivement établi (étude dédiée [Le fasād et les mufsidūn dans le Coran](/etudes/fasad-mufsidun/)) : la sortie hors de l'équilibre, hors de la juste mesure. *Yuḥibbu* : voir la note posée à S28:76 (ce Bloc).</dd>
+<dd><em>fasād</em>, extensivement établi (étude dédiée <a href="/etudes/fasad-mufsidun/">Le fasād et les mufsidūn dans le Coran</a>) : la sortie hors de l'équilibre, hors de la juste mesure. <em>Yuḥibbu</em> : voir la note posée à S28:76 (ce Bloc).</dd>
 </div>
 </dl>
 </div>

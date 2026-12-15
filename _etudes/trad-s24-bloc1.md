@@ -123,7 +123,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mushrikatan / mushrikun</span></dt>
-<dd>racine *sh-r-k*, extensivement établie depuis l'étude dédiée [Le shirk dans le Coran](/etudes/shirk/) — ici simplement nommé, sans développement nouveau, comme second terme possible de l'union visée par ce verset.</dd>
+<dd>racine <em>sh-r-k</em>, extensivement établie depuis l'étude dédiée <a href="/etudes/shirk/">Le shirk dans le Coran</a> — ici simplement nommé, sans développement nouveau, comme second terme possible de l'union visée par ce verset.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥurrima dhālika ʿalā l-muʾminīn</span></dt>
@@ -153,7 +153,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muhsanat-s24">
 <dt><span class="lex-trl">al-muḥṣanāt</span></dt>
-<dd>racine *ḥ-ṣ-n* (fortifier, protéger), déjà établi pour une femme déjà engagée par le lien conjugal ([S4:24](/etudes/trad-s4-bloc2/#muhsanat)). <strong>Point de vigilance</strong> : cette même racine couvre, chez les lexicographes classiques, à la fois la protection par le lien matrimonial et la protection par la réputation de chasteté — ce seul verset ne précise pas si le statut matrimonial de la femme accusée est une condition de cette protection, ou si toute femme de réputation intacte, mariée ou non, y est également visée. Ce Bloc retient le second sens, plus général (la protection par la réputation), sans exclure le premier.</dd>
+<dd>racine <em>ḥ-ṣ-n</em> (fortifier, protéger), déjà établi pour une femme déjà engagée par le lien conjugal (<a href="/etudes/trad-s4-bloc2/#muhsanat">S4:24</a>). <strong>Point de vigilance</strong> : cette même racine couvre, chez les lexicographes classiques, à la fois la protection par le lien matrimonial et la protection par la réputation de chasteté — ce seul verset ne précise pas si le statut matrimonial de la femme accusée est une condition de cette protection, ou si toute femme de réputation intacte, mariée ou non, y est également visée. Ce Bloc retient le second sens, plus général (la protection par la réputation), sans exclure le premier.</dd>
 </div>
 <div class="lex-entree" id="shuhada-vs-shahada">
 <dt><span class="lex-trl">bi-arbaʿati shuhadāʾ</span></dt>
@@ -165,7 +165,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-fāsiqūn</span></dt>
-<dd>racine *f-s-q* : sortir de l'enveloppe, s'échapper hors de la ligne droite — précédent établi ([S2:26](/etudes/trad-s2-bloc1/#fasiqin)).</dd>
+<dd>racine <em>f-s-q</em> : sortir de l'enveloppe, s'échapper hors de la ligne droite — précédent établi (<a href="/etudes/trad-s2-bloc1/#fasiqin">S2:26</a>).</dd>
 </div>
 </dl>
 </div>
@@ -220,7 +220,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="lana-s24">
 <dt><span class="lex-trl">laʿnat Allāh</span></dt>
-<dd>racine *l-ʿ-n*, précédent établi ([S2:159](/etudes/trad-s2-bloc6/), [S4:52](/etudes/trad-s4-bloc3/#laana)) : l'éloignement, le bannissement hors de la *raḥma*. <strong>Dit</strong> : ici, ce n'est pas Allaah qui prononce la *laʿna* de façon affirmée — c'est l'époux qui l'invoque sur lui-même, conditionnellement, dans la formule même de son serment.</dd>
+<dd>racine <em>l-ʿ-n</em>, précédent établi (<a href="/etudes/trad-s2-bloc6/">S2:159</a>, <a href="/etudes/trad-s4-bloc3/#laana">S4:52</a>) : l'éloignement, le bannissement hors de la <em>raḥma</em>. <strong>Dit</strong> : ici, ce n'est pas Allaah qui prononce la <em>laʿna</em> de façon affirmée — c'est l'époux qui l'invoque sur lui-même, conditionnellement, dans la formule même de son serment.</dd>
 </div>
 </dl>
 </div>
@@ -245,7 +245,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ghadab-s24">
 <dt><span class="lex-trl">ghaḍaba llāhi</span></dt>
-<dd>racine *gh-ḍ-b*, précédent établi ([S1:7](/etudes/trad-s1-al-talab/#ghadab-s1), [S2:61](/etudes/trad-s2-bloc2/#ghadab)) : une réaction de rejet, un retrait de la faveur — jamais rendu par un mot d'affect humain lorsqu'il concerne Allaah. <strong>Dit</strong> : comme pour la *laʿna* au verset précédent, c'est ici l'épouse elle-même qui invoque ce *ghaḍab* sur elle-même, conditionnellement, dans la formule de son propre serment.</dd>
+<dd>racine <em>gh-ḍ-b</em>, précédent établi (<a href="/etudes/trad-s1-al-talab/#ghadab-s1">S1:7</a>, <a href="/etudes/trad-s2-bloc2/#ghadab">S2:61</a>) : une réaction de rejet, un retrait de la faveur — jamais rendu par un mot d'affect humain lorsqu'il concerne Allaah. <strong>Dit</strong> : comme pour la <em>laʿna</em> au verset précédent, c'est ici l'épouse elle-même qui invoque ce <em>ghaḍab</em> sur elle-même, conditionnellement, dans la formule de son propre serment.</dd>
 </div>
 </dl>
 </div>
@@ -279,7 +279,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tawwab-s24">
 <dt><span class="lex-trl">at-Tawwāb</span></dt>
-<dd>racine *t-w-b* (revenir), précédent établi ([S2:37](/etudes/trad-s2-bloc2/), [S2:54](/etudes/trad-s2-bloc2/), [S2:128](/etudes/trad-s2-bloc4/)) : ce qui accueille sans cesse le retour, ce vers quoi le retour est toujours possible — non « le Très-Repentant » (qui suppose une faute propre), mais ce que l'on peut dire d'Allaah à l'égard du retour du serviteur.</dd>
+<dd>racine <em>t-w-b</em> (revenir), précédent établi (<a href="/etudes/trad-s2-bloc2/">S2:37</a>, <a href="/etudes/trad-s2-bloc2/">S2:54</a>, <a href="/etudes/trad-s2-bloc4/">S2:128</a>) : ce qui accueille sans cesse le retour, ce vers quoi le retour est toujours possible — non « le Très-Repentant » (qui suppose une faute propre), mais ce que l'on peut dire d'Allaah à l'égard du retour du serviteur.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-Ḥakīm</span></dt>

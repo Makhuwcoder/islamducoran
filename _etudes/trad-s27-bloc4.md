@@ -217,7 +217,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hātū burhānakum</span></dt>
-<dd>formule déjà étudiée en détail → voir l'étude dédiée [Hātū burhānakum](/etudes/hatu-burhanakum/), déjà mobilisée à l'identique en S2:111 et S21:24 : l'exigence d'une preuve (*burhān*) effective, non d'une simple affirmation.</dd>
+<dd>formule déjà étudiée en détail → voir l'étude dédiée <a href="/etudes/hatu-burhanakum/">Hātū burhānakum</a>, déjà mobilisée à l'identique en S2:111 et S21:24 : l'exigence d'une preuve (<em>burhān</em>) effective, non d'une simple affirmation.</dd>
 </div>
 </dl>
 </div>
@@ -240,7 +240,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yaʿlamu … al-ghayba illā llāh</span></dt>
-<dd>racine *gh-y-b*, *ghayb* conservé en translittération conformément à l'usage le plus récemment établi (S6:59 : « *mafātiḥu l-ghayb* »). **Point de transparence, pour harmonisation** : deux études déjà publiées sur ce site rendent ce même mot de façon distincte — « l'inconnaissable » (*Muḥkam et Mutashābih*) et « l'invisible » (*L'Heure et ses signes*) — sans que ce Bloc ne tranche laquelle, ou la translittération retenue ici, doit prévaloir sur le site. Ce verset est déjà cité dans [Muḥkam et Mutashābih](/etudes/muhkam-mutashabih/) comme preuve intra-coranique que ce régime d'exclusivité (*illā llāh*) ne tolère aucune exception, pas même pour les *rāsikhūna fī l-ʿilm* (à propos de S3:7).</dd>
+<dd>racine <em>gh-y-b</em>, <em>ghayb</em> conservé en translittération conformément à l'usage le plus récemment établi (S6:59 : « <em>mafātiḥu l-ghayb</em> »). **Point de transparence, pour harmonisation** : deux études déjà publiées sur ce site rendent ce même mot de façon distincte — « l'inconnaissable » (<em>Muḥkam et Mutashābih</em>) et « l'invisible » (<em>L'Heure et ses signes</em>) — sans que ce Bloc ne tranche laquelle, ou la translittération retenue ici, doit prévaloir sur le site. Ce verset est déjà cité dans <a href="/etudes/muhkam-mutashabih/">Muḥkam et Mutashābih</a> comme preuve intra-coranique que ce régime d'exclusivité (<em>illā llāh</em>) ne tolère aucune exception, pas même pour les <em>rāsikhūna fī l-ʿilm</em> (à propos de S3:7).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">man fī s-samāwāti wa-l-arḍ</span></dt>
@@ -303,7 +303,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">asāṭīru l-awwalīn</span></dt>
-<dd>précédent extensivement établi (S6:25, S16:24, S23:83 ; étude dédiée [Ummī — l'illettrisme du nabī](/etudes/ummi-illettre/)) : l'accusation récurrente que le message ne serait que récits fabuleux hérités des anciens.</dd>
+<dd>précédent extensivement établi (S6:25, S16:24, S23:83 ; étude dédiée <a href="/etudes/ummi-illettre/">Ummī — l'illettrisme du nabī</a>) : l'accusation récurrente que le message ne serait que récits fabuleux hérités des anciens.</dd>
 </div>
 </dl>
 </div>

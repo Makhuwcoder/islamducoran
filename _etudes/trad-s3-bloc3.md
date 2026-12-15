@@ -233,7 +233,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:84–85"
    ar="قُلْ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ عَلَيْنَا وَمَآ أُنزِلَ عَلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ ۝ وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَـٰمِ دِينًا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْـَٔاخِرَةِ مِنَ ٱلْخَـٰسِرِينَ"
    trl="Qul āmannā bi-llāhi wa-mā unzila ʿalaynā wa-mā unzila ʿalā Ibrāhīma wa-Ismāʿīla wa-Isḥāqa wa-Yaʿqūba wa-l-asbāṭi wa-mā ūtiya Mūsā wa-ʿĪsā wa-l-nabiyyūna min rabbihim lā nufarriqu bayna aḥadin minhum wa-naḥnu lahu muslimūn — wa-man yabtaghi ghayra l-islāmi dīnan fa-lan yuqbala minhu wa-huwa fi l-ākhirati mina l-khāsirīn"
-   trad="Dis : « Nous avons cru en Allaah, en ce qui est descendu sur nous, en ce qui est descendu sur Ibrāhīm, Ismāʿīl, Isḥāq, Yaʿqūb et les asbāṭ, en ce qui a été donné à Mūsā, à ʿĪsā et aux nabiyyūn, venant de leur Rabb — nous ne distinguons pas entre eux, et nous Lui sommes muslimūn. » Et quiconque recherche un dīn autre que al-islām, cela ne sera jamais accepté de lui, et il sera, dans l'ākhira, parmi les perdants."
+   trad="Dis : « Nous avons cru en Allaah, en ce qui est descendu sur nous, en ce qui est descendu sur Ibrāhīm, Ismāʿīl, Isḥāq, Yaʿqūb et les asbāṭ, en ce qui a été donné à Mūsā, à ʿĪsā et aux nabiyyūn, venant de leur Rabb — nous ne faisons de différence entre aucun d'entre eux, et nous Lui sommes muslimūn. » Et quiconque recherche un dīn autre que al-islām, cela ne sera jamais accepté de lui, et il sera, dans l'ākhira, parmi les perdants."
 %}
 
 {% include verset.html

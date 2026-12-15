@@ -171,7 +171,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ittaqu llāha in kuntum muʾminīn</span></dt>
-<dd>*taqwā* : voir les études consacrées à ce terme. <strong>Dit</strong> : la réponse d'ʿĪsā n'est ni un refus explicite de la demande, ni son approbation immédiate — elle pose une condition préalable (la *taqwā*), sans plus de précision dans ce seul verset.</dd>
+<dd>*taqwā* : voir l'étude <a href="/etudes/muttaqun/">Al-<em>Muttaqūn</em> ne signifie pas « les pieux »</a>. <strong>Dit</strong> : la réponse d'ʿĪsā n'est ni un refus explicite de la demande, ni son approbation immédiate — elle pose une condition préalable (la *taqwā*), sans plus de précision dans ce seul verset.</dd>
 </div>
 </dl>
 </div>

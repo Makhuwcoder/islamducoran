@@ -232,7 +232,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="balagh-mubin-s24">
 <dt><span class="lex-trl">mā ʿalā r-rasūli illā l-balāghu l-mubīn</span></dt>
-<dd>précédent exact déjà établi (S5:92, S5:99 ; étude dédiée [nabi-rasul.md](/etudes/nabi-rasul/), qui établit sur l'ensemble des occurrences coraniques que la fonction essentielle du *rasūl* est le *tablīgh*, la transmission intégrale, sans reste, de ce qui lui est confié — non la législation de son propre chef, principe développé dans l'étude dédiée [nabi-legislateur.md](/etudes/nabi-legislateur/)). Même clausule reprise ici mot pour mot.</dd>
+<dd>précédent exact déjà établi (S5:92, S5:99 ; étude dédiée <a href="/etudes/nabi-rasul/">nabi-rasul.md</a>, qui établit sur l'ensemble des occurrences coraniques que la fonction essentielle du <em>rasūl</em> est le <em>tablīgh</em>, la transmission intégrale, sans reste, de ce qui lui est confié — non la législation de son propre chef, principe développé dans l'étude dédiée <a href="/etudes/nabi-legislateur/">nabi-legislateur.md</a>). Même clausule reprise ici mot pour mot.</dd>
 </div>
 </dl>
 </div>
@@ -274,7 +274,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-fāsiqūn</span></dt>
-<dd>précédent extensivement établi ([S2:26](/etudes/trad-s2-bloc1/#fasiqin) ; S24:4, Bloc I de cette sourate).</dd>
+<dd>précédent extensivement établi (<a href="/etudes/trad-s2-bloc1/#fasiqin">S2:26</a> ; S24:4, Bloc I de cette sourate).</dd>
 </div>
 </dl>
 </div>
@@ -453,7 +453,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tahiyya-s24">
 <dt><span class="lex-trl">taḥiyyatan min ʿindi llāhi mubārakatan ṭayyibatan</span></dt>
-<dd>*taḥiyya*, précédent établi (S4:86 : « *wa-idhā ḥuyyītum bi-taḥiyyatin fa-ḥayyū bi-aḥsana minhā* »). *Mubāraka*, racine *b-r-k*, précédent établi (étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/)) : ce qui porte en soi une croissance et un surplus de bienfait — ici appliqué à une salutation échangée entre humains, non à Allaah, de la même manière que ce même mot avait déjà été appliqué à l'arbre de la parabole du *Nūr* (S24:35, Bloc IV de cette sourate), jamais à la forme réservée *tabāraka*. *Ṭayyiba*, racine *ṭ-y-b*, opposée à *khabīth* (S24:26, Bloc III de cette sourate). <strong>Point de transparence</strong> : *min ʿindi llāh* (« venant d'auprès d'Allaah ») est un idiome d'origine extrêmement courant pour désigner la provenance d'un bienfait, non une localisation spatiale d'Allaah — distinct, par cette fréquence et cette généralité d'emploi, de la vigilance plus ponctuelle déjà exercée pour *ʿinda* dans un contexte de rétribution individuelle (S24:39, Bloc IV de cette sourate).</dd>
+<dd><em>taḥiyya</em>, précédent établi (S4:86 : « <em>wa-idhā ḥuyyītum bi-taḥiyyatin fa-ḥayyū bi-aḥsana minhā</em> »). <em>Mubāraka</em>, racine <em>b-r-k</em>, précédent établi (étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>) : ce qui porte en soi une croissance et un surplus de bienfait — ici appliqué à une salutation échangée entre humains, non à Allaah, de la même manière que ce même mot avait déjà été appliqué à l'arbre de la parabole du <em>Nūr</em> (S24:35, Bloc IV de cette sourate), jamais à la forme réservée <em>tabāraka</em>. <em>Ṭayyiba</em>, racine <em>ṭ-y-b</em>, opposée à <em>khabīth</em> (S24:26, Bloc III de cette sourate). <strong>Point de transparence</strong> : <em>min ʿindi llāh</em> (« venant d'auprès d'Allaah ») est un idiome d'origine extrêmement courant pour désigner la provenance d'un bienfait, non une localisation spatiale d'Allaah — distinct, par cette fréquence et cette généralité d'emploi, de la vigilance plus ponctuelle déjà exercée pour <em>ʿinda</em> dans un contexte de rétribution individuelle (S24:39, Bloc IV de cette sourate).</dd>
 </div>
 </dl>
 </div>
@@ -476,7 +476,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="muminun-haqqan-s24">
 <dt><span class="lex-trl">innamā l-muʾminūna lladhīna āmanū</span></dt>
-<dd>précédent établi (étude dédiée [definition-croyant.md](/etudes/definition-croyant/), qui traite nommément S8:2–4 et S23:1–11) : une construction restrictive (*innamā*) qui pose une définition précise plutôt qu'une description générale. Ce Bloc retient ici le même principe de méthode : la foi véritable est définie, dans ce verset, par un comportement concret (demander la permission avant de quitter une affaire commune), non par une seule déclaration verbale.</dd>
+<dd>précédent établi (étude dédiée <a href="/etudes/definition-croyant/">definition-croyant.md</a>, qui traite nommément S8:2–4 et S23:1–11) : une construction restrictive (<em>innamā</em>) qui pose une définition précise plutôt qu'une description générale. Ce Bloc retient ici le même principe de méthode : la foi véritable est définie, dans ce verset, par un comportement concret (demander la permission avant de quitter une affaire commune), non par une seule déclaration verbale.</dd>
 </div>
 <div class="lex-entree" id="amr-jami-s24">
 <dt><span class="lex-trl">amrin jāmiʿin</span></dt>
@@ -553,7 +553,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yawma yurjaʿūna ilayhi fa-yunabbiʾuhum bi-mā ʿamilū</span></dt>
-<dd>précédent établi (S5:48 : « *ilā llāhi marjiʿukum jamīʿan fa-yunabbiʾukum bi-mā kuntum fīhi takhtalifūn* ») — même structure (le retour, puis l'information donnée sur les actes), reprise ici pour clore la sourate. <strong>Non-dit</strong> : ce seul verset ne précise pas davantage la nature de ce retour (*rujūʿ*) au-delà de ce qu'en dit, ailleurs, l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/).</dd>
+<dd>précédent établi (S5:48 : « <em>ilā llāhi marjiʿukum jamīʿan fa-yunabbiʾukum bi-mā kuntum fīhi takhtalifūn</em> ») — même structure (le retour, puis l'information donnée sur les actes), reprise ici pour clore la sourate. <strong>Non-dit</strong> : ce seul verset ne précise pas davantage la nature de ce retour (<em>rujūʿ</em>) au-delà de ce qu'en dit, ailleurs, l'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a>.</dd>
 </div>
 </dl>
 </div>

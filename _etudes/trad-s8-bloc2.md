@@ -287,7 +287,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">asāṭīru l-awwalīn</span></dt>
-<dd>cette formule, employée ailleurs dans le Coran, est traitée dans l'étude <em>« Ummī, l'illettré »</em> (accusation récurrente, mise dans la bouche des dénégateurs, que ce qui est récité ne serait que des récits légendaires déjà connus). Traduction reprise à l'identique. **Point de cohérence** : ce même verset (« *samiʿnā* », « nous avons entendu ») fait écho, par contraste, à l'ouverture du Bloc (S8:20–21) sur la distinction entre entendre au sens plein et une prétention à l'écoute sans effet réel — ici une écoute qui débouche non sur l'obéissance mais sur le déni.</dd>
+<dd>cette formule, employée ailleurs dans le Coran, est traitée dans l'étude <a href="/etudes/ummi-illettre/"><em>« Ummī, l'illettré »</em></a> (accusation récurrente, mise dans la bouche des dénégateurs, que ce qui est récité ne serait que des récits légendaires déjà connus). Traduction reprise à l'identique. **Point de cohérence** : ce même verset (« *samiʿnā* », « nous avons entendu ») fait écho, par contraste, à l'ouverture du Bloc (S8:20–21) sur la distinction entre entendre au sens plein et une prétention à l'écoute sans effet réel — ici une écoute qui débouche non sur l'obéissance mais sur le déni.</dd>
 </div>
 </dl>
 </div>

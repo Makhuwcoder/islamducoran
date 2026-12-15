@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā burhāna lahu bihi</span></dt>
-<dd>*burhān*, racine *b-r-h*, précédent établi par l'étude dédiée [Hātū burhānakum](/etudes/hatu-burhanakum/) et par S12:24, S21:24 : l'exigence d'une preuve effective, non d'une simple affirmation. <strong>Dit</strong> : ce verset ne se contente pas de nier la validité d'une telle invocation — il la qualifie par l'absence même de ce qui pourrait la fonder, avant de renvoyer son sort au seul *ḥisāb* (le compte, la reddition) auprès du Rabb de celui qui invoque — non auprès d'un tribunal collectif immédiat.</dd>
+<dd><em>burhān</em>, racine <em>b-r-h</em>, précédent établi par l'étude dédiée <a href="/etudes/hatu-burhanakum/">Hātū burhānakum</a> et par S12:24, S21:24 : l'exigence d'une preuve effective, non d'une simple affirmation. <strong>Dit</strong> : ce verset ne se contente pas de nier la validité d'une telle invocation — il la qualifie par l'absence même de ce qui pourrait la fonder, avant de renvoyer son sort au seul <em>ḥisāb</em> (le compte, la reddition) auprès du Rabb de celui qui invoque — non auprès d'un tribunal collectif immédiat.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yufliḥu l-kāfirūn</span></dt>

@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ttaqu llāha lladhī antum bihi muʾminūn</span></dt>
-<dd><em>taqwā</em> : voir les études consacrées à ce terme. <strong>Dit</strong> : ce verset referme l'ensemble S5:87–88 en reliant directement l'acte alimentaire — manger ce qui est licite et bon — à la *taqwā* envers Allaah, sans étape intermédiaire.</dd>
+<dd><em>taqwā</em> : voir l'étude <a href="/etudes/muttaqun/">Al-<em>Muttaqūn</em> ne signifie pas « les pieux »</a>. <strong>Dit</strong> : ce verset referme l'ensemble S5:87–88 en reliant directement l'acte alimentaire — manger ce qui est licite et bon — à la *taqwā* envers Allaah, sans étape intermédiaire.</dd>
 </div>
 </dl>
 </div>

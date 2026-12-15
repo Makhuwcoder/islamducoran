@@ -273,7 +273,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="hijran-mahjuran-2-s25">
 <dt><span class="lex-trl">barzakhan wa-ḥijran maḥjūrā</span></dt>
-<dd>*barzakh*, précédent extensivement établi → voir l'étude dédiée [Amwāt, Aḥyāʾ, Barzakh](/etudes/amwat-ahyaa-barzakh/) : une séparation bornée entre deux états ou deux réalités. *Ḥijran maḥjūrā*, reprise exacte de la formule déjà rencontrée dans ce Bloc de Sourate (S25:22, Bloc II, où elle était annoncée comme devant revenir ici à l'identique) — appliquée là à une exclamation de détresse des *mujrimīn*, ici à la barrière elle-même qui tient les deux mers séparées : même redoublement d'intensité (« un interdit interdit »), employé dans deux contextes distincts sans que ce Bloc ne les confonde.</dd>
+<dd><em>barzakh</em>, précédent extensivement établi → voir l'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a> : une séparation bornée entre deux états ou deux réalités. <em>Ḥijran maḥjūrā</em>, reprise exacte de la formule déjà rencontrée dans ce Bloc de Sourate (S25:22, Bloc II, où elle était annoncée comme devant revenir ici à l'identique) — appliquée là à une exclamation de détresse des <em>mujrimīn</em>, ici à la barrière elle-même qui tient les deux mers séparées : même redoublement d'intensité (« un interdit interdit »), employé dans deux contextes distincts sans que ce Bloc ne les confonde.</dd>
 </div>
 <div class="lex-entree" id="adhb-milh-s25">
 <dt><span class="lex-trl">ʿadhbun furātun … milḥun ujājun</span></dt>

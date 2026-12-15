@@ -58,7 +58,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="khataa">
 <dt><span class="lex-trl">khaṭaʾ</span></dt>
-<dd>racine <em>kh-ṭ-ʾ</em> : manquer sa cible, s'écarter sans intention de la voie visée — même racine que *[khaṭāyā](/etudes/trad-s2-bloc2/#khataya)* (S2:58, les fautes), qui porte davantage sur l'acte manqué lui-même que sur l'absence d'intention. Ici, opposé terme à terme à *mutaʿammidan* (« intentionnellement ») du verset suivant.</dd>
+<dd>racine <em>kh-ṭ-ʾ</em> : manquer sa cible, s'écarter sans intention de la voie visée — même racine que *<a href="/etudes/trad-s2-bloc2/#khataya">khaṭāyā</a>* (S2:58, les fautes), qui porte davantage sur l'acte manqué lui-même que sur l'absence d'intention. Ici, opposé terme à terme à <em>mutaʿammidan</em> (« intentionnellement ») du verset suivant.</dd>
 </div>
 </dl>
 </div>

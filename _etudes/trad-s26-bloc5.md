@@ -69,7 +69,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">akhūhum … rasūlun amīn</span></dt>
-<dd>reprise à l'identique de la formule déjà établie pour Nūḥ et Hūd (S26:106–107/124, Bloc IV de cette sourate) ; voir les notes données à cet endroit sur *akhūhum* et sur *amīn* (distinct de la particule liturgique *āmīn*, voir l'étude dédiée [Que savons-nous réellement du mot Āmīn ?](/etudes/amin-mot/)), non reprises ici.</dd>
+<dd>reprise à l'identique de la formule déjà établie pour Nūḥ et Hūd (S26:106–107/124, Bloc IV de cette sourate) ; voir les notes données à cet endroit sur <em>akhūhum</em> et sur <em>amīn</em> (distinct de la particule liturgique <em>āmīn</em>, voir l'étude dédiée <a href="/etudes/amin-mot/">Que savons-nous réellement du mot Āmīn ?</a>), non reprises ici.</dd>
 </div>
 </dl>
 </div>
@@ -90,7 +90,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ttaqū llāha wa-aṭīʿūn … ajr</span></dt>
-<dd>reprise à l'identique du refrain structurel déjà établi pour Nūḥ et Hūd (S26:108–110/126–127, Bloc IV) — voir la note déjà donnée à cet endroit, dont le renvoi à l'étude dédiée [Le Nabī n'est pas législateur](/etudes/nabi-legislateur/), non reprise ici.</dd>
+<dd>reprise à l'identique du refrain structurel déjà établi pour Nūḥ et Hūd (S26:108–110/126–127, Bloc IV) — voir la note déjà donnée à cet endroit, dont le renvoi à l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, non reprise ici.</dd>
 </div>
 </dl>
 </div>
@@ -156,7 +156,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yufsidūna fi l-arḍi wa-lā yuṣliḥūn</span></dt>
-<dd>étude dédiée [fasad-mufsidun.md](/etudes/fasad-mufsidun/) (S5:33) — précédent presque mot pour mot pour la même opposition entre *fasād* et *iṣlāḥ* (S7:56/85). **Point de méthode** : l'identité exacte de ces « excessifs » (une faction précise au sein de Thamūd, ou une désignation plus large) n'est pas précisée par ce seul verset — *non-dit*, ce Bloc ne l'importe pas.</dd>
+<dd>étude dédiée <a href="/etudes/fasad-mufsidun/">fasad-mufsidun.md</a> (S5:33) — précédent presque mot pour mot pour la même opposition entre <em>fasād</em> et <em>iṣlāḥ</em> (S7:56/85). **Point de méthode** : l'identité exacte de ces « excessifs » (une faction précise au sein de Thamūd, ou une désignation plus large) n'est pas précisée par ce seul verset — <em>non-dit</em>, ce Bloc ne l'importe pas.</dd>
 </div>
 </dl>
 </div>

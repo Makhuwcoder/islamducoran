@@ -93,7 +93,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥukman wa-ʿilman</span></dt>
-<dd>*ḥukm*, conservé en translittération — une étude dédiée de ce site établit, à partir d'Ibn Fāris (*Maqāyīs al-Lugha*, racine *ḥ-k-m* : empêcher, contenir), que ce terme désigne une décision qui s'impose, une capacité de trancher et de délimiter le permis et l'interdit — non le seul « jugement » au sens judiciaire restreint. *ʿIlm*, conservé de même en translittération.</dd>
+<dd>*ḥukm*, conservé en translittération — une étude dédiée de ce site (<a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>) établit, à partir d'Ibn Fāris (*Maqāyīs al-Lugha*, racine *ḥ-k-m* : empêcher, contenir), que ce terme désigne une décision qui s'impose, une capacité de trancher et de délimiter le permis et l'interdit — non le seul « jugement » au sens judiciaire restreint. *ʿIlm*, conservé de même en translittération.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-muḥsinīn</span></dt>
@@ -167,7 +167,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">burhāna rabbihi</span></dt>
-<dd>*burhān*, racine *b-r-h* — voir l'étude dédiée *Hātu burhānakum*, qui établit la traduction « preuve » (« apportez votre preuve », S2:111/S27:64), reprise ici à l'identique. Ici, *rabbihi* ne fait l'objet d'aucune ambiguïté grammaticale — contrairement à S12:23 (voir l'encadré dédié) —, le verset étant énoncé du point de vue du narrateur, non de Yūsuf lui-même : « Rabb » désigne ici Allaah sans réserve.</dd>
+<dd>*burhān*, racine *b-r-h* — voir l'étude dédiée <a href="/etudes/hatu-burhanakum/"><em>Hātu burhānakum</em></a>, qui établit la traduction « preuve » (« apportez votre preuve », S2:111/S27:64), reprise ici à l'identique. Ici, *rabbihi* ne fait l'objet d'aucune ambiguïté grammaticale — contrairement à S12:23 (voir l'encadré dédié) —, le verset étant énoncé du point de vue du narrateur, non de Yūsuf lui-même : « Rabb » désigne ici Allaah sans réserve.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-naṣrifa ʿanhu s-sūʾa wa-l-faḥshāʾa</span></dt>

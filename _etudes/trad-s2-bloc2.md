@@ -46,7 +46,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="tasbih">
 <dt><span class="lex-trl">tasbīḥ</span></dt>
-<dd>racine *s-b-ḥ* : le même mouvement que *subḥāna* (voir la note à S.2:32, plus bas sur cette page) mis à l'infinitif d'action — nager, se mouvoir librement, sans entrave. *Nusabbiḥu bi-ḥamdika* : nous accomplissons ce mouvement de dégagement en portant Ta *ḥamd* (déjà notée en [S.1:2](/etudes/trad-s1-al-talab/#hamd)).</dd>
+<dd>racine <em>s-b-ḥ</em> : le même mouvement que <em>subḥāna</em> (voir la note à S.2:32, plus bas sur cette page) mis à l'infinitif d'action — nager, se mouvoir librement, sans entrave. <em>Nusabbiḥu bi-ḥamdika</em> : nous accomplissons ce mouvement de dégagement en portant Ta <em>ḥamd</em> (déjà notée en <a href="/etudes/trad-s1-al-talab/#hamd">S.1:2</a>).</dd>
 </div>
 </dl>
 </div>
@@ -174,7 +174,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="batil">
 <dt><span class="lex-trl">bāṭil</span></dt>
-<dd>racine *b-ṭ-l* : ce qui est vain, sans fondement, ce qui s'évanouit et ne tient pas — opposé exact du *ḥaqq* (déjà noté en [S.2:26](/etudes/trad-s2-bloc1/#haqq)). Le verset ne dit pas ici de quel *bāṭil* précis il s'agit : un **non-dit**, l'accent portant sur la structure — mélanger et dissimuler ce qui est établi sous ce qui ne tient pas.</dd>
+<dd>racine <em>b-ṭ-l</em> : ce qui est vain, sans fondement, ce qui s'évanouit et ne tient pas — opposé exact du <em>ḥaqq</em> (déjà noté en <a href="/etudes/trad-s2-bloc1/#haqq">S.2:26</a>). Le verset ne dit pas ici de quel <em>bāṭil</em> précis il s'agit : un **non-dit**, l'accent portant sur la structure — mélanger et dissimuler ce qui est établi sous ce qui ne tient pas.</dd>
 </div>
 <div class="lex-entree" id="birr">
 <dt><span class="lex-trl">birr</span></dt>

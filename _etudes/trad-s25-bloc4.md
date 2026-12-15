@@ -85,15 +85,15 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tabaraka-3-s25b4">
 <dt><span class="lex-trl">tabāraka (troisième occurrence de la Sourate)</span></dt>
-<dd>même forme, même traitement qu'en S25:1 et S25:10 (Bloc I) — voir l'étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/). Conservé en translittération.</dd>
+<dd>même forme, même traitement qu'en S25:1 et S25:10 (Bloc I) — voir l'étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>. Conservé en translittération.</dd>
 </div>
 <div class="lex-entree" id="buruj-s25b4">
 <dt><span class="lex-trl">burūjan</span></dt>
-<dd>racine *b-r-j* : ce qui est apparent, saillant, élevé et visible de loin (d'où la tour, *burj*). Précédent déjà établi pour l'emploi cosmique de ce terme → voir l'étude [Qassam — « Je ne jure pas »](/etudes/qassam-la-uqsimu/), qui traduit déjà S85:1 (*wa-s-samāʾi dhāti l-burūj*) par « positions stellaires ». Conservé ici en translittération avec la même glose, pour désigner les grandes divisions ou configurations visibles du ciel étoilé.</dd>
+<dd>racine <em>b-r-j</em> : ce qui est apparent, saillant, élevé et visible de loin (d'où la tour, <em>burj</em>). Précédent déjà établi pour l'emploi cosmique de ce terme → voir l'étude <a href="/etudes/qassam-la-uqsimu/">Qassam — « Je ne jure pas »</a>, qui traduit déjà S85:1 (<em>wa-s-samāʾi dhāti l-burūj</em>) par « positions stellaires ». Conservé ici en translittération avec la même glose, pour désigner les grandes divisions ou configurations visibles du ciel étoilé.</dd>
 </div>
 <div class="lex-entree" id="siraj-s25b4">
 <dt><span class="lex-trl">sirājan wa-qamaran munīrā</span></dt>
-<dd>*sirāj*, racine *s-r-j* : le luminaire, la source de lumière propre. **Point de transparence, par distinction de registre.** Ce même terme est déjà rencontré au sens figuré, appliqué au *nabī* lui-même (S33:45–46, étude [Nabī Muḥammad dans le Coran](/etudes/nabi-muhammad-coran/) : « *sirājan munīrā* », lampe illuminante) — un emploi métaphorique distinct de celui, cosmologique et littéral, de ce verset-ci. **Non-dit** : ce seul verset ne nomme pas explicitement ce *sirāj* comme étant le soleil ; son identification au soleil repose sur la cohérence intra-coranique avec d'autres versets de ce Coran qui emploient la même image pour le soleil (non encore traduits à ce jour), non sur une affirmation de ce verset lui-même. *Munīr*, racine *n-w-r* (donner de la clarté) qualifie ici la lune — par contraste, une étude déjà publiée, portant sur un autre verset (*huwa lladhī jaʿala sh-shamsa ḍiyāʾan wa-l-qamara nūran*, S10:5), distingue déjà la clarté propre du soleil (*ḍiyāʾ*) de la lumière réfléchie de la lune (*nūr*) — distinction lexicale cohérente avec celle posée ici entre *sirāj* (source) et *munīr* (ce qui est rendu lumineux).</dd>
+<dd><em>sirāj</em>, racine <em>s-r-j</em> : le luminaire, la source de lumière propre. **Point de transparence, par distinction de registre.** Ce même terme est déjà rencontré au sens figuré, appliqué au <em>nabī</em> lui-même (S33:45–46, étude <a href="/etudes/nabi-muhammad-coran/">Nabī Muḥammad dans le Coran</a> : « <em>sirājan munīrā</em> », lampe illuminante) — un emploi métaphorique distinct de celui, cosmologique et littéral, de ce verset-ci. **Non-dit** : ce seul verset ne nomme pas explicitement ce <em>sirāj</em> comme étant le soleil ; son identification au soleil repose sur la cohérence intra-coranique avec d'autres versets de ce Coran qui emploient la même image pour le soleil (non encore traduits à ce jour), non sur une affirmation de ce verset lui-même. <em>Munīr</em>, racine <em>n-w-r</em> (donner de la clarté) qualifie ici la lune — par contraste, une étude déjà publiée, portant sur un autre verset (<em>huwa lladhī jaʿala sh-shamsa ḍiyāʾan wa-l-qamara nūran</em>, S10:5), distingue déjà la clarté propre du soleil (<em>ḍiyāʾ</em>) de la lumière réfléchie de la lune (<em>nūr</em>) — distinction lexicale cohérente avec celle posée ici entre <em>sirāj</em> (source) et <em>munīr</em> (ce qui est rendu lumineux).</dd>
 </div>
 </dl>
 </div>
@@ -118,7 +118,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="shukuran-s25b4">
 <dt><span class="lex-trl">shukūrā</span></dt>
-<dd>racine *sh-k-r*, précédent établi pour l'adjectif de la même racine (*ash-Shakūr*, S34:13, cité dans l'étude [Minorité de croyants](/etudes/minorite-croyants/) : « peu de Mes ʿibād sont reconnaissants »). Ici sous forme de nom d'action : la gratitude elle-même, non la qualité de celui qui l'exprime. Première occurrence de cette forme précise. **Dit** : le texte nomme deux issues possibles et non exclusives de cette alternance observée — le rappel (*dhikr*) et la gratitude (*shukr*) — sans indiquer qu'elles seraient les seules réponses concevables à ce signe.</dd>
+<dd>racine <em>sh-k-r</em>, précédent établi pour l'adjectif de la même racine (<em>ash-Shakūr</em>, S34:13, cité dans l'étude <a href="/etudes/minorite-croyants/">Minorité de croyants</a> : « peu de Mes ʿibād sont reconnaissants »). Ici sous forme de nom d'action : la gratitude elle-même, non la qualité de celui qui l'exprime. Première occurrence de cette forme précise. **Dit** : le texte nomme deux issues possibles et non exclusives de cette alternance observée — le rappel (<em>dhikr</em>) et la gratitude (<em>shukr</em>) — sans indiquer qu'elles seraient les seules réponses concevables à ce signe.</dd>
 </div>
 </dl>
 </div>
@@ -194,7 +194,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="gharaman-s25b4">
 <dt><span class="lex-trl">gharāman</span></dt>
-<dd>racine *gh-r-m* — Ibn Fāris (*Maqāyīs al-Lugha*) : ce qui s'attache à quelqu'un de façon persistante et pesante, sans qu'il puisse s'en défaire — d'où le *gharīm* (le débiteur ou le créancier, lié par une dette qui ne le lâche pas). Précédent exact de la même racine déjà établi (*al-ghārimīn*, S9:60, cité dans l'étude [La simplicité de la zakāt](/etudes/zakat/) : « les écrasés de dettes », l'une des huit catégories bénéficiaires de la *zakāt*). Première occurrence développée de la forme *gharām* elle-même. **Dit** : le châtiment de Jahannam est ici qualifié par l'image d'une dette ou d'une charge dont on ne peut s'acquitter ni se défaire — un mal qui s'attache à son objet sans relâche, plutôt qu'une douleur simplement intense.</dd>
+<dd>racine <em>gh-r-m</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : ce qui s'attache à quelqu'un de façon persistante et pesante, sans qu'il puisse s'en défaire — d'où le <em>gharīm</em> (le débiteur ou le créancier, lié par une dette qui ne le lâche pas). Précédent exact de la même racine déjà établi (<em>al-ghārimīn</em>, S9:60, cité dans l'étude <a href="/etudes/zakat/">La simplicité de la zakāt</a> : « les écrasés de dettes », l'une des huit catégories bénéficiaires de la <em>zakāt</em>). Première occurrence développée de la forme <em>gharām</em> elle-même. **Dit** : le châtiment de Jahannam est ici qualifié par l'image d'une dette ou d'une charge dont on ne peut s'acquitter ni se défaire — un mal qui s'attache à son objet sans relâche, plutôt qu'une douleur simplement intense.</dd>
 </div>
 <div class="lex-entree" id="mustaqarran-muqaman-s25b4">
 <dt><span class="lex-trl">sāʾat mustaqarran wa-muqāmā</span></dt>
@@ -254,7 +254,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="yaznuna-s25b4">
 <dt><span class="lex-trl">lā yaznūna</span></dt>
-<dd>racine *z-n-y*, conservée en translittération conformément à la méthode retenue (voir S24:2–3, et l'étude [Halāl et Harām](/etudes/halal-haram/)). **Cohérence intra-coranique** : précédent proche déjà établi (S17:32 : « *wa-lā taqrabū z-zinā* », ne pas approcher la zinā) — formulation différente (l'acte lui-même écarté, ici, plutôt que son approche) pour une même prohibition.</dd>
+<dd>racine <em>z-n-y</em>, conservée en translittération conformément à la méthode retenue (voir S24:2–3, et l'étude <a href="/etudes/halal-haram/">Halāl et Harām</a>). **Cohérence intra-coranique** : précédent proche déjà établi (S17:32 : « <em>wa-lā taqrabū z-zinā</em> », ne pas approcher la zinā) — formulation différente (l'acte lui-même écarté, ici, plutôt que son approche) pour une même prohibition.</dd>
 </div>
 <div class="lex-entree" id="atham-s25b4">
 <dt><span class="lex-trl">yalqa athāmā</span></dt>

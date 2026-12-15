@@ -60,7 +60,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="tabaraka-s25">
 <dt><span class="lex-trl">tabāraka</span></dt>
-<dd>racine *b-r-k*, Forme VI — précédent exact et extensivement établi → voir l'étude dédiée [Baraka et tabarruk](/etudes/baraka-tabarruk/), qui cite nommément ce verset. Ibn Manẓūr : *tabāraka llāhu* — Ses bienfaits se sont multipliés et ont crû en excédant. Cette forme réflexive est réservée, dans la langue classique, à Allaah seul comme source de la *baraka*, jamais comme récepteur — distincte de *mubārak* (participe passif, un récepteur qui la reçoit d'un autre) et de *bāraka* (Forme III, l'acte de la placer sur autre chose). Conservé en translittération, jamais rendu par « Béni soit », qui en ferait un souhait adressé à Allaah plutôt que l'affirmation de ce qu'Il est par Lui-même.</dd>
+<dd>racine <em>b-r-k</em>, Forme VI — précédent exact et extensivement établi → voir l'étude dédiée <a href="/etudes/baraka-tabarruk/">Baraka et tabarruk</a>, qui cite nommément ce verset. Ibn Manẓūr : <em>tabāraka llāhu</em> — Ses bienfaits se sont multipliés et ont crû en excédant. Cette forme réflexive est réservée, dans la langue classique, à Allaah seul comme source de la <em>baraka</em>, jamais comme récepteur — distincte de <em>mubārak</em> (participe passif, un récepteur qui la reçoit d'un autre) et de <em>bāraka</em> (Forme III, l'acte de la placer sur autre chose). Conservé en translittération, jamais rendu par « Béni soit », qui en ferait un souhait adressé à Allaah plutôt que l'affirmation de ce qu'Il est par Lui-même.</dd>
 </div>
 <div class="lex-entree" id="ce-qui-s25">
 <dt><span class="lex-trl">alladhī (« Ce qui »)</span></dt>
@@ -153,7 +153,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ifk-s25">
 <dt><span class="lex-trl">ifkun iftarāhu</span></dt>
-<dd>racine *a-f-k*, précédent exact déjà établi (S24:11, Bloc II de la Sourate 24 — voir la note qui y est posée) : Al-Khalīl et Ibn Fāris convergent sur le sens d'*inqilāb*, retourner, inverser le vrai en faux — un mensonge de la plus haute gravité par construction même du mot, distinct d'un simple *kadhib*. *Iftarāhu* (racine *f-r-y*, forme VIII) : forger, inventer de toutes pièces — précédent déjà établi (*shirk* qualifié d'*iftirāʾ*, S4:48 et l'étude dédiée [Le shirk dans le Coran](/etudes/shirk/)). **Dit** : l'accusation porte ici, non sur le *Furqān* en général, mais sur son origine — un mensonge que le *nabī* aurait lui-même fabriqué avec l'aide d'autres personnes, non nommées par ce seul verset.</dd>
+<dd>racine <em>a-f-k</em>, précédent exact déjà établi (S24:11, Bloc II de la Sourate 24 — voir la note qui y est posée) : Al-Khalīl et Ibn Fāris convergent sur le sens d'<em>inqilāb</em>, retourner, inverser le vrai en faux — un mensonge de la plus haute gravité par construction même du mot, distinct d'un simple <em>kadhib</em>. <em>Iftarāhu</em> (racine <em>f-r-y</em>, forme VIII) : forger, inventer de toutes pièces — précédent déjà établi (<em>shirk</em> qualifié d'<em>iftirāʾ</em>, S4:48 et l'étude dédiée <a href="/etudes/shirk/">Le shirk dans le Coran</a>). **Dit** : l'accusation porte ici, non sur le <em>Furqān</em> en général, mais sur son origine — un mensonge que le <em>nabī</em> aurait lui-même fabriqué avec l'aide d'autres personnes, non nommées par ce seul verset.</dd>
 </div>
 <div class="lex-entree" id="zur-s25">
 <dt><span class="lex-trl">ẓulman wa-zūrā</span></dt>
@@ -178,7 +178,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="asatir-s25">
 <dt><span class="lex-trl">asāṭīru l-awwalīn</span></dt>
-<dd>précédent exact déjà établi (S6:25, S16:24 ; étude dédiée [Ummī — l'illettré](/etudes/ummi-illettre/)) : récits merveilleux attribués aux générations anciennes, par contraste avec un texte véridique. Même formule reprise à l'identique.</dd>
+<dd>précédent exact déjà établi (S6:25, S16:24 ; étude dédiée <a href="/etudes/ummi-illettre/">Ummī — l'illettré</a>) : récits merveilleux attribués aux générations anciennes, par contraste avec un texte véridique. Même formule reprise à l'identique.</dd>
 </div>
 <div class="lex-entree" id="iktatabaha-s25">
 <dt><span class="lex-trl">iktatabahā … tumlā</span></dt>
@@ -326,7 +326,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="saa-s25">
 <dt><span class="lex-trl">as-Sāʿa</span></dt>
-<dd>largement établi → voir l'étude dédiée [L'Heure et ses signes](/etudes/heure-signes/). **Point de structure** : ce verset fait basculer le Bloc des reproches sur la personne du *rasūl* (S25:7–9) vers leur cause plus profonde — le démenti de la *Sāʿa* elle-même, développé dans les versets qui suivent.</dd>
+<dd>largement établi → voir l'étude dédiée <a href="/etudes/heure-signes/">L'Heure et ses signes</a>. **Point de structure** : ce verset fait basculer le Bloc des reproches sur la personne du <em>rasūl</em> (S25:7–9) vers leur cause plus profonde — le démenti de la <em>Sāʿa</em> elle-même, développé dans les versets qui suivent.</dd>
 </div>
 <div class="lex-entree" id="sair-s25">
 <dt><span class="lex-trl">saʿīran</span></dt>

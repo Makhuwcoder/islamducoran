@@ -355,7 +355,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="burhan-s28">
 <dt><span class="lex-trl">burhānāni</span></dt>
-<dd>racine *b-r-h*, précédent établi par l'étude dédiée [Hātū burhānakum](/etudes/hatu-burhanakum/) et par S12:24, S21:24, S23:117, S27:64 : la preuve effective, non une simple affirmation. Ici au duel (*burhānāni*), désignant ensemble les deux signes qui viennent d'être donnés — le bâton (S28:31, ce Bloc) et la main (ce verset) —, et non un troisième signe distinct.</dd>
+<dd>racine <em>b-r-h</em>, précédent établi par l'étude dédiée <a href="/etudes/hatu-burhanakum/">Hātū burhānakum</a> et par S12:24, S21:24, S23:117, S27:64 : la preuve effective, non une simple affirmation. Ici au duel (<em>burhānāni</em>), désignant ensemble les deux signes qui viennent d'être donnés — le bâton (S28:31, ce Bloc) et la main (ce verset) —, et non un troisième signe distinct.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">firʿawna wa-malaʾihi</span></dt>

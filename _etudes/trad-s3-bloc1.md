@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc I.** Ouverture de la Sourate 3 (Āl ʿImrān). Trois ensembles : muqaṭṭaʿāt, al-Ḥayy al-Qayyūm, tanzīl du Kitāb — Tawrāh, Injīl, al-Furqān (S3:1–6) ; les āyāt muḥkamāt et mutashābihāt, l'invocation des rāsikhūna fī l-ʿilm, le sort des kāfirūn et le signe de Badr (S3:7–17) ; shahida llāh, al-dīn ʿinda llāh al-islām, ceux qui tuent les nabiyyūn, et la clôture — Mālik al-Mulk, l'interdit de la walāya avec les kāfirūn (S3:18–32).
 
 {:.callout .callout--avert}
-**Avertissement méthodologique.** S3:7 (muḥkamāt/mutashābihāt) fait l'objet d'une étude dédiée et approfondie sur ce site, qui traite en détail la question du point d'arrêt (waqf) contesté et la nature des rāsikhūna fī l-ʿilm. Le verset est donné ici dans son intégralité selon la méthode islamducoran.fr, avec renvoi vers cette étude pour l'analyse complète.
+**Avertissement méthodologique.** S3:7 (muḥkamāt/mutashābihāt) fait l'objet d'une [étude dédiée et approfondie](/etudes/muhkam-mutashabih/) sur ce site, qui traite en détail la question du point d'arrêt (waqf) contesté et la nature des rāsikhūna fī l-ʿilm. Le verset est donné ici dans son intégralité selon la méthode islamducoran.fr, avec renvoi vers cette étude pour l'analyse complète.
 
 ### Sommaire du bloc
 
@@ -192,7 +192,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">تَأْوِيل</span><span class="lex-trl">taʾwīl</span></dt>
-<dd>racine ʾ-w-l : voir l'étude dédiée — l'aboutissement effectif d'une chose, non une exégèse.</dd>
+<dd>racine ʾ-w-l : voir l'étude dédiée <a href="/etudes/muhkam-mutashabih/">Muḥkam et Mutashābih</a> — l'aboutissement effectif d'une chose, non une exégèse.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-ar">الرَّاسِخُون فِي الْعِلْم</span><span class="lex-trl">al-rāsikhūna fi l-ʿilm</span></dt>

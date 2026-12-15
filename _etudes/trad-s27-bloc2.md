@@ -191,7 +191,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-mulūka … afsadūhā</span></dt>
-<dd>racine *f-s-d* — étude dédiée [fasad-mufsidun.md](/etudes/fasad-mufsidun/), déjà établie (S5:33, S7:103, S27:12/14). **Dit** : la reine pose un principe général sur la conduite des rois conquérants, qu'elle applique ensuite à sa propre décision.</dd>
+<dd>racine <em>f-s-d</em> — étude dédiée <a href="/etudes/fasad-mufsidun/">fasad-mufsidun.md</a>, déjà établie (S5:33, S7:103, S27:12/14). **Dit** : la reine pose un principe général sur la conduite des rois conquérants, qu'elle applique ensuite à sa propre décision.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">aʿizzata ahlihā adhillatan</span></dt>

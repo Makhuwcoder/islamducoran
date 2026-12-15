@@ -109,7 +109,7 @@ methode: "Dit / Non-dit / Inférence"
  ref="S.5:67"
  ar="۞ يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ ۖ وَإِنْ لَمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُ ۚ وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ ۗ إِنَّ اللَّهَ لَا يَهْدِي الْقَوْمَ الْكَافِرِينَ"
  trl="Yā ayyuhā r-rasūlu balligh mā unzila ilayka min rabbika — wa-in lam tafʿal fa-mā ballaghta risālatahu — wa-llāhu yaʿṣimuka mina n-nāsi — inna llāha lā yahdi l-qawma l-kāfirīn"
- trad="Ô *Rasūl*, transmets (*balligh*) ce qui t'a été descendu de la part de ton Rabb — et si tu ne le fais pas, tu n'auras pas transmis Sa mission (*risālatahu*). Allaah te préserve (*yaʿṣimuka*) des gens. Allaah ne guide pas le peuple des *kāfirūn*."
+ trad="Ô *Rasūl*, transmets (*balligh*) ce qui t'a été descendu de la part de ton Rabb — et si tu ne le fais pas, tu n'auras pas transmis Son Message (*risālatahu*). Allaah te préserve (*yaʿṣimuka*) des gens. Allaah ne guide pas le peuple des *kāfirūn*."
 %}
 
 {:.callout.callout--pivot}

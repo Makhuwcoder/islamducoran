@@ -543,7 +543,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="riba-s30">
 <dt><span class="lex-trl">ribā</span></dt>
-<dd>racine *r-b-w* — Ibn Fāris (*Maqāyīs al-Lugha*) : *az-ziyāda wa-l-ʿuluww wa-n-namāʾ fawqa l-aṣl*, l'excès et la croissance au-dessus d'un montant d'origine — le surplus prélevé au-delà du capital prêté. Conservé en translittération. Voir l'étude dédiée [Ar-Ribā](/etudes/riba/) pour l'analyse complète des quatre occurrences coraniques de ce terme.</dd>
+<dd>racine <em>r-b-w</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : <em>az-ziyāda wa-l-ʿuluww wa-n-namāʾ fawqa l-aṣl</em>, l'excès et la croissance au-dessus d'un montant d'origine — le surplus prélevé au-delà du capital prêté. Conservé en translittération. Voir l'étude dédiée <a href="/etudes/riba/">Ar-Ribā</a> pour l'analyse complète des quatre occurrences coraniques de ce terme.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-lā yarbū ʿinda llāhi</span></dt>

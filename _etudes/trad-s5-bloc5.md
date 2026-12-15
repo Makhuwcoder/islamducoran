@@ -194,7 +194,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tashtarū bi-āyātī thamanan qalīlā</span></dt>
-<dd>formule déjà rencontrée à plusieurs reprises (S2:41, S2:79, S3:77, S3:187 — l'étude *Kitmān et bayān* y est consacrée) : échanger les *āyāt* contre un gain dérisoire, racine *sh-r-y* (transaction, au sens inversé de S2:207).</dd>
+<dd>formule déjà rencontrée à plusieurs reprises (S2:41, S2:79, S3:77, S3:187 — l'étude <a href="/etudes/kitman-bayyan/"><em>Kitmān et bayān</em></a> y est consacrée) : échanger les *āyāt* contre un gain dérisoire, racine *sh-r-y* (transaction, au sens inversé de S2:207).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-kāfirūn</span></dt>
@@ -258,7 +258,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mawʿiẓatan li-l-muttaqīn</span></dt>
-<dd>*mawʿiẓa*, racine *w-ʿ-ẓ* : l'exhortation qui rappelle et qui avertit. *Muttaqīn*, déjà établi (étude dédiée *Muttaqūn*) : conservé en translittération.</dd>
+<dd>*mawʿiẓa*, racine *w-ʿ-ẓ* : l'exhortation qui rappelle et qui avertit. *Muttaqīn*, déjà établi (étude dédiée <a href="/etudes/muttaqun/"><em>Al-Muttaqūn</em></a>) : conservé en translittération.</dd>
 </div>
 </dl>
 </div>

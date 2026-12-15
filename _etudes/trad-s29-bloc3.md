@@ -123,7 +123,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">unṣurnī … al-mufsidīn</span></dt>
-<dd>*naṣr*, racine *n-ṣ-r*, précédent établi (S29:22, Bloc II de cette sourate : « *min waliyyin wa-lā naṣīr* »). *Mufsidīn*, racine *f-s-d*, étude dédiée [fasad-mufsidun.md](/etudes/fasad-mufsidun/), déjà établie. <strong>Non-dit</strong> : ce seul verset ne précise pas la forme attendue de ce secours — il consigne seulement l'appel de Lūṭ, dont la suite immédiate (S29:31–35, ce Bloc) rapporte l'issue.</dd>
+<dd><em>naṣr</em>, racine <em>n-ṣ-r</em>, précédent établi (S29:22, Bloc II de cette sourate : « <em>min waliyyin wa-lā naṣīr</em> »). <em>Mufsidīn</em>, racine <em>f-s-d</em>, étude dédiée <a href="/etudes/fasad-mufsidun/">fasad-mufsidun.md</a>, déjà établie. <strong>Non-dit</strong> : ce seul verset ne précise pas la forme attendue de ce secours — il consigne seulement l'appel de Lūṭ, dont la suite immédiate (S29:31–35, ce Bloc) rapporte l'issue.</dd>
 </div>
 </dl>
 </div>
