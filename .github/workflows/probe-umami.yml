@@ -1,0 +1,22 @@
+name: Sonde Umami (diagnostic ponctuel)
+on:
+  push:
+    paths: [".github/workflows/probe-umami.yml"]
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Sonde
+        run: |
+          ID=wsC65b99JnTdUcpi
+          for u in "https://cloud.umami.is/api/share/$ID" "https://api.umami.is/v1/share/$ID" "https://cloud.umami.is/api/shares/$ID" "https://cloud.umami.is/share/$ID"; do
+            code=$(curl -s -o /tmp/o -w "%{http_code}" -A "Mozilla/5.0" "$u")
+            echo "::notice::$u -> $code : $(head -c 250 /tmp/o | tr '\n' ' ')"
+          done
+          curl -s -A "Mozilla/5.0" "https://cloud.umami.is/share/$ID" -o /tmp/page.html
+          for s in $(grep -o '/_next/static/[^"]*\.js' /tmp/page.html | sort -u | head -40); do
+            curl -s -A "Mozilla/5.0" "https://cloud.umami.is$s" -o /tmp/c.js
+            m=$(grep -o '.\{60\}api/share.\{80\}\|.\{60\}x-umami-share-token.\{60\}' /tmp/c.js | head -5 | tr '\n' ' ')
+            [ -n "$m" ] && echo "::notice::$s :: $m"
+          done
+          echo done
