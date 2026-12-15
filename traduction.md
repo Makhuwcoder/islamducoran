@@ -15,7 +15,7 @@ permalink: /traduction/
   <p class="page-header__subtitle">Méthode exclusive : racines arabes anciennes · sans Tafsīr · sans Ḥadīth</p>
 </header>
 
-<div class="page-body">
+<div class="page-body trad-page">
 
 <style>
 /* ═══════════════════════════════════════════
