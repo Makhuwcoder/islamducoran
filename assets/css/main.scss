@@ -2625,3 +2625,10 @@ tr:nth-child(even) td { background: var(--bg2); }
 
 .etude-dl .dl-row { padding-top: .3rem; padding-bottom: .3rem; }
 .etude-dlbar { display: flex; flex-wrap: wrap; gap: .5rem; margin: .2rem 0 1rem; }
+
+details.etude-dl { padding: .3rem .8rem; margin: 0 0 .8rem; }
+details.etude-dl > summary.etude-dl__titre { cursor: pointer; list-style: none; margin: 0; padding: .2rem 0; font-size: .9rem; }
+details.etude-dl > summary.etude-dl__titre::-webkit-details-marker { display: none; }
+details.etude-dl > summary.etude-dl__titre::before { content: "▸ "; color: var(--or, #9a7324); }
+details.etude-dl[open] > summary.etude-dl__titre::before { content: "▾ "; }
+details.etude-dl[open] > summary.etude-dl__titre { margin-bottom: .5rem; }
