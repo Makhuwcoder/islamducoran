@@ -2,11 +2,11 @@
 layout: etude
 title: "S4:34 — waḑribūhunna : étude complète et confrontation au corpus publié"
 subtitle: "Racine ض ر ب · méthode de l'entonnoir · recoupement avec trad-s4-bloc2"
-categorie: "Traduction Linguistique"
-categorie_slug: "traduction"
-categorie_url: "/traduction/"
+categorie: "Corps, Famille & Société"
+categorie_slug: "societe"
+categorie_url: "/etudes/societe/"
 racine_ar: "ضرب"
-ordre: 999
+order: 9
 date: 2026-12-14
 methode: "Dit / Non-dit / Inférence — entonnoir"
 ---
