@@ -2632,3 +2632,12 @@ details.etude-dl > summary.etude-dl__titre::-webkit-details-marker { display: no
 details.etude-dl > summary.etude-dl__titre::before { content: "▸ "; color: var(--or, #9a7324); }
 details.etude-dl[open] > summary.etude-dl__titre::before { content: "▾ "; }
 details.etude-dl[open] > summary.etude-dl__titre { margin-bottom: .5rem; }
+
+/* ── Menus déroulants /traduction/ : intitulés en doré ── */
+.tdd { position: relative; }
+.tdd__btn { width: 100%; text-align: left; font-family: var(--font-corps); font-size: 1.15rem; padding: .85rem 2.4rem .85rem 1rem; background: var(--bg); border: 1px solid var(--or2); border-radius: 6px; color: var(--texte); cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239a7324' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; }
+.tdd__list { position: absolute; z-index: 50; left: 0; right: 0; top: 100%; margin-top: 4px; max-height: 26rem; overflow-y: auto; background: var(--bg); border: 1px solid var(--or2); border-radius: 6px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.tdd__grp { position: sticky; top: 0; padding: .45rem .9rem; font-family: var(--font-titre); font-size: .82rem; font-weight: 700; letter-spacing: .04em; color: #4a3200; background: #e3c46a; border-left: 4px solid #9a7324; }
+.tdd__opt { padding: .45rem .9rem .45rem 1.4rem; font-size: 1rem; color: var(--texte); cursor: pointer; border-bottom: 1px solid var(--bg5); }
+.tdd__opt:hover { background: rgba(201,168,76,.3); }

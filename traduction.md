@@ -1342,3 +1342,33 @@ function tradShowMode(mode) {
 
 </div><!-- .page-body -->
 </div><!-- .site-main -->
+
+<script>
+/* Menus déroulants personnalisés : intitulés de sourate/section en doré bien visible (Safari ignore le style des optgroup natifs). */
+(function(){
+  document.querySelectorAll('select.trad-nav__select').forEach(function(sel){
+    var wrap=document.createElement('div'); wrap.className='tdd';
+    var btn=document.createElement('button'); btn.type='button'; btn.className='tdd__btn';
+    var lab=document.createElement('span'); btn.appendChild(lab);
+    var list=document.createElement('div'); list.className='tdd__list'; list.hidden=true;
+    function setLabel(){var o=sel.options[sel.selectedIndex]; lab.textContent=o?o.textContent:'';}
+    function add(o){
+      if(o.disabled) return;
+      var d=document.createElement('div'); d.className='tdd__opt'; d.textContent=o.textContent; d.dataset.v=o.value;
+      d.onclick=function(){sel.value=o.value; sel.dispatchEvent(new Event('change')); setLabel(); list.hidden=true;};
+      list.appendChild(d);
+    }
+    Array.prototype.forEach.call(sel.children,function(c){
+      if(c.tagName==='OPTGROUP'){
+        var h=document.createElement('div'); h.className='tdd__grp'; h.textContent=c.label; list.appendChild(h);
+        Array.prototype.forEach.call(c.children,add);
+      } else add(c);
+    });
+    btn.onclick=function(){var h=list.hidden; document.querySelectorAll('.tdd__list').forEach(function(l){l.hidden=true;}); list.hidden=!h;};
+    document.addEventListener('click',function(e){if(!wrap.contains(e.target)) list.hidden=true;});
+    setLabel();
+    sel.style.display='none';
+    sel.parentNode.insertBefore(wrap,sel); wrap.appendChild(btn); wrap.appendChild(list); wrap.appendChild(sel);
+  });
+})();
+</script>
