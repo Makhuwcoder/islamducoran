@@ -2612,3 +2612,13 @@ tr:nth-child(even) td { background: var(--bg2); }
 .etude-dl__filter { width: 100%; margin: 0 0 .8rem; padding: .5rem .8rem; font-family: var(--font-corps); font-size: 1rem; background: var(--bg); border: 1px solid var(--bg5); border-radius: 6px; color: var(--texte); }
 .etude-dl .dl-list { max-height: 28rem; overflow-y: auto; }
 .etude-dl .dl-row[hidden] { display: none; }
+
+/* ── Lecteur en ligne (/lecteur/) ── */
+.lecteur__titre { font-family: var(--font-titre); font-size: 1.4rem; color: #1a0e00; margin: .6rem 0 .8rem; }
+.lecteur__barre { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1rem; }
+.lecteur__msg { padding: .8rem 1rem; background: var(--bg4); border: 1px solid var(--bg5); border-radius: 6px; margin-bottom: 1rem; }
+.lecteur__iframe { width: 100%; height: 82vh; border: 1px solid var(--bg5); border-radius: 6px; background: #fff; }
+.lecteur__page { display: block; margin: 0 auto .8rem; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.25); max-width: 100%; }
+.lecteur__epub-nav { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .8rem; }
+.lecteur__epub-nav select { flex: 1; min-width: 140px; padding: .45rem; font-size: .95rem; background: var(--bg4); border: 1px solid var(--bg5); border-radius: 6px; }
+#ep-view { background: #fff; border: 1px solid var(--bg5); border-radius: 6px; }

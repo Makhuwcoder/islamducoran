@@ -29,7 +29,7 @@ permalink: /etudes/
   {% assign edl = site.data.etude_downloads %}
   {% if edl and edl.size > 0 %}
   <section class="etude-dl no-print" aria-label="Téléchargements des études">
-    <h2 class="etude-dl__titre">⬇ Télécharger une étude <span class="etude-dl__tag">PDF · ebook EPUB</span></h2>
+    <h2 class="etude-dl__titre">Lire et télécharger une étude <span class="etude-dl__tag">PDF · ebook EPUB</span></h2>
     <input type="search" id="etude-dl-filter" class="etude-dl__filter" placeholder="Filtrer : titre, catégorie…" aria-label="Filtrer les téléchargements">
     <div class="dl-list">
       {% for e in edl %}{% assign et = nil %}{% assign want = '/etudes/' | append: e.slug | append: '/' %}{% for x in site.etudes %}{% if x.url == want %}{% assign et = x %}{% endif %}{% endfor %}
@@ -37,8 +37,8 @@ permalink: /etudes/
       <div class="dl-row">
         <div class="dl-row__id"><span class="sourate-card__txt"><span class="sourate-card__nom"><a href="{{ et.url | relative_url }}">{{ et.title }}</a></span>{% if et.categorie %}<span class="sourate-card__sub">{{ et.categorie }}</span>{% endif %}</span></div>
         <div class="dl-row__btns">
-          <a class="dl-pill" href="{{ '/downloads/etude-' | append: e.slug | append: '.pdf' | relative_url }}" download>⬇ PDF</a>
-          <a class="dl-pill" href="{{ '/downloads/etude-' | append: e.slug | append: '.epub' | relative_url }}" download>⬇ Ebook EPUB</a>
+          <a class="dl-pill" href="{{ '/downloads/etude-' | append: e.slug | append: '.pdf' | relative_url }}">▸ Lire le PDF</a>
+          <a class="dl-pill" href="{{ '/downloads/etude-' | append: e.slug | append: '.epub' | relative_url }}">▸ Lire l'ebook</a>
         </div>
       </div>
       {% endif %}{% endfor %}

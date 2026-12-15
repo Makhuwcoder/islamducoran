@@ -12,7 +12,7 @@ description: "PDF téléchargeables du Kitāb : par sourate (texte seul ou étud
 </header>
 <div class="page-body kitab-hub">
 {% include kitab-bar.html %}
-<p><a class="kitab-btn" href="{{ '/downloads/kitab.epub' | relative_url }}" download>⬇ Ebook EPUB complet</a></p>
+<p><a class="kitab-btn" href="{{ '/downloads/kitab.epub' | relative_url }}">▸ Lire l'ebook EPUB complet en ligne</a></p>
 {% assign dl = site.data.downloads %}
 <div class="kitab-search no-print"><input type="search" id="kitab-filter" placeholder="Filtrer : numéro ou nom de sourate…" aria-label="Filtrer les sourates"></div>
 <div class="dl-list" data-filter-list-dl>
@@ -21,8 +21,8 @@ description: "PDF téléchargeables du Kitāb : par sourate (texte seul ou étud
   <div class="dl-row__id"><span class="sourate-card__n">{{ n }}</span><span class="sourate-card__txt"><span class="sourate-card__nom">{% if sp %}{{ tt[0] }}{% else %}Sourate {{ n }}{% endif %}</span>{% if tt[1] %}<span class="sourate-card__sub">{{ tt[1] }}</span>{% endif %}</span></div>
   {% if d %}
   <div class="dl-row__btns">
-    <a class="dl-pill" href="{{ '/downloads/' | append: d.texte | relative_url }}">⬇ Texte seul</a>
-    <a class="dl-pill" href="{{ '/downloads/' | append: d.etude | relative_url }}">⬇ Étude complète</a>
+    <a class="dl-pill" href="{{ '/downloads/' | append: d.texte | relative_url }}">▸ Texte seul</a>
+    <a class="dl-pill" href="{{ '/downloads/' | append: d.etude | relative_url }}">▸ Étude complète</a>
     {% for b in d.blocs %}<a class="dl-pill dl-pill--bloc" href="{{ '/downloads/' | append: b.file | relative_url }}">{{ b.label }}</a>{% endfor %}
   </div>
   {% else %}<div class="dl-row__btns"><em class="dl-soon">bientôt disponible</em></div>{% endif %}

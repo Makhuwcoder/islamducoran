@@ -26,7 +26,7 @@ description: "Le Kitāb traduit selon la méthode islamducoran.fr : lecture cont
 </div>
 
 <h2 id="ebook">Ebook</h2>
-<p><a class="kitab-btn" href="{{ '/downloads/kitab.epub' | relative_url }}" download>⬇ Télécharger l'EPUB</a></p>
+<p><a class="kitab-btn" href="{{ '/downloads/kitab.epub' | relative_url }}">▸ Lire l'EPUB en ligne (téléchargement ensuite, si vous le souhaitez)</a></p>
 <p>Lecture en ligne, sourate par sourate (arabe, translittération, traduction) :</p>
 <div class="kitab-search no-print"><input type="search" id="kitab-filter" placeholder="Filtrer : numéro ou nom de sourate…" aria-label="Filtrer les sourates"></div>
 <ol class="sourate-grid" data-filter-list>
