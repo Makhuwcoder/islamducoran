@@ -16,7 +16,7 @@ permalink: /
   </form>
   <div class="portes__grid">
     <a class="porte" href="/traduction/"><span class="attr-arabic">اِقْرَأْ</span><strong>Explorer</strong><em>Traduction, lecture et audio</em></a>
-    <div class="porte porte--bientot" aria-disabled="true"><span class="attr-arabic">جَذْر</span><strong>Laboratoire</strong><em>Racines et occurrences · bientôt</em></div>
+    <a class="porte" href="/laboratoire/"><span class="attr-arabic">جَذْر</span><strong>Laboratoire</strong><em>Racines et occurrences</em></a>
     <a class="porte" href="/etudes/"><span class="attr-arabic">دِرَاسَة</span><strong>Études</strong><em>Investigations documentées</em></a>
     <a class="porte" href="/debats/"><span class="attr-arabic">حِوَار</span><strong>Débattre</strong><em>Argumenter et confronter</em></a>
   </div>
