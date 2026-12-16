@@ -2695,3 +2695,23 @@ details.etude-dl[open] > summary.etude-dl__titre { margin-bottom: .5rem; }
 .freq__bar { height: 8px; background: var(--bg5); border-radius: 3px; margin-top: 3px; }
 .freq__bar i { display: block; height: 8px; border-radius: 3px; background: #9a7324; }
 .freq__maj { margin-top: 1rem; font-size: .9rem; color: var(--texte3); }
+
+/* ── ACCUEIL : portes d'entrée ── */
+.portes { background: var(--bg); padding: 2.6rem 1.6rem 1.6rem; text-align: center; }
+.portes__ar { font-size: 1.9rem; color: var(--or); margin-bottom: .2rem; }
+.portes__titre { font-family: var(--font-titre); font-weight: 600; font-size: 1.7rem; letter-spacing: .04em; color: var(--texte); margin: .2rem 0 .5rem; }
+.portes__sous { font-style: italic; color: var(--texte2); margin: 0 auto 1.4rem; max-width: 640px; }
+.portes__form { max-width: 620px; margin: 0 auto 1.6rem; }
+.portes__form input { flex: 1; min-width: 0; background: none; border: none; outline: none; font-family: var(--font-corps); font-size: 1.02rem; color: var(--texte); }
+.portes__form input::placeholder { color: var(--texte3); font-style: italic; }
+.portes__btn { background: var(--or); color: var(--bg4); border: none; border-radius: 3px; padding: .45rem 1rem; font-family: var(--font-titre); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; }
+.portes__btn:hover { background: var(--or-text); }
+.portes__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; max-width: 1000px; margin: 0 auto; }
+.porte { display: flex; flex-direction: column; gap: .25rem; background: var(--bg4); border: 1px solid var(--bg5); border-top: 2px solid var(--or3); border-radius: 2px; padding: 1.1rem .8rem; text-decoration: none; color: var(--texte); transition: border-color .15s, transform .15s; }
+a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
+.porte .attr-arabic { font-size: 1.5rem; }
+.porte strong { font-family: var(--font-titre); font-weight: 600; font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
+.porte em { font-size: .82rem; color: var(--texte3); }
+.porte--bientot { border-top-style: dashed; opacity: .75; cursor: default; }
+@media (max-width: 760px) { .portes__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .portes__grid { grid-template-columns: 1fr; } }
