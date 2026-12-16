@@ -67,6 +67,21 @@ layout: default
     {{ content }}
   </div>
 
+  <!-- ── FICHE D'IDENTITÉ DE L'ÉTUDE ── -->
+  {% assign revs = site.data.nouveautes | where: "url", page.url | where_exp: "n", "n.type != 'ajout'" %}
+  {% assign rev_count = revs | size %}
+  <aside class="fiche-etude" aria-label="Fiche de l'étude">
+    <div class="fiche-etude__titre">Fiche de l'étude</div>
+    <dl class="fiche-etude__liste">
+      <dt>Version</dt><dd>1.{{ rev_count }}</dd>
+      <dt>Publication</dt><dd>{{ page.date | date: "%d/%m/%Y" }}</dd>
+      <dt>Dernière révision</dt><dd>{% if rev_count > 0 %}{{ revs.first.date | date: "%d/%m/%Y" }} — {{ revs.first.titre }}{% else %}aucune depuis la publication{% endif %}</dd>
+      <dt>Corpus</dt><dd>Texte coranique seul ; occurrences recueillies et analysées selon <a href="{{ '/methode/' | relative_url }}">la méthode</a></dd>
+      <dt>Références de langue</dt><dd><a href="{{ '/sources-lexicographiques/' | relative_url }}">Lisān al-ʿArab, Maqāyīs al-Lugha, Kitāb al-ʿAyn</a></dd>
+      <dt>Historique</dt><dd><a href="{{ '/corrections/' | relative_url }}">Corrections et révisions du site</a></dd>
+    </dl>
+  </aside>
+
   <!-- ── NAVIGATION PREV/NEXT (ordre défini dans _data/etude_order.yml) ── -->
   {% assign ordered_slugs = site.data.etude_order.slugs %}
   {% assign current_slug = page.url | split: '/' | last %}

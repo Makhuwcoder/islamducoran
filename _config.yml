@@ -86,6 +86,9 @@ nav_sidebar:
       - title: "Fréquentation"
         url: "/frequentation/"
         ar: "الزِّيَارَات"
+      - title: "Corrections et révisions"
+        url: "/corrections/"
+        ar: "تَصْحِيحَات"
   - group: "La methode"
     items:
       - title: "Methode"

@@ -2715,3 +2715,11 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .porte--bientot { border-top-style: dashed; opacity: .75; cursor: default; }
 @media (max-width: 760px) { .portes__grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 420px) { .portes__grid { grid-template-columns: 1fr; } }
+
+/* ── Fiche d'identité d'une étude ── */
+.fiche-etude { margin: 2.5rem 0 1.5rem; background: var(--bg4); border: 1px solid var(--bg5); border-left: 3px solid var(--or2); border-radius: 2px; padding: 1rem 1.3rem; }
+.fiche-etude__titre { font-family: var(--font-titre); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--or-text); margin-bottom: .6rem; }
+.fiche-etude__liste { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1.2rem; margin: 0; font-size: .92rem; }
+.fiche-etude__liste dt { color: var(--texte3); }
+.fiche-etude__liste dd { margin: 0; color: var(--texte); }
+@media (max-width: 560px) { .fiche-etude__liste { grid-template-columns: 1fr; } .fiche-etude__liste dd { margin-bottom: .4rem; } }
