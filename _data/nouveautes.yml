@@ -1,4 +1,5 @@
 # Journal des nouveautés (le plus récent en premier). type : ajout | correction | modification
+- {date: 2026-12-16, type: modification, titre: "Laboratoire : sélection de la racine lettre après lettre", url: /laboratoire/, resume: "Deux menus déroulants à trois niveaux, en lettres arabes et en lettres latines."}
 - {date: 2026-12-16, type: ajout, titre: "Laboratoire linguistique : recherche par racine, mot ou verset", url: /laboratoire/, resume: "1 651 racines, 77 429 mots, occurrences en contexte, études liées."}
 - {date: 2026-12-16, type: ajout, titre: "Page « Corrections et révisions » et fiche d'identité sous chaque étude", url: /corrections/, resume: "Version, dates de publication et de révision, références de langue."}
 - {date: 2026-12-16, type: modification, titre: "Nouvel accueil : recherche centrale et quatre portes d'entrée", url: /, resume: "Explorer, Laboratoire (bientôt), Études, Débattre."}

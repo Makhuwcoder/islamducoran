@@ -24,6 +24,11 @@ search: false
     <a href="#" data-q="3:77">3:77</a>
   </p>
 
+  <div class="lab-menus">
+    <div class="lab-menu" id="menu-ar"><div class="lab-menu__t">Par lettres arabes <small>(lettre après lettre)</small></div><div class="lab-menu__sel"></div></div>
+    <div class="lab-menu" id="menu-la"><div class="lab-menu__t">Par lettres latines <small>(lettre après lettre)</small></div><div class="lab-menu__sel"></div></div>
+  </div>
+
   <div id="lab-out" aria-live="polite"></div>
 
   <div class="lab-note">
@@ -131,5 +136,42 @@ search: false
     var c=e.target.closest('.lab-chip[data-lem]'); if(c){ e.preventDefault(); var t=document.querySelector('.lab-sec[data-lem="'+c.getAttribute('data-lem').replace(/"/g,'\\"')+'"]'); if(t) t.scrollIntoView({behavior:'smooth'}); }
   });
   var q0=new URLSearchParams(location.search).get('q'); if(q0){ qIn.value=q0; run(q0); }
+
+  /* ── Menus déroulants : racine lettre après lettre (arabe et latin) ── */
+  var ORDER='ءأؤئإابتثجحخدذرزسشصضطظعغفقكلمنهوىي';
+  var LAT={'ء':'ʾ','أ':'ʾ','ؤ':'ʾ','ئ':'ʾ','إ':'ʾ','ا':'ā','ب':'b','ت':'t','ث':'th','ج':'j','ح':'ḥ','خ':'kh','د':'d','ذ':'dh','ر':'r','ز':'z','س':'s','ش':'sh','ص':'ṣ','ض':'ḍ','ط':'ṭ','ظ':'ẓ','ع':'ʿ','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'w','ي':'y'};
+  function buildMenu(box, toLabel){
+    var wrap=box.querySelector('.lab-menu__sel'), chosen=[], sels=[];
+    function candidates(n){ return Object.keys(occ).filter(function(r){ for(var i=0;i<n;i++){ if(toLabel(r[i])!==chosen[i]) return false; } return r.length>n; }); }
+    function render(){
+      wrap.innerHTML=''; sels=[];
+      for(var lvl=0; lvl<=chosen.length && lvl<3; lvl++){
+        var cands=candidates(lvl), seen={}, opts=[];
+        cands.forEach(function(r){ var l=toLabel(r[lvl]); if(l && !seen[l]){ seen[l]=ORDER.indexOf(r[lvl]); opts.push(l); } });
+        opts.sort(function(a,b){ return seen[a]-seen[b]; });
+        var sel=document.createElement('select'); sel.setAttribute('aria-label','Lettre '+(lvl+1)); sel.dataset.lvl=lvl;
+        sel.innerHTML='<option value="">Lettre '+(lvl+1)+'</option>'+opts.map(function(l){ return '<option value="'+esc(l)+'"'+(chosen[lvl]===l?' selected':'')+'>'+esc(l)+'</option>'; }).join('');
+        sel.addEventListener('change',function(e){
+          var i=+e.target.dataset.lvl; chosen=chosen.slice(0,i); if(e.target.value) chosen.push(e.target.value);
+          render(); if(chosen.length===3) resolve();
+        });
+        wrap.appendChild(sel);
+      }
+    }
+    function resolve(){
+      var all=candidates(0).filter(function(r){ for(var i=0;i<3;i++){ if(toLabel(r[i])!==chosen[i]) return false; } return true; });
+      if(!all.length) return;
+      var exact=all.filter(function(r){return r.length===3;}), longer=all.filter(function(r){return r.length>3;});
+      if(exact.length===1 && !longer.length){ go(exact[0]); return; }
+      qIn.value=''; history.replaceState(null,'','?');
+      var h='<p class="lab-vide">Plusieurs racines possibles : </p><div class="lab-lems">'+all.map(function(r){ return '<a href="#" class="lab-chip" data-q="'+esc(r)+'"><span dir="rtl">'+esc(r.split('').join(' '))+'</span> <b>'+Object.keys(occ[r]).reduce(function(a,l){return a+occ[r][l].split(' ').length;},0)+'</b></a>'; }).join('')+'</div>';
+      out.innerHTML=h;
+    }
+    render();
+  }
+  ready().then(function(){
+    buildMenu(document.getElementById('menu-ar'), function(c){ return c; });
+    buildMenu(document.getElementById('menu-la'), function(c){ return LAT[c]||''; });
+  });
 })();
 </script>

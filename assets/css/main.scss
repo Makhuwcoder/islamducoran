@@ -2758,3 +2758,12 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .lab-vide { text-align: center; font-style: italic; color: var(--texte3); }
 .lab-note { max-width: 760px; margin: 3rem auto 1rem; padding-top: 1.4rem; border-top: 1px solid var(--bg5); font-size: .92rem; color: var(--texte2); }
 .lab-credit { font-size: .82rem; color: var(--texte3); }
+
+.lab-menus { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 760px; margin: 1.2rem auto 0; }
+.lab-menu { background: var(--bg4); border: 1px solid var(--bg5); border-top: 2px solid var(--or3); border-radius: 2px; padding: .8rem 1rem; }
+.lab-menu__t { font-family: var(--font-titre); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--or-text); margin-bottom: .6rem; }
+.lab-menu__t small { text-transform: none; letter-spacing: 0; font-family: var(--font-corps); font-style: italic; color: var(--texte3); font-size: .8rem; }
+.lab-menu__sel { display: flex; gap: .5rem; flex-wrap: wrap; }
+.lab-menu__sel select { flex: 1; min-width: 5.5rem; background: var(--bg); border: 1px solid var(--bg5); color: var(--texte); font-family: var(--font-arabe), var(--font-corps); font-size: 1.15rem; padding: .35rem .4rem; border-radius: 2px; }
+.lab-menu__sel select:focus { outline: none; border-color: var(--or2); }
+@media (max-width: 640px) { .lab-menus { grid-template-columns: 1fr; } }
