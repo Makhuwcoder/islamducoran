@@ -2767,3 +2767,18 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .lab-menu__sel select { flex: 1; min-width: 5.5rem; background: var(--bg); border: 1px solid var(--bg5); color: var(--texte); font-family: var(--font-arabe), var(--font-corps); font-size: 1.15rem; padding: .35rem .4rem; border-radius: 2px; }
 .lab-menu__sel select:focus { outline: none; border-color: var(--or2); }
 @media (max-width: 640px) { .lab-menus { grid-template-columns: 1fr; } }
+
+/* ── Coran mot à mot ── */
+.mot { cursor: pointer; border-radius: 2px; transition: background .12s; }
+.mot:hover, .mot:focus { background: var(--or4); outline: none; }
+.mot--sel { background: var(--or3); }
+.mot--meme { background: var(--bg3); box-shadow: 0 1px 0 var(--or2); }
+.mot-astuce { font-size: .88rem; font-style: italic; color: var(--texte3); text-align: center; margin: 0 0 1.5rem; }
+.mot-panel { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); width: min(560px, calc(100vw - 1.6rem)); z-index: 60; background: var(--bg4); border: 1px solid var(--or2); border-top: 3px solid var(--or2); border-radius: 3px; padding: .9rem 1.2rem 1rem; box-shadow: 0 6px 24px rgba(60,40,0,.25); }
+.mot-panel[hidden] { display: none; }
+.mot-panel__x { position: absolute; right: .6rem; top: .4rem; background: none; border: none; font-size: 1rem; color: var(--texte3); cursor: pointer; }
+.mot-panel__mot { font-family: var(--font-arabe); font-size: 2rem; color: var(--arabe-c); text-align: center; line-height: 1.5; }
+.mot-panel p { margin: .25rem 0; font-size: .95rem; color: var(--texte2); text-align: center; }
+.mot-panel__l b, .mot-panel__l span { font-family: var(--font-arabe); font-size: 1.2rem; color: var(--arabe-c); }
+.mot-panel__r a, .mot-panel__go a { color: var(--or-text); }
+@media print { .mot-panel { display: none !important; } }
