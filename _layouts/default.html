@@ -24,7 +24,9 @@
   <div class="page-layout">
     {% include sidebar.html %}
     <main class="page-main" id="main-content">
+      <div{% unless page.search or page.url == '/lecteur/' or page.url == '/frequentation/' %} data-pagefind-body{% endunless %}>
       {{ content }}
+      </div>
       {% include footer.html %}
     </main>
   </div>

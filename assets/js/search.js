@@ -90,7 +90,7 @@
 
   // ── Search handler ──
   const doSearch = debounce((query) => {
-    if (!idx) return;
+    if (!idx || pf) return;
     query = query.trim();
     if (query.length < 2) {
       searchResults.innerHTML = '';
@@ -110,9 +110,51 @@
     }
   }, 250);
 
+  // ── Pagefind (index plein texte construit au déploiement) ──
+  let pf = null;
+  function esc(t){ return String(t).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+  async function pfSearch(query) {
+    const res = await pf.search(query);
+    const items = await Promise.all(res.results.slice(0, 20).map(r => r.data()));
+    if (searchCount) searchCount.textContent = res.results.length + ' résultat' + (res.results.length > 1 ? 's' : '');
+    if (!items.length) {
+      searchResults.innerHTML = '<div class="search-empty"><p>Aucun résultat pour « ' + esc(query) + ' »</p><p style="font-size:.85rem;margin-top:.5rem">Essayez un autre terme ou parcourez les <a href="/etudes/">études par catégorie</a>.</p></div>';
+      return;
+    }
+    searchResults.innerHTML = items.map(d => {
+      const t = (d.meta && d.meta.title) || d.url;
+      const kind = /^\/etudes\//.test(d.url) ? 'Étude' : /^\/(sourate|blocs)-/.test(d.url) ? 'Traduction' : '';
+      return '<div class="search-result"><a href="' + d.url + '">' + esc(t) + '</a>' +
+        (kind ? '<div style="font-size:.75rem;color:var(--texte3);font-family:var(--font-titre);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.3rem">' + kind + '</div>' : '') +
+        '<p>' + d.excerpt + '</p></div>';
+    }).join('');
+  }
+  async function initPagefind() {
+    try {
+      pf = await import('/pagefind/pagefind.js');
+      await pf.init();
+      return true;
+    } catch (e) { pf = null; return false; }
+  }
+
   // ── Init ──
+  initPagefind().then(ok => {
+    if (!ok) return;
+    searchInput.addEventListener('input', e => doSearchPF(e.target.value));
+    searchInput.focus();
+    const q = new URLSearchParams(window.location.search).get('q');
+    if (q) { searchInput.value = q; doSearchPF(q); }
+  });
+  const doSearchPF = debounce((query) => {
+    query = query.trim();
+    if (query.length < 2) { searchResults.innerHTML = ''; if (searchCount) searchCount.textContent = ''; return; }
+    pfSearch(query).catch(() => {});
+  }, 250);
+
   loadScript('https://unpkg.com/lunr/lunr.js', () => {
     lunr_ = lunr; // eslint-disable-line no-undef
+    // Repli : si Pagefind est disponible, il prend la main (voir initPagefind)
+    setTimeout(() => { if (pf) return;
     loadIndex(() => {
       searchInput.addEventListener('input', e => doSearch(e.target.value));
       // Auto-focus
@@ -124,7 +166,7 @@
         searchInput.value = q;
         doSearch(q);
       }
-    });
+    }); }, 1200);
   });
 
 })();
