@@ -1,0 +1,14 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: *
+Allow: /
+Disallow: /recherche/
+Disallow: /debats/app.html
+Disallow: /debats/historique/
+Disallow: /assistant-catalogue.json
+Disallow: /frequentation/
+Disallow: /lecteur/
+
+Sitemap: {{ site.url }}/sitemap.xml

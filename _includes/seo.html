@@ -1,0 +1,31 @@
+{%- assign _t = page.title | default: site.title -%}
+{%- assign _desc = page.description | default: page.subtitle | default: site.description -%}
+{%- assign _desc = _desc | strip_html | strip_newlines | truncate: 200 -%}
+{%- assign _url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign _img = '/assets/img/logo.png' | absolute_url -%}
+<title>{% if page.title and page.url != '/' %}{{ _t | strip_html }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ _desc | escape }}">
+<link rel="canonical" href="{{ _url }}">
+{% if page.noindex %}<meta name="robots" content="noindex,follow">{% else %}<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">{% endif %}
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="{% if page.layout == 'etude' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ _t | strip_html | escape }}">
+<meta property="og:description" content="{{ _desc | escape }}">
+<meta property="og:url" content="{{ _url }}">
+<meta property="og:image" content="{{ _img }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ _t | strip_html | escape }}">
+<meta name="twitter:description" content="{{ _desc | escape }}">
+<meta name="twitter:image" content="{{ _img }}">
+{% if page.layout == 'etude' %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<meta property="article:section" content="{{ page.categorie | escape }}">{% endif %}
+<script type="application/ld+json">
+{%- if page.url == '/' -%}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"{{ site.url }}/#site","url":"{{ site.url }}/","name":"{{ site.title }}","inLanguage":"fr","description":{{ site.description | jsonify }},"potentialAction":{"@type":"SearchAction","target":"{{ site.url }}/recherche/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","name":"{{ site.title }}","url":"{{ site.url }}/","logo":"{{ _img }}"}]}
+{%- elsif page.layout == 'etude' -%}
+{"@context":"https://schema.org","@type":"Article","headline":{{ _t | strip_html | jsonify }},"description":{{ _desc | jsonify }},"inLanguage":"fr","datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","mainEntityOfPage":"{{ _url }}","image":"{{ _img }}","articleSection":{{ page.categorie | jsonify }},"author":{"@type":"Organization","name":"{{ site.title }}"},"publisher":{"@type":"Organization","name":"{{ site.title }}","logo":{"@type":"ImageObject","url":"{{ _img }}"}},"isPartOf":{"@type":"WebSite","url":"{{ site.url }}/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Études","item":"{{ site.url }}/etudes/"},{"@type":"ListItem","position":3,"name":{{ _t | strip_html | jsonify }},"item":"{{ _url }}"}]}}
+{%- else -%}
+{"@context":"https://schema.org","@type":"WebPage","name":{{ _t | strip_html | jsonify }},"description":{{ _desc | jsonify }},"url":"{{ _url }}","inLanguage":"fr","isPartOf":{"@type":"WebSite","url":"{{ site.url }}/"}}
+{%- endif -%}
+</script>

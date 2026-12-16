@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 layout: default
 title: "Recherche"
 description: "Moteur de recherche interne — islamducoran.fr"

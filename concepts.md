@@ -2,6 +2,7 @@
 layout: default
 title: "Concepts fondamentaux"
 permalink: /concepts/
+description: "Concepts clés de la méthode islamducoran.fr : lire le Coran par lui-même, distinguer dit, non-dit, inférence et possibilité."
 ---
 
 <div class="site-main">

@@ -2,6 +2,7 @@
 layout: default
 title: "Espace de débats"
 permalink: /debats/
+description: "Espace de débats : confronter les arguments extérieurs au Coran (ḥadīth, ijmāʿ, tafsīr) au texte coranique seul, selon la méthode islamducoran.fr."
 ---
 <style>
 .site-main, .page-content { padding:0 !important; margin:0 !important; }

@@ -2,6 +2,7 @@
 layout: default
 title: "Islam du Coran — Le Coran lu par lui-même"
 permalink: /
+description: "Le Coran lu par lui-même, en arabe classique : traduction française, laboratoire linguistique par racines, études thématiques et espace de débat. Sans tafsīr, sans ḥadīth, sans école."
 ---
 
 <!-- ═══════════════ PORTES D'ENTRÉE ═══════════════ -->

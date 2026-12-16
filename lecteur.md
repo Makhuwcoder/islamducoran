@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 layout: default
 title: "Lecteur en ligne"
 permalink: /lecteur/
