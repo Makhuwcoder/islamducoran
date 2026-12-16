@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /assistant-catalogue.json
+---
+[{% assign et = site.etudes | sort: "title" %}{% assign first = true %}{% for e in et %}{% unless e.url contains "/etudes/trad-" %}{% unless first %},{% endunless %}{% assign first = false %}
+{"t": {{ e.title | jsonify }}, "u": {{ e.url | jsonify }}, "c": {{ e.categorie | default: "" | jsonify }}}{% endunless %}{% endfor %}
+]

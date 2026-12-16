@@ -1,4 +1,5 @@
 # Journal des nouveautés (le plus récent en premier). type : ajout | correction | modification
+- {date: 2026-12-16, type: modification, titre: "Assistant : réponses ancrées dans le corpus et les études du site", url: /assistant/, resume: "Versets, racines et études vérifiés fournis à l'assistant ; catalogue complet ; sources affichées sous chaque réponse."}
 - {date: 2026-12-16, type: ajout, titre: "Coran mot à mot : clic sur un mot arabe pour voir racine, lemme et occurrences", url: /traduction/, resume: "Disponible dans la lecture continue et dans les blocs de traduction."}
 - {date: 2026-12-16, type: modification, titre: "Laboratoire : sélection de la racine lettre après lettre", url: /laboratoire/, resume: "Deux menus déroulants à trois niveaux, en lettres arabes et en lettres latines."}
 - {date: 2026-12-16, type: ajout, titre: "Laboratoire linguistique : recherche par racine, mot ou verset", url: /laboratoire/, resume: "1 651 racines, 77 429 mots, occurrences en contexte, études liées."}
