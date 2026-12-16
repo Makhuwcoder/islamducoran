@@ -187,6 +187,17 @@ body::before {
   .site-nav__search-btn { display: none; }
 }
 
+/* Barre du haut sur deux lignes (écran large) */
+@media (min-width: 769px) {
+  .site-nav__links {
+    display: grid; grid-template-columns: repeat(5, auto);
+    justify-content: center; align-content: center;
+    gap: .55rem 1.6rem; flex: 1;
+  }
+  .site-nav__links li { text-align: center; }
+  .site-nav__links a { font-size: .76rem; letter-spacing: .08em; }
+}
+
 /* ═══════════ HEADER SITE ═══════════ */
 .site-header {
   text-align: center;
