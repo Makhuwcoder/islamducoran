@@ -1,4 +1,5 @@
 # Journal des nouveautés (le plus récent en premier). type : ajout | correction | modification
+- {date: 2026-12-17, type: ajout, titre: "Atelier d'étude : composer une étude selon son âge, son niveau et la profondeur voulue", url: /atelier/, resume: "Versets repris à l'identique des blocs du site ; lecture en ligne, export PDF et Markdown."}
 - {date: 2026-12-17, type: ajout, titre: "Étude : Plaintes, dégagements et témoignages des nabiyyūn", url: /etudes/plaintes-degagements-nabi/, resume: "De Nūḥ à Muḥammad : ce que les envoyés disent de leurs peuples, de leur vivant et au Jour dernier."}
 - {date: 2026-12-17, type: modification, titre: "Référencement naturel : balises uniques, données structurées, robots.txt", url: /, resume: "Meilleure indexation de chaque page et des études."}
 - {date: 2026-12-16, type: modification, titre: "Espace de débats : agent renforcé, citations vérifiées et protection contre les détournements", url: /debats/, resume: "Versets réels fournis à l'agent, vérification des citations, trois modes de débat, garde anti-injection."}
