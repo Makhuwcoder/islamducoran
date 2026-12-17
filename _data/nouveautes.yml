@@ -1,4 +1,6 @@
 # Journal des nouveautés (le plus récent en premier). type : ajout | correction | modification
+- {date: 2026-12-17, type: ajout, titre: "Étude : Plaintes, dégagements et témoignages des nabiyyūn", url: /etudes/plaintes-degagements-nabi/, resume: "De Nūḥ à Muḥammad : ce que les envoyés disent de leurs peuples, de leur vivant et au Jour dernier."}
+- {date: 2026-12-17, type: modification, titre: "Référencement naturel : balises uniques, données structurées, robots.txt", url: /, resume: "Meilleure indexation de chaque page et des études."}
 - {date: 2026-12-16, type: modification, titre: "Espace de débats : agent renforcé, citations vérifiées et protection contre les détournements", url: /debats/, resume: "Versets réels fournis à l'agent, vérification des citations, trois modes de débat, garde anti-injection."}
 - {date: 2026-12-16, type: modification, titre: "Assistant : réponses ancrées dans le corpus et les études du site", url: /assistant/, resume: "Versets, racines et études vérifiés fournis à l'assistant ; catalogue complet ; sources affichées sous chaque réponse."}
 - {date: 2026-12-16, type: ajout, titre: "Coran mot à mot : clic sur un mot arabe pour voir racine, lemme et occurrences", url: /traduction/, resume: "Disponible dans la lecture continue et dans les blocs de traduction."}
