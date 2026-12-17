@@ -78,6 +78,7 @@ layout: default
       <dt>Dernière révision</dt><dd>{% if rev_count > 0 %}{{ revs.first.date | date: "%d/%m/%Y" }} — {{ revs.first.titre }}{% else %}aucune depuis la publication{% endif %}</dd>
       <dt>Corpus</dt><dd>Texte coranique seul ; occurrences recueillies et analysées selon <a href="{{ '/methode/' | relative_url }}">la méthode</a></dd>
       <dt>Références de langue</dt><dd><a href="{{ '/sources-lexicographiques/' | relative_url }}">Lisān al-ʿArab, Maqāyīs al-Lugha, Kitāb al-ʿAyn</a></dd>
+      <dt>Adapter cette étude</dt><dd><a href="{{ '/atelier/' | relative_url }}?sujet={{ page.title | url_encode }}">Composer une version selon votre âge, votre niveau et la profondeur voulue</a></dd>
       <dt>Historique</dt><dd><a href="{{ '/corrections/' | relative_url }}">Corrections et révisions du site</a></dd>
     </dl>
   </aside>

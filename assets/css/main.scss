@@ -2793,3 +2793,38 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .mot-panel__l b, .mot-panel__l span { font-family: var(--font-arabe); font-size: 1.2rem; color: var(--arabe-c); }
 .mot-panel__r a, .mot-panel__go a { color: var(--or-text); }
 @media print { .mot-panel { display: none !important; } }
+
+/* ── Atelier d'étude ── */
+.at-form { margin: 1.4rem 0; }
+.at-label { display:block; font-family:var(--font-titre); font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--or-text); margin-bottom:.4rem; }
+.at-sujet { width:100%; box-sizing:border-box; padding:.8rem 1rem; font-size:1.05rem; background:var(--bg4); border:1px solid var(--bg5); border-radius:4px; color:var(--texte); font-family:inherit; }
+.at-sujet:focus { outline:2px solid var(--or3); }
+.at-grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:1rem; margin:1.2rem 0; }
+.at-groupe { border:1px solid var(--bg5); background:var(--bg4); border-radius:4px; padding:.7rem .9rem .9rem; margin:0; }
+.at-groupe legend { font-family:var(--font-titre); font-size:.62rem; letter-spacing:.1em; text-transform:uppercase; color:var(--or-text); padding:0 .4rem; }
+.at-groupe label { display:block; padding:.28rem 0; cursor:pointer; color:var(--texte); font-size:.95rem; }
+.at-groupe small { color:var(--texte3); margin-left:.3rem; font-size:.78rem; }
+.at-actions-form, .at-actions { display:flex; flex-wrap:wrap; gap:.7rem; align-items:center; margin:1rem 0; }
+.at-lien { background:transparent; border:1px solid var(--bg5); color:var(--texte2); padding:.55rem 1rem; border-radius:3px; cursor:pointer; font-family:var(--font-titre); font-size:.62rem; letter-spacing:.08em; text-transform:uppercase; }
+.at-lien:hover { border-color:var(--or3); color:var(--or-text); }
+.at-prog { margin:1rem 0 .3rem; } .at-bar { height:6px; background:var(--bg3); border-radius:3px; overflow:hidden; } .at-bar i { display:block; height:100%; width:0; background:var(--or3); transition:width .4s; }
+.at-status { color:var(--texte2); min-height:1.4rem; font-size:.95rem; }
+.at-result { margin:1.5rem 0; padding:1.4rem 1.6rem; background:var(--bg4); border:1px solid var(--bg5); border-radius:4px; }
+.at-entete h2 { margin:.2rem 0 .3rem; } .at-entete__site { font-family:var(--font-titre); font-size:.6rem; letter-spacing:.12em; text-transform:uppercase; color:var(--or-text); } #at-meta { color:var(--texte3); font-size:.9rem; margin:0 0 1rem; }
+.at-section { margin-bottom:1.6rem; }
+.at-verif { font-size:.78rem; margin:.4rem 0; } .at-ok { color:#2f6b3f; } .at-warn { color:#9a5a10; }
+.at-absent { color:#9a5a10; font-style:italic; } .at-lab { font-size:.7rem; margin-left:.6rem; }
+.at-etude { font-size:.9rem; } .at-pied { border-top:1px solid var(--bg5); margin-top:1.4rem; padding-top:.8rem; font-size:.85rem; color:var(--texte2); }
+.at-aide { flex-basis:100%; font-size:.82rem; color:var(--texte3); margin:0; }
+@media print {
+  body.print-atelier .site-nav, body.print-atelier .site-sidebar, body.print-atelier .sidebar, body.print-atelier .site-footer, body.print-atelier .at-form, body.print-atelier .at-prog,
+  body.print-atelier .at-status, body.print-atelier .at-actions, body.print-atelier .page-header, body.print-atelier .at-lab, body.print-atelier .at-verif, body.print-atelier #mot-panel { display:none !important; }
+  body.print-atelier .page-layout { display:block !important; margin:0 !important; padding:0 !important; }
+  body.print-atelier .page-main { margin:0 !important; padding:0 !important; max-width:none !important; }
+  body.print-atelier .at-result { border:0; padding:0; background:#fff; }
+  body.print-atelier .verset, body.print-atelier .callout { break-inside:avoid; }
+  body.print-atelier h2, body.print-atelier h3 { break-after:avoid; }
+  body.print-atelier a { color:inherit; text-decoration:none; }
+}
+.at-bandeau { margin:1rem 0; padding:.7rem 1rem; background:var(--bg4); border-left:3px solid var(--or3); border-radius:2px; font-size:.95rem; }
+.portes__atelier { text-align:center; margin:1rem 0 0; font-size:.95rem; }

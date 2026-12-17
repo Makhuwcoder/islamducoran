@@ -17,6 +17,8 @@ permalink: /etudes/
     </div>
   </header>
 
+  <p class="at-bandeau">Vous voulez une étude à votre mesure (âge, niveau, longueur) ? <a href="{{ '/atelier/' | relative_url }}">Composer une étude dans l'Atelier →</a></p>
+
   <div class="search-wrap">
     <div class="search-box">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>

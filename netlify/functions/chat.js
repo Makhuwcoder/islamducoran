@@ -3,7 +3,7 @@ const MODELS = [process.env.CLAUDE_MODEL || "claude-sonnet-5-5", "claude-sonnet-
 const MAX_SYSTEM = 40000;   // caractères
 const MAX_MESSAGES = 10;
 const MAX_MSG = 6000;
-const RATE = { windowMs: 60000, max: 12 };
+const RATE = { windowMs: 60000, max: 24 };
 const hits = new Map();      // limitation par IP (meilleur effort : par instance chaude)
 
 function limited(ip) {
@@ -41,6 +41,8 @@ exports.handler = async function(event) {
     .map(m => ({ role: m.role, content: m.content.slice(0, MAX_MSG) }));
   if (!messages.length || messages[0].role !== "user") return fail(400, "Conversation invalide");
 
+  const reqTok = parseInt(body.max_tokens, 10);
+  const maxTokens = reqTok ? Math.max(300, Math.min(1800, reqTok)) : 2500;
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) return fail(500, "Service non configuré");
 
@@ -55,7 +57,7 @@ exports.handler = async function(event) {
       const r = await fetch("https://api.anthropic.com/v1/messages", {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-api-key": apiKey, "anthropic-version": "2023-06-01" },
-        body: JSON.stringify({ model, max_tokens: 2500, system: sysBlocks, messages }),
+        body: JSON.stringify({ model, max_tokens: maxTokens, system: sysBlocks, messages }),
       });
       const data = await r.json();
       const modelErr = r.status === 404 || (r.status === 400 && /model/i.test(JSON.stringify(data.error || "")));
