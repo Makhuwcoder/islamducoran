@@ -1,4 +1,6 @@
 # Journal des nouveautés (le plus récent en premier). type : ajout | correction | modification
+- {date: 2026-12-17, type: ajout, titre: "Étude : Infaillibilité présumée des nabiyyūn : ce que dit le Coran", url: /etudes/infaillibilite-nabiyyun/, resume: "Erreurs, craintes et pardon des envoyés, y compris Muḥammad, d'après le seul texte."}
+- {date: 2026-12-17, type: ajout, titre: "Étude : Ce n'est pas la personne de Muḥammad qui guide", url: /etudes/guidance-pas-personne/, resume: "La guidance vient d'Allaah par le Kitāb transmis ; les versets « suivez-moi » examinés."}
 - {date: 2026-12-17, type: ajout, titre: "Atelier d'étude : composer une étude selon son âge, son niveau et la profondeur voulue", url: /atelier/, resume: "Versets repris à l'identique des blocs du site ; lecture en ligne, export PDF et Markdown."}
 - {date: 2026-12-17, type: ajout, titre: "Étude : Plaintes, dégagements et témoignages des nabiyyūn", url: /etudes/plaintes-degagements-nabi/, resume: "De Nūḥ à Muḥammad : ce que les envoyés disent de leurs peuples, de leur vivant et au Jour dernier."}
 - {date: 2026-12-17, type: modification, titre: "Référencement naturel : balises uniques, données structurées, robots.txt", url: /, resume: "Meilleure indexation de chaque page et des études."}
