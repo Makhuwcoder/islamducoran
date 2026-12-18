@@ -12,6 +12,11 @@ search: false
     <p class="page-header__subtitle">Composez une étude à votre mesure — le texte coranique d'abord, vos réglages ensuite</p>
   </header>
 
+  <nav class="at-modes" aria-label="Modes de l'Atelier">
+    <a href="{{ '/atelier/' | relative_url }}" aria-current="page">Composer une étude</a>
+    <a href="{{ '/atelier/analyseur/' | relative_url }}">Analyser un document</a>
+  </nav>
+
   <form class="at-form" id="at-form" autocomplete="off">
     <label class="at-label" for="at-sujet">Que voulez-vous étudier ?</label>
     <input class="at-sujet" type="text" id="at-sujet" name="sujet" list="at-suggest" maxlength="300" required
