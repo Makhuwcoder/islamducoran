@@ -2900,3 +2900,12 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .portes__cta span { font-size:1rem; opacity:.92; }
 .portes__cta b { font-size:1.4rem; }
 .porte--accent { background:var(--bg3); border-top-width:4px; border-color:var(--or2); }
+
+.mt-tabs { display:flex; gap:.4rem; flex-wrap:wrap; margin:0 auto 1.2rem; max-width:1050px; padding:0 .9rem; border-bottom:1px solid var(--bg5); }
+.mt-tab { appearance:none; background:transparent; cursor:pointer; padding:.6rem 1.2rem; font-family:var(--font-titre); font-size:.66rem; letter-spacing:.1em; text-transform:uppercase; color:var(--texte2); border:1px solid transparent; border-bottom:0; border-radius:4px 4px 0 0; }
+.mt-tab:hover { color:var(--or-text); }
+.mt-tab[aria-selected="true"] { background:var(--bg4); border-color:var(--bg5); color:var(--or-text); font-weight:600; margin-bottom:-1px; }
+.mt-tab:focus-visible { outline:2px solid var(--or3); }
+.mt-panel[hidden] { display:none; }
+.mt-retour { color:var(--texte2); }
+@media print { .mt-tabs { display:none; } .mt-panel[hidden] { display:block; } }
