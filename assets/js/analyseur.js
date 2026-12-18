@@ -11,7 +11,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var form = $('an-form'); if (!form) return;
 
-  var LIM = { mots: 3000, pages: 6, chunk: 4200, claims: 24, perChunk: 5, batch: 3, gap: 2500, cool: 3600000, parHeure: 2, round2: 9 };
+  var LIM = { mots: 6000, pages: 12, chunk: 4200, claims: 24, perChunk: 5, batch: 3, gap: 2500, cool: 3600000, parHeure: 2, round2: 9 };
 
   var VERDICT = {
     conforme: { l: 'Conforme', c: 'ok', sym: '✓', d: "Un verset énonce explicitement ce que dit le document." },

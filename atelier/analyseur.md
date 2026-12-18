@@ -25,8 +25,8 @@ search: false
       <input type="file" id="an-fichier" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
       <p class="an-ou">ou</p>
       <label class="at-label" for="an-texte">Collez un texte</label>
-      <textarea id="an-texte" rows="6" maxlength="40000" placeholder="Collez ici le texte à analyser (3 000 mots au plus)…" dir="auto"></textarea>
-      <p class="at-aide">Le fichier n'est ni envoyé ni conservé : son texte est lu dans votre navigateur, et seuls des extraits de ce texte sont transmis au service d'analyse, le temps de l'analyse. Limites : 6 pages ou 3 000 mots ; les PDF scannés (images) ne sont pas lus ; deux analyses par heure.</p>
+      <textarea id="an-texte" rows="6" maxlength="40000" placeholder="Collez ici le texte à analyser (6 000 mots au plus)…" dir="auto"></textarea>
+      <p class="at-aide">Le fichier n'est ni envoyé ni conservé : son texte est lu dans votre navigateur, et seuls des extraits de ce texte sont transmis au service d'analyse, le temps de l'analyse. Limites : 12 pages ou 6 000 mots ; les PDF scannés (images) ne sont pas lus ; deux analyses par heure.</p>
     </div>
 
     <div class="at-grille">
