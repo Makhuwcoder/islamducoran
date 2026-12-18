@@ -2879,6 +2879,14 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .an-expl p, .an-nondit p, .an-obj p { margin:.1rem 0; }
 .an-retro { font-size:.88rem; color:#7a4a10; font-style:italic; }
 .an-etudes { font-size:.9rem; margin:.8rem 0 0; }
+.an-consigne-champ { margin:1.2rem 0 0; } .an-consigne-champ small { text-transform:none; letter-spacing:0; color:var(--texte3); }
+.an-consigne { background:var(--bg4); border:1px solid var(--bg5); border-left:5px solid var(--or3); border-radius:4px; padding:.2rem 1.2rem 1rem; margin:1.2rem 0; }
+.an-consigne h3 { font-family:var(--font-titre); font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; color:var(--or-text); }
+.an-cons-q { font-size:1.05rem; font-style:italic; margin:.2rem 0 .7rem; }
+.an-cons-liste { list-style:none; padding:0; margin:.6rem 0 0; } .an-cons-liste li { margin:.7rem 0; } .an-cons-liste p { margin:.25rem 0 0 .2rem; color:var(--texte2); }
+.an-partiel { font-size:.74rem; color:var(--texte3); font-style:italic; }
+.an-lectcons { margin-top:.6rem; padding:.5rem .8rem; background:var(--bg4); border-left:3px solid var(--or3); }
+
 @media print {
   body.print-analyseur .an-form, body.print-analyseur .an-filtres, body.print-analyseur .at-modes, body.print-analyseur .an-intro, body.print-analyseur #an-form, body.print-analyseur #an-prog, body.print-analyseur #an-status, body.print-analyseur #an-actions { display:none !important; }
   body.print-analyseur .an-fiche { break-inside:avoid; background:#fff; }

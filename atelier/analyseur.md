@@ -29,6 +29,19 @@ search: false
       <p class="at-aide">Le fichier n'est ni envoyé ni conservé : son texte est lu dans votre navigateur, et seuls des extraits de ce texte sont transmis au service d'analyse, le temps de l'analyse. Limites : 12 pages ou 6 000 mots ; les PDF scannés (images) ne sont pas lus ; deux analyses par heure.</p>
     </div>
 
+    <div class="an-consigne-champ">
+      <label class="at-label" for="an-consigne">Votre consigne <small>(facultatif)</small></label>
+      <input class="at-sujet" type="text" id="an-consigne" name="consigne" maxlength="300" dir="auto"
+             placeholder="Que voulez-vous que l'analyse mette en évidence dans ce document ?">
+      <p class="lab-exemples">Exemples :
+        <a href="#" data-consigne="Montre-moi en quoi ce document comporte du shirk">le shirk</a> ·
+        <a href="#" data-consigne="Relève ce qui s'appuie sur autre chose que le Coran">hors du Coran</a> ·
+        <a href="#" data-consigne="Vérifie ce que ce document dit de la prière">la prière</a> ·
+        <a href="#" data-consigne="Quelles attributions à Allaah sont conformes ou non au Coran ?">les attributs d'Allaah</a>
+      </p>
+      <p class="at-aide">La consigne oriente la lecture : l'analyseur relève en priorité les passages concernés et dit en quoi, d'après le texte coranique, ils s'y rapportent. Elle ne change ni la méthode ni les quatre verdicts, et le rapport qualifie ce que le document <em>énonce</em>, jamais les personnes ni leur foi.</p>
+    </div>
+
     <div class="at-grille">
       <fieldset class="at-groupe"><legend>Affichage des versets</legend>
         <label><input type="checkbox" name="arabe" checked> Texte arabe</label>

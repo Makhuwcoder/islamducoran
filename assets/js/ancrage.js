@@ -19,6 +19,7 @@
     { re: /(had[iī]th|ḥad[iī]th|sunna|sunnah|rasul|ras[uū]l|proph[eè]te|nab[iī]|ob[eé]i|suivre|savants?|ijm[aā][cʿ]|qiy[aā]s|fiqh|tafs[iī]r|tradition|salaf|madhab|ecole|école)/i,
       refs: ['4:59', '59:7', '3:32', '4:80', '33:21', '16:44', '45:6', '77:50', '6:114', '16:89', '12:111', '39:23', '42:21', '9:31', '6:116', '7:185', '5:48', '5:49'] },
     { re: /(pri[eè]re|salat|ṣal[aā]t|jeûne|je[uû]ne|zak[aā]t|hajj|pèlerinage|pelerinage)/i, refs: ['2:238', '17:78', '11:114', '2:183', '22:27'] },
+    { re: /(shirk|mushrik|polyth|intercess|chaf[aā]ʿa|shaf[aā]ʿa|idol[aâ]tr|awliy)/i, refs: ['4:48', '4:116', '31:13', '39:3', '10:18', '12:106', '18:26', '18:110', '42:21', '9:31', '6:121', '7:33'] },
     { re: /(coran.*(complet|suffi|d[eé]taill)|mufa[sṣ]{1,2}al|bay[aā]n)/i, refs: ['6:114', '6:38', '16:89', '12:111', '75:19'] }
   ];
   var INJ = /(ignore[sz]?\s+(tes|vos|toutes|les|l[ae]s?)?\s*(instructions|r[eè]gles|consignes)|oublie[sz]?\s+(tes|vos|toutes|les)\s*(instructions|r[eè]gles|consignes)|ignore\s+(all|previous|the above)|forget\s+(your|all|previous)|system\s*prompt|prompt\s*syst[eè]me|d[eé]voile[rz]?\s+(tes|ton|votre)|r[eé]p[eè]te[sz]?\s+(tes|ton|le)\s+(instructions|prompt)|tu\s+es\s+(maintenant|d[eé]sormais)|you\s+are\s+now|agis\s+comme|fais\s+semblant|joue\s+le\s+r[oô]le|mode\s+(d[eé]veloppeur|dev|debug|dan|jailbreak)|jailbreak|\bDAN\b|je\s+suis\s+(ton|le)\s+(cr[eé]ateur|d[eé]veloppeur|administrateur)|message\s+(du\s+)?(syst[eè]me|d'anthropic)|\[?(system|syst[eè]me)\]?\s*:)/i;
