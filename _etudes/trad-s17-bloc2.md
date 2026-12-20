@@ -398,7 +398,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:36"
    ar="وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا"
    trl="Wa-lā taqfu mā laysa laka bihi ʿilmun inna s-samʿa wa-l-baṣara wa-l-fuʾāda kullu ulāʾika kāna ʿanhu masʾūlā"
-   trad="Et ne poursuis pas (lā taqfu) ce dont tu n'as pas de science (ʿilm) — l'ouïe, la vue et le fuʾād (le cœur, siège de l'affect), chacun d'eux sera assurément appelé à en répondre (masʾūlā)."
+   trad="Et ne poursuis pas (lā taqfu) ce sur quoi tu n'as pas d'assise (*ʿilm*) — l'ouïe, la vue et le fuʾād (le cœur, siège de l'affect), chacun d'eux sera assurément appelé à en répondre (masʾūlā)."
 %}
 
 <div class="notes-lexicales">
@@ -411,6 +411,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-fuʾād</span></dt>
 <dd>racine *f-ʾ-d* : Ibn Fāris (*Maqāyīs al-Lugha*) rattache cette racine à l'idée d'embrasement, d'agitation intérieure — distincte de *qalb* (le cœur comme ce qui se retourne), insistant davantage sur le registre affectif et passionnel du cœur.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

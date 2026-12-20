@@ -299,7 +299,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:29"
    ar="بَلِ اتَّبَعَ الَّذِينَ ظَلَمُوا أَهْوَاءَهُمْ بِغَيْرِ عِلْمٍ ۖ فَمَنْ يَهْدِي مَنْ أَضَلَّ اللَّهُ ۖ وَمَا لَهُمْ مِنْ نَاصِرِينَ"
    trl="Bali ttabaʿa lladhīna ẕalamū ahwāʾahum bi-ghayri ʿilmin fa-man yahdī man aḑalla llāhu wa-mā lahum min nāṣirīn"
-   trad="Non — ceux qui ont commis le ẕulm ont suivi leurs penchants (ahwāʾ) sans aucun savoir (bi-ghayri ʿilmin). Qui guide alors celui qu'Allaah a laissé s'égarer (aḑalla) ? Et ils n'ont aucun secoureur (nāṣirīn)."
+   trad="Non — ceux qui ont commis le ẕulm ont suivi leurs penchants (ahwāʾ) sans assise (bi-ghayri ʿilmin). Qui guide alors celui qu'Allaah a laissé s'égarer (aḑalla) ? Et ils n'ont aucun secoureur (nāṣirīn)."
 %}
 
 <div class="notes-lexicales">
@@ -316,6 +316,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">nāṣirīn</span></dt>
 <dd>racine *n-ṣ-r*, voir <a href="/etudes/trad-s30-bloc1/#amr-s30">S30:5, Bloc I</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -129,7 +129,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:157"
    ar="وَقَوْلِهِمْ إِنَّا قَتَلْنَا الْمَسِيحَ عِيسَى ابْنَ مَرْيَمَ رَسُولَ اللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِنْ شُبِّهَ لَهُمْ ۚ وَإِنَّ الَّذِينَ اخْتَلَفُوا فِيهِ لَفِي شَكٍّ مِنْهُ ۚ مَا لَهُمْ بِهِ مِنْ عِلْمٍ إِلَّا اتِّبَاعَ الظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًا"
    trl="Wa-qawlihim innā qatalnā l-masīḥa ʿīsā bna maryama rasūla llāhi wa-mā qatalūhu wa-mā ṣalabūhu wa-lākin shubbiha lahum — wa-inna lladhīna khtalafū fīhi la-fī shakkin minhu — mā lahum bihi min ʿilmin illā ttibāʿa ẓ-ẓanni — wa-mā qatalūhu yaqīnā"
-   trad="Et pour avoir dit : « Nous avons tué le Messie, ʿĪsā fils de Maryam, *rasūl* d'Allaah » — alors qu'ils ne l'ont pas tué et ne l'ont pas crucifié, mais cela leur a été rendu semblable (*shubbiha lahum*). Et ceux qui divergent à son sujet sont, certes, dans le doute (*shakk*) à son égard — ils n'en ont aucune connaissance, sinon de suivre la conjecture (*ẓann*) — et ils ne l'ont *[assurément](/etudes/trad-s2-bloc1/#yaqin)* pas tué (*yaqīnan*)."
+   trad="Et pour avoir dit : « Nous avons tué le Messie, ʿĪsā fils de Maryam, *rasūl* d'Allaah » — alors qu'ils ne l'ont pas tué et ne l'ont pas crucifié, mais cela leur a été rendu semblable (*shubbiha lahum*). Et ceux qui divergent à son sujet sont, certes, dans le doute (*shakk*) à son égard — ils n'en ont aucune assise (*ʿilm*), sinon de suivre la conjecture (*ẓann*) — et ils ne l'ont *[assurément](/etudes/trad-s2-bloc1/#yaqin)* pas tué (*yaqīnan*)."
 %}
 
 {:.callout .callout--pivot}
@@ -149,6 +149,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ẓann</span></dt>
 <dd>racine <em>ẓ-n-n</em> : l'opinion, la conjecture, par opposition au *ʿilm* (le savoir assuré) — terme récurrent dans le Coran pour qualifier une croyance non fondée sur une connaissance certaine.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

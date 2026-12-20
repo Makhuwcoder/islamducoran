@@ -440,7 +440,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.45:24"
    ar="وَقَالُوا مَا هِيَ إِلَّا حَيَاتُنَا الدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ ۚ وَمَا لَهُمْ بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَظُنُّونَ"
    trl="Wa-qālū mā hiya illā ḥayātunā d-dunyā namūtu wa-naḥyā wa-mā yuhlikunā illā d-dahru wa-mā lahum bi-dhālika min ʿilmin in hum illā yaẕunnūn."
-   trad="Et ils ont dit : « Il n'y a que notre vie d'ici-bas (ḥayātunā d-dunyā) — nous mourons et nous vivons, et rien ne nous fait périr sinon le temps (ad-dahr). » Mais ils n'ont, de cela, aucun savoir (ʿilm) — ils ne font que conjecturer (yaẕunnūn)."
+   trad="Et ils ont dit : « Il n'y a que notre vie d'ici-bas (ḥayātunā d-dunyā) — nous mourons et nous vivons, et rien ne nous fait périr sinon le temps (ad-dahr). » Mais ils n'ont, de cela, aucune assise (*ʿilm*) — ils ne font que conjecturer (yaẕunnūn)."
 %}
 
 <div class="notes-lexicales">
@@ -453,6 +453,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā lahum bi-dhālika min ʿilmin in hum illā yaẕunnūn</span></dt>
 <dd>voir l'encadré ci-dessus. Racine *ẕ-n-n* : la conjecture, l'opinion non fondée sur un savoir établi — opposée terme à terme, dans tout ce Bloc, à *yūqinūn* (S45:3/4/20, savoir avec pleine certitude).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

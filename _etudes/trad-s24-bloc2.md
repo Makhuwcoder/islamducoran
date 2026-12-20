@@ -132,7 +132,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.24:15"
    ar="إِذْ تَلَقَّوْنَهُ بِأَلْسِنَتِكُمْ وَتَقُولُونَ بِأَفْوَاهِكُمْ مَا لَيْسَ لَكُمْ بِهِ عِلْمٌ وَتَحْسَبُونَهُ هَيِّنًا وَهُوَ عِنْدَ اللَّهِ عَظِيمٌ"
    trl="Idh talaqqawnahu bi-alsinatikum wa-taqūlūna bi-afwāhikum mā laysa lakum bihi ʿilmun wa-taḥsabūnahu hayyinan wa-huwa ʿinda llāhi ʿaẕīm"
-   trad="Lorsque vous le receviez de bouche à bouche (talaqqawnahu bi-alsinatikum), et que vous disiez de vos bouches ce dont vous n'aviez aucune ʿilm (connaissance) — et vous le comptiez comme hayyin (léger, sans gravité), alors qu'il est, auprès d'Allaah, immense."
+   trad="Lorsque vous le receviez de bouche à bouche (talaqqawnahu bi-alsinatikum), et que vous disiez de vos bouches ce sur quoi vous n'aviez aucune assise (*ʿilm*) — et vous le comptiez comme hayyin (léger, sans gravité), alors qu'il est, auprès d'Allaah, immense."
 %}
 
 <div class="notes-lexicales">
@@ -145,6 +145,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="hayyin">
 <dt><span class="lex-trl">hayyinan</span></dt>
 <dd>racine *h-y-n* : ce qui est léger, dépourvu de gravité, facile à prendre à la légère. <strong>Point de vigilance</strong> : ce terme, appliqué ici à une appréciation humaine erronée (les croyants qui ont pris la chose à la légère), n'a aucun rapport avec les adjectifs d'affect proscrits pour Allaah — il qualifie la légèreté d'un jugement humain, non une disposition d'Allaah. <strong>Dit</strong> : le texte oppose explicitement cette légèreté perçue (*hayyin*) à la gravité réelle (*ʿaẕīm*) auprès d'Allaah.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

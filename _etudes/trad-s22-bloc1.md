@@ -116,7 +116,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:3"
    ar="وَمِنَ النَّاسِ مَنْ يُجَادِلُ فِي اللَّهِ بِغَيْرِ عِلْمٍ وَيَتَّبِعُ كُلَّ شَيْطَانٍ مَرِيدٍ"
    trl="Wa-mina n-nāsi man yujādilu fi llāhi bi-ghayri ʿilmin wa-yattabiʿu kulla shayṭānin marīd"
-   trad="Et parmi les gens, il en est qui dispute (yujādilu) au sujet d'Allaah sans science, et qui suit tout *shayṭān* rebelle (marīd)."
+   trad="Et parmi les gens, il en est qui dispute (yujādilu) au sujet d'Allaah sans assise (*bi-ghayri ʿilm*), et qui suit tout *shayṭān* rebelle (marīd)."
 %}
 
 <div class="notes-lexicales">
@@ -129,6 +129,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">marīd</span></dt>
 <dd>racine *m-r-d* — Ibn Manẓūr : le sens premier est la nudité lisse, ce qui est dépouillé de tout ce qui le recouvrirait (une plante sans feuillage, un visage sans barbe) ; appliqué à un *shayṭān*, le terme désigne celui qui s'est dépouillé de tout bien, obstinément rebelle.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -280,7 +284,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:8"
    ar="وَمِنَ النَّاسِ مَنْ يُجَادِلُ فِي اللَّهِ بِغَيْرِ عِلْمٍ وَلَا هُدًى وَلَا كِتَابٍ مُنِيرٍ"
    trl="Wa-mina n-nāsi man yujādilu fi llāhi bi-ghayri ʿilmin wa-lā hudan wa-lā kitābin munīr"
-   trad="Et parmi les gens, il en est qui dispute au sujet d'Allaah sans science, ni guidance (hudan), ni Livre éclairant (munīr)."
+   trad="Et parmi les gens, il en est qui dispute au sujet d'Allaah sans assise (*bi-ghayri ʿilm*), ni guidance (hudan), ni Livre éclairant (munīr)."
 %}
 
 <div class="notes-lexicales">
@@ -289,6 +293,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">hudan … kitābin munīr</span></dt>
 <dd>*hudā* : la guidance. *Munīr*, racine *n-w-r* (la lumière) : ce qui éclaire, rend visible. Voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -57,8 +57,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:65–66"
    ar="يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تُحَآجُّونَ فِىٓ إِبْرَٰهِيمَ وَمَآ أُنزِلَتِ ٱلتَّوْرَىٰةُ وَٱلْإِنجِيلُ إِلَّا مِنۢ بَعْدِهِۦٓ ۚ أَفَلَا تَعْقِلُونَ ۝ هَـٰٓأَنتُمْ هَـٰٓؤُلَآءِ حَـٰجَجْتُمْ فِيمَا لَكُم بِهِۦ عِلْمٌ فَلِمَ تُحَآجُّونَ فِيمَا لَيْسَ لَكُم بِهِۦ عِلْمٌ ۚ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ"
    trl="Yā-ahla l-kitābi lima tuḥājjūna fī Ibrāhīma wa-mā unzilati l-tawrātu wa-l-injīlu illā min baʿdihi — a-fa-lā taʿqilūn — hā-antum hāʾulāʾi ḥājajtum fīmā lakum bihi ʿilmun fa-lima tuḥājjūna fīmā laysa lakum bihi ʿilm — wa-llāhu yaʿlamu wa-antum lā taʿlamūn"
-   trad="Ô Ahl al-Kitāb, pourquoi argumentez-vous au sujet d'Ibrāhīm, alors que la Tawrāh et l'Injīl ne sont descendues qu'après lui ? Ne raisonnez-vous donc pas ? Vous voilà, vous avez argumenté sur ce dont vous avez connaissance — pourquoi argumentez-vous sur ce dont vous n'avez pas connaissance ? Allaah sait, et vous ne savez pas."
+   trad="Ô Ahl al-Kitāb, pourquoi argumentez-vous au sujet d'Ibrāhīm, alors que la Tawrāh et l'Injīl ne sont descendues qu'après lui ? Ne raisonnez-vous donc pas ? Vous voilà, vous avez argumenté sur ce sur quoi vous avez une assise (*ʿilm*) — pourquoi argumentez-vous sur ce sur quoi vous n'avez pas d'assise (*ʿilm*) ? Allaah sait, et vous ne savez pas."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.3:67"

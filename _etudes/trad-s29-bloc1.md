@@ -198,7 +198,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:8"
    ar="وَوَصَّيْنَا الْإِنْسَانَ بِوَالِدَيْهِ حُسْنًا ۖ وَإِنْ جَاهَدَاكَ لِتُشْرِكَ بِي مَا لَيْسَ لَكَ بِهِ عِلْمٌ فَلَا تُطِعْهُمَا ۚ إِلَيَّ مَرْجِعُكُمْ فَأُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُونَ"
    trl="Wa-waṣṣaynā l-insāna bi-wālidayhi ḥusnan — wa-in jāhadāka li-tushrika bī mā laysa laka bihi ʿilmun fa-lā tuṭiʿhumā — ilayya marjiʿukum fa-unabbiʾukum bi-mā kuntum taʿmalūn"
-   trad="Et Nous avons enjoint (waṣṣaynā) à l'humain (al-insān), envers ses deux parents (wālidayhi), la bienveillance (ḥusnan). Mais s'ils s'évertuent contre toi (jāhadāka) pour que tu M'associes (li-tushrika bī) ce dont tu n'as aucun ʿilm — ne leur obéis pas. C'est vers Moi qu'est votre retour (marjiʿukum), et Je vous informerai alors de ce que vous faisiez."
+   trad="Et Nous avons enjoint (waṣṣaynā) à l'humain (al-insān), envers ses deux parents (wālidayhi), la bienveillance (ḥusnan). Mais s'ils s'évertuent contre toi (jāhadāka) pour que tu M'associes (li-tushrika bī) ce sur quoi tu n'as aucune assise (*ʿilm*) — ne leur obéis pas. C'est vers Moi qu'est votre retour (marjiʿukum), et Je vous informerai alors de ce que vous faisiez."
 %}
 
 <div class="notes-lexicales">
@@ -215,6 +215,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">li-tushrika bī mā laysa laka bihi ʿilmun</span></dt>
 <dd><em>shirk</em>, racine <em>sh-r-k</em>, extensivement établi (étude dédiée <a href="/etudes/shirk/">Le shirk dans le Coran</a>) — conservé en translittération, le verbe rendu par « associer ». <em>ʿIlm</em>, précédent établi par contraste avec le <em>ẕann</em> (S24:12–13 : « <em>ẕanna … bi-anfusihim khayran</em> », la présomption, distincte du savoir assuré). **Dit** : la limite posée à l'obéissance tient précisément à l'absence de tout fondement connu (<em>ʿilm</em>) pour ce qui serait associé à Allaah — voir l'encadré de méthode ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

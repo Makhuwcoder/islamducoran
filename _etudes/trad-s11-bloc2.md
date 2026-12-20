@@ -606,7 +606,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:46"
    ar="قَالَ يَا نُوحُ إِنَّهُ لَيْسَ مِنْ أَهْلِكَ ۖ إِنَّهُ عَمَلٌ غَيْرُ صَالِحٍ ۖ فَلَا تَسْأَلْنِ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۖ إِنِّي أَعِظُكَ أَنْ تَكُونَ مِنَ الْجَاهِلِينَ"
    trl="Qāla yā nūḥu innahu laysa min ahlika innahu ʿamalun ghayru ṣāliḥin fa-lā tasʾalni mā laysa laka bihi ʿilmun innī aʿiẕuka an takūna mina l-jāhilīn"
-   trad="Il dit : « Ô Nūḥ, il n'est pas de ta famille (ahlika) — c'est une œuvre non droite (ʿamalun ghayru ṣāliḥ). Ne Me demande donc pas ce dont tu n'as pas connaissance (ʿilm) — Je t'exhorte (aʿiẕuka) à ne pas être du nombre de ceux qui manquent de discernement (al-jāhilīn). »"
+   trad="Il dit : « Ô Nūḥ, il n'est pas de ta famille (ahlika) — c'est une œuvre non droite (ʿamalun ghayru ṣāliḥ). Ne Me demande donc pas ce sur quoi tu n'as pas d'assise (*ʿilm*) — Je t'exhorte (aʿiẕuka) à ne pas être du nombre de ceux qui manquent de discernement (al-jāhilīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -624,6 +624,10 @@ methode: "Dit / Non-dit / Inférence"
 <dt><span class="lex-trl">al-jāhilīn</span></dt>
 <dd>racine *j-h-l* : rendu par « ceux qui manquent de discernement » plutôt que « ignorants ». **Dit** : l'avertissement s'adresse à Nūḥ, un *nabī* ; au verset suivant, il place lui-même son manquement sous le mot *ʿilm* (« ce dont je n'ai pas connaissance »). Le texte ne le décrit pas comme manquant d'information : il s'agit d'agir ou de demander sans assise. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
 </dl>
 </div>
 
@@ -635,7 +639,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:47"
    ar="قَالَ رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُنْ مِنَ الْخَاسِرِينَ"
    trl="Qāla rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihi ʿilmun wa-illā taghfir lī wa-tarḥamnī akun mina l-khāsirīn"
-   trad="Il dit : « Rabb, je me réfugie (aʿūdhu) en Toi, pour ne pas Te demander ce dont je n'ai pas connaissance — et si Tu ne me pardonnes pas (taghfir lī) et ne me fais pas miséricorde (tarḥamnī), je serai du nombre des perdants (al-khāsirīn). »"
+   trad="Il dit : « Rabb, je me réfugie (aʿūdhu) en Toi, pour ne pas Te demander ce sur quoi je n'ai pas d'assise (*ʿilm*) — et si Tu ne me pardonnes pas (taghfir lī) et ne me fais pas miséricorde (tarḥamnī), je serai du nombre des perdants (al-khāsirīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -652,6 +656,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-khāsirīn</span></dt>
 <dd>voir S11:21–22 : *al-akhsarūn*, les plus grands perdants.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

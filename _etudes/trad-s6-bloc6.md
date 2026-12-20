@@ -319,7 +319,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:119"
    ar="وَمَا لَكُمْ أَلَّا تَأْكُلُوا مِمَّا ذُكِرَ اسْمُ اللَّهِ عَلَيْهِ وَقَدْ فَصَّلَ لَكُمْ مَا حَرَّمَ عَلَيْكُمْ إِلَّا مَا اضْطُرِرْتُمْ إِلَيْهِ ۗ وَإِنَّ كَثِيرًا لَيُضِلُّونَ بِأَهْوَائِهِمْ بِغَيْرِ عِلْمٍ ۗ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِالْمُعْتَدِينَ"
    trl="Wa-mā lakum allā taʾkulū mimmā dhukira smu llāhi ʿalayhi wa-qad faṣṣala lakum mā ḥarrama ʿalaykum illā ma ḍṭurirtum ilayhi wa-inna kathīran la-yuḍillūna bi-ahwāʾihim bi-ghayri ʿilmin inna rabbaka huwa aʿlamu bi-l-muʿtadīn"
-   trad="Et qu'avez-vous à ne pas manger de ce sur quoi le nom d'Allaah a été mentionné, alors qu'Il vous a détaillé (*faṣṣala*) ce qu'Il vous a interdit (*ḥarrama*) — sauf ce à quoi vous êtes contraints (*ḍṭurirtum*) ? Beaucoup égarent certes par leurs passions (*ahwāʾ*), sans savoir — ton Rabb connaît certes mieux les transgresseurs (*al-muʿtadīn*)."
+   trad="Et qu'avez-vous à ne pas manger de ce sur quoi le nom d'Allaah a été mentionné, alors qu'Il vous a détaillé (*faṣṣala*) ce qu'Il vous a interdit (*ḥarrama*) — sauf ce à quoi vous êtes contraints (*ḍṭurirtum*) ? Beaucoup égarent certes par leurs passions (*ahwāʾ*), sans assise (*bi-ghayri ʿilm*) — ton Rabb connaît certes mieux les transgresseurs (*al-muʿtadīn*)."
 %}
 
 <div class="notes-lexicales">
@@ -332,6 +332,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yuḍillūna bi-ahwāʾihim</span></dt>
 <dd>*ahwāʾ*, pluriel de *hawā* : le penchant, la passion qui incline sans fondement de savoir (voir S5:77, Bloc VIII de la Sourate 5). *Al-muʿtadīn* : même terme qu'en S2:190 et S5:87 (Bloc IX de la Sourate 5).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

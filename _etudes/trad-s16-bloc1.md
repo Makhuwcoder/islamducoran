@@ -519,7 +519,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:24–25"
    ar="وَإِذَا قِيلَ لَهُمْ مَاذَا أَنْزَلَ رَبُّكُمْ ۙ قَالُوا أَسَاطِيرُ الْأَوَّلِينَ ۝ لِيَحْمِلُوا أَوْزَارَهُمْ كَامِلَةً يَوْمَ الْقِيَامَةِ ۙ وَمِنْ أَوْزَارِ الَّذِينَ يُضِلُّونَهُمْ بِغَيْرِ عِلْمٍ ۗ أَلَا سَاءَ مَا يَزِرُونَ"
    trl="Wa-idhā qīla lahum mādhā anzala rabbukum — qālū asāṭīru l-awwalīn · Li-yaḥmilū awzārahum kāmilatan yawma l-qiyāmati — wa-min awzāri lladhīna yuḍillūnahum bi-ghayri ʿilmin — alā sāʾa mā yazirūn"
-   trad="Et quand on leur dit : « Qu'a fait descendre votre Rabb ? », ils disent : « Des légendes des anciens (asāṭīr al-awwalīn). » [Cela,] pour qu'ils portent leurs fardeaux (awzār) entiers (kāmila) au Jour de la Résurrection (yawm al-qiyāma), et une part des fardeaux de ceux qu'ils égarent (yuḍillūnahum) sans savoir (bi-ghayri ʿilm) — combien est mauvais ce qu'ils portent comme charge (yazirūn) !"
+   trad="Et quand on leur dit : « Qu'a fait descendre votre Rabb ? », ils disent : « Des légendes des anciens (asāṭīr al-awwalīn). » [Cela,] pour qu'ils portent leurs fardeaux (awzār) entiers (kāmila) au Jour de la Résurrection (yawm al-qiyāma), et une part des fardeaux de ceux qu'ils égarent (yuḍillūnahum) sans assise (bi-ghayri ʿilm) — combien est mauvais ce qu'ils portent comme charge (yazirūn) !"
 %}
 
 <div class="notes-lexicales">
@@ -540,6 +540,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">awzārahum / yazirūn</span></dt>
 <dd>racine *w-z-r* — Ibn Fāris : le poids, la charge portée, d'où le fardeau de la faute.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

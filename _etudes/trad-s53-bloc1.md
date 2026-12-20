@@ -599,7 +599,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.53:28"
    ar="وَمَا لَهُمْ بِهِ مِنْ عِلْمٍ ۖ إِنْ يَتَّبِعُونَ إِلَّا الظَّنَّ ۖ وَإِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا"
    trl="Wa-mā lahum bihi min ʿilmin — in yattabiʿūna illā ẕ-ẕanna — wa-inna ẕ-ẕanna lā yughnī mina l-ḥaqqi shayʾan"
-   trad="Ils n'en ont aucun savoir ; ils ne suivent que la conjecture ; et la conjecture ne sert en rien face au ḥaqq (le vrai)."
+   trad="Ils n'en ont aucune assise (*ʿilm*) ; ils ne suivent que la conjecture ; et la conjecture ne sert en rien face au ḥaqq (le vrai)."
 %}
 
 <div class="notes-lexicales">
@@ -608,6 +608,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">aẕ-ẕann … al-ḥaqq</span></dt>
 <dd>reprise exacte de « *aẕ-ẕann* » (S53:23, ce Bloc) — troisième occurrence de la racine dans ce seul Bloc, insistance structurelle sur l'absence de tout fondement à ces appellations. *Al-ḥaqq* : le vrai, le fondé, opposé terme à terme à la conjecture.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

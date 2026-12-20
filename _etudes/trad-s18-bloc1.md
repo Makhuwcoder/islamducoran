@@ -112,7 +112,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.18:4–5"
    ar="وَيُنْذِرَ الَّذِينَ قَالُوا اتَّخَذَ اللَّهُ وَلَدًا ۝ مَا لَهُمْ بِهِ مِنْ عِلْمٍ وَلَا لِآبَائِهِمْ ۚ كَبُرَتْ كَلِمَةً تَخْرُجُ مِنْ أَفْوَاهِهِمْ ۚ إِنْ يَقُولُونَ إِلَّا كَذِبًا"
    trl="Wa-yundhira lladhīna qālū ttakhadha llāhu waladā — mā lahum bihi min ʿilmin wa-lā li-ābāʾihim kaburat kalimatan takhruju min afwāhihim in yaqūlūna illā kadhibā"
-   trad="Et pour avertir ceux qui ont dit : « Allaah a pris un enfant (walad) » — ils n'en ont aucune connaissance (ʿilm), ni leurs pères (ābāʾ) avant eux. Combien est énorme, comme parole (kalima), ce qui sort de leurs bouches (afwāhihim) ! Ils ne disent rien d'autre qu'un mensonge (kadhib)."
+   trad="Et pour avertir ceux qui ont dit : « Allaah a pris un enfant (walad) » — ils n'en ont aucune assise (*ʿilm*), ni leurs pères (ābāʾ) avant eux. Combien est énorme, comme parole (kalima), ce qui sort de leurs bouches (afwāhihim) ! Ils ne disent rien d'autre qu'un mensonge (kadhib)."
 %}
 
 <div class="notes-lexicales">
@@ -129,6 +129,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">kadhibā</span></dt>
 <dd>racine *k-dh-b* : le mensonge, ce qui ne correspond pas au réel. <strong>Dit</strong> : le texte ne se contente pas de nier la connaissance de cette prétention — il la qualifie directement de mensonge.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

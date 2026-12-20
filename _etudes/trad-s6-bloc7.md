@@ -172,7 +172,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:140"
    ar="قَدْ خَسِرَ الَّذِينَ قَتَلُوا أَوْلَادَهُمْ سَفَهًا بِغَيْرِ عِلْمٍ وَحَرَّمُوا مَا رَزَقَهُمُ اللَّهُ افْتِرَاءً عَلَى اللَّهِ ۚ قَدْ ضَلُّوا وَمَا كَانُوا مُهْتَدِينَ"
    trl="Qad khasira lladhīna qatalū awlādahum safahan bi-ghayri ʿilmin wa-ḥarramū mā razaqahumu llāhu iftirāʾan ʿalā llāhi qad ḍallū wa-mā kānū muhtadīn"
-   trad="Ils sont certes perdants (*khasira*), ceux qui ont tué leurs enfants par légèreté d'esprit (*safahan*), sans savoir — et qui ont interdit ce qu'Allaah leur a attribué comme subsistance (*razaqahumu*), invention contre Allaah. Ils se sont certes égarés, et n'étaient pas bien-guidés."
+   trad="Ils sont certes perdants (*khasira*), ceux qui ont tué leurs enfants par légèreté d'esprit (*safahan*), sans assise (*bi-ghayri ʿilm*) — et qui ont interdit ce qu'Allaah leur a attribué comme subsistance (*razaqahumu*), invention contre Allaah. Ils se sont certes égarés, et n'étaient pas bien-guidés."
 %}
 
 <div class="notes-lexicales">
@@ -185,6 +185,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">safahan</span></dt>
 <dd>racine *s-f-h* : légèreté d'esprit, faiblesse de jugement, absence de retenue rationnelle — non l'ignorance simple (*jahl*), mais un défaut de discernement. <strong>Note de cohérence interne au Bloc</strong> : ce verset ferme la première section en nommant explicitement, comme cause de l'infanticide, la *safah* « sans savoir » — reliant ainsi les cinq versets d'ouverture (S6:136–140) sous un même diagnostic : des pratiques fondées sur la prétention (*zaʿm*) et l'absence de savoir (*bi-ghayri ʿilm*), non sur ce qu'Allaah a réellement prescrit.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -282,7 +286,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:144"
    ar="وَمِنَ الْإِبِلِ اثْنَيْنِ وَمِنَ الْبَقَرِ اثْنَيْنِ ۗ قُلْ آلذَّكَرَيْنِ حَرَّمَ أَمِ الْأُنْثَيَيْنِ أَمَّا اشْتَمَلَتْ عَلَيْهِ أَرْحَامُ الْأُنْثَيَيْنِ ۖ أَمْ كُنْتُمْ شُهَدَاءَ إِذْ وَصَّاكُمُ اللَّهُ بِهَٰذَا ۚ فَمَنْ أَظْلَمُ مِمَّنِ افْتَرَىٰ عَلَى اللَّهِ كَذِبًا لِيُضِلَّ النَّاسَ بِغَيْرِ عِلْمٍ ۗ إِنَّ اللَّهَ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ"
    trl="Wa-mina l-ibili thnayni wa-mina l-baqari thnayni qul ā-dh-dhakarayni ḥarrama ami l-unthayayni amma shtamalat ʿalayhi arḥāmu l-unthayayni am kuntum shuhadāʾa idh waṣṣākumu llāhu bihādhā fa-man aẓlamu mimmani ftarā ʿalā llāhi kadhiban li-yuḍilla n-nāsa bi-ghayri ʿilmin inna llāha lā yahdi l-qawma ẓ-ẓālimīn"
-   trad="Et du chameau (*ibil*), deux ; et du bœuf (*baqar*), deux. Dis : « Est-ce les deux mâles qu'Il a interdits, ou les deux femelles, ou ce que renferment les matrices des deux femelles ? Ou étiez-vous témoins (*shuhadāʾ*) quand Allaah vous a enjoint (*waṣṣākumu*) cela ? » Qui est plus injuste que celui qui invente (*iftarā*) un mensonge contre Allaah, pour égarer les humains sans savoir ? Allaah ne guide certes pas le peuple des injustes (*aẓ-ẓālimīn*)."
+   trad="Et du chameau (*ibil*), deux ; et du bœuf (*baqar*), deux. Dis : « Est-ce les deux mâles qu'Il a interdits, ou les deux femelles, ou ce que renferment les matrices des deux femelles ? Ou étiez-vous témoins (*shuhadāʾ*) quand Allaah vous a enjoint (*waṣṣākumu*) cela ? » Qui est plus injuste que celui qui invente (*iftarā*) un mensonge contre Allaah, pour égarer les humains sans assise (*bi-ghayri ʿilm*) ? Allaah ne guide certes pas le peuple des injustes (*aẓ-ẓālimīn*)."
 %}
 
 <div class="notes-lexicales">
@@ -295,6 +299,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-man aẓlamu mimmani ftarā ʿalā llāhi kadhiban</span></dt>
 <dd>même formule qu'en S6:21 (Bloc II, même sourate : « *wa-man aẓlamu mimmani ftarā ʿalā llāhi kadhiban aw kadhdhaba bi-āyātihi* »), reprise ici à l'identique pour clore le défi des huit couples.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

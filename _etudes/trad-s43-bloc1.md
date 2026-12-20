@@ -358,7 +358,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.43:20"
    ar="وَقَالُوا لَوْ شَاءَ الرَّحْمَٰنُ مَا عَبَدْنَاهُمْ ۗ مَا لَهُمْ بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَخْرُصُونَ"
    trl="Wa qālū law shāʾa r-raḥmānu mā ʿabadnāhum. Mā lahum bidhālika min ʿilmin in hum illā yakhruṣūn."
-   trad="Et ils ont dit : « Si ar-Raḥmān avait voulu, nous ne les aurions pas adorés. » Ils n'ont, de cela, aucun savoir (ʿilm) : ils ne font que conjecturer sans fondement (yakhruṣūn)."
+   trad="Et ils ont dit : « Si ar-Raḥmān avait voulu, nous ne les aurions pas adorés. » Ils n'ont, de cela, aucune assise (*ʿilm*) : ils ne font que conjecturer sans fondement (yakhruṣūn)."
 %}
 
 <div class="notes-lexicales">
@@ -367,6 +367,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="yakhrusun-s43-20">
 <dt><span class="lex-trl">in hum illā yakhruṣūn</span></dt>
 <dd>racine *kh-r-ṣ* — Ibn Fāris : estimer, deviner à vue sans mesure exacte, comme on estime le rendement d'une récolte sans la peser. Première occurrence développée. Voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

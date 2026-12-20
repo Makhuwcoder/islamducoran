@@ -315,7 +315,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:100"
    ar="وَجَعَلُوا لِلَّهِ شُرَكَاءَ الْجِنَّ وَخَلَقَهُمْ ۖ وَخَرَقُوا لَهُ بَنِينَ وَبَنَاتٍ بِغَيْرِ عِلْمٍ ۚ سُبْحَانَهُ وَتَعَالَىٰ عَمَّا يَصِفُونَ"
    trl="Wa-jaʿalū li-llāhi shurakāʾa l-jinna wa-khalaqahum wa-kharaqū lahu banīna wa-banātin bi-ghayri ʿilmin subḥānahu wa-taʿālā ʿammā yaṣifūn"
-   trad="Et ils ont fait des jinn des associés (*shurakāʾ*) pour Allaah, alors que c'est Lui qui les a créés — et ils Lui ont forgé (*kharaqū*) des fils et des filles sans aucun savoir. Gloire à Lui (*subḥānahu*) — Ce qui transcende (*taʿālā*) ce qu'ils décrivent."
+   trad="Et ils ont fait des jinn des associés (*shurakāʾ*) pour Allaah, alors que c'est Lui qui les a créés — et ils Lui ont forgé (*kharaqū*) des fils et des filles sans assise (*bi-ghayri ʿilm*). Gloire à Lui (*subḥānahu*) — Ce qui transcende (*taʿālā*) ce qu'ils décrivent."
 %}
 
 <div class="notes-lexicales">
@@ -332,6 +332,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">taʿālā ʿammā yaṣifūn</span></dt>
 <dd>voir l'avertissement de méthode ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -524,7 +528,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:108"
    ar="وَلَا تَسُبُّوا الَّذِينَ يَدْعُونَ مِنْ دُونِ اللَّهِ فَيَسُبُّوا اللَّهَ عَدْوًا بِغَيْرِ عِلْمٍ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِمْ مَرْجِعُهُمْ فَيُنَبِّئُهُمْ بِمَا كَانُوا يَعْمَلُونَ"
    trl="Wa-lā tasubbū lladhīna yadʿūna min dūni llāhi fa-yasubbu llāha ʿadwan bi-ghayri ʿilmin kadhālika zayyannā li-kulli ummatin ʿamalahum thumma ilā rabbihim marjiʿuhum fa-yunabbiʾuhum bi-mā kānū yaʿmalūn"
-   trad="Et n'insultez pas (*lā tasubbū*) ceux qu'ils invoquent en dehors d'Allaah, de peur qu'ils n'insultent Allaah par hostilité (*ʿadwan*), sans aucun savoir. Ainsi avons-Nous rendu belle (*zayyannā*), pour chaque communauté (*umma*), son œuvre — puis c'est vers leur *Rabb* qu'est leur retour, et Il les informera de ce qu'ils faisaient."
+   trad="Et n'insultez pas (*lā tasubbū*) ceux qu'ils invoquent en dehors d'Allaah, de peur qu'ils n'insultent Allaah par hostilité (*ʿadwan*), sans assise (*bi-ghayri ʿilm*). Ainsi avons-Nous rendu belle (*zayyannā*), pour chaque communauté (*umma*), son œuvre — puis c'est vers leur *Rabb* qu'est leur retour, et Il les informera de ce qu'ils faisaient."
 %}
 
 <div class="notes-lexicales">
@@ -537,6 +541,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">zayyannā li-kulli ummatin ʿamalahum</span></dt>
 <dd>même racine *z-y-n* qu'en S2:212 (où l'agent de la parure reste non nommé) et S6:43 (Bloc II, même sourate, où le *shayṭān* est nommément désigné). <strong>Non-dit</strong> : ce verset-ci, comme S2:212, ne nomme pas l'agent de cette mise en beauté — il n'est pas assimilé d'office au cas de S6:43, où le texte nomme explicitement le *shayṭān*, ces deux emplois restant distincts dans ce que chacun affirme ou tait.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ghayri ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

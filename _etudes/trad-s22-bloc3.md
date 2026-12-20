@@ -451,7 +451,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:71"
    ar="وَيَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا وَمَا لَيْسَ لَهُمْ بِهِ عِلْمٌ ۗ وَمَا لِلظَّالِمِينَ مِنْ نَصِيرٍ"
    trl="Wa-yaʿbudūna min dūni llāhi mā lam yunazzil bihi sulṭānan wa-mā laysa lahum bihi ʿilmun wa-mā li-ẓ-ẓālimīna min naṣīr"
-   trad="Et ils adorent, en dehors d'Allaah, ce pour quoi Il n'a fait descendre aucune autorité (*sulṭān*), et ce dont ils n'ont aucune science — et il n'y a, pour les *ẓālimūn*, nul secours (*naṣīr*)."
+   trad="Et ils adorent, en dehors d'Allaah, ce pour quoi Il n'a fait descendre aucune autorité (*sulṭān*), et ce sur quoi ils n'ont aucune assise (*ʿilm*) — et il n'y a, pour les *ẓālimūn*, nul secours (*naṣīr*)."
 %}
 
 <div class="notes-lexicales">
@@ -464,6 +464,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">mā laysa lahum bihi ʿilmun</span></dt>
 <dd>formule proche de S17:36 : « *wa-lā taqfu mā laysa laka bihi ʿilmun* ».</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

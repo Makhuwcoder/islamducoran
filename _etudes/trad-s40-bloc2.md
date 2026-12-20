@@ -115,7 +115,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:41-42"
    ar="۞ وَيَا قَوْمِ مَا لِي أَدْعُوكُمْ إِلَى النَّجَاةِ وَتَدْعُونَنِي إِلَى النَّارِ تَدْعُونَنِي لِأَكْفُرَ بِاللَّهِ وَأُشْرِكَ بِهِ مَا لَيْسَ لِي بِهِ عِلْمٌ وَأَنَا أَدْعُوكُمْ إِلَى الْعَزِيزِ الْغَفَّارِ"
    trl="Wa-yā qawmi mā lī adʿūkum ila n-najāti wa-tadʿūnanī ila n-nāri — tadʿūnanī li-akfura billāhi wa-ushrika bihi mā laysa lī bihi ʿilmun wa-anā adʿūkum ila l-ʿazīzi l-ghaffār"
-   trad="« Et ô mon peuple, qu'ai-je à vous appeler (adʿūkum) vers le salut (an-najāt), tandis que vous m'appelez (tadʿūnanī) vers le Feu ? Vous m'appelez à rejeter Allaah (li-akfura billāh), et à Lui associer ce dont je n'ai aucune science — tandis que moi, je vous appelle vers al-ʿAzīz, al-Ghaffār. »"
+   trad="« Et ô mon peuple, qu'ai-je à vous appeler (adʿūkum) vers le salut (an-najāt), tandis que vous m'appelez (tadʿūnanī) vers le Feu ? Vous m'appelez à rejeter Allaah (li-akfura billāh), et à Lui associer ce sur quoi je n'ai aucune assise (*ʿilm*) — tandis que moi, je vous appelle vers al-ʿAzīz, al-Ghaffār. »"
 %}
 
 <div class="notes-lexicales">
@@ -132,6 +132,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="aziz-ghaffar-s40-42">
 <dt><span class="lex-trl">al-ʿazīzi l-ghaffār</span></dt>
 <dd>précédent exact (S38:66 : *al-ʿAzīz al-Ghaffār*, où la nuance de morphologie entre *Ghaffār* — forme intensive répétée — et *Ghafūr* — forme simple, plus fréquente — a déjà été signalée sans être tranchée). Ce Bloc ne rouvre pas cette nuance, déjà posée.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

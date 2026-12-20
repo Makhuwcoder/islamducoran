@@ -114,7 +114,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.31:6"
    ar="وَمِنَ النَّاسِ مَنْ يَشْتَرِي لَهْوَ الْحَدِيثِ لِيُضِلَّ عَنْ سَبِيلِ اللَّهِ بِغَيْرِ عِلْمٍ وَيَتَّخِذَهَا هُزُوًا ۚ أُولَٰئِكَ لَهُمْ عَذَابٌ مُهِينٌ"
    trl="Wa-mina n-nāsi man yashtarī lahwa l-ḥadīthi li-yuḑilla ʿan sabīli llāhi bi-ghayri ʿilmin wa-yattakhidhahā huzuwan ulāʾika lahum ʿadhābun muhīn"
-   trad="Et parmi les gens, il en est qui achètent (yashtarī) le discours de pur divertissement (lahwa l-ḥadīth), pour égarer, sans aucun ʿilm, du chemin d'Allaah, et pour le prendre en dérision (huzuwan) — ceux-là ont un châtiment humiliant (muhīn)."
+   trad="Et parmi les gens, il en est qui achètent (yashtarī) le discours de pur divertissement (lahwa l-ḥadīth), pour égarer, sans assise (*ʿilm*), du chemin d'Allaah, et pour le prendre en dérision (huzuwan) — ceux-là ont un châtiment humiliant (muhīn)."
 %}
 
 <div class="notes-lexicales">
@@ -127,6 +127,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="lahw-hadith-s31">
 <dt><span class="lex-trl">lahwa l-ḥadīth</span></dt>
 <dd>voir l'encadré de méthode ci-dessus. *Lahw*, racine *l-h-w* : ce qui occupe et détourne sans portée durable. *Ḥadīth*, racine *ḥ-d-th* : la parole, le discours, le récit — au sens générique du mot dans la langue, et non le *ḥadīth* prophétique au sens technique que ce terme prendra par ailleurs dans l'usage postérieur.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -351,7 +355,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.31:15"
    ar="وَإِنْ جَاهَدَاكَ عَلَىٰ أَنْ تُشْرِكَ بِي مَا لَيْسَ لَكَ بِهِ عِلْمٌ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا ۖ وَاتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَيَّ ۚ ثُمَّ إِلَيَّ مَرْجِعُكُمْ فَأُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُونَ"
    trl="Wa-in jāhadāka ʿalā an tushrika bī mā laysa laka bihi ʿilmun fa-lā tuṭiʿhumā wa-ṣāḥibhumā fi d-dunyā maʿrūfan wa-ttabiʿ sabīla man anāba ilayya thumma ilayya marjiʿukum fa-unabbiʾukum bi-mā kuntum taʿmalūn"
-   trad="Et s'ils s'évertuent contre toi (jāhadāka) pour que tu M'associes (tushrika bī) ce dont tu n'as aucun ʿilm — ne leur obéis pas, mais accompagne-les (ṣāḥibhumā), dans la vie d'ici-bas, de façon convenable (maʿrūfan), et suis le chemin de celui qui s'est tourné vers Moi (anāba ilayya) — puis c'est vers Moi qu'est votre retour (marjiʿukum), et Je vous informerai alors de ce que vous faisiez."
+   trad="Et s'ils s'évertuent contre toi (jāhadāka) pour que tu M'associes (tushrika bī) ce sur quoi tu n'as aucune assise (*ʿilm*) — ne leur obéis pas, mais accompagne-les (ṣāḥibhumā), dans la vie d'ici-bas, de façon convenable (maʿrūfan), et suis le chemin de celui qui s'est tourné vers Moi (anāba ilayya) — puis c'est vers Moi qu'est votre retour (marjiʿukum), et Je vous informerai alors de ce que vous faisiez."
 %}
 
 <div class="notes-lexicales">
@@ -372,6 +376,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ilayya marjiʿukum fa-unabbiʾukum bi-mā kuntum taʿmalūn</span></dt>
 <dd>**Précédent quasi identique** déjà établi (S29:8 : « *ilayya marjiʿukum fa-unabbiʾukum bimā kuntum taʿmalūn* ») — reprise mot pour mot de la même clôture.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -479,7 +487,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.31:20"
    ar="أَلَمْ تَرَوْا أَنَّ اللَّهَ سَخَّرَ لَكُمْ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَأَسْبَغَ عَلَيْكُمْ نِعَمَهُ ظَاهِرَةً وَبَاطِنَةً ۗ وَمِنَ النَّاسِ مَنْ يُجَادِلُ فِي اللَّهِ بِغَيْرِ عِلْمٍ وَلَا هُدًى وَلَا كِتَابٍ مُنِيرٍ"
    trl="A-lam tarawu anna llāha sakhkhara lakum mā fi s-samāwāti wa-mā fi l-arḑi wa-asbagha ʿalaykum niʿamahu ẕāhiratan wa-bāṭinatan wa-mina n-nāsi man yujādilu fī llāhi bi-ghayri ʿilmin wa-lā hudan wa-lā kitābin munīr"
-   trad="Ne voyez-vous pas qu'Allaah vous a assujetti (sakhkhara) ce qui est dans les cieux et ce qui est sur la terre, et qu'Il a répandu (asbagha) sur vous Ses bienfaits (niʿam), apparents (ẕāhira) et cachés (bāṭina) ? Et parmi les gens, il en est qui disputent (yujādilu) au sujet d'Allaah sans ʿilm, sans hudā, et sans Kitāb éclairant (munīr)."
+   trad="Ne voyez-vous pas qu'Allaah vous a assujetti (sakhkhara) ce qui est dans les cieux et ce qui est sur la terre, et qu'Il a répandu (asbagha) sur vous Ses bienfaits (niʿam), apparents (ẕāhira) et cachés (bāṭina) ? Et parmi les gens, il en est qui disputent (yujādilu) au sujet d'Allaah sans assise (*ʿilm*), sans hudā, et sans Kitāb éclairant (munīr)."
 %}
 
 <div class="notes-lexicales">
@@ -500,6 +508,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yujādilu fī llāhi bi-ghayri ʿilmin wa-lā hudan wa-lā kitābin munīr</span></dt>
 <dd>racine *j-d-l* : disputer, argumenter avec insistance. **Dit** : ce verset qualifie négativement cette dispute par l'absence conjointe de trois fondements — le *ʿilm*, le *hudā*, le Kitāb éclairant —, sans qu'aucun des trois seuls ne suffise, pris isolément, à légitimer ce qui est avancé.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
