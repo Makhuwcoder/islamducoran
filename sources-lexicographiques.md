@@ -11,7 +11,7 @@ permalink: /sources-lexicographiques/
   <div class="page-body">
     <div class="content-block">
       <h2>Sources lexicographiques</h2>
-      <p>Le corpus de référence lexicographique de ce site est exclusivement constitué de trois ouvrages fondamentaux de la lexicographie arabe classique. Ces sources constituent les références de langue — elles n'ont aucune autorité sur le sens du texte coranique lui-même.</p>
+      <p>Le corpus de référence lexicographique de ce site est constitué de trois ouvrages fondamentaux de la lexicographie arabe classique, auxquels s'ajoute, pour la langue d'arrivée, le dictionnaire de l'Académie française. Ces sources constituent les références de langue — elles n'ont aucune autorité sur le sens du texte coranique lui-même.</p>
 
       <div class="callout callout-warning">
         <div class="callout-label">Avertissement méthodologique</div>
@@ -23,16 +23,25 @@ permalink: /sources-lexicographiques/
           <div style="font-family:'Amiri',serif; font-size:1.8rem; color:var(--or); direction:rtl; text-align:right; margin-bottom:0.5rem;">كِتَابُ الْعَيْن</div>
           <h4>Al-Farāhīdī</h4>
           <p><em>Kitāb al-ʿAyn</em> (IIe H) — Le premier dictionnaire de la langue arabe. Classement par articulation phonétique. Base phonético-sémantique incontournable.</p>
+          <p style="margin-top:0.8rem; font-size:0.9rem;"><a href="https://ablibrary.net" target="_blank" rel="noopener">Consulter Kitāb al-ʿAyn sur ablibrary.net →</a></p>
         </div>
         <div class="pillar-card">
           <div style="font-family:'Amiri',serif; font-size:1.8rem; color:var(--or); direction:rtl; text-align:right; margin-bottom:0.5rem;">مَقَايِيسُ اللُّغَة</div>
           <h4>Ibn Fāris</h4>
           <p><em>Maqāyīs al-Lugha</em> (IVe H) — Organisation par racines triconsonantiques avec identification du sens primitif (al-aṣl). Instrument de précision sémantique.</p>
+          <p style="margin-top:0.8rem; font-size:0.9rem;"><a href="https://ablibrary.net" target="_blank" rel="noopener">Consulter Maqāyīs al-Lugha sur ablibrary.net →</a></p>
         </div>
         <div class="pillar-card">
           <div style="font-family:'Amiri',serif; font-size:1.8rem; color:var(--or); direction:rtl; text-align:right; margin-bottom:0.5rem;">لِسَانُ الْعَرَب</div>
           <h4>Ibn Manẓūr</h4>
           <p><em>Lisān al-ʿArab</em> (VIIe H) — Encyclopédie lexicale arabe, la plus complète. Synthèse de tous les dictionnaires antérieurs avec exemples d'usage dans la poésie classique.</p>
+          <p style="margin-top:0.8rem; font-size:0.9rem;"><a href="https://ablibrary.net" target="_blank" rel="noopener">Consulter Lisān al-ʿArab sur ablibrary.net →</a></p>
+        </div>
+        <div class="pillar-card">
+          <div style="font-family:'Cinzel',serif; font-size:1.2rem; color:var(--or); margin-bottom:0.8rem; padding-top:0.4rem;">Dictionnaire de l'Académie française</div>
+          <h4>Académie française</h4>
+          <p><em>Dictionnaire de l'Académie française</em> (9ᵉ édition) — Référence pour le sens précis des mots de la langue française, utilisée pour le choix des termes de la traduction.</p>
+          <p style="margin-top:0.8rem; font-size:0.9rem;"><a href="https://www.dictionnaire-academie.fr/" target="_blank" rel="noopener">Consulter le Dictionnaire de l'Académie française →</a></p>
         </div>
       </div>
 
@@ -44,6 +53,7 @@ permalink: /sources-lexicographiques/
         <li>Consultation de Ibn Fāris pour le sens primitif (al-aṣl) de la racine</li>
         <li>Consultation de Ibn Manẓūr pour les usages attestés dans la poésie et la prose classiques</li>
         <li>Vérification de la cohérence avec le contexte intra-coranique</li>
+        <li>Choix du terme français : vérification du sens du mot retenu dans le Dictionnaire de l'Académie française</li>
       </ol>
 
       <div class="callout callout-dit">
