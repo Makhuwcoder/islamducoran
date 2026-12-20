@@ -32,7 +32,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.27:52 | Leurs maisons laissées vides — un signe |
 | S.27:53 | Les muʾminūn sauvés |
 | S.27:54 | Lūṭ — la fāḥisha commise à visage découvert |
-| S.27:55 | Le désir tourné vers les hommes — « un peuple ignorant » |
+| S.27:55 | Le désir tourné vers les hommes — « un peuple qui manque de discernement » |
 | S.27:56 | « Expulsez la famille de Lūṭ » |
 | S.27:57 | Le sauvetage, sauf l'épouse |
 | S.27:58 | La pluie funeste |
@@ -278,13 +278,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.27:55 · Le désir tourné vers les hommes — « un peuple ignorant »
+### S.27:55 · Le désir tourné vers les hommes — « un peuple qui manque de discernement »
 
 {% include verset.html
    ref="S.27:55"
    ar="أَئِنَّكُمْ لَتَأْتُونَ الرِّجَالَ شَهْوَةً مِنْ دُونِ النِّسَاءِ ۚ بَلْ أَنْتُمْ قَوْمٌ تَجْهَلُونَ"
    trl="A-innakum la-taʾtūna r-rijāla shahwatan min dūni n-nisāʾi bal antum qawmun tajhalūn"
-   trad="« Allez-vous donc, par désir (shahwatan), aux hommes, en dehors des femmes ? Vous êtes plutôt un peuple qui ignore (tajhalūn). »"
+   trad="« Allez-vous donc, par désir (shahwatan), aux hommes, en dehors des femmes ? Vous êtes plutôt un peuple qui manque de discernement (tajhalūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -296,7 +296,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">qawmun tajhalūn</span></dt>
-<dd>racine *j-h-l* : l'ignorance, l'absence de la connaissance requise pour agir avec discernement — première occurrence développée sous cette forme précise. **Point de transparence** : le verset parallèle (S7:81) qualifiait ce même peuple de « *qawmun musrifūn* » (un peuple qui commet l'excès) ; ici, le texte retient une qualification distincte — l'ignorance, non l'excès. Ce Bloc rapporte les deux qualifications telles que le texte les pose à chaque endroit, sans les fondre en une seule ni en écarter une au profit de l'autre.</dd>
+<dd>racine *j-h-l* : le manque de discernement — et non un manque d'information. **Dit** : au verset précédent (S27:54), le même peuple est décrit comme agissant « alors que vous voyez (*wa-antum tubṣirūn*) » ; la perception est donc présente, et c'est le discernement, la mesure sous l'emprise du désir (*shahwatan*), qui fait défaut. Le *Maqāyīs al-Lugha* (Ibn Fāris) rattache *j-h-l* au contraire du *ʿilm* et, pour une seconde famille, à la légèreté et à l'agitation (*al-khiffa*). → <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>. **Point de transparence** : le verset parallèle (S7:81) qualifiait ce même peuple de « *qawmun musrifūn* » (un peuple qui commet l'excès) ; ici, le texte retient une qualification distincte — l'ignorance, non l'excès. Ce Bloc rapporte les deux qualifications telles que le texte les pose à chaque endroit, sans les fondre en une seule ni en écarter une au profit de l'autre.</dd>
 </div>
 </dl>
 </div>
