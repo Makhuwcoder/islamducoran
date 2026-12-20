@@ -543,7 +543,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ḥamiyyata ḥamiyyata l-jāhiliyyati</span></dt>
-<dd>voir l'encadré ci-dessus.</dd>
+<dd>voir l'encadré ci-dessus. *Jāhiliyya* est conservé en translittération : il qualifie ici un emportement (*ḥamiyya*), c'est-à-dire une conduite, non un état de non-possession d'information. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">anzala llāhu sakīnatahu</span></dt>

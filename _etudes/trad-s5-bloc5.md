@@ -384,7 +384,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-jāhiliyya</span></dt>
-<dd>racine *j-h-l* : Ibn Fāris (*Maqāyīs*) — l'ignorance, l'état de ne pas savoir, opposé à *ʿilm*. Voir la note de méthode ci-dessus sur la portée exacte du terme dans ce verset.</dd>
+<dd>racine *j-h-l* : Ibn Fāris (*Maqāyīs*) — le contraire du *ʿilm* (ce qui permet de distinguer) et, dans la seconde famille de la racine, la légèreté, l'agitation. *Jāhiliyya* est conservé en translittération : il qualifie ici une manière de juger (*ḥukm*), non un état de non-possession d'information, et aucun mot français unique ne le rend. Voir la note de méthode ci-dessus sur la portée du terme dans ce verset. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-qawmin yūqinūn</span></dt>

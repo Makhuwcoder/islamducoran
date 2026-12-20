@@ -627,7 +627,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.33:72"
    ar="إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَنْ يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنْسَانُ ۖ إِنَّهُ كَانَ ظَلُومًا جَهُولًا"
    trl="Innā ʿaraḑnā l-amānata ʿala s-samāwāti wa-l-arḑi wa-l-jibāli fa-abayna an yaḥmilnahā wa-ashfaqna minhā wa-ḥamalahā l-insānu innahu kāna ẕalūman jahūlā"
-   trad="Nous avons certes présenté (ʿaraḑnā) al-Amāna (la charge de confiance) aux cieux, à la terre et aux montagnes — ils ont refusé de la porter (fa-abayna an yaḥmilnahā), et en ont été saisis d'appréhension (ashfaqna minhā). Et l'humain (al-insān) l'a portée (ḥamalahā) : il s'est montré, en cela, profondément injuste envers lui-même (ẕalūman) et profondément inconscient (jahūlā)."
+   trad="Nous avons certes présenté (ʿaraḑnā) al-Amāna (la charge de confiance) aux cieux, à la terre et aux montagnes — ils ont refusé de la porter (fa-abayna an yaḥmilnahā), et en ont été saisis d'appréhension (ashfaqna minhā). Et l'humain (al-insān) l'a portée (ḥamalahā) : il s'est montré, en cela, profondément injuste envers lui-même (ẕalūman) et profondément dépourvu de discernement (jahūlā)."
 %}
 
 <div class="notes-lexicales">
@@ -643,7 +643,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="zalum-jahul-s33">
 <dt><span class="lex-trl">ẕalūman jahūlā</span></dt>
-<dd>deux formes intensives (*fuʿūl*), de même patron que *Ghafūr* ou *Shakūr* déjà rencontrés, mais appliquées ici à l'humain. *Ẕalūm*, racine *ẕ-l-m* (le déséquilibre, le fait de placer une chose hors de sa juste place, extensivement établie) : d'une injustice portée à son comble. *Jahūl*, racine *j-h-l* : d'une méconnaissance portée à son comble — non la bêtise, mais l'ignorance de la portée exacte de ce qui est entrepris. <strong>Non-dit</strong> : ce seul verset ne précise pas l'objet exact de ce *ẕulm* — envers soi-même, envers la charge elle-même, ou les deux conjointement ; ce Bloc rapporte le terme sans trancher cette précision que le texte ne fournit pas.</dd>
+<dd>deux formes intensives (*fuʿūl*), de même patron que *Ghafūr* ou *Shakūr* déjà rencontrés, mais appliquées ici à l'humain. *Ẕalūm*, racine *ẕ-l-m* (le déséquilibre, le fait de placer une chose hors de sa juste place, extensivement établie) : d'une injustice portée à son comble. *Jahūl*, racine *j-h-l* : d'un manque de discernement porté à son comble — non la bêtise ni un manque d'information, mais le défaut de mesure de la portée exacte de ce qui est entrepris. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>. <strong>Non-dit</strong> : ce seul verset ne précise pas l'objet exact de ce *ẕulm* — envers soi-même, envers la charge elle-même, ou les deux conjointement ; ce Bloc rapporte le terme sans trancher cette précision que le texte ne fournit pas.</dd>
 </div>
 </dl>
 </div>

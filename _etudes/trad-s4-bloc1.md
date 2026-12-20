@@ -516,7 +516,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:17"
    ar="إِنَّمَا التَّوْبَةُ عَلَى اللَّهِ لِلَّذِينَ يَعْمَلُونَ السُّوءَ بِجَهَالَةٍ ثُمَّ يَتُوبُونَ مِن قَرِيبٍ فَأُولَٰئِكَ يَتُوبُ اللَّهُ عَلَيْهِمْ ۗ وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا"
    trl="Innamā t-tawbatu ʿalā llāhi li-lladhīna yaʿmalūna s-sūʾa bi-jahālatin thumma yatūbūna min qarībin fa-ulāʾika yatūbu llāhu ʿalayhim — wa-kāna llāhu ʿalīman ḥakīmā"
-   trad="Le retour [accueilli] ne revient qu'à Allaah, pour ceux qui commettent le mal par *jahāla* puis reviennent (*[yatūbūn](#taba)*) sans délai (*min qarīb*) — ceux-là, Allaah accueille leur retour. Allaah est *ʿAlīm*, *Ḥakīm*."
+   trad="Le retour [accueilli] ne revient qu'à Allaah, pour ceux qui commettent le mal sans discernement (*bi-jahāla*) puis reviennent (*[yatūbūn](#taba)*) sans délai (*min qarīb*) — ceux-là, Allaah accueille leur retour. Allaah est *ʿAlīm*, *Ḥakīm*."
 %}
 
 {% include verset.html
@@ -531,7 +531,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jahāla</span></dt>
-<dd>racine <em>j-h-l</em> : l'état de méconnaissance ou d'inconscience du poids de l'acte au moment où il est commis — non nécessairement une ignorance factuelle de l'interdit lui-même.</dd>
+<dd>racine <em>j-h-l</em> : rendu par « sans discernement » plutôt que par « ignorance » — l'état de manque de discernement, de mesure du poids de l'acte au moment où il est commis, non nécessairement une ignorance factuelle de l'interdit lui-même. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">min qarīb</span></dt>

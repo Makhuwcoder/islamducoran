@@ -136,7 +136,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.25:63"
    ar="وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا"
    trl="Wa-ʿibādu r-Raḥmāni lladhīna yamshūna ʿalā l-arḍi hawnan wa-idhā khāṭabahumu l-jāhilūna qālū salāmā"
-   trad="Et les ʿibād d'ar-Raḥmān sont ceux qui marchent sur la terre d'un pas mesuré (hawnan), et qui, lorsque les jāhilūn les interpellent, répondent : « Salām (paix) ! »"
+   trad="Et les ʿibād d'ar-Raḥmān sont ceux qui marchent sur la terre d'un pas mesuré (hawnan), et qui, lorsque ceux qui manquent de discernement (jāhilūn) les interpellent, répondent : « Salām (paix) ! »"
 %}
 
 <div class="notes-lexicales">
@@ -148,7 +148,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="jahilun-s25b4">
 <dt><span class="lex-trl">al-jāhilūna</span></dt>
-<dd>racine *j-h-l* : l'opposé de *ʿilm* (le savoir), mais aussi, chez les lexicographes classiques, l'opposé de *ḥilm* (la retenue posée) — non la seule absence d'information, mais une rudesse impulsive dans la parole ou l'action. Première occurrence développée de cette racine.</dd>
+<dd>racine *j-h-l*, rendue ici par « ceux qui manquent de discernement » : l'opposé de *ʿilm* (ce qui permet de distinguer), mais aussi, chez les lexicographes classiques, l'opposé de *ḥilm* (la retenue posée) — non la seule absence d'information, mais une rudesse impulsive dans la parole ou l'action. Première occurrence développée de cette racine. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 <div class="lex-entree" id="qalu-salaman-s25b4">
 <dt><span class="lex-trl">qālū salāmā</span></dt>

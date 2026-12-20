@@ -276,13 +276,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## La question de Yūsuf — « savez-vous ce que vous avez fait ? » · S12:89
 
-### S.12:89 · « Vous étiez ignorants »
+### S.12:89 · « Vous étiez sans discernement »
 
 {% include verset.html
    ref="S.12:89"
    ar="قَالَ هَلْ عَلِمْتُمْ مَا فَعَلْتُمْ بِيُوسُفَ وَأَخِيهِ إِذْ أَنْتُمْ جَاهِلُونَ"
    trl="Qāla hal ʿalimtum mā faʿaltum bi-yūsufa wa-akhīhi idh antum jāhilūn"
-   trad="Il dit : « Savez-vous ce que vous avez fait à Yūsuf et à son frère, alors que vous étiez ignorants (*jāhilūn*) ? »"
+   trad="Il dit : « Savez-vous ce que vous avez fait à Yūsuf et à son frère, alors que vous étiez sans discernement (*jāhilūn*) ? »"
 %}
 
 <div class="notes-lexicales">
@@ -290,7 +290,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">idh antum jāhilūn</span></dt>
-<dd>même terme qu'en S12:33 — **Non-dit** : le texte ne précise pas si cette « ignorance » désigne leur jeunesse au moment des faits, leur aveuglement passager sous l'effet de la jalousie, ou l'ignorance de la portée réelle de leur acte — Yūsuf nomme la qualification sans en développer le contenu exact.</dd>
+<dd>même terme qu'en S12:33, rendu par « sans discernement ». **Non-dit** : le texte ne précise pas si ce manque de discernement désigne leur jeunesse au moment des faits, leur aveuglement passager sous l'effet de la jalousie, ou le défaut de mesure de la portée réelle de leur acte — Yūsuf nomme la qualification sans en développer le contenu exact. Les frères savaient ce qu'ils avaient fait : le verbe *ʿalimtum* de la question porte donc moins sur l'information que sur la mesure de la portée de l'acte (voir l'étude). <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

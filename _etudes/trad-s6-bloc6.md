@@ -111,7 +111,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:111"
    ar="۞ وَلَوْ أَنَّنَا نَزَّلْنَا إِلَيْهِمُ الْمَلَائِكَةَ وَكَلَّمَهُمُ الْمَوْتَىٰ وَحَشَرْنَا عَلَيْهِمْ كُلَّ شَيْءٍ قُبُلًا مَا كَانُوا لِيُؤْمِنُوا إِلَّا أَنْ يَشَاءَ اللَّهُ وَلَٰكِنَّ أَكْثَرَهُمْ يَجْهَلُونَ"
    trl="Wa-law annanā nazzalnā ilayhimu l-malāʾikata wa-kallamahumu l-mawtā wa-ḥasharnā ʿalayhim kulla shayʾin qubulan mā kānū li-yuʾminū illā an yashāʾa llāhu wa-lākinna aktharahum yajhalūn"
-   trad="Et même si Nous avions fait descendre vers eux les *malāʾika*, si les morts leur avaient parlé, et si Nous avions rassemblé devant eux toute chose face à face (*qubulan*), ils n'auraient pas cru — sauf si Allaah l'avait voulu. Mais la plupart d'entre eux ignorent."
+   trad="Et même si Nous avions fait descendre vers eux les *malāʾika*, si les morts leur avaient parlé, et si Nous avions rassemblé devant eux toute chose face à face (*qubulan*), ils n'auraient pas cru — sauf si Allaah l'avait voulu. Mais la plupart d'entre eux manquent de discernement (*yajhalūn*)."
 %}
 
 <div class="notes-lexicales">
@@ -128,6 +128,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">illā an yashāʾa llāh</span></dt>
 <dd>même structure conditionnelle contrefactuelle qu'en S6:35/39/107 (Blocs II et V, même sourate) sur la *mashīʾa* d'Allaah rattachée à la guidance ou à l'égarement. Voir l'avertissement de méthode en tête de ce Bloc : ce verset pousse cette même affirmation à son cas le plus extrême — même des preuves matérielles jugées irréfutables par l'imagination humaine n'emporteraient pas la foi sans cette *mashīʾa*. On s'en tient à ce que le texte pose, sans trancher au-delà.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">yajhalūn</span></dt>
+<dd>racine *j-h-l* : rendu par « manquent de discernement » plutôt que « ignorent ». **Dit** : le verset suppose tout ce qui pourrait informer (les *malāʾika* descendus, les morts qui parlent, toute chose rassemblée face à eux) et conclut pourtant par *yajhalūn* : le défaut n'est donc pas un manque d'information. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

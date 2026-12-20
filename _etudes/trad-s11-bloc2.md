@@ -149,7 +149,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:29"
    ar="وَيَا قَوْمِ لَا أَسْأَلُكُمْ عَلَيْهِ مَالًا ۖ إِنْ أَجْرِيَ إِلَّا عَلَى اللَّهِ ۚ وَمَا أَنَا بِطَارِدِ الَّذِينَ آمَنُوا ۚ إِنَّهُمْ مُلَاقُو رَبِّهِمْ وَلَٰكِنِّي أَرَاكُمْ قَوْمًا تَجْهَلُونَ"
    trl="Wa-yā qawmi lā asʾalukum ʿalayhi mālan in ajriya illā ʿalā llāhi wa-mā anā bi-ṭāridi lladhīna āmanū innahum mulāqū rabbihim wa-lākinnī arākum qawman tajhalūn"
-   trad="« Et, ô mon peuple, je ne vous demande pour cela aucun bien (māl) — mon salaire (ajr) n'incombe qu'à Allaah. Et je ne suis pas de ceux qui repoussent (bi-ṭāridi) ceux qui ont cru : ils sont ceux qui vont à la rencontre de leur Rabb (mulāqū rabbihim) — mais je vous vois, vous, un peuple qui s'installe dans l'ignorance (tajhalūn). »"
+   trad="« Et, ô mon peuple, je ne vous demande pour cela aucun bien (māl) — mon salaire (ajr) n'incombe qu'à Allaah. Et je ne suis pas de ceux qui repoussent (bi-ṭāridi) ceux qui ont cru : ils sont ceux qui vont à la rencontre de leur Rabb (mulāqū rabbihim) — mais je vous vois, vous, un peuple qui manque de discernement (tajhalūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -169,7 +169,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tajhalūn</span></dt>
-<dd>racine *j-h-l*, l'ignorance — ici non l'absence de savoir, mais une disposition (« vous êtes un peuple qui... ») : une ignorance entretenue, non un simple manque d'information.</dd>
+<dd>racine *j-h-l*, rendu par « un peuple qui manque de discernement » — ici non l'absence de savoir, mais une disposition (« vous êtes un peuple qui... ») : un manque de discernement entretenu, non un simple manque d'information. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -606,7 +606,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:46"
    ar="قَالَ يَا نُوحُ إِنَّهُ لَيْسَ مِنْ أَهْلِكَ ۖ إِنَّهُ عَمَلٌ غَيْرُ صَالِحٍ ۖ فَلَا تَسْأَلْنِ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۖ إِنِّي أَعِظُكَ أَنْ تَكُونَ مِنَ الْجَاهِلِينَ"
    trl="Qāla yā nūḥu innahu laysa min ahlika innahu ʿamalun ghayru ṣāliḥin fa-lā tasʾalni mā laysa laka bihi ʿilmun innī aʿiẕuka an takūna mina l-jāhilīn"
-   trad="Il dit : « Ô Nūḥ, il n'est pas de ta famille (ahlika) — c'est une œuvre non droite (ʿamalun ghayru ṣāliḥ). Ne Me demande donc pas ce dont tu n'as pas connaissance (ʿilm) — Je t'exhorte (aʿiẕuka) à ne pas être du nombre des ignorants (al-jāhilīn). »"
+   trad="Il dit : « Ô Nūḥ, il n'est pas de ta famille (ahlika) — c'est une œuvre non droite (ʿamalun ghayru ṣāliḥ). Ne Me demande donc pas ce dont tu n'as pas connaissance (ʿilm) — Je t'exhorte (aʿiẕuka) à ne pas être du nombre de ceux qui manquent de discernement (al-jāhilīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -619,6 +619,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">aʿiẕuka</span></dt>
 <dd>racine *w-ʿ-ẕ* : exhorter, avertir avec insistance en vue du bien.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">al-jāhilīn</span></dt>
+<dd>racine *j-h-l* : rendu par « ceux qui manquent de discernement » plutôt que « ignorants ». **Dit** : l'avertissement s'adresse à Nūḥ, un *nabī* ; au verset suivant, il place lui-même son manquement sous le mot *ʿilm* (« ce dont je n'ai pas connaissance »). Le texte ne le décrit pas comme manquant d'information : il s'agit d'agir ou de demander sans assise. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

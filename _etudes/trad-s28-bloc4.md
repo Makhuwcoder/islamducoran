@@ -120,13 +120,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.28:55 · Se détourner de la parole vaine, ne pas rechercher les ignorants
+### S.28:55 · Se détourner de la parole vaine, ne pas rechercher ceux qui manquent de discernement
 
 {% include verset.html
    ref="S.28:55"
    ar="وَإِذَا سَمِعُوا اللَّغْوَ أَعْرَضُوا عَنْهُ وَقَالُوا لَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ سَلَامٌ عَلَيْكُمْ لَا نَبْتَغِي الْجَاهِلِينَ"
    trl="Wa-idhā samiʿū l-laghwa aʿraḍū ʿanhu wa-qālū lanā aʿmālunā wa-lakum aʿmālukum salāmun ʿalaykum lā nabtaghī l-jāhilīn"
-   trad="Et quand ils entendent la parole vaine (al-laghw), ils s'en détournent (aʿraḍū ʿanhu), et disent : « À nous nos actes, à vous vos actes ; paix sur vous (salāmun ʿalaykum) ; nous ne recherchons pas [la compagnie] des ignorants (al-jāhilīn). »"
+   trad="Et quand ils entendent la parole vaine (al-laghw), ils s'en détournent (aʿraḍū ʿanhu), et disent : « À nous nos actes, à vous vos actes ; paix sur vous (salāmun ʿalaykum) ; nous ne recherchons pas [la compagnie] de ceux qui manquent de discernement (al-jāhilīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -142,7 +142,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="jahilin-s28">
 <dt><span class="lex-trl">lā nabtaghī l-jāhilīn</span></dt>
-<dd>*ibtaghā*, racine *b-gh-y* (chercher, rechercher activement), déjà rencontrée (*ibtighāʾa wajhi rabbihim*, S13:22). *Al-jāhilīn*, racine *j-h-l* : ceux qui agissent par ignorance ou par emportement irréfléchi, déjà rencontrée (*bi-jahālatin*, S6:54). **Dit** : ce groupe refuse de rechercher la compagnie ou la querelle de ceux qui agiraient ainsi — sans que le texte ne précise la forme concrète de ce refus.</dd>
+<dd>*ibtaghā*, racine *b-gh-y* (chercher, rechercher activement), déjà rencontrée (*ibtighāʾa wajhi rabbihim*, S13:22). *Al-jāhilīn*, racine *j-h-l* : ceux qui manquent de discernement ou agissent par emportement irréfléchi, déjà rencontrée (*bi-jahālatin*, S6:54). **Dit** : ce groupe refuse de rechercher la compagnie ou la querelle de ceux qui agiraient ainsi — sans que le texte ne précise la forme concrète de ce refus. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -319,6 +319,10 @@ methode: "Dit / Non-dit / Inférence"
 <dt><span class="lex-trl">ahla l-bayti … yuṭahhirakum</span></dt>
 <dd>voir l'encadré ci-dessus pour le point de méthode. *Ṭahāra*, racine *ṭ-h-r*, déjà rencontrée (*mā zakā … yuzakkī*, racine distincte, S24:21, pour la purification morale ; voir aussi l'étude dédiée <a href="/etudes/zakat/">La simplicité de la Zakāt</a>) : ici, la construction emphatique *yuṭahhirakum taṭhīrā* (verbe + nom d'action de même racine) insiste sur le caractère total de cette purification.</dd>
 </div>
+<div class="lex-entree">
+<dt><span class="lex-trl">al-jāhiliyyati l-ūlā</span></dt>
+<dd>racine *j-h-l* : *jāhiliyya* est conservé en translittération. Dans ses quatre emplois (S3:154, S5:50, S33:33, S48:26), il qualifie une manière de conjecturer, de juger, de se montrer ou de s'emporter : un terme de conduite et de jugement, non un état de non-possession d'information ; aucun mot français unique ne le rend. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
 </dl></div>
 
 ---

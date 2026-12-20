@@ -452,7 +452,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:199"
    ar="خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ وَأَعْرِضْ عَنِ الْجَاهِلِينَ"
    trl="Khudhi l-ʿafwa wa-ʾmur bi-l-ʿurfi wa-aʿriḍ ʿani l-jāhilīn"
-   trad="Prends ce qui est aisément donné (*al-ʿafw*), ordonne ce qui est reconnu comme convenable (*al-ʿurf*), et détourne-toi des *jāhilūn* (les ignorants)."
+   trad="Prends ce qui est aisément donné (*al-ʿafw*), ordonne ce qui est reconnu comme convenable (*al-ʿurf*), et détourne-toi de ceux qui manquent de discernement (*jāhilūn*)."
 %}
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
@@ -467,7 +467,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-jāhilīn</span></dt>
-<dd>racine *j-h-l* (l'ignorance, le manque de maîtrise de soi).</dd>
+<dd>racine *j-h-l* : rendu par « ceux qui manquent de discernement » (et de maîtrise de soi) ; le nabī est invité à s'en détourner (*aʿriḍ*), non à les instruire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

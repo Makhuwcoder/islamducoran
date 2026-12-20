@@ -263,7 +263,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:138"
    ar="وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ فَأَتَوْا عَلَىٰ قَوْمٍ يَعْكُفُونَ عَلَىٰ أَصْنَامٍ لَهُمْ ۚ قَالُوا يَا مُوسَى اجْعَلْ لَنَا إِلَٰهًا كَمَا لَهُمْ آلِهَةٌ ۚ قَالَ إِنَّكُمْ قَوْمٌ تَجْهَلُونَ"
    trl="Wa-jāwaznā bi-banī isrāʾīla l-baḥra fa-ataw ʿalā qawmin yaʿkufūna ʿalā aṣnāmin lahum qālū yā mūsa jʿal lanā ilāhan kamā lahum ālihatun qāla innakum qawmun tajhalūn"
-   trad="Et Nous avons fait franchir (*jāwaznā*) la mer aux Banū Isrāʾīl. Ils passèrent alors auprès d'un peuple attaché (*yaʿkufūna*) à des idoles (*aṣnām*) qui étaient les leurs. Ils dirent : « Ô Mūsā, fais-nous un *ilāh* comme ils ont des *ālihah* [objets de culte]. » Il dit : « Vous êtes certes un peuple ignorant (*tajhalūn*). »"
+   trad="Et Nous avons fait franchir (*jāwaznā*) la mer aux Banū Isrāʾīl. Ils passèrent alors auprès d'un peuple attaché (*yaʿkufūna*) à des idoles (*aṣnām*) qui étaient les leurs. Ils dirent : « Ô Mūsā, fais-nous un *ilāh* comme ils ont des *ālihah* [objets de culte]. » Il dit : « Vous êtes certes un peuple qui manque de discernement (*tajhalūn*). »"
 %}
 
 <div class="notes-lexicales">
@@ -276,6 +276,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ijʿal lanā ilāhan kamā lahum ālihatun</span></dt>
 <dd>*ilāh*/*ālihah* : conservé en translittération lorsqu'il désigne un objet de culte distinct d'Allaah (voir *lā ilāha illā huwa*, S6:102 et S6:106, Bloc V de la Sourate 6). <strong>Dit</strong> : cette demande, venant d'un peuple qui vient d'être sauvé par Allaah (S7:137, ce Bloc), est immédiatement rejetée par Mūsā comme relevant de l'ignorance (*jahl*), sans que le texte ne développe ici davantage les motifs de cette demande.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">qawmun tajhalūn</span></dt>
+<dd>racine *j-h-l* : rendu par « un peuple qui manque de discernement » plutôt que « ignorant ». **Dit** : ceux à qui Mūsā s'adresse viennent de franchir la mer (*jāwaznā*) ; le texte ne leur reproche pas un manque d'information, il qualifie leur demande (*ijʿal lanā ilāhan*). <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

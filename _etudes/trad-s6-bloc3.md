@@ -282,7 +282,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:54"
    ar="وَإِذَا جَاءَكَ الَّذِينَ يُؤْمِنُونَ بِآيَاتِنَا فَقُلْ سَلَامٌ عَلَيْكُمْ ۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ الرَّحْمَةَ ۖ أَنَّهُ مَنْ عَمِلَ مِنْكُمْ سُوءًا بِجَهَالَةٍ ثُمَّ تَابَ مِنْ بَعْدِهِ وَأَصْلَحَ فَأَنَّهُ غَفُورٌ رَحِيمٌ"
    trl="Wa-idhā jāʾaka lladhīna yuʾminūna bi-āyātinā fa-qul salāmun ʿalaykum kataba rabbukum ʿalā nafsihi r-raḥmata annahu man ʿamila minkum sūʾan bi-jahālatin thumma tāba min baʿdihi wa-aṣlaḥa fa-annahu ghafūrun raḥīm"
-   trad="Et lorsque viennent à toi ceux qui croient en Nos *āyāt*, dis : « Paix sur vous ! » Votre *Rabb* a inscrit sur Lui-même la *raḥma* — quiconque parmi vous a commis un mal par ignorance (*jahāla*), puis s'est repenti (*tāba*) après cela et s'est réformé (*aṣlaḥa*), alors Il est *Ghafūr*, *Raḥīm*."
+   trad="Et lorsque viennent à toi ceux qui croient en Nos *āyāt*, dis : « Paix sur vous ! » Votre *Rabb* a inscrit sur Lui-même la *raḥma* — quiconque parmi vous a commis un mal sans discernement (*bi-jahāla*), puis s'est repenti (*tāba*) après cela et s'est réformé (*aṣlaḥa*), alors Il est *Ghafūr*, *Raḥīm*."
 %}
 
 <div class="notes-lexicales">
@@ -294,7 +294,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-jahālatin</span></dt>
-<dd>même racine *j-h-l* que *al-jāhilīn* (S6:35, Bloc II, même sourate). <strong>Dit</strong> : le pardon promis ici est explicitement conditionné à un mal commis par *jahāla* (ignorance ou emportement irréfléchi), suivi d'un repentir et d'une réforme effective — non une absolution inconditionnelle.</dd>
+<dd>même racine *j-h-l* que *al-jāhilīn* (S6:35, Bloc II, même sourate). <strong>Dit</strong> : le pardon promis ici est explicitement conditionné à un mal commis par *jahāla* (manque de discernement ou emportement irréfléchi), suivi d'un repentir et d'une réforme effective — non une absolution inconditionnelle. Rendu par « sans discernement » plutôt que « par ignorance » : <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

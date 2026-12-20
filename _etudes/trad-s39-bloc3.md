@@ -30,7 +30,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.39:60 | Visages noircis de ceux qui ont mystifié Allaah — séjour pour les *mutakabbirīn* |
 | S.39:61 | Allaah sauve les *muttaqīn* par leur réussite — nul mal ne les touche |
 | S.39:62–63 | *Khāliq* de toute chose, *Wakīl* sur toute chose — les clés des cieux et de la terre — les *khāsirūn* |
-| S.39:64 | « M'ordonnez-vous d'adorer un autre qu'Allaah, ô ignorants ? » |
+| S.39:64 | « M'ordonnez-vous d'adorer un autre qu'Allaah, ô vous qui manquez de discernement ? » |
 | S.39:65–66 | Révélé à toi et à ceux d'avant toi : si tu associais, ton œuvre s'effondrerait |
 | S.39:67 | Crux majeur, prudence maximale — la juste mesure d'Allaah, la terre et les cieux, *qabḑa* et *Yamīn* |
 | S.39:68 | Le soufflement dans le *Ṣūr* — tous foudroyés sauf qui Allaah veut — second soufflement |
@@ -289,13 +289,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## Refus de toute injonction d'adorer un autre qu'Allaah — avertissement contre le *shirk* · S39:64–66
 
-### S.39:64 · « M'ordonnez-vous d'adorer un autre qu'Allaah, ô ignorants ? »
+### S.39:64 · « M'ordonnez-vous d'adorer un autre qu'Allaah, ô vous qui manquez de discernement ? »
 
 {% include verset.html
    ref="S.39:64"
    ar="قُلْ أَفَغَيْرَ اللَّهِ تَأْمُرُونِّي أَعْبُدُ أَيُّهَا الْجَاهِلُونَ"
    trl="Qul a-fa-ghayra llāhi taʾmurūnnī aʿbudu ayyuhā l-jāhilūn"
-   trad="Dis : « M'ordonnez-vous donc d'adorer un autre qu'Allaah (ghayra llāh), ô vous les ignorants (al-jāhilūn) ? »"
+   trad="Dis : « M'ordonnez-vous donc d'adorer un autre qu'Allaah (ghayra llāh), ô vous qui manquez de discernement (al-jāhilūn) ? »"
 %}
 
 <div class="notes-lexicales">
@@ -303,7 +303,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="jahilun-s39-64">
 <dt><span class="lex-trl">ayyuhā l-jāhilūn</span></dt>
-<dd>racine <em>j-h-l</em> : l'ignorance, l'absence de savoir juste — distincte de *kufr* (le rejet délibéré). <strong>Dit, clôture du mouvement</strong> : l'interpellation vise ici spécifiquement ceux qui formulent une telle injonction, non l'ensemble de ceux qui ne croient pas.</dd>
+<dd>racine <em>j-h-l</em> : le manque de discernement, non un manque d'information — distinct de *kufr* (le rejet délibéré). <strong>Dit, clôture du mouvement</strong> : l'interpellation vise ici spécifiquement ceux qui formulent une telle injonction, non l'ensemble de ceux qui ne croient pas. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

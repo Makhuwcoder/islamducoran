@@ -88,7 +88,7 @@ Consultés : *conscience*, *inconscience*, *inconscient*, *discernement* (9ᵉ �
 **Ce que cette entrée change à l'analyse (honnêteté).**
 
 - **[Lexical]** Elle **confirme** le rapprochement *ʿilm* / *ʿalam* (repère, montagne) dans la même racine.
-- **[Lexical]** Elle **glose *ʿalima bi-* par *shaʿara bi-*** (« avoir conscience de ») et *aʿlama* par *ashʿara*. C'est, en un sens, un appui à l'intuition de Makhuw (*ʿilm* proche de « conscience, perception »). **[Inférence]** Mais cela **affaiblit l'argument du §7 (S2:12-13)** selon lequel le Coran distinguerait nettement *shuʿūr* et *ʿilm* : pour al-Khalīl, dans la construction *ʿalima bi-shayʾ*, les deux verbes sont proches. Le Coran emploie pourtant les deux, côte à côte, dans le même schéma ; la distinction relevée en S2:12-13 reste un fait de texte, mais **elle ne peut plus être présentée comme une preuve que *ʿilm* ≠ conscience**.
+- **[Lexical]** Elle **glose *ʿalima bi-* par *shaʿara bi-*** (« avoir conscience de ») et *aʿlama* par *ashʿara*. C'est, en un sens, un appui à l'intuition de départ (*ʿilm* proche de « conscience, perception »). **[Inférence]** Mais cela **affaiblit l'argument du §7 (S2:12-13)** selon lequel le Coran distinguerait nettement *shuʿūr* et *ʿilm* : pour al-Khalīl, dans la construction *ʿalima bi-shayʾ*, les deux verbes sont proches. Le Coran emploie pourtant les deux, côte à côte, dans le même schéma ; la distinction relevée en S2:12-13 reste un fait de texte, mais **elle ne peut plus être présentée comme une preuve que *ʿilm* ≠ conscience**.
 
 ### 2.4 *Lisān al-ʿArab*, *Tāj al-ʿArūs*, et ce qui reste non relu
 
@@ -513,7 +513,7 @@ Voir S49:6 et S2:273 au §5. **[Honnêteté]** Dans ces deux versets, une lectur
 
 ### 8.4 Le sens français de « conscience » (contre H5)
 
-**[Lexical]** (§2.2) En français, « conscience » est lui-même une **forme de connaissance** (*conscientia*, « connaissance en commun/intérieure ») : « prendre conscience » = « acquérir une claire connaissance ». L'opposition que Makhuw veut porter (**quantité de connaissance / état de lucidité**) n'est pas donnée par le mot « conscience » ; elle est mieux portée par **« discernement »** (distinguer, faculté de juger sainement) qui recoupe la règle d'Ibn Fāris. **[Lexical]** « Inconscient », lui, est piégé : sens 1 et 2 d'« inconscience » (pas de conscience / perte de conscience) seraient des contresens. **[Inférence]** Le mot « conscience » fonctionne donc comme **intuition de direction**, non comme traduction.
+**[Lexical]** (§2.2) En français, « conscience » est lui-même une **forme de connaissance** (*conscientia*, « connaissance en commun/intérieure ») : « prendre conscience » = « acquérir une claire connaissance ». L'opposition que la thèse veut porter (**quantité de connaissance / état de lucidité**) n'est pas donnée par le mot « conscience » ; elle est mieux portée par **« discernement »** (distinguer, faculté de juger sainement) qui recoupe la règle d'Ibn Fāris. **[Lexical]** « Inconscient », lui, est piégé : sens 1 et 2 d'« inconscience » (pas de conscience / perte de conscience) seraient des contresens. **[Inférence]** Le mot « conscience » fonctionne donc comme **intuition de direction**, non comme traduction.
 
 ### 8.5 Un autre voisin lexical : shuʿūr
 
@@ -548,7 +548,7 @@ Voir S2:12-13 au §7. **[Dit]** Le Coran a un verbe de la **conscience de ce qui
 
 ## 10. Propositions de rendu en français
 
-**Principe de la méthode du Projet** : traduire le sens visé dans la structure du français ; si aucun mot unique ne convient, un groupe de mots + note lexicale ; sinon, translittération + note. Les propositions ci-dessous sont **provisoires**, à valider par Makhuw, et **n'ont pas été confrontées** aux rendus des sourates déjà publiées (voir §11).
+**Principe de la méthode du Projet** : traduire le sens visé dans la structure du français ; si aucun mot unique ne convient, un groupe de mots + note lexicale ; sinon, translittération + note. Les propositions ci-dessous sont **provisoires**, à valider, et **n'ont pas été confrontées** aux rendus des sourates déjà publiées (voir §11).
 
 | Forme | Emploi | Rendu proposé (provisoire) | Limites / à trancher |
 |---|---|---|---|

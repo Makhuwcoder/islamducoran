@@ -135,7 +135,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.49:6"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ"
    trl="Yā ayyuhā lladhīna āmanū in jāʾakum fāsiqun bi-nabaʾin fa-tabayyanū an tuṣībū qawman bi-jahālatin fa-tuṣbiḥū ʿalā mā faʿaltum nādimīn."
-   trad="Ô vous qui avez cru, si un fāsiq vous apporte une nouvelle (nabaʾ), vérifiez-la (fa-tabayyanū) — de peur que vous n'atteigniez un peuple par ignorance (jahāla), et que vous ne deveniez, de ce que vous aurez fait, affligés de regret (nādimīn)."
+   trad="Ô vous qui avez cru, si un fāsiq vous apporte une nouvelle (nabaʾ), vérifiez-la (fa-tabayyanū) — de peur que vous n'atteigniez un peuple en agissant sans discernement (bi-jahāla), et que vous ne deveniez, de ce que vous aurez fait, affligés de regret (nādimīn)."
 %}
 
 <div class="notes-lexicales">
@@ -151,7 +151,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-jahālatin</span></dt>
-<dd>racine *j-h-l* : même racine que *al-jāhiliyya* (S48:26, Bloc unique) — **point de vigilance signalé, non fusionné** : ici le mot désigne l'ignorance factuelle d'une situation précise (ne pas savoir ce qui s'est réellement passé), non la disposition de cœur orgueilleuse et butée déjà identifiée pour *al-jāhiliyya* — deux emplois distincts d'une même racine.</dd>
+<dd>racine *j-h-l* : même racine que *al-jāhiliyya* (S48:26, Bloc unique) — **point de vigilance signalé, non fusionné** : ici le mot est rendu par « sans discernement ». C'est l'un des deux versets (avec S2:273) où le contexte indique un manque d'information factuelle ; mais ce que le verset prescrit n'est pas de « s'informer plus » : c'est de mettre en évidence (*fa-tabayyanū*), c'est-à-dire de distinguer ce qui est de ce qui paraît. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

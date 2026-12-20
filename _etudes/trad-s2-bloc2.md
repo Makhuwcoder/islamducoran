@@ -538,7 +538,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:67"
    ar="وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تَذْبَحُوا بَقَرَةً ۖ قَالُوا أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ"
    trl="*Wa-idh qāla Mūsā li-qawmihi inna llāha yaʾmurukum an tadhbaḥū baqaratan · qālū a-tattakhidhunā huzuwan · qāla aʿūdhu bi-llāhi an akūna mina l-jāhilīn*"
-   trad="Et quand Mūsā dit à son peuple : « Allaah vous ordonne d'égorger une vache. » — Ils dirent : « Nous prends-tu en moquerie ? » — Il dit : « Je cherche refuge en Allaah pour ne pas être du nombre des *jāhilīn*. »"
+   trad="Et quand Mūsā dit à son peuple : « Allaah vous ordonne d'égorger une vache. » — Ils dirent : « Nous prends-tu en moquerie ? » — Il dit : « Je cherche refuge en Allaah pour ne pas être du nombre de ceux qui manquent de discernement (*jāhilīn*). »"
 %}
 
 {% include verset.html
@@ -574,7 +574,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">jāhilīn</span></dt>
-<dd>racine *j-h-l* : ce qui s'oppose au *ʿilm* (savoir) et, de façon plus large, l'agir sans discernement ni retenue. Non traduit par « ignorants » : le mot ne dit pas simplement l'absence d'information, mais une conduite dépourvue de discernement. Mūsā demande refuge contre le fait d'être de ceux qui agissent ainsi, en prêtant à Allaah un ordre qu'Il n'aurait pas donné.</dd>
+<dd>racine *j-h-l* : rendu par « ceux qui manquent de discernement » et non par « ignorants ». Ibn Fāris (*Maqāyīs*) donne à la racine deux sens : le contraire du *ʿilm* (ce qui permet de distinguer) et la légèreté, l'agitation. Le mot ne dit donc pas simplement l'absence d'information, mais une conduite dépourvue de discernement et de retenue. Mūsā demande refuge contre le fait d'être de ceux qui agissent ainsi, en prêtant à Allaah un ordre qu'Il n'aurait pas donné. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿawān</span></dt>

@@ -399,7 +399,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.46:21-23"
    ar="۞ وَاذْكُرْ أَخَا عَادٍ إِذْ أَنْذَرَ قَوْمَهُ بِالْأَحْقَافِ وَقَدْ خَلَتِ النُّذُرُ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ أَلَّا تَعْبُدُوا إِلَّا اللَّهَ إِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ عَظِيمٍ ۝ قَالُوا أَجِئْتَنَا لِتَأْفِكَنَا عَنْ آلِهَتِنَا فَأْتِنَا بِمَا تَعِدُنَا إِنْ كُنْتَ مِنَ الصَّادِقِينَ ۝ قَالَ إِنَّمَا الْعِلْمُ عِنْدَ اللَّهِ وَأُبَلِّغُكُمْ مَا أُرْسِلْتُ بِهِ وَلَٰكِنِّي أَرَاكُمْ قَوْمًا تَجْهَلُونَ"
    trl="Wa-dhkur akhā ʿādin idh andhara qawmahu bi-l-aḥqāfi wa-qad khalati n-nudhuru min bayni yadayhi wa-min khalfihi allā taʿbudū illā llāha innī akhāfu ʿalaykum ʿadhāba yawmin ʿaẕīm. Qālū ajiʾtanā li-taʾfikanā ʿan ālihatinā fa-ʾtinā bimā taʿidunā in kunta mina ṣ-ṣādiqīn. Qāla innamā l-ʿilmu ʿinda llāhi wa-uballighukum mā ursiltu bihi wa-lākinnī arākum qawman tajhalūn."
-   trad="Et rappelle le frère de ʿĀd, quand il avertit (andhara) son peuple bi-l-aḥqāf — alors que des avertisseurs (nudhur) avaient déjà passé, avant lui comme après lui [ou : devant lui comme derrière lui] — [disant] : « Ne servez qu'Allaah ! Je crains pour vous le châtiment d'un jour immense. » Ils dirent : « Es-tu venu à nous pour nous détourner (li-taʾfikanā) de nos dieux (ālihatinā) ? Apporte-nous donc ce dont tu nous menaces, si tu es du nombre des véridiques ! » Il dit : « Le savoir (al-ʿilm) n'est qu'auprès (ʿinda) d'Allaah — je ne fais que vous transmettre (uballighukum) ce avec quoi j'ai été envoyé, mais je vous vois, vous, un peuple qui s'enferme dans l'ignorance (tajhalūn). »"
+   trad="Et rappelle le frère de ʿĀd, quand il avertit (andhara) son peuple bi-l-aḥqāf — alors que des avertisseurs (nudhur) avaient déjà passé, avant lui comme après lui [ou : devant lui comme derrière lui] — [disant] : « Ne servez qu'Allaah ! Je crains pour vous le châtiment d'un jour immense. » Ils dirent : « Es-tu venu à nous pour nous détourner (li-taʾfikanā) de nos dieux (ālihatinā) ? Apporte-nous donc ce dont tu nous menaces, si tu es du nombre des véridiques ! » Il dit : « Le savoir (al-ʿilm) n'est qu'auprès (ʿinda) d'Allaah — je ne fais que vous transmettre (uballighukum) ce avec quoi j'ai été envoyé, mais je vous vois, vous, un peuple qui manque de discernement (tajhalūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -420,6 +420,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">innamā l-ʿilmu ʿinda llāhi</span></dt>
 <dd>*ʿinda* conservé selon la méthode constante retenue. **Dit** : la réponse de Hūd porte uniquement sur le moment du châtiment annoncé (information qu'il ne détient pas), non sur la réalité de ce châtiment lui-même, qu'il continue d'affirmer par ailleurs.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">tajhalūn</span></dt>
+<dd>racine *j-h-l* : rendu par « un peuple qui manque de discernement » plutôt que « qui s'enferme dans l'ignorance ». **Dit** : la phrase suit « je ne fais que vous transmettre (*uballighukum*) ce avec quoi j'ai été envoyé » : le reproche porte sur leur disposition (*qawman tajhalūn*), non sur une information qui leur serait refusée. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

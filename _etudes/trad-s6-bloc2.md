@@ -445,7 +445,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:35"
    ar="وَإِنْ كَانَ كَبُرَ عَلَيْكَ إِعْرَاضُهُمْ فَإِنِ اسْتَطَعْتَ أَنْ تَبْتَغِيَ نَفَقًا فِي الْأَرْضِ أَوْ سُلَّمًا فِي السَّمَاءِ فَتَأْتِيَهُمْ بِآيَةٍ ۚ وَلَوْ شَاءَ اللَّهُ لَجَمَعَهُمْ عَلَى الْهُدَىٰ ۚ فَلَا تَكُونَنَّ مِنَ الْجَاهِلِينَ"
    trl="Wa-in kāna kabura ʿalayka iʿrāḍuhum fa-ini staṭaʿta an tabtaghiya nafaqan fi l-arḍi aw sullaman fi s-samāʾi fa-taʾtiyahum bi-āyatin wa-law shāʾa llāhu la-jamaʿahum ʿalā l-hudā fa-lā takūnanna mina l-jāhilīn"
-   trad="Et si leur détournement (*iʿrāḍ*) t'est pénible, alors, si tu en as la capacité, cherche un tunnel (*nafaq*) dans la terre ou une échelle (*sullam*) vers le ciel pour leur apporter un signe [cela ne changerait rien] — car si Allaah avait voulu, Il les aurait certainement réunis sur la guidance (*hudā*). Ne sois donc surtout pas parmi les *jāhilīn* (ceux qui ignorent)."
+   trad="Et si leur détournement (*iʿrāḍ*) t'est pénible, alors, si tu en as la capacité, cherche un tunnel (*nafaq*) dans la terre ou une échelle (*sullam*) vers le ciel pour leur apporter un signe [cela ne changerait rien] — car si Allaah avait voulu, Il les aurait certainement réunis sur la guidance (*hudā*). Ne sois donc surtout pas parmi les *jāhilīn* (ceux qui manquent de discernement)."
 %}
 
 <div class="notes-lexicales">
@@ -461,7 +461,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-jāhilīn</span></dt>
-<dd>racine *j-h-l* : l'ignorance (voir S5:50, Bloc V, le triptyque *kāfirūn/ẓālimūn/fāsiqūn* rapproché de *ḥukm al-jāhiliyya*). Ici employée à l'impératif négatif adressé au *nabī* lui-même, à titre de mise en garde personnelle plutôt que de qualification d'un groupe tiers.</dd>
+<dd>racine *j-h-l* : le manque de discernement (voir S5:50, Bloc V, le triptyque *kāfirūn/ẓālimūn/fāsiqūn* rapproché de *ḥukm al-jāhiliyya*). Ici employée à l'impératif négatif adressé au *nabī* lui-même, à titre de mise en garde personnelle plutôt que de qualification d'un groupe tiers. Le *nabī* n'est pas décrit comme manquant d'information : le mot désigne un défaut de discernement et de maîtrise, non un manque de savoir. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

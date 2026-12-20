@@ -131,7 +131,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">maʿādha llāh</span></dt>
-<dd>racine *ʿ-w-dh* (chercher refuge), même famille que *aʿūdhu bi-llāh* (voir S2:67 : « Je cherche refuge en Allaah pour ne pas être du nombre des *jāhilīn* ») — ici sous forme d'exclamation figée, littéralement « [je cherche] refuge en Allaah ».</dd>
+<dd>racine *ʿ-w-dh* (chercher refuge), même famille que *aʿūdhu bi-llāh* (voir S2:67 : « Je cherche refuge en Allaah pour ne pas être du nombre de ceux qui manquent de discernement (*jāhilīn*) ») — ici sous forme d'exclamation figée, littéralement « [je cherche] refuge en Allaah ».</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innahu rabbī aḥsana mathwāya</span></dt>
@@ -380,7 +380,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:33"
    ar="قَالَ رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ ۖ وَإِلَّا تَصْرِفْ عَنِّي كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُنْ مِنَ الْجَاهِلِينَ"
    trl="Qāla rabbi s-sijnu aḥabbu ilayya mimmā yadʿūnanī ilayhi wa-illā taṣrif ʿannī kaydahunna aṣbu ilayhinna wa-akun mina l-jāhilīn"
-   trad="Il dit : « Mon Rabb, la prison m'est plus chère (*aḥabbu ilayya*) que ce vers quoi elles m'appellent — et si Tu ne détournes pas de moi leur manœuvre (*kaydahunna*), je m'inclinerai vers elles (*aṣbu ilayhinna*) et je serai du nombre des *jāhilīn*. »"
+   trad="Il dit : « Mon Rabb, la prison m'est plus chère (*aḥabbu ilayya*) que ce vers quoi elles m'appellent — et si Tu ne détournes pas de moi leur manœuvre (*kaydahunna*), je m'inclinerai vers elles (*aṣbu ilayhinna*) et je serai du nombre de ceux qui manquent de discernement (*jāhilīn*). »"
 %}
 
 <div class="notes-lexicales">
@@ -400,7 +400,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-jāhilīn</span></dt>
-<dd>même terme que S2:67 — conservé en translittération.</dd>
+<dd>même terme que S2:67 — rendu par « ceux qui manquent de discernement ». Celui qui parle est Yūsuf, à qui Allaah a donné *ḥukm* et *ʿilm* (S12:22) : le mot ne peut pas désigner chez lui un manque d'information ; il décrit l'état de qui perd la mesure sous l'effet d'un attrait. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
