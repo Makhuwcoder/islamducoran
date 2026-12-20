@@ -576,7 +576,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.25:42"
    ar="إِنْ كَادَ لَيُضِلُّنَا عَنْ آلِهَتِنَا لَوْلَا أَنْ صَبَرْنَا عَلَيْهَا ۚ وَسَوْفَ يَعْلَمُونَ حِينَ يَرَوْنَ الْعَذَابَ مَنْ أَضَلُّ سَبِيلًا"
    trl="In kāda la-yuḍillunā ʿan ālihatinā lawlā an ṣabarnā ʿalayhā wa-sawfa yaʿlamūna ḥīna yarawna l-ʿadhāba man aḍallu sabīlā"
-   trad="« Il a bien failli (in kāda) nous égarer de nos ālihah (divinités), si nous n'avions persévéré (ṣabarnā) en elles ! » — mais ils sauront, lorsqu'ils verront le châtiment, qui est le plus égaré quant au chemin (man aḍallu sabīlā)."
+   trad="« Il a bien failli (in kāda) nous égarer de nos ālihah (divinités), si nous n'avions persévéré (ṣabarnā) en elles ! » — mais ils discerneront, lorsqu'ils verront le châtiment, qui est le plus égaré quant au chemin (man aḍallu sabīlā)."
 %}
 
 <div class="notes-lexicales">
@@ -585,6 +585,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="sabarna-alayha-s25">
 <dt><span class="lex-trl">ṣabarnā ʿalayhā</span></dt>
 <dd>racine *ṣ-b-r*, très largement établie au sens de la persévérance patiente — ici employée, de façon notable, pour désigner l'obstination dans le culte des *ālihah*, un attachement que ses propres tenants qualifient de « persévérance » là où le texte, par la réponse qui suit immédiatement, le retourne en égarement.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

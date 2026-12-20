@@ -332,7 +332,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.37:167-170"
    ar="وَإِنْ كَانُوا لَيَقُولُونَ ۝ لَوْ أَنَّ عِنْدَنَا ذِكْرًا مِنَ الْأَوَّلِينَ ۝ لَكُنَّا عِبَادَ اللَّهِ الْمُخْلَصِينَ ۝ فَكَفَرُوا بِهِ ۖ فَسَوْفَ يَعْلَمُونَ"
    trl="Wa-in kānū la-yaqūlūn — law anna ʿindanā dhikran mina l-awwalīn — la-kunnā ʿibāda llāhi l-mukhlaṣīn — fa-kafarū bihi fa-sawfa yaʿlamūn"
-   trad="Et ils disaient certes : « Si nous avions, auprès de nous (ʿindanā), un rappel (dhikr) venu des tout premiers peuples (al-awwalīn), nous serions certes les serviteurs d'Allaah rendus purs. » — Puis ils ont dénié (kafarū) celui-ci [le rappel effectivement venu] : ils sauront donc (fa-sawfa yaʿlamūn)."
+   trad="Et ils disaient certes : « Si nous avions, auprès de nous (ʿindanā), un rappel (dhikr) venu des tout premiers peuples (al-awwalīn), nous serions certes les serviteurs d'Allaah rendus purs. » — Puis ils ont dénié (kafarū) celui-ci [le rappel effectivement venu] : ils discerneront donc (fa-sawfa yaʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -345,6 +345,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="fa-kafaru-bihi-s37-170">
 <dt><span class="lex-trl">fa-kafarū bihi fa-sawfa yaʿlamūn</span></dt>
 <dd>**Dit, retournement direct de la déclaration qui précède** : le pronom « celui-ci » (*bihi*) renvoie au rappel (*dhikr*) effectivement survenu — le texte répond ainsi au souhait conditionnel rapporté en S37:168–169 en affirmant qu'une fois ce rappel venu, il a été dénié, et non reçu comme la condition elle-même l'annonçait. **Non-dit** : ce seul verset ne détaille pas la teneur de ce qu'ils sauront (*fa-sawfa yaʿlamūn*) au-delà de cette formule déjà rencontrée sous des variantes proches ailleurs.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

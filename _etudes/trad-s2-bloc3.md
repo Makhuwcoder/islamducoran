@@ -388,14 +388,25 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:102"
    ar="وَاتَّبَعُوا مَا تَتْلُو الشَّيَاطِينُ عَلَىٰ مُلْكِ سُلَيْمَانَ ۖ وَمَا كَفَرَ سُلَيْمَانُ وَلَٰكِنَّ الشَّيَاطِينَ كَفَرُوا يُعَلِّمُونَ النَّاسَ السِّحْرَ وَمَا أُنْزِلَ عَلَى الْمَلَكَيْنِ بِبَابِلَ هَارُوتَ وَمَارُوتَ ۚ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَا إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ۖ فَيَتَعَلَّمُونَ مِنْهُمَا مَا يُفَرِّقُونَ بِهِ بَيْنَ الْمَرْءِ وَزَوْجِهِ ۚ وَمَا هُمْ بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ ۚ وَيَتَعَلَّمُونَ مَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ ۚ وَلَقَدْ عَلِمُوا لَمَنِ اشْتَرَاهُ مَا لَهُ فِي الْآخِرَةِ مِنْ خَلَاقٍ ۚ وَلَبِئْسَ مَا شَرَوْا بِهِ أَنْفُسَهُمْ ۚ لَوْ كَانُوا يَعْلَمُونَ"
    trl="*Wa-ttabaʿū mā tatlū sh-shayāṭīnu ʿalā mulki Sulaymāna wa-mā kafara Sulaymānu wa-lākinna sh-shayāṭīna kafarū yuʿallimūna n-nāsa s-siḥra wa-mā unzila ʿalā l-malakayni bi-Bābila Hārūta wa-Mārūta wa-mā yuʿallimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun fa-lā takfur fa-yataʿallamūna minhumā mā yufarriqūna bihi bayna l-marʾi wa-zawjihi wa-mā hum bi-ḍārrīna bihi min aḥadin illā bi-idhni llāhi wa-yataʿallamūna mā yaḍurruhum wa-lā yanfaʿuhum wa-la-qad ʿalimū la-mani shtarāhu mā lahu fī l-ākhirati min khalāqin wa-la-biʾsa mā sharaw bihi anfusahum law kānū yaʿlamūn*"
-   trad="Ils ont suivi ce que les *shayāṭīn* récitaient sur le règne de Sulaymān — Sulaymān n'avait pas commis le *kufr*, mais les *shayāṭīn* ont commis le *kufr* en enseignant aux gens le *[siḥr](#sihr)* et ce qui est descendu sur les deux *[malaks](/etudes/trad-s2-bloc2/#malaika)* à Bābil, Hārūt et Mārūt. Ces deux-là n'enseignaient à personne sans dire : « Nous ne sommes qu'une *[fitna](#fitna)* — ne commets pas le *kufr*. » Ils apprenaient d'eux ce par quoi ils séparaient l'homme de son épouse — mais ils ne sont nullement en mesure de nuire par cela à quiconque sinon avec la permission d'Allaah. Ils apprenaient ce qui leur nuisait et ne leur profitait pas. Ils savaient bien que celui qui acquiert cela n'a aucun *[khalāq](#khalaq)* dans l'*ākhira*. Et quel mauvais prix ils ont obtenu en troquant leurs âmes — s'ils savaient !"
+   trad="Ils ont suivi ce que les *shayāṭīn* récitaient sur le règne de Sulaymān — Sulaymān n'avait pas commis le *kufr*, mais les *shayāṭīn* ont commis le *kufr* en enseignant aux gens le *[siḥr](#sihr)* et ce qui est descendu sur les deux *[malaks](/etudes/trad-s2-bloc2/#malaika)* à Bābil, Hārūt et Mārūt. Ces deux-là n'enseignaient à personne sans dire : « Nous ne sommes qu'une *[fitna](#fitna)* — ne commets pas le *kufr*. » Ils apprenaient d'eux ce par quoi ils séparaient l'homme de son épouse — mais ils ne sont nullement en mesure de nuire par cela à quiconque sinon avec la permission d'Allaah. Ils apprenaient ce qui leur nuisait et ne leur profitait pas. Ils savaient bien que celui qui acquiert cela n'a aucun *[khalāq](#khalaq)* dans l'*ākhira*. Et quel mauvais prix ils ont obtenu en troquant leurs âmes — s'ils discernaient !"
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.2:103"
    ar="وَلَوْ أَنَّهُمْ آمَنُوا وَاتَّقَوْا لَمَثُوبَةٌ مِّنْ عِندِ اللَّهِ خَيْرٌ ۖ لَّوْ كَانُوا يَعْلَمُونَ"
    trl="*Wa-law annahum āmanū wa-ttaqaw la-mathūbatun min ʿindi llāhi khayrun law kānū yaʿlamūn*"
-   trad="S'ils avaient cru et s'étaient constitués une *taqwā*, une *[mathūba](#mathuba)* venant d'Allaah aurait été meilleure — s'ils savaient."
+   trad="S'ils avaient cru et s'étaient constitués une *taqwā*, une *[mathūba](#mathuba)* venant d'Allaah aurait été meilleure — s'ils discernaient."
 %}
 
 <div class="notes-lexicales">
@@ -416,6 +427,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="mathuba">
 <dt><span class="lex-trl">mathūba</span></dt>
 <dd>racine *th-w-b* : le retour. Ibn Fāris (Maqāyīs al-Lugha) rattache la racine à *al-rujūʿ* — revenir à son point de départ. *Mathūba* (comme *thawāb*, même racine) : ce qui revient à quelqu'un en conséquence d'un acte — un retour, plutôt qu'un don gratuit. Conservé en translittération faute d'un mot français qui rende ce lien étymologique au retour plutôt qu'à l'octroi.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -605,7 +605,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:67"
    ar="لِكُلِّ نَبَإٍ مُسْتَقَرٌّ ۚ وَسَوْفَ تَعْلَمُونَ"
    trl="Li-kulli nabaʾin mustaqarrun wa-sawfa taʿlamūn"
-   trad="À chaque nouvelle (*naba'*) son terme d'établissement (*mustaqarr*) — et vous saurez bientôt."
+   trad="À chaque nouvelle (*naba'*) son terme d'établissement (*mustaqarr*) — et vous discernerez bientôt."
 %}
 
 <div class="notes-lexicales">
@@ -622,6 +622,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">li-kulli nabaʾin mustaqarrun</span></dt>
 <dd>*naba'*, racine *n-b-ʾ* (voir S6:5, S6:34). *Mustaqarr*, racine *q-r-r* : le lieu ou le moment où une chose vient se poser, s'établir durablement. <strong>Dit</strong> : chaque annonce, y compris celle d'un châtiment ou d'une issue promise, a un terme propre où elle s'accomplit — sans que ce terme soit ici précisé.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

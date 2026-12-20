@@ -215,7 +215,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:69-70"
    ar="أَلَمْ تَرَ إِلَى الَّذِينَ يُجَادِلُونَ فِي آيَاتِ اللَّهِ أَنَّىٰ يُصْرَفُونَ الَّذِينَ كَذَّبُوا بِالْكِتَابِ وَبِمَا أَرْسَلْنَا بِهِ رُسُلَنَا ۖ فَسَوْفَ يَعْلَمُونَ"
    trl="A-lam tara ila lladhīna yujādilūna fī āyāti llāhi annā yuṣrafūn — alladhīna kadhdhabū bi-l-kitābi wa-bimā arsalnā bihi rusulanā fa-sawfa yaʿlamūn"
-   trad="N'as-tu pas vu ceux qui disputent au sujet des āyāt d'Allaah, comme ils sont détournés (yuṣrafūn) ? Ceux qui ont démenti (kadhdhabū) le Kitāb, et ce avec quoi Nous avons envoyé Nos rusul — ils sauront bientôt (fa-sawfa yaʿlamūn)."
+   trad="N'as-tu pas vu ceux qui disputent au sujet des āyāt d'Allaah, comme ils sont détournés (yuṣrafūn) ? Ceux qui ont démenti (kadhdhabū) le Kitāb, et ce avec quoi Nous avons envoyé Nos rusul — ils discerneront bientôt (fa-sawfa yaʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -228,6 +228,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="fasawfa-yalamun-s40-70">
 <dt><span class="lex-trl">fa-sawfa yaʿlamūn</span></dt>
 <dd><strong>Non-dit</strong> : ce seul verset ne précise pas le contenu de ce qu'ils sauront bientôt — la scène qui suit immédiatement (S40:71–76, ce Bloc) en donne la teneur, sans que ce verset ne l'annonce lui-même par son propre vocabulaire.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

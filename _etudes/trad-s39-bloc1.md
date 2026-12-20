@@ -672,7 +672,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:26"
    ar="فَأَذَاقَهُمُ اللَّهُ الْخِزْيَ فِي الْحَيَاةِ الدُّنْيَا ۖ وَلَعَذَابُ الْآخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا يَعْلَمُونَ"
    trl="Fa-adhāqahumu llāhu l-khizya fi l-ḥayāti d-dunyā wa-la-ʿadhābu l-ākhirati akbaru law kānū yaʿlamūn"
-   trad="Allaah leur a fait goûter (adhāqahum) la disgrâce (al-khizy) dans la vie d'ici-bas — et le châtiment de l'au-delà est certes plus grand (akbar). S'ils savaient !"
+   trad="Allaah leur a fait goûter (adhāqahum) la disgrâce (al-khizy) dans la vie d'ici-bas — et le châtiment de l'au-delà est certes plus grand (akbar). S'ils discernaient !"
 %}
 
 <div class="notes-lexicales">
@@ -680,7 +680,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique"><div class="lex-entree" id="khizy-s39-26">
 <dt><span class="lex-trl">l-khizya</span></dt>
 <dd>racine <em>kh-z-y</em> : la disgrâce, l'humiliation infligée — première occurrence développée de cette racine.</dd>
-</div></dl>
+</div><div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
 </div>
 
 ---

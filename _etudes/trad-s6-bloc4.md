@@ -249,7 +249,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:81"
    ar="وَكَيْفَ أَخَافُ مَا أَشْرَكْتُمْ وَلَا تَخَافُونَ أَنَّكُمْ أَشْرَكْتُمْ بِاللَّهِ مَا لَمْ يُنَزِّلْ بِهِ عَلَيْكُمْ سُلْطَانًا ۚ فَأَيُّ الْفَرِيقَيْنِ أَحَقُّ بِالْأَمْنِ ۖ إِنْ كُنْتُمْ تَعْلَمُونَ"
    trl="Wa-kayfa akhāfu mā ashraktum wa-lā takhāfūna annakum ashraktum bi-llāhi mā lam yunazzil bihi ʿalaykum sulṭānan fa-ayyu l-farīqayni aḥaqqu bi-l-amni in kuntum taʿlamūn"
-   trad="Et comment craindrais-je ce que vous avez associé, alors que vous ne craignez pas d'avoir associé à Allaah ce sur quoi Il n'a fait descendre sur vous aucun *sulṭān* ? Lequel des deux camps (*al-farīqayn*) est donc le plus digne de la sécurité (*al-amn*), si vous savez ? »"
+   trad="Et comment craindrais-je ce que vous avez associé, alors que vous ne craignez pas d'avoir associé à Allaah ce sur quoi Il n'a fait descendre sur vous aucun *sulṭān* ? Lequel des deux camps (*al-farīqayn*) est donc le plus digne de la sécurité (*al-amn*), si vous discernez ? »"
 %}
 
 <div class="notes-lexicales">
@@ -262,6 +262,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-ayyu l-farīqayni aḥaqqu bi-l-amni</span></dt>
 <dd>racine *f-r-q* (le camp, le groupe distinct) — <strong>dit</strong> : le verset pose la question sous forme d'une symétrie explicite entre deux camps, sans nommer davantage leur composition au-delà de ce que le contexte immédiat (Ibrāhīm et son peuple) désigne.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

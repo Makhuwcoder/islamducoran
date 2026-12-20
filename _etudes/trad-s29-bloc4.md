@@ -563,7 +563,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:64"
    ar="وَمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا إِلَّا لَهْوٌ وَلَعِبٌ ۚ وَإِنَّ الدَّارَ الْآخِرَةَ لَهِيَ الْحَيَوَانُ ۚ لَوْ كَانُوا يَعْلَمُونَ"
    trl="Wa-mā hādhihi l-ḥayātu d-dunyā illā lahwun wa-laʿibun wa-inna d-dāra l-ākhirata la-hiya l-ḥayawānu law kānū yaʿlamūn"
-   trad="Et cette vie d'ici-bas (al-ḥayāt ad-dunyā) n'est que divertissement (lahw) et jeu (laʿib) — et la Demeure dernière (ad-dār al-ākhira) est certes, elle, al-Ḥayawān [la vie véritable, dans sa plénitude] — s'ils savaient !"
+   trad="Et cette vie d'ici-bas (al-ḥayāt ad-dunyā) n'est que divertissement (lahw) et jeu (laʿib) — et la Demeure dernière (ad-dār al-ākhira) est certes, elle, al-Ḥayawān [la vie véritable, dans sa plénitude] — s'ils discernaient !"
 %}
 
 <div class="notes-lexicales">
@@ -576,6 +576,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="hayawan-s29">
 <dt><span class="lex-trl">la-hiya l-ḥayawānu</span></dt>
 <dd>voir l'encadré de linguistique pure ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -619,7 +623,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:66"
    ar="لِيَكْفُرُوا بِمَا آتَيْنَاهُمْ وَلِيَتَمَتَّعُوا ۖ فَسَوْفَ يَعْلَمُونَ"
    trl="Li-yakfurū bi-mā ātaynāhum wa-li-yatamattaʿū fa-sawfa yaʿlamūn"
-   trad="Pour qu'ils renient (li-yakfurū) ce que Nous leur avons donné, et qu'ils jouissent (li-yatamattaʿū) — ils sauront bientôt (fa-sawfa yaʿlamūn)."
+   trad="Pour qu'ils renient (li-yakfurū) ce que Nous leur avons donné, et qu'ils jouissent (li-yatamattaʿū) — ils discerneront bientôt (fa-sawfa yaʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -628,6 +632,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">li-yatamattaʿū</span></dt>
 <dd>racine *m-t-ʿ*, précédent établi (S28, Bloc VI : *matāʿu l-ḥayāti d-dunyā*) : la jouissance limitée dans le temps.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

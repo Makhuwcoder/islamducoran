@@ -70,7 +70,7 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
    ref="S.102:3-4"
    ar="كَلَّا سَوْفَ تَعْلَمُونَ ۝ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ"
    trl="Kallā sawfa taʿlamūn — thumma kallā sawfa taʿlamūn."
-   trad="Non, pas du tout ! Vous saurez bientôt (sawfa taʿlamūn). Puis, non, pas du tout ! Vous saurez bientôt."
+   trad="Non, pas du tout ! Vous discernerez bientôt (sawfa taʿlamūn). Puis, non, pas du tout ! Vous discernerez bientôt."
 %}
 
 <div class="notes-lexicales">
@@ -79,6 +79,10 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <div class="lex-entree" id="kalla-sawfa-talamun-s102-3-4">
 <dt><span class="lex-trl">kallā sawfa taʿlamūn (×2)</span></dt>
 <dd>voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

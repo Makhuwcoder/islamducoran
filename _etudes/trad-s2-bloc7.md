@@ -169,7 +169,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:184"
    ar="أَيَّامًا مَّعْدُودَاتٍ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُ ۚ وَأَن تَصُومُوا خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ"
    trl="Ayyāman maʿdūdāt — fa-man kāna minkum marīḍan aw ʿalā safarin fa-ʿiddatun min ayyāmin ukhar — wa-ʿalā lladhīna yuṭīqūnahu fidyatun ṭaʿāmu miskīn — fa-man taṭawwaʿa khayran fa-huwa khayrun lahu — wa-an taṣūmū khayrun lakum in kuntum taʿlamūn"
-   trad="Des jours comptés — quiconque parmi vous est malade ou en voyage, un décompte d'autres jours. Et pour ceux qui en ont la capacité, une fidya : nourrir un pauvre. Quiconque accomplit volontairement un surplus de bien, cela est meilleur pour lui — et que vous fassiez le ṣiyām est meilleur pour vous, si vous saviez."
+   trad="Des jours comptés — quiconque parmi vous est malade ou en voyage, un décompte d'autres jours. Et pour ceux qui en ont la capacité, une fidya : nourrir un pauvre. Quiconque accomplit volontairement un surplus de bien, cela est meilleur pour lui — et que vous fassiez le ṣiyām est meilleur pour vous, si vous discerniez."
 %}
 
 <div class="notes-lexicales">
@@ -186,6 +186,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-ar">طَوَّعَ</span><span class="lex-trl">taṭawwaʿa</span></dt>
 <dd>racine ṭ-w-ʿ, forme V : accomplir volontairement, au-delà de l'exigé (même racine que ṭāʿa/ṭāqa, mais orientée ici vers l'acte spontané plutôt que la capacité).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

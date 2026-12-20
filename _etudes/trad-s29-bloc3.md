@@ -423,7 +423,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:41"
    ar="مَثَلُ الَّذِينَ اتَّخَذُوا مِنْ دُونِ اللَّهِ أَوْلِيَاءَ كَمَثَلِ الْعَنْكَبُوتِ اتَّخَذَتْ بَيْتًا ۖ وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ ۖ لَوْ كَانُوا يَعْلَمُونَ"
    trl="Mathalu lladhīna ttakhadhū min dūni llāhi awliyāʾa ka-mathali l-ʿankabūti ttakhadhat baytan wa-inna awhana l-buyūti la-baytu l-ʿankabūti law kānū yaʿlamūn"
-   trad="La parabole (mathal) de ceux qui ont pris, en dehors d'Allaah, des awliyāʾ [protecteurs] est semblable à la parabole de l'araignée (al-ʿankabūt), qui se prend une maison (baytan) — et la plus fragile (awhan) des maisons est certes la maison de l'araignée, s'ils savaient !"
+   trad="La parabole (mathal) de ceux qui ont pris, en dehors d'Allaah, des awliyāʾ [protecteurs] est semblable à la parabole de l'araignée (al-ʿankabūt), qui se prend une maison (baytan) — et la plus fragile (awhan) des maisons est certes la maison de l'araignée, s'ils discernaient !"
 %}
 
 <div class="notes-lexicales">
@@ -444,6 +444,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">awhana l-buyūti</span></dt>
 <dd>racine *w-h-n* : la faiblesse, la fragilité — élatif (« la plus fragile »). Première occurrence développée de cette racine. <strong>Dit</strong> : le texte affirme, à l'absolu et sans restriction, que la maison de l'araignée est la plus fragile de toutes les maisons — une qualité physique et structurelle. <strong>Non-dit, prudence de lecture</strong> : ce seul verset ne développe pas, au-delà du parallélisme explicite posé par sa propre construction (« la parabole de ceux qui prennent des *awliyāʾ* … est comme la parabole de l'araignée … »), en quoi consiste précisément la comparaison entre la fragilité de cette toile et le lien établi avec ce qui est pris comme protecteur en dehors d'Allaah — ce Bloc s'en tient au parallélisme que le texte pose lui-même, sans l'étendre par une interprétation supplémentaire que le verset ne porte pas.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

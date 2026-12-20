@@ -848,7 +848,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:95"
    ar="وَلَا تَشْتَرُوا بِعَهْدِ اللَّهِ ثَمَنًا قَلِيلًا ۚ إِنَّمَا عِنْدَ اللَّهِ هُوَ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ"
    trl="Wa-lā tashtarū bi-ʿahdi llāhi thamanan qalīlan — innamā ʿinda llāhi huwa khayrun lakum in kuntum taʿlamūn"
-   trad="Et n'échangez pas le pacte d'Allaah contre un prix dérisoire (thamanan qalīlan) — ce qui est auprès d'Allaah est meilleur pour vous, si seulement vous saviez."
+   trad="Et n'échangez pas le pacte d'Allaah contre un prix dérisoire (thamanan qalīlan) — ce qui est auprès d'Allaah est meilleur pour vous, si seulement vous discerniez."
 %}
 
 <div class="notes-lexicales">
@@ -857,6 +857,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">thamanan qalīlan</span></dt>
 <dd>voir S3:77 et S3:187.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

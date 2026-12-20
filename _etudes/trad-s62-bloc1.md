@@ -229,7 +229,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.62:9-10"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ وَاذْكُرُوا اللَّهَ كَثِيرًا لَعَلَّكُمْ تُفْلِحُونَ"
    trl="Yā ayyuhā lladhīna āmanū idhā nūdiya li-ṣ-ṣalāti min yawmi l-jumuʿati fa-sʿaw ilā dhikri llāhi wa-dharū l-bayʿa dhālikum khayrun lakum in kuntum taʿlamūn. Fa-idhā quḑiyati ṣ-ṣalātu fa-ntashirū fi l-arḑi wa-btaghū min faḑli llāhi wa-dhkuru llāha kathīran laʿallakum tufliḥūn."
-   trad="Ô vous qui avez cru ! Quand il est appelé (nūdiya) à la ṣalāt, au jour du jumuʿa [litt. « le rassemblement »], hâtez-vous (fa-sʿaw) vers le rappel (dhikr) d'Allaah, et laissez le commerce (al-bayʿ) — cela est meilleur pour vous, si vous saviez. Puis, quand la ṣalāt est achevée (quḑiyati), dispersez-vous (fa-ntashirū) sur la terre, et recherchez de la faveur (faḑl) d'Allaah, et rappelez-vous (wa-dhkurū) Allaah abondamment — peut-être réussirez-vous pleinement (tufliḥūn)."
+   trad="Ô vous qui avez cru ! Quand il est appelé (nūdiya) à la ṣalāt, au jour du jumuʿa [litt. « le rassemblement »], hâtez-vous (fa-sʿaw) vers le rappel (dhikr) d'Allaah, et laissez le commerce (al-bayʿ) — cela est meilleur pour vous, si vous discerniez. Puis, quand la ṣalāt est achevée (quḑiyati), dispersez-vous (fa-ntashirū) sur la terre, et recherchez de la faveur (faḑl) d'Allaah, et rappelez-vous (wa-dhkurū) Allaah abondamment — peut-être réussirez-vous pleinement (tufliḥūn)."
 %}
 
 <div class="notes-lexicales">
@@ -254,6 +254,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-idhā quḑiyati ṣ-ṣalātu fa-ntashirū fi l-arḑi wa-btaghū min faḑli llāhi</span></dt>
 <dd>racine <em>n-sh-r</em> : se disperser, se répandre. <strong>Dit</strong> : le texte enchaîne directement l'ordre de cesser le commerce (S62:9) et celui, une fois la ṣalāt achevée, de rechercher à nouveau la faveur d'Allaah (<em>faḑl</em>, même terme qu'en S62:4, ce Bloc) — une seule et même notion de faveur recouvrant, dans ce verset, ce que l'activité ordinaire (dont le commerce fait implicitement partie) peut rapporter.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

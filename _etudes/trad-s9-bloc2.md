@@ -383,7 +383,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:41–42"
    ar="انْفِرُوا خِفَافًا وَثِقَالًا وَجَاهِدُوا بِأَمْوَالِكُمْ وَأَنْفُسِكُمْ فِي سَبِيلِ اللَّهِ ۚ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ ۝ لَوْ كَانَ عَرَضًا قَرِيبًا وَسَفَرًا قَاصِدًا لَاتَّبَعُوكَ وَلَٰكِنْ بَعُدَتْ عَلَيْهِمُ الشُّقَّةُ ۚ وَسَيَحْلِفُونَ بِاللَّهِ لَوِ اسْتَطَعْنَا لَخَرَجْنَا مَعَكُمْ يُهْلِكُونَ أَنْفُسَهُمْ وَاللَّهُ يَعْلَمُ إِنَّهُمْ لَكَاذِبُونَ"
    trl="Infirū khifāfan wa-thiqālan wa-jāhidū bi-amwālikum wa-anfusikum fī sabīli llāhi — dhālikum khayrun lakum in kuntum taʿlamūn — law kāna ʿaraḍan qarīban wa-safaran qāṣidan la-ttabaʿūka wa-lākin buʿidat ʿalayhimu sh-shuqqatu — wa-sa-yaḥlifūna billāhi lawi staṭaʿnā la-kharajnā maʿakum yuhlikūna anfusahum wa-llāhu yaʿlamu innahum la-kādhibūn"
-   trad="Partez, légers ou lourds, et luttez (jāhidū) par vos biens et vous-mêmes sur le sabīl d'Allaah — cela est meilleur pour vous, si seulement vous saviez. Si cela avait été un gain proche et un voyage sans détour, ils t'auraient suivi ; mais la distance leur a paru longue. Ils jureront par Allaah : « Si nous avions pu, nous serions sortis avec vous » — ils se perdent eux-mêmes ; Allaah sait qu'ils sont, assurément, menteurs."
+   trad="Partez, légers ou lourds, et luttez (jāhidū) par vos biens et vous-mêmes sur le sabīl d'Allaah — cela est meilleur pour vous, si seulement vous discerniez. Si cela avait été un gain proche et un voyage sans détour, ils t'auraient suivi ; mais la distance leur a paru longue. Ils jureront par Allaah : « Si nous avions pu, nous serions sortis avec vous » — ils se perdent eux-mêmes ; Allaah sait qu'ils sont, assurément, menteurs."
 %}
 
 <div class="notes-lexicales">
@@ -396,6 +396,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿaraḍan qarīban wa-safaran qāṣidan / buʿidat ʿalayhimu sh-shuqqa</span></dt>
 <dd>*ʿaraḍ*, racine *ʿ-r-ḍ* : un gain immédiat et proche. *Qāṣid*, racine *q-ṣ-d* : direct, sans détour. *Shuqqa*, racine *sh-q-q* : la distance qui fend, qui coûte à parcourir — première occurrence. <strong>Dit</strong> : le texte attribue explicitement le refus, non à une incapacité matérielle qu'il nommerait, mais à la seule perception de la distance comme excessive (*buʿidat ʿalayhim*, littéralement « elle leur a paru lointaine »).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

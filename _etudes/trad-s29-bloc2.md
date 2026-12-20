@@ -106,7 +106,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:16"
    ar="وَإِبْرَاهِيمَ إِذْ قَالَ لِقَوْمِهِ اعْبُدُوا اللَّهَ وَاتَّقُوهُ ۖ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ"
    trl="Wa-ibrāhīma idh qāla li-qawmihi ʿbudū llāha wa-ttaqūhu — dhālikum khayrun lakum in kuntum taʿlamūn"
-   trad="Et Ibrāhīm, quand il dit à son peuple : « Servez (ʿbudū) Allaah, et prémunissez-vous (wa-ttaqūhu) de Lui — cela est meilleur pour vous, si vous le savez (taʿlamūn). »"
+   trad="Et Ibrāhīm, quand il dit à son peuple : « Servez (ʿbudū) Allaah, et prémunissez-vous (wa-ttaqūhu) de Lui — cela est meilleur pour vous, si vous discernez (taʿlamūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -115,6 +115,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">iʿbudū … wa-ttaqūhu</span></dt>
 <dd>couple déjà rencontré sous d'autres formes — le service exclusif conjointe à la *taqwā* (se prémunir). <strong>Dit</strong> : la raison donnée (« cela est meilleur pour vous ») est elle-même conditionnée par le texte à une connaissance (*in kuntum taʿlamūn*) que ce seul verset ne détaille pas davantage.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

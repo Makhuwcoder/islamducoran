@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.26:49"
    ar="قَالَ آمَنْتُمْ لَهُ قَبْلَ أَنْ آذَنَ لَكُمْ ۖ إِنَّهُ لَكَبِيرُكُمُ الَّذِي عَلَّمَكُمُ السِّحْرَ فَلَسَوْفَ تَعْلَمُونَ ۚ لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُمْ مِنْ خِلَافٍ وَلَأُصَلِّبَنَّكُمْ أَجْمَعِينَ"
    trl="Qāla āmantum lahu qabla an ādhana lakum — innahu la-kabīrukumu lladhī ʿallamakumu s-siḥra fa-la-sawfa taʿlamūn — la-uqaṭṭiʿanna aydiyakum wa-arjulakum min khilāfin wa-la-uṣallibannakum ajmaʿīn"
-   trad="Il dit : « Vous lui avez accordé foi avant que je ne vous l'autorise ? C'est assurément lui votre maître (*kabīrukum*), celui qui vous a enseigné le *siḥr* — vous saurez bientôt ! Je vous couperai assurément les mains et les pieds en opposition (*min khilāf*), et je vous crucifierai assurément, vous tous ensemble. »"
+   trad="Il dit : « Vous lui avez accordé foi avant que je ne vous l'autorise ? C'est assurément lui votre maître (*kabīrukum*), celui qui vous a enseigné le *siḥr* — vous discernerez bientôt ! Je vous couperai assurément les mains et les pieds en opposition (*min khilāf*), et je vous crucifierai assurément, vous tous ensemble. »"
 %}
 
 <div class="notes-lexicales">
@@ -330,6 +330,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">la-uqaṭṭiʿanna aydiyakum wa-arjulakum min khilāfin wa-la-uṣallibannakum ajmaʿīn</span></dt>
 <dd>racine *q-ṭ-ʿ* (couper) et *khilāf* (racine *kh-l-f*, l'opposition, l'alternance). **Point de méthode, cohérence intra-coranique, aucune ambiguïté théologique.** Cette même construction — l'amputation croisée des mains et des pieds, assortie de la crucifixion — reparaît, presque mot pour mot, comme la sentence (*jazāʾ*) que le Coran prescrit pour quiconque « fait la guerre à Allaah et à Son *rasūl* et se répand sur la terre en *fasād* » (S5:33). Ici, c'est Firʿawn, un tyran humain, qui profère le premier cette même formule contre des hommes dont le seul fait est d'avoir reconnu leur Rabb — un renversement de rôles que ce Bloc signale par souci d'exhaustivité lexicale, sans y voir une dépendance littéraire établie entre les deux passages, seulement une consonance frappante entre une menace tyrannique et une sentence que le texte posera ailleurs comme légitime contre un tout autre fait.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -462,7 +462,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.43:89"
    ar="فَاصْفَحْ عَنْهُمْ وَقُلْ سَلَامٌ ۚ فَسَوْفَ يَعْلَمُونَ"
    trl="Fa-ṣfaḥ ʿanhum wa qul salāmun, fa-sawfa yaʿlamūn."
-   trad="Détourne-toi donc d'eux (fa-ṣfaḥ ʿanhum) [avec indulgence], et dis : « Paix (salām) » — ils sauront bientôt."
+   trad="Détourne-toi donc d'eux (fa-ṣfaḥ ʿanhum) [avec indulgence], et dis : « Paix (salām) » — ils discerneront bientôt."
 %}
 
 <div class="notes-lexicales">
@@ -475,6 +475,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="salam-s43-89">
 <dt><span class="lex-trl">wa qul salāmun</span></dt>
 <dd>racine *s-l-m*, même racine que *muslimīn* (v.69, ci-dessus) — écho lexical de clôture relevé sans fusion de sens imposée entre les deux emplois. **Dit** : clôture de toute la sourate sur une parole de paix adressée face au rejet, assortie d'un renvoi au Jour où le savoir se manifestera (*fa-sawfa yaʿlamūn*), formule déjà rencontrée sous des variantes proches ailleurs.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

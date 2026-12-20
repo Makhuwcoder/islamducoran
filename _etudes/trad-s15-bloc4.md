@@ -427,7 +427,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.15:96"
    ar="الَّذِينَ يَجْعَلُونَ مَعَ اللَّهِ إِلَٰهًا آخَرَ ۚ فَسَوْفَ يَعْلَمُونَ"
    trl="Alladhīna yajʿalūna maʿa llāhi ilāhan ākhar — fa-sawfa yaʿlamūn"
-   trad="ceux qui associent (yajʿalūna maʿa) à Allaah un autre ilāh — ils sauront bientôt (fa-sawfa yaʿlamūn)."
+   trad="ceux qui associent (yajʿalūna maʿa) à Allaah un autre ilāh — ils discerneront bientôt (fa-sawfa yaʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -436,6 +436,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yajʿalūna maʿa llāhi ilāhan ākhar</span></dt>
 <dd>poser un autre *ilāh* aux côtés d'Allaah — construction que l'on retrouve sous des formes voisines ; voir l'étude <a href="/etudes/shirk/">Le Shirk</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

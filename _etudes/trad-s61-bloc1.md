@@ -262,7 +262,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.61:10-13"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا هَلْ أَدُلُّكُمْ عَلَىٰ تِجَارَةٍ تُنْجِيكُمْ مِنْ عَذَابٍ أَلِيمٍ ۝ تُؤْمِنُونَ بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِكُمْ وَأَنْفُسِكُمْ ۚ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ ۝ يَغْفِرْ لَكُمْ ذُنُوبَكُمْ وَيُدْخِلْكُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ وَمَسَاكِنَ طَيِّبَةً فِي جَنَّاتِ عَدْنٍ ۚ ذَٰلِكَ الْفَوْزُ الْعَظِيمُ ۝ وَأُخْرَىٰ تُحِبُّونَهَا ۖ نَصْرٌ مِنَ اللَّهِ وَفَتْحٌ قَرِيبٌ ۗ وَبَشِّرِ الْمُؤْمِنِينَ"
    trl="Yā ayyuha l-ladhīna āmanū hal adullukum ʿalā tijāratin tunjīkum min ʿadhābin alīm. Tuʾminūna billāhi wa-rasūlihi wa-tujāhidūna fī sabīli llāhi bi-amwālikum wa-anfusikum dhālikum khayrun lakum in kuntum taʿlamūn. Yaghfir lakum dhunūbakum wa-yudkhilkum jannātin tajrī min taḥtihā l-anhāru wa-masākina ṭayyibatan fī jannāti ʿadn dhālika l-fawzu l-ʿaẕīm. Wa-ukhrā tuḥibbūnahā naṣrun mina llāhi wa-fatḥun qarīb wa-bashshiri l-muʾminīn."
-   trad="Ô vous qui croyez ! Vous indiquerai-Je un commerce (tijāra) qui vous sauve d'un châtiment douloureux ? Vous croyez en Allaah et Son rasūl, et vous combattez (tujāhidūna) dans le sabīl d'Allaah par vos biens (amwāl) et par vous-mêmes (anfus) — cela est meilleur pour vous, si vous saviez. Il vous pardonnera vos fautes, et vous fera entrer dans des jardins sous lesquels courent les rivières, et des demeures excellentes (ṭayyiba) dans des jardins d'ʿAdn — voilà le triomphe immense. Et une autre chose que vous aimez : un secours (naṣr) venant d'Allaah, et une ouverture (fatḥ) proche. Et annonce [cette bonne nouvelle] aux croyants."
+   trad="Ô vous qui croyez ! Vous indiquerai-Je un commerce (tijāra) qui vous sauve d'un châtiment douloureux ? Vous croyez en Allaah et Son rasūl, et vous combattez (tujāhidūna) dans le sabīl d'Allaah par vos biens (amwāl) et par vous-mêmes (anfus) — cela est meilleur pour vous, si vous discerniez. Il vous pardonnera vos fautes, et vous fera entrer dans des jardins sous lesquels courent les rivières, et des demeures excellentes (ṭayyiba) dans des jardins d'ʿAdn — voilà le triomphe immense. Et une autre chose que vous aimez : un secours (naṣr) venant d'Allaah, et une ouverture (fatḥ) proche. Et annonce [cette bonne nouvelle] aux croyants."
 %}
 
 <div class="notes-lexicales">
@@ -287,6 +287,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">naṣrun mina llāhi wa-fatḥun qarīb</span></dt>
 <dd><em>Naṣr</em>, racine <em>n-ṣ-r</em>, annonce ce qui sera repris au verset suivant (<em>anṣār</em>, S61:14). <em>Fatḥ</em>, racine <em>f-t-ḥ</em>, rendu « ouverture » et non « victoire », conformément à la méthode déjà établie dans ce corpus pour ce même mot (S48:1, S57:10).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

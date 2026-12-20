@@ -396,13 +396,17 @@ Sourate mecquoise. Elle tire son nom de la lettre isolée *Nūn* et du serment i
    ref="S.68:33"
    ar="كَذَٰلِكَ الْعَذَابُ ۖ وَلَعَذَابُ الْآخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا يَعْلَمُونَ"
    trl="Kadhālika l-ʿadhāb, wa-la-ʿadhābu l-ākhirati akbar, law kānū yaʿlamūn."
-   trad="Tel est le châtiment ; et le châtiment de l'Ākhira est certes plus grand encore, s'ils savaient."
+   trad="Tel est le châtiment ; et le châtiment de l'Ākhira est certes plus grand encore, s'ils discernaient."
 %}
 
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">ṭāghīn</span></dt><dd>racine <em>ṭ-gh-y</em>, la transgression qui dépasse toute mesure — même racine que <em>ṭāghūt</em>, déjà rencontrée à plusieurs reprises dans ce corpus.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">rāghibūn</span></dt><dd>racine <em>r-gh-b</em>, le désir qui se tourne vers — clôture de la parabole sur un mouvement d'espoir et de retour, non de seul regret.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">kadhālika l-ʿadhāb</span></dt><dd>« tel est le châtiment [d'ici-bas] » — moralité explicite de la parabole, suivie d'une mise en perspective avec un châtiment plus grand encore réservé à l'Ākhira ; aucune identification n'est faite entre les deux au-delà de cette seule comparaison de grandeur posée par le texte.</dd></div>
+<div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
 </dl></div>
 
 ---

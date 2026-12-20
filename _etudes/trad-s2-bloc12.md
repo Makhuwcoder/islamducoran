@@ -273,8 +273,19 @@ Ce passage fait l'objet d'une étude dédiée et approfondie, qui confronte les 
    ref="S.2:280"
    ar="وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ"
    trl="Wa-in kāna dhū ʿusratin fa-naẓiratun ilā maysarah — wa-an taṣaddaqū khayrun lakum — in kuntum taʿlamūn"
-   trad="Et si quelqu'un est dans l'aisance manquante (ʿusra), qu'il y ait attente jusqu'à l'aisance (maysara). Et que vous fassiez ṣadaqa est meilleur pour vous, si vous saviez."
+   trad="Et si quelqu'un est dans l'aisance manquante (ʿusra), qu'il y ait attente jusqu'à l'aisance (maysara). Et que vous fassiez ṣadaqa est meilleur pour vous, si vous discerniez."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.2:281"

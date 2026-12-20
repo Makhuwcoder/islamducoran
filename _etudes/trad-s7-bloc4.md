@@ -566,7 +566,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:123"
    ar="قَالَ فِرْعَوْنُ آمَنْتُمْ بِهِ قَبْلَ أَنْ آذَنَ لَكُمْ ۖ إِنَّ هَٰذَا لَمَكْرٌ مَكَرْتُمُوهُ فِي الْمَدِينَةِ لِتُخْرِجُوا مِنْهَا أَهْلَهَا ۖ فَسَوْفَ تَعْلَمُونَ"
    trl="Qāla firʿawnu āmantum bihi qabla an ādhana lakum inna hādhā la-makrun makartumūhu fi l-madīnati li-tukhrijū minhā ahlahā fa-sawfa taʿlamūn"
-   trad="Firʿawn dit : « Vous avez cru en lui avant que je ne vous y autorise (*ādhana*) ! Ceci est certes une manœuvre (*makr*) que vous avez concertée dans la cité, pour en faire sortir ses habitants — vous saurez bientôt !"
+   trad="Firʿawn dit : « Vous avez cru en lui avant que je ne vous y autorise (*ādhana*) ! Ceci est certes une manœuvre (*makr*) que vous avez concertée dans la cité, pour en faire sortir ses habitants — vous discernerez bientôt !"
 %}
 
 <div class="notes-lexicales">
@@ -575,6 +575,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">la-makrun makartumūhu</span></dt>
 <dd>même racine *m-k-r* que *makra llāh* (S7:99, ce Bloc), mais ici appliquée par Firʿawn aux magiciens : une accusation de complot purement humaine, sans aucun rapport avec la « manœuvre » attribuée à Allaah — deux emplois de la même racine, l'un attribué à Allaah, l'autre une imputation calomnieuse portée par un tyran.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

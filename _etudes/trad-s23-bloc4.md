@@ -197,7 +197,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.23:84–85"
    ar="قُلْ لِمَنِ الْأَرْضُ وَمَنْ فِيهَا إِنْ كُنْتُمْ تَعْلَمُونَ ۝ سَيَقُولُونَ لِلَّهِ ۚ قُلْ أَفَلَا تَذَكَّرُونَ"
    trl="Qul limani l-arḍu wa-man fīhā in kuntum taʿlamūn — sa-yaqūlūna lillāhi qul a-fa-lā tadhakkarūn"
-   trad="Dis : « À qui appartient la terre, et quiconque s'y trouve, si vous savez ? » Ils diront : « À Allaah. » Dis : « Ne vous rappelez-vous donc pas (a-fa-lā tadhakkarūn) ? »"
+   trad="Dis : « À qui appartient la terre, et quiconque s'y trouve, si vous discernez ? » Ils diront : « À Allaah. » Dis : « Ne vous rappelez-vous donc pas (a-fa-lā tadhakkarūn) ? »"
 %}
 
 <div class="notes-lexicales">
@@ -206,6 +206,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">sa-yaqūlūna lillāh</span></dt>
 <dd><strong>Dit</strong> : le texte prête à l'assemblée elle-même l'aveu qui sert son propre argument — voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -239,7 +243,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.23:88–89"
    ar="قُلْ مَنْ بِيَدِهِ مَلَكُوتُ كُلِّ شَيْءٍ وَهُوَ يُجِيرُ وَلَا يُجَارُ عَلَيْهِ إِنْ كُنْتُمْ تَعْلَمُونَ ۝ سَيَقُولُونَ لِلَّهِ ۚ قُلْ فَأَنَّىٰ تُسْحَرُونَ"
    trl="Qul man bi-yadihi malakūtu kulli shayʾin wa-huwa yujīru wa-lā yujāru ʿalayhi in kuntum taʿlamūn — sa-yaqūlūna lillāhi qul fa-annā tusḥarūn"
-   trad="Dis : « Qui détient dans Sa main le malakūt de toute chose, et qui accorde protection (yujīru) sans que nul ne puisse être protégé contre Lui (lā yujāru ʿalayhi), si vous savez ? » Ils diront : « À Allaah. » Dis : « Comment donc êtes-vous ensorcelés (fa-annā tusḥarūn) ? »"
+   trad="Dis : « Qui détient dans Sa main le malakūt de toute chose, et qui accorde protection (yujīru) sans que nul ne puisse être protégé contre Lui (lā yujāru ʿalayhi), si vous discernez ? » Ils diront : « À Allaah. » Dis : « Comment donc êtes-vous ensorcelés (fa-annā tusḥarūn) ? »"
 %}
 
 <div class="notes-lexicales">
@@ -260,6 +264,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">tusḥarūn</span></dt>
 <dd>racine *s-ḥ-r* (le *siḥr*, déjà rencontré dans le récit de Mūsā face aux magiciens de Firʿawn) — ici au passif, appliqué non à un acte de magie concrète, mais, par l'usage courant de cette racine, à l'aveuglement ou à la confusion qui égare le jugement. <strong>Dit</strong> : la question rhétorique souligne l'incohérence entre l'aveu que l'assemblée vient de faire trois fois de suite et son refus persistant d'en tirer la conséquence.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">in kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

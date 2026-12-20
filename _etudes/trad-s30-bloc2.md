@@ -427,7 +427,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:34"
    ar="لِيَكْفُرُوا بِمَا آتَيْنَاهُمْ ۚ فَتَمَتَّعُوا فَسَوْفَ تَعْلَمُونَ"
    trl="Li-yakfurū bimā ātaynāhum fa-tamattaʿū fa-sawfa taʿlamūn"
-   trad="pour rejeter (li-yakfurū) ce que Nous leur avons donné — jouissez donc [un temps] (tamattaʿū) — vous saurez bientôt (sawfa taʿlamūn)."
+   trad="pour rejeter (li-yakfurū) ce que Nous leur avons donné — jouissez donc [un temps] (tamattaʿū) — vous discernerez bientôt (sawfa taʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -436,6 +436,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">tamattaʿū</span></dt>
 <dd>racine *m-t-ʿ*, même racine que *al-mutaʿ* (précédent établi, S28:60–61, le *mutaʿ* d'ici-bas opposé à ce qui est auprès d'Allaah) — ici à l'impératif, dans un registre de mise en garde plutôt que de promesse.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

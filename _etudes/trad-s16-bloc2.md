@@ -330,7 +330,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:41–42"
    ar="وَالَّذِينَ هَاجَرُوا فِي اللَّهِ مِنْ بَعْدِ مَا ظُلِمُوا لَنُبَوِّئَنَّهُمْ فِي الدُّنْيَا حَسَنَةً ۖ وَلَأَجْرُ الْآخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا يَعْلَمُونَ ۝ الَّذِينَ صَبَرُوا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ"
    trl="Wa-lladhīna hājarū fī llāhi min baʿdi mā ẓulimū la-nubawwiʾannahum fī d-dunyā ḥasanatan — wa-la-ajru l-ākhirati akbaru — law kānū yaʿlamūn · Alladhīna ṣabarū wa-ʿalā rabbihim yatawakkalūn"
-   trad="Et ceux qui ont émigré (hājarū) pour Allaah après avoir subi le tort (mā ẓulimū), Nous les installerons certainement, dans cette vie, dans une belle situation (ḥasanatan) — et la récompense de l'Ākhira est certes plus grande — s'ils savaient ! — Ceux qui ont pratiqué la patience (ṣabarū) et placent leur confiance en leur Rabb (yatawakkalūn)."
+   trad="Et ceux qui ont émigré (hājarū) pour Allaah après avoir subi le tort (mā ẓulimū), Nous les installerons certainement, dans cette vie, dans une belle situation (ḥasanatan) — et la récompense de l'Ākhira est certes plus grande — s'ils discernaient ! — Ceux qui ont pratiqué la patience (ṣabarū) et placent leur confiance en leur Rabb (yatawakkalūn)."
 %}
 
 <div class="notes-lexicales">
@@ -347,6 +347,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">alladhīna ṣabarū wa-ʿalā rabbihim yatawakkalūn</span></dt>
 <dd><strong>Non-dit, apposition</strong> : ce verset ne réintroduit pas explicitement le sujet — il complète, par apposition grammaticale, la description de « ceux qui ont émigré » du verset précédent, sans qu'un nouveau groupe distinct ne soit nommé.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">law kānū yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -620,7 +624,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:55"
    ar="لِيَكْفُرُوا بِمَا آتَيْنَاهُمْ ۚ فَتَمَتَّعُوا ۖ فَسَوْفَ تَعْلَمُونَ"
    trl="Li-yakfurū bimā ātaynāhum — fa-tamattaʿū fa-sawfa taʿlamūn"
-   trad="[Cela,] pour qu'ils renient (li-yakfurū) ce que Nous leur avons donné — jouissez donc [de ce monde] — bientôt vous saurez."
+   trad="[Cela,] pour qu'ils renient (li-yakfurū) ce que Nous leur avons donné — jouissez donc [de ce monde] — bientôt vous discernerez."
 %}
 
 <div class="notes-lexicales">
@@ -629,6 +633,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">li-yakfurū</span></dt>
 <dd>même construction grammaticale (*lām* de conséquence plutôt que *lām* de but) que *li-yaḥmilū* en S16:24–25 — le reniement n'est pas ici l'intention visée par le tort écarté, mais sa conséquence effective chez une partie des humains.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">sawfa taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la formule de menace *sawfa taʿlamūn / yaʿlamūn* (sans complément d'objet) est rendue par « discernerez / discerneront bientôt » plutôt que « saurez / sauront bientôt » : ce qui est annoncé n'est pas une information à recevoir mais le moment où le discernement s'impose. Rendu possible : « saurez bientôt ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

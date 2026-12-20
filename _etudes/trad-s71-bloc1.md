@@ -75,7 +75,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.71:3-4"
    ar="أَنِ اعْبُدُوا اللَّهَ وَاتَّقُوهُ وَأَطِيعُونِ يَغْفِرْ لَكُمْ مِنْ ذُنُوبِكُمْ وَيُؤَخِّرْكُمْ إِلَىٰ أَجَلٍ مُسَمًّى ۚ إِنَّ أَجَلَ اللَّهِ إِذَا جَاءَ لَا يُؤَخَّرُ ۖ لَوْ كُنْتُمْ تَعْلَمُونَ"
    trl="Ani ʿbudū llāha wa-ttaqūhu wa-aṭīʿūn. Yaghfir lakum min dhunūbikum wa-yuʾakhkhirkum ilā ajalin musammā, inna ajala llāhi idhā jāʾa lā yuʾakhkhar, law kuntum taʿlamūn."
-   trad="— servez Allaah, craignez-Le (wa-ttaqūhu), et obéissez-moi. Il vous pardonnera une part de vos péchés (min dhunūbikum), et vous accordera un délai jusqu'à un terme fixé (ajalin musammā) — le terme fixé par Allaah, une fois qu'il est venu, ne connaît aucun report — si seulement vous saviez ! »"
+   trad="— servez Allaah, craignez-Le (wa-ttaqūhu), et obéissez-moi. Il vous pardonnera une part de vos péchés (min dhunūbikum), et vous accordera un délai jusqu'à un terme fixé (ajalin musammā) — le terme fixé par Allaah, une fois qu'il est venu, ne connaît aucun report — si seulement vous discerniez ! »"
 %}
 
 <div class="notes-lexicales">
@@ -88,6 +88,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="ajal-la-yuakhkhar-s71-4">
 <dt><span class="lex-trl">inna ajala llāhi idhā jāʾa lā yuʾakhkhar</span></dt>
 <dd>voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">law kuntum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la conditionnelle sans complément d'objet est rendue par « discernaient / discerniez » plutôt que « savaient / saviez » : le texte ne désigne pas une information manquante. Rendu possible : « si vous saviez ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
