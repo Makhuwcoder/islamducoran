@@ -48,7 +48,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Six *āyāt* dans l'humain et le cosmos · S30:20–25
 
 {:.callout .callout--pivot}
-**Point de structure.** Les six versets qui suivent partagent la même ouverture — « *wa-min āyātihi* », « et parmi Ses *āyāt* » — et la même clôture variable — « il y a certes là des *āyāt* pour [tel groupe de gens] ». Cette répétition pose chaque fois un fait observable (la naissance, le couple, la langue, le sommeil, la pluie, la tenue du ciel et de la terre) comme un signe appelant une catégorie précise de destinataires : ceux qui réfléchissent (*yatafakkarūn*), ceux qui savent (*al-ʿālimūn*), ceux qui entendent (*yasmaʿūn*), ceux qui raisonnent (*yaʿqilūn*). Ce Bloc relève cette gradation sans lui attribuer de hiérarchie qu'aucun de ces versets n'énonce lui-même.
+**Point de structure.** Les six versets qui suivent partagent la même ouverture — « *wa-min āyātihi* », « et parmi Ses *āyāt* » — et la même clôture variable — « il y a certes là des *āyāt* pour [tel groupe de gens] ». Cette répétition pose chaque fois un fait observable (la naissance, le couple, la langue, le sommeil, la pluie, la tenue du ciel et de la terre) comme un signe appelant une catégorie précise de destinataires : ceux qui réfléchissent (*yatafakkarūn*), ceux qui discernent (*al-ʿālimīn*), ceux qui entendent (*yasmaʿūn*), ceux qui raisonnent (*yaʿqilūn*). Ce Bloc relève cette gradation sans lui attribuer de hiérarchie qu'aucun de ces versets n'énonce lui-même.
 
 ### S.30:20 · Créés de *turāb* — puis des *bashar* qui se répandent
 

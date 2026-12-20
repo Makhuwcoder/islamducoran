@@ -38,7 +38,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.29:40 | Chacun saisi pour sa faute — quatre châtiments distincts — le *ẕulm* retourné sur eux-mêmes |
 | S.29:41 | La parabole de l'araignée — la plus fragile des maisons |
 | S.29:42 | Allaah sait ce qu'ils invoquent en dehors de Lui |
-| S.29:43 | Ces paraboles — seuls les détenteurs du savoir en saisissent le sens |
+| S.29:43 | Ces paraboles — seuls ceux qui discernent en saisissent le sens |
 
 ---
 
@@ -475,7 +475,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.29:43 · Ces paraboles — seuls les détenteurs du savoir en saisissent le sens
+### S.29:43 · Ces paraboles — seuls ceux qui discernent en saisissent le sens
 
 {% include verset.html
    ref="S.29:43"
