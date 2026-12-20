@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:75"
    ar="أَفَتَطْمَعُونَ أَن يُؤْمِنُوا لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَامَ اللَّهِ ثُمَّ يُحَرِّفُونَهُ مِن بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ"
    trl="*A-fa-taṭmaʿūna an yuʾminū lakum wa-qad kāna farīqun minhum yasmaʿūna kalāma llāhi thumma yuḥarrifūnahu min baʿdi mā ʿaqalūhu wa-hum yaʿlamūn*"
-   trad="Espérez-vous qu'ils vous croient alors qu'un groupe d'entre eux entendait la parole d'Allaah puis la déformait après l'avoir pleinement intégré par leur raison, en pleine conscience ?"
+   trad="Espérez-vous qu'ils vous croient alors qu'un groupe d'entre eux entendait la parole d'Allaah puis la déformait après l'avoir pleinement intégré par leur raison, en toute lucidité ?"
 %}
 
 <div class="notes-lexicales">
@@ -35,6 +35,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yuḥarrifūna</span></dt>
 <dd>racine *ḥ-r-f* : dévier, faire pencher vers un bord. *Taḥrīf* : déplacement du sens vers une lisière, altération qui conserve l'apparence de l'original tout en le déviant. Distinct de la suppression (*ikhfāʾ*) et de la fabrication (*iftirāʾ*).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -366,8 +370,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:100–101"
    ar="أَوَكُلَّمَا عَاهَدُوا عَهْدًا نَّبَذَهُ فَرِيقٌ مِّنْهُمْ ۚ بَلْ أَكْثَرُهُمْ لَا يُؤْمِنُونَ ۝ وَلَمَّا جَاءَهُمْ رَسُولٌ مِّنْ عِندِ اللَّهِ مُصَدِّقٌ لِّمَا مَعَهُمْ نَبَذَ فَرِيقٌ مِّنَ الَّذِينَ أُوتُوا الْكِتَابَ كِتَابَ اللَّهِ وَرَاءَ ظُهُورِهِمْ كَأَنَّهُمْ لَا يَعْلَمُونَ"
    trl="*A-wa-kullamā ʿāhadū ʿahdan nabadha-hu farīqun minhum bal aktharuhum lā yuʾminūn · Wa-lammā jāʾahum rasūlun min ʿindi llāhi muṣaddiqun li-mā maʿahum nabadha farīqun mina lladhīna ūtū l-kitāba kitāba llāhi warāʾa ẓuhūrihim ka-annahum lā yaʿlamūn*"
-   trad="Chaque fois qu'ils concluaient un *[ʿahd](#ahd)*, un groupe d'entre eux le jetait — non, la plupart d'entre eux ne croient pas. — Quand leur est venu un *rasūl* de chez Allaah confirmant ce qui était avec eux, un groupe parmi ceux à qui le Livre avait été donné a jeté le Livre d'Allaah derrière leur dos — comme s'ils ne savaient pas."
+   trad="Chaque fois qu'ils concluaient un *[ʿahd](#ahd)*, un groupe d'entre eux le jetait — non, la plupart d'entre eux ne croient pas. — Quand leur est venu un *rasūl* de chez Allaah confirmant ce qui était avec eux, un groupe parmi ceux à qui le Livre avait été donné a jeté le Livre d'Allaah derrière leur dos — comme s'ils ne discernaient pas."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.2:102"

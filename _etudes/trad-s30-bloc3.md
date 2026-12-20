@@ -450,7 +450,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:56"
    ar="وَقَالَ الَّذِينَ أُوتُوا الْعِلْمَ وَالْإِيمَانَ لَقَدْ لَبِثْتُمْ فِي كِتَابِ اللَّهِ إِلَىٰ يَوْمِ الْبَعْثِ ۖ فَهَٰذَا يَوْمُ الْبَعْثِ وَلَٰكِنَّكُمْ كُنْتُمْ لَا تَعْلَمُونَ"
    trl="Wa-qāla lladhīna ūtū l-ʿilma wa-l-īmāna la-qad labithtum fī kitābi llāhi ilā yawmi l-baʿthi fa-hādhā yawmu l-baʿthi wa-lākinnakum kuntum lā taʿlamūn"
-   trad="Et ceux à qui le savoir (al-ʿilm) et la foi (al-īmān) ont été donnés diront : « Vous êtes certes restés, dans le Kitāb d'Allaah, jusqu'au Jour de la Résurrection (yawm al-baʿth) — et voici le Jour de la Résurrection — mais vous ne saviez pas. »"
+   trad="Et ceux à qui le savoir (al-ʿilm) et la foi (al-īmān) ont été donnés diront : « Vous êtes certes restés, dans le Kitāb d'Allaah, jusqu'au Jour de la Résurrection (yawm al-baʿth) — et voici le Jour de la Résurrection — mais vous ne discerniez pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -463,6 +463,14 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">fī kitābi llāhi ilā yawmi l-baʿth</span></dt>
 <dd>*al-baʿth*, racine *b-ʿ-th*, le fait d'être relevé, suscité à nouveau — extensivement établi pour la résurrection. **Dit, réponse directe à S30:55** : cette affirmation répond, mot pour mot, au serment erroné des *mujrimūn* (*mā labithū ghayra sāʿatin*, ce Bloc) par une durée radicalement différente, ancrée « dans le Kitāb d'Allaah » — sans que ce seul verset ne précise la nature exacte de cette inscription (un décret, un registre, ou une désignation du Kitāb comme source de ce savoir).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lākinnakum kuntum lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernez pas » plutôt que « ne savez pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -525,7 +533,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:59"
    ar="كَذَٰلِكَ يَطْبَعُ اللَّهُ عَلَىٰ قُلُوبِ الَّذِينَ لَا يَعْلَمُونَ"
    trl="Kadhālika yaṭbaʿu llāhu ʿalā qulūbi lladhīna lā yaʿlamūn"
-   trad="C'est ainsi qu'Allaah scelle (yaṭbaʿu) les cœurs de ceux qui ne savent pas."
+   trad="C'est ainsi qu'Allaah scelle (yaṭbaʿu) les cœurs de ceux qui ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -534,6 +542,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="yatbau-s30">
 <dt><span class="lex-trl">yaṭbaʿu llāhu ʿalā qulūbi …</span></dt>
 <dd>**Cohérence intra-coranique, précédent quasi exact** : même formule déjà établie (S7:101 : « *ka-dhālika yaṭbaʿu llāhu ʿalā qulūbi l-kāfirīn* » ; S10:74 : « *ka-dhālika naṭbaʿu ʿalā qulūbi l-muʿtadīn* »), racine *ṭ-b-ʿ* — apparentée par le sens, non par la racine, à *khatama ʿalā qulūbihim* (S2:7, S6:46) : une même image du cœur rendu imperméable. **Point de transparence, variante relevée** : ce verset qualifie les destinataires de ce scellement non par *al-kāfirīn* ou *al-muʿtadīn*, mais par « ceux qui ne savent pas » (*lladhīna lā yaʿlamūn*) — faisant écho direct, à l'intérieur même de ce Bloc, à S30:58 qui vient de décrire leur réaction devant une āya. **Dit, cohérence déjà posée** : dans les deux précédents cités, ce scellement est présenté comme la *conséquence* d'un refus de croire déjà constaté, non comme un décret initial et arbitraire précédant toute disposition humaine — ce Bloc rapporte ce même lien de conséquence, le contexte immédiat (S30:58, ce Bloc) le confirmant ici aussi.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -57,7 +57,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:65–66"
    ar="يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تُحَآجُّونَ فِىٓ إِبْرَٰهِيمَ وَمَآ أُنزِلَتِ ٱلتَّوْرَىٰةُ وَٱلْإِنجِيلُ إِلَّا مِنۢ بَعْدِهِۦٓ ۚ أَفَلَا تَعْقِلُونَ ۝ هَـٰٓأَنتُمْ هَـٰٓؤُلَآءِ حَـٰجَجْتُمْ فِيمَا لَكُم بِهِۦ عِلْمٌ فَلِمَ تُحَآجُّونَ فِيمَا لَيْسَ لَكُم بِهِۦ عِلْمٌ ۚ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ"
    trl="Yā-ahla l-kitābi lima tuḥājjūna fī Ibrāhīma wa-mā unzilati l-tawrātu wa-l-injīlu illā min baʿdihi — a-fa-lā taʿqilūn — hā-antum hāʾulāʾi ḥājajtum fīmā lakum bihi ʿilmun fa-lima tuḥājjūna fīmā laysa lakum bihi ʿilm — wa-llāhu yaʿlamu wa-antum lā taʿlamūn"
-   trad="Ô Ahl al-Kitāb, pourquoi argumentez-vous au sujet d'Ibrāhīm, alors que la Tawrāh et l'Injīl ne sont descendues qu'après lui ? Ne raisonnez-vous donc pas ? Vous voilà, vous avez argumenté sur ce sur quoi vous avez une assise (*ʿilm*) — pourquoi argumentez-vous sur ce sur quoi vous n'avez pas d'assise (*ʿilm*) ? Allaah sait, et vous ne savez pas."
+   trad="Ô Ahl al-Kitāb, pourquoi argumentez-vous au sujet d'Ibrāhīm, alors que la Tawrāh et l'Injīl ne sont descendues qu'après lui ? Ne raisonnez-vous donc pas ? Vous voilà, vous avez argumenté sur ce sur quoi vous avez une assise (*ʿilm*) — pourquoi argumentez-vous sur ce sur quoi vous n'avez pas d'assise (*ʿilm*) ? Allaah sait, et vous ne discernez pas."
 %}
 
 <div class="notes-lexicales">
@@ -66,6 +66,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿilm</span></dt>
 <dd>racine *ʿ-l-m* : *ʿilm* est rendu ici par « assise » (base sur laquelle on peut s'appuyer) plutôt que « savoir » ou « connaissance ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre ; dans cette formule, l'absence de *ʿilm* qualifie ce qu'on dit, suit ou demande sans fondement distingué, souvent en regard de la conjecture (*ẓann*) ou de la passion (*ahwāʾ*). Un rendu possible : « sans fondement discerné ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -121,8 +125,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:70–71"
    ar="يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَكْفُرُونَ بِـَٔايَـٰتِ ٱللَّهِ وَأَنتُمْ تَشْهَدُونَ ۝ يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَلْبِسُونَ ٱلْحَقَّ بِٱلْبَـٰطِلِ وَتَكْتُمُونَ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ"
    trl="Yā-ahla l-kitābi lima takfurūna bi-āyāti llāhi wa-antum tashhadūn — yā-ahla l-kitābi lima talbisūna l-ḥaqqa bi-l-bāṭili wa-taktumūna l-ḥaqqa wa-antum taʿlamūn"
-   trad="Ô Ahl al-Kitāb, pourquoi refusez-vous de reconnaître les āyāt d'Allaah, alors que vous en êtes témoins ? Ô Ahl al-Kitāb, pourquoi habillez-vous le ḥaqq du bāṭil, et dissimulez-vous le ḥaqq, alors que vous savez ?"
+   trad="Ô Ahl al-Kitāb, pourquoi refusez-vous de reconnaître les āyāt d'Allaah, alors que vous en êtes témoins ? Ô Ahl al-Kitāb, pourquoi habillez-vous le ḥaqq du bāṭil, et dissimulez-vous le ḥaqq, en toute lucidité ?"
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.3:72"
@@ -142,8 +157,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:75"
    ar="وَمِنْ أَهْلِ ٱلْكِتَـٰبِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍ يُؤَدِّهِۦٓ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍ لَّا يُؤَدِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِمًا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَيْسَ عَلَيْنَا فِى ٱلْأُمِّيِّـۧنَ سَبِيلٌ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ"
    trl="Wa-min ahli l-kitābi man in taʾmanhu bi-qinṭārin yuʾaddihi ilayka wa-minhum man in taʾmanhu bi-dīnārin lā yuʾaddihi ilayka illā mā dumta ʿalayhi qāʾiman — dhālika bi-annahum qālū laysa ʿalaynā fi l-ummiyyīna sabīlun wa-yaqūlūna ʿala llāhi l-kadhiba wa-hum yaʿlamūn"
-   trad="Parmi les Ahl al-Kitāb, il en est qui, si tu lui confies un qinṭār, te le rend — et il en est qui, si tu lui confies un dīnār, ne te le rend pas, sauf si tu restes sans relâche à le réclamer. Cela, parce qu'ils ont dit : « Il n'y a pour nous aucune voie [de reproche] à l'égard des ummiyyīn » — et ils disent le mensonge sur Allaah, alors qu'ils savent."
+   trad="Parmi les Ahl al-Kitāb, il en est qui, si tu lui confies un qinṭār, te le rend — et il en est qui, si tu lui confies un dīnār, ne te le rend pas, sauf si tu restes sans relâche à le réclamer. Cela, parce qu'ils ont dit : « Il n'y a pour nous aucune voie [de reproche] à l'égard des ummiyyīn » — et ils disent le mensonge sur Allaah, en toute lucidité."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.3:76–77"
@@ -170,7 +196,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:78"
    ar="وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَـٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَـٰبِ وَمَا هُوَ مِنَ ٱلْكِتَـٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ"
    trl="Wa-inna minhum la-farīqan yalwūna alsinatahum bi-l-kitābi li-taḥsabūhu mina l-kitābi wa-mā huwa mina l-kitābi wa-yaqūlūna huwa min ʿindi llāhi wa-mā huwa min ʿindi llāhi wa-yaqūlūna ʿala llāhi l-kadhiba wa-hum yaʿlamūn"
-   trad="Et parmi eux, il y a certes un groupe qui tord sa langue avec le Kitāb, pour que vous le comptiez comme faisant partie du Kitāb, alors qu'il n'en fait pas partie — et ils disent : « Cela vient d'auprès d'Allaah », alors que cela ne vient pas d'auprès d'Allaah — et ils disent le mensonge sur Allaah, alors qu'ils savent."
+   trad="Et parmi eux, il y a certes un groupe qui tord sa langue avec le Kitāb, pour que vous le comptiez comme faisant partie du Kitāb, alors qu'il n'en fait pas partie — et ils disent : « Cela vient d'auprès d'Allaah », alors que cela ne vient pas d'auprès d'Allaah — et ils disent le mensonge sur Allaah, en toute lucidité."
 %}
 
 <div class="notes-lexicales">
@@ -199,6 +225,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-ar">فَرِيقًا</span><span class="lex-trl">farīqan</span></dt>
 <dd>un groupe, une fraction identifiable — distinct de ṭāʾifa (S3:69, S3:72) sans que le texte marque de différence de nature entre les deux termes ici.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 <div class="notes-lexicales__synthese">

@@ -223,7 +223,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:187"
    ar="يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِنْدَ رَبِّي ۖ لَا يُجَلِّيهَا لِوَقْتِهَا إِلَّا هُوَ ۚ ثَقُلَتْ فِي السَّمَاوَاتِ وَالْأَرْضِ ۚ لَا تَأْتِيكُمْ إِلَّا بَغْتَةً ۗ يَسْأَلُونَكَ كَأَنَّكَ حَفِيٌّ عَنْهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِنْدَ اللَّهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Yasʾalūnaka ʿani s-sāʿati ayyāna mursāhā qul innamā ʿilmuhā ʿinda rabbī lā yujallīhā li-waqtihā illā huwa thaqulat fi s-samāwāti wa-l-arḍi lā taʾtīkum illā baghtatan yasʾalūnaka ka-annaka ḥafiyyun ʿanhā qul innamā ʿilmuhā ʿinda llāhi wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Ils t'interrogent sur l'Heure : quand accostera-t-elle (*ayyāna mursāhā*) ? Dis : « Sa connaissance est seulement auprès de mon *Rabb* (*ʿinda rabbī*) — nul ne la dévoilera en son temps, sinon Lui. Elle pèse lourdement (*thaqulat*) dans les cieux et sur la terre — elle ne vous viendra qu'à l'improviste (*baghtatan*). » Ils t'interrogent comme si tu en étais profondément instruit (*ḥafiyyun ʿanhā*) — dis : « Sa connaissance est seulement auprès d'Allaah, mais la plupart des humains ne savent pas. »"
+   trad="Ils t'interrogent sur l'Heure : quand accostera-t-elle (*ayyāna mursāhā*) ? Dis : « Sa connaissance est seulement auprès de mon *Rabb* (*ʿinda rabbī*) — nul ne la dévoilera en son temps, sinon Lui. Elle pèse lourdement (*thaqulat*) dans les cieux et sur la terre — elle ne vous viendra qu'à l'improviste (*baghtatan*). » Ils t'interrogent comme si tu en étais profondément instruit (*ḥafiyyun ʿanhā*) — dis : « Sa connaissance est seulement auprès d'Allaah, mais la plupart des humains ne discernent pas. »"
 %}
 <div class="notes-lexicales">
 <span class="notes-lexicales__titre">Notes lexicales</span>
@@ -243,6 +243,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">thaqulat fi s-samāwāti wa-l-arḍi</span></dt>
 <dd>qualifie ici l'Heure elle-même (son poids, sa gravité pour toute la création), non Allaah.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

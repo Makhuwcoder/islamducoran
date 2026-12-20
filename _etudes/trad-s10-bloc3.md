@@ -328,8 +328,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:55"
    ar="أَلَا إِنَّ لِلَّهِ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۗ أَلَا إِنَّ وَعْدَ اللَّهِ حَقٌّ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="A-lā inna li-llāhi mā fi s-samāwāti wa-l-arḑi — a-lā inna waʿda llāhi ḥaqqun wa-lākinna aktharahum lā yaʿlamūn"
-   trad="N'est-ce pas qu'à Allaah appartient ce qui est dans les cieux et sur la terre ? N'est-ce pas que la promesse d'Allaah est vraie ? — mais la plupart d'entre eux ne savent pas."
+   trad="N'est-ce pas qu'à Allaah appartient ce qui est dans les cieux et sur la terre ? N'est-ce pas que la promesse d'Allaah est vraie ? — mais la plupart d'entre eux ne discernent pas."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.10:56"

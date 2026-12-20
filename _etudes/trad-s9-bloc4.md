@@ -115,7 +115,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:93"
    ar="۞ إِنَّمَا السَّبِيلُ عَلَى الَّذِينَ يَسْتَأْذِنُونَكَ وَهُمْ أَغْنِيَاءُ ۚ رَضُوا بِأَنْ يَكُونُوا مَعَ الْخَوَالِفِ وَطَبَعَ اللَّهُ عَلَىٰ قُلُوبِهِمْ فَهُمْ لَا يَعْلَمُونَ"
    trl="Innamā s-sabīlu ʿalā lladhīna yastaʾdhinūnaka wa-hum aghniyāʾu — raḍū bi-an yakūnū maʿa l-khawālifi wa-ṭabaʿa llāhu ʿalā qulūbihim fa-hum lā yaʿlamūn"
-   trad="Le reproche (as-sabīl) ne porte que sur ceux qui te demandent permission [de rester] alors qu'ils sont riches (aghniyāʾ) — ils se sont satisfaits d'être avec ceux qui restent en arrière (al-khawālif), et Allaah a posé un sceau sur leurs cœurs (ṭabaʿa), si bien qu'ils ne savent pas."
+   trad="Le reproche (as-sabīl) ne porte que sur ceux qui te demandent permission [de rester] alors qu'ils sont riches (aghniyāʾ) — ils se sont satisfaits d'être avec ceux qui restent en arrière (al-khawālif), et Allaah a posé un sceau sur leurs cœurs (ṭabaʿa), si bien qu'ils ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -128,6 +128,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-khawālif ... ṭabaʿa llāhu ʿalā qulūbihim ... fa-hum lā yaʿlamūn</span></dt>
 <dd><strong>Note de cohérence intra-coranique.</strong> Reprise quasi identique de S9:86–87 (Bloc III) — même racine *kh-l-f*, même scellement (*ṭubiʿa*/*ṭabaʿa*, même racine *ṭ-b-ʿ*), seule variation la clôture (*yafqahūn* en S9:87, *yaʿlamūn* ici). Ce Bloc retient, pour *al-khawālif*, la même lecture générique qu'en S9:87 (ceux qui restent en arrière), faute d'indication contraire, tout en signalant à nouveau la lecture restreinte aux femmes restées aux foyers attestée chez les lexicographes classiques.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

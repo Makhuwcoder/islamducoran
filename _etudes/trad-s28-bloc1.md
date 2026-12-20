@@ -351,7 +351,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.28:13"
    ar="فَرَدَدْنَاهُ إِلَىٰ أُمِّهِ كَيْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ وَلِتَعْلَمَ أَنَّ وَعْدَ اللَّهِ حَقٌّ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Fa-radadnāhu ilā ummihi kay taqarra ʿaynuhā wa-lā taḥzana wa-li-taʿlama anna waʿda llāhi ḥaqqun wa-lākinna aktharahum lā yaʿlamūn"
-   trad="Ainsi Nous l'avons rendu à sa mère, pour que son regard s'apaise (taqarra ʿaynuhā) et qu'elle ne s'afflige pas, et pour qu'elle sache que la promesse (waʿd) d'Allaah est ḥaqq — mais la plupart d'entre eux ne savent pas."
+   trad="Ainsi Nous l'avons rendu à sa mère, pour que son regard s'apaise (taqarra ʿaynuhā) et qu'elle ne s'afflige pas, et pour qu'elle sache que la promesse (waʿd) d'Allaah est ḥaqq — mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -364,6 +364,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">waʿda llāhi ḥaqqun</span></dt>
 <dd>**Dit** : le texte rattache explicitement ce retour particulier à un principe général — la fiabilité de toute promesse (*waʿd*) faite par Allaah — qu'il referme par un constat sur l'ignorance de la plupart des gens à ce sujet, sans en préciser davantage la portée au-delà de cet épisode.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

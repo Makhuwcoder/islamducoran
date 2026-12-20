@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.44:38-39"
    ar="وَمَا خَلَقْنَا السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا لَاعِبِينَ ۝ مَا خَلَقْنَاهُمَا إِلَّا بِالْحَقِّ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Wa mā khalaqnā s-samāwāti wa l-arḑa wa mā baynahumā lāʿibīn. Mā khalaqnāhumā illā bi-l-ḥaqqi wa-lākinna aktharahum lā yaʿlamūn."
-   trad="Et Nous n'avons pas créé les cieux et la terre, et ce qui est entre les deux, en nous jouant (lāʿibīn). Nous ne les avons créés que par al-ḥaqq — mais la plupart d'entre eux ne savent pas."
+   trad="Et Nous n'avons pas créé les cieux et la terre, et ce qui est entre les deux, en nous jouant (lāʿibīn). Nous ne les avons créés que par al-ḥaqq — mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -113,6 +113,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">illā bi-l-ḥaqqi</span></dt>
 <dd>racine <em>ḥ-q-q</em>, extensivement établie. <strong>Dit</strong> : la négation du jeu est immédiatement suivie d'une affirmation positive — la création tient par *al-ḥaqq*, non par absence de principe. <strong>Non-dit</strong> : ce seul verset ne détaille pas davantage la teneur de ce *ḥaqq* au-delà de la conséquence qui en est tirée dans tout le reste de ce Bloc (rétribution, Jour du *faṣl*).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

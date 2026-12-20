@@ -175,7 +175,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:40"
    ar="مَا تَعْبُدُونَ مِنْ دُونِهِ إِلَّا أَسْمَاءً سَمَّيْتُمُوهَا أَنْتُمْ وَآبَاؤُكُمْ مَا أَنْزَلَ اللَّهُ بِهَا مِنْ سُلْطَانٍ ۚ إِنِ الْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Mā taʿbudūna min dūnihi illā asmāʾan sammaytumūhā antum wa-ābāʾukum mā anzala llāhu bihā min sulṭānin ini l-ḥukmu illā li-llāhi amara allā taʿbudū illā iyyāhu dhālika d-dīnu l-qayyimu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="« Vous ne servez, en dehors de Lui, que des noms que vous avez nommés (*asmāʾan sammaytumūhā*), vous et vos pères — Allaah n'a fait descendre là-dessus aucun *sulṭān*. Le *ḥukm* n'appartient qu'à Allaah : Il a ordonné que vous ne serviez que Lui — tel est le *dīn qayyim*. Mais la plupart des humains ne savent pas. »"
+   trad="« Vous ne servez, en dehors de Lui, que des noms que vous avez nommés (*asmāʾan sammaytumūhā*), vous et vos pères — Allaah n'a fait descendre là-dessus aucun *sulṭān*. Le *ḥukm* n'appartient qu'à Allaah : Il a ordonné que vous ne serviez que Lui — tel est le *dīn qayyim*. Mais la plupart des humains ne discernent pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -192,6 +192,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ini l-ḥukmu illā li-llāhi ... dhālika d-dīnu l-qayyim</span></dt>
 <dd>voir l'encadré de méthode ci-dessus — traduction reprise de l'étude dédiée <a href="/etudes/nabi-legislateur/">Le Nabī n'est pas législateur</a>, qui cite ce verset nommément.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

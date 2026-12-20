@@ -316,7 +316,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:68"
    ar="وَلَمَّا دَخَلُوا مِنْ حَيْثُ أَمَرَهُمْ أَبُوهُمْ مَا كَانَ يُغْنِي عَنْهُمْ مِنَ اللَّهِ مِنْ شَيْءٍ إِلَّا حَاجَةً فِي نَفْسِ يَعْقُوبَ قَضَاهَا ۚ وَإِنَّهُ لَذُو عِلْمٍ لِمَا عَلَّمْنَاهُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-lammā dakhalū min ḥaythu amarahum abūhum mā kāna yughnī ʿanhum mina llāhi min shayʾin illā ḥājatan fī nafsi yaʿqūba qaḍāhā wa-innahu la-dhū ʿilmin li-mā ʿallamnāhu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et lorsqu'ils furent entrés comme leur père le leur avait ordonné, cela ne leur servait en rien (*mā kāna yughnī ʿanhum*) face à Allaah — si ce n'est un besoin dans l'âme de Yaʿqūb, qu'il satisfit ainsi (*ḥājatan fī nafsihi qaḍāhā*) ; et il était certes détenteur d'une science pour ce que Nous lui avions enseigné — mais la plupart des humains ne savent pas."
+   trad="Et lorsqu'ils furent entrés comme leur père le leur avait ordonné, cela ne leur servait en rien (*mā kāna yughnī ʿanhum*) face à Allaah — si ce n'est un besoin dans l'âme de Yaʿqūb, qu'il satisfit ainsi (*ḥājatan fī nafsihi qaḍāhā*) ; et il était certes détenteur d'une science pour ce que Nous lui avions enseigné — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -329,6 +329,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ḥājatan fī nafsi yaʿqūba qaḍāhā</span></dt>
 <dd>racine *ḥ-w-j* (le besoin) : **dit**, un besoin purement intérieur (l'inquiétude paternelle), que le texte distingue explicitement de toute efficacité réelle face à Allaah. **Non-dit** : la nature précise de ce besoin (crainte du mauvais œil ou simple prudence naturelle) n'est pas davantage précisée.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

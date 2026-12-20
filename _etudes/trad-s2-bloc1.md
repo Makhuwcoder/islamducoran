@@ -253,7 +253,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:13"
    ar="وَإِذَا قِيلَ لَهُمْ آمِنُوا كَمَا آمَنَ النَّاسُ قَالُوا أَنُؤْمِنُ كَمَا آمَنَ السُّفَهَاءُ ۗ أَلَا إِنَّهُمْ هُمُ السُّفَهَاءُ وَلَٰكِن لَّا يَعْلَمُونَ"
    trl="*Wa-idhā qīla lahum āminū kamā āmana n-nāsu qālū a-nuʾminu kamā āmana s-sufahāʾu — alā innahum humu s-sufahāʾu wa-lākin lā yaʿlamūn*"
-   trad="Quand on leur dit : « Croyez comme *al-nās* ont cru », ils disent : « Allons-nous croire comme ont cru les *sufahāʾ* ? » — Assurément, ce sont eux les *sufahāʾ* — mais ils ne savent pas."
+   trad="Quand on leur dit : « Croyez comme *al-nās* ont cru », ils disent : « Allons-nous croire comme ont cru les *sufahāʾ* ? » — Assurément, ce sont eux les *sufahāʾ* — mais ils ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -266,6 +266,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">sufahāʾ</span></dt>
 <dd>racine *s-f-h* : légèreté, absence de gravité, manque de solidité intellectuelle. Non simplement « idiots » : les *sufahāʾ* sont ceux dont la pensée ne tient pas, qui ne distinguent pas l'essentiel du futile.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -346,7 +350,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:22"
    ar="الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا وَالسَّمَاءَ بِنَاءً وَأَنزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ"
    trl="*Alladhī jaʿala lakumu l-arḍa firāshan wa-s-samāʾa binīʾan wa-anzala mina s-samāʾi māʾan fa-akhraja bihi mina th-thamarāti rizqan lakum — fa-lā tajʿalū li-llāhi andādan wa-antum taʿlamūn*"
-   trad="Ce qui a fait de la terre un *firāsh* pour vous et du ciel un *bināʾ* ; Ce qui a fait descendre du ciel une eau et par elle a fait sortir des *thamarāt* comme *rizq* pour vous — n'assignez donc pas à Allaah des *andād*, alors que vous savez."
+   trad="Ce qui a fait de la terre un *firāsh* pour vous et du ciel un *bināʾ* ; Ce qui a fait descendre du ciel une eau et par elle a fait sortir des *thamarāt* comme *rizq* pour vous — n'assignez donc pas à Allaah des *andād*, en toute lucidité."
 %}
 
 <div class="notes-lexicales">
@@ -371,6 +375,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="andad">
 <dt><span class="lex-trl">andād</span></dt>
 <dd>pluriel de *nidd* : égaux, rivaux, contreparties. Al-Farāhīdī : *al-mithl wa-n-naẓīr* — ce qui est mis en équivalence. *Andād* : ce qu'on assigne comme équivalents à Allaah. Le *shirk* au sens structurel.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

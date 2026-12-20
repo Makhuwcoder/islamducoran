@@ -183,7 +183,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.8:27"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَخُونُوا اللَّهَ وَالرَّسُولَ وَتَخُونُوا أَمَانَاتِكُمْ وَأَنْتُمْ تَعْلَمُونَ"
    trl="Yā ayyuhā lladhīna āmanū lā takhūnū llāha wa-r-rasūla wa-takhūnū amānātikum wa-antum taʿlamūn"
-   trad="Ô vous qui avez cru, ne trahissez pas Allaah et le rasūl, et ne trahissez pas vos amānāt, alors que vous savez."
+   trad="Ô vous qui avez cru, ne trahissez pas Allaah et le rasūl, et ne trahissez pas vos amānāt, en toute lucidité."
 %}
 
 <div class="notes-lexicales">
@@ -192,6 +192,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lā takhūnū / amānātikum</span></dt>
 <dd>racine *kh-w-n* et racine *a-m-n* (dont dérive aussi *amānāt* ; voir S4:58, « restituer les *amānāt* à leurs ayants droit », et S4:105–109, où le critère de la *khiyāna* est le comportement, la trahison, non l'identité). **Dit** : le texte associe ici, dans une même construction grammaticale, la trahison envers Allaah et le *rasūl* et la trahison envers les charges confiées entre humains (*amānātikum*, « vos » *amānāt*, au pluriel et au possessif — distinctes des *amānāt* générales de S4:58) — sans expliciter par une conjonction séparée en quoi consisterait, concrètement dans ce contexte de combat, la trahison envers Allaah et le *rasūl* elle-même : le texte pose le parallèle, sans le développer davantage dans ce seul verset.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -348,7 +352,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.8:34"
    ar="وَمَا لَهُمْ أَلَّا يُعَذِّبَهُمُ اللَّهُ وَهُمْ يَصُدُّونَ عَنِ الْمَسْجِدِ الْحَرَامِ وَمَا كَانُوا أَوْلِيَاءَهُ ۚ إِنْ أَوْلِيَاؤُهُ إِلَّا الْمُتَّقُونَ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Wa-mā lahum allā yuʿadhdhibahumu llāhu wa-hum yaṣuddūna ʿani l-masjidi l-ḥarāmi wa-mā kānū awliyāʾahu — in awliyāʾuhu illā l-muttaqūn wa-lākinna aktharahum lā yaʿlamūn"
-   trad="Et qu'ont-ils donc, pour qu'Allaah ne les tourmente pas, alors qu'ils détournent de la Masjid al-Ḥarām, sans en être les awliyāʾ légitimes ? Ses awliyāʾ ne sont que les muttaqūn — mais la plupart d'entre eux ne savent pas."
+   trad="Et qu'ont-ils donc, pour qu'Allaah ne les tourmente pas, alors qu'ils détournent de la Masjid al-Ḥarām, sans en être les awliyāʾ légitimes ? Ses awliyāʾ ne sont que les muttaqūn — mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -357,6 +361,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">awliyāʾahu / al-muttaqūn</span></dt>
 <dd>racine *w-l-y* : *awliyāʾ* (voir S3:28) — ici au sens de gardiens ou d'ayants droit légitimes d'un lieu. **Dit** : le texte retire explicitement aux dénégateurs qui bloquaient l'accès à la *Masjid al-Ḥarām* la qualité de gardiens légitimes de ce lieu, et pose un critère de rattachement unique — la *taqwā* — indépendant de toute prérogative ancestrale ou territoriale revendiquée.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

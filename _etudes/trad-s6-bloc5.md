@@ -234,7 +234,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:97"
    ar="وَهُوَ الَّذِي جَعَلَ لَكُمُ النُّجُومَ لِتَهْتَدُوا بِهَا فِي ظُلُمَاتِ الْبَرِّ وَالْبَحْرِ ۗ قَدْ فَصَّلْنَا الْآيَاتِ لِقَوْمٍ يَعْلَمُونَ"
    trl="Wa-huwa lladhī jaʿala lakumu n-nujūma li-tahtadū bihā fī ẓulumāti l-barri wa-l-baḥri qad faṣṣalna l-āyāti li-qawmin yaʿlamūn"
-   trad="Et Ce qui a fait pour vous les étoiles, afin que vous soyez guidés par elles dans les ténèbres (*ẓulumāt*) de la terre ferme et de la mer — Nous avons certes détaillé (*faṣṣalnā*) les *āyāt* pour un peuple qui sait."
+   trad="Et Ce qui a fait pour vous les étoiles, afin que vous soyez guidés par elles dans les ténèbres (*ẓulumāt*) de la terre ferme et de la mer — Nous avons certes détaillé (*faṣṣalnā*) les *āyāt* pour un peuple qui discerne."
 %}
 
 <div class="notes-lexicales">
@@ -247,6 +247,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">faṣṣalnā l-āyāt</span></dt>
 <dd>racine *f-ṣ-l* — Ibn Fāris (*Maqāyīs al-Lugha*) : séparer nettement une chose d'une autre, en marquer la limite distincte ; à la forme II (*faṣṣala*), détailler, exposer partie par partie. Revient à l'identique en S6:98 (ce Bloc) puis en S6:105 (ce Bloc, sous la forme *nuṣarrifu*, racine distincte mais sens voisin).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -457,7 +461,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:105"
    ar="وَكَذَٰلِكَ نُصَرِّفُ الْآيَاتِ وَلِيَقُولُوا دَرَسْتَ وَلِنُبَيِّنَهُ لِقَوْمٍ يَعْلَمُونَ"
    trl="Wa-kadhālika nuṣarrifu l-āyāti wa-li-yaqūlū darasta wa-li-nubayyinahu li-qawmin yaʿlamūn"
-   trad="Et ainsi Nous diversifions (*nuṣarrifu*) les *āyāt* — [de sorte] qu'ils disent : « Tu as étudié (*darasta*) » — et pour que Nous le rendions clair pour un peuple qui sait."
+   trad="Et ainsi Nous diversifions (*nuṣarrifu*) les *āyāt* — [de sorte] qu'ils disent : « Tu as étudié (*darasta*) » — et pour que Nous le rendions clair pour un peuple qui discerne."
 %}
 
 <div class="notes-lexicales">
@@ -470,6 +474,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-li-yaqūlū darasta</span></dt>
 <dd>racine *d-r-s* : étudier, apprendre par la lecture répétée d'un texte déjà existant. <strong>Cohérence intra-coranique</strong> : cette accusation rapportée fait écho au thème traité dans l'étude <a href="/etudes/ummi-illettre/">Le nabī était-il illettré ? Étude coranique du terme ummī</a> et à S6:25 (Bloc II, même sourate, *asāṭīru l-awwalīn*) — l'attribution du contenu révélé à un apprentissage préalable auprès d'une source déjà existante. <strong>Dit</strong> : le texte rapporte cette parole comme une accusation attribuée à autrui (« qu'ils disent »), et non comme un fait qu'il concéderait lui-même.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

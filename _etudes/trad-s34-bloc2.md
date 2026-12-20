@@ -61,7 +61,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.34:28"
    ar="وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-mā arsalnāka illā kāffatan li-n-nāsi bashīran wa-nadhīran wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et Nous ne t'avons envoyé qu'à l'adresse de l'ensemble des humains (kāffatan li-n-nās), en annonciateur (bashīr) et en avertisseur (nadhīr) — mais la plupart des humains ne savent pas."
+   trad="Et Nous ne t'avons envoyé qu'à l'adresse de l'ensemble des humains (kāffatan li-n-nās), en annonciateur (bashīr) et en avertisseur (nadhīr) — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -74,6 +74,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">bashīran wa-nadhīran</span></dt>
 <dd>couple déjà rencontré sous des formes voisines : *bashīr*, racine *b-sh-r* (celui qui porte une annonce qui réjouit) ; *nadhīr*, racine *n-dh-r* (celui qui avertit), déjà extensivement établi dans ce Bloc même (S34:34, S34:44–45, S34:46, ce Bloc).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -265,7 +269,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.34:36"
    ar="قُلْ إِنَّ رَبِّي يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ وَيَقْدِرُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Qul inna rabbī yabsuṭu r-rizqa li-man yashāʾu wa-yaqdiru wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Dis : « Mon Rabb étend (yabsuṭu) le rizq à qui Il veut, et Il le mesure strictement (yaqdiru) — mais la plupart des humains ne savent pas. »"
+   trad="Dis : « Mon Rabb étend (yabsuṭu) le rizq à qui Il veut, et Il le mesure strictement (yaqdiru) — mais la plupart des humains ne discernent pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -274,6 +278,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="yabsutu-yaqdiru-s34-36">
 <dt><span class="lex-trl">yabsuṭu r-rizqa … wa-yaqdiru</span></dt>
 <dd>**Cohérence intra-coranique, précédent exact** : même couple verbal déjà rencontré mot pour mot (S29:62, S30:37 ; voir aussi S34:39, ce Bloc, pour une variante avec complément explicite). **Dit, réfutation directe** : ce verset répond à l'argument du verset précédent (S34:35, ce Bloc) en posant que l'abondance ou la restriction du *rizq* relève d'une mesure propre à Allaah, sans lien démontré avec l'agrément ou le rejet.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

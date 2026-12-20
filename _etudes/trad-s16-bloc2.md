@@ -257,7 +257,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:38"
    ar="وَأَقْسَمُوا بِاللَّهِ جَهْدَ أَيْمَانِهِمْ ۙ لَا يَبْعَثُ اللَّهُ مَنْ يَمُوتُ ۚ بَلَىٰ وَعْدًا عَلَيْهِ حَقًّا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-aqsamū billāhi jahda aymānihim lā yabʿathu llāhu man yamūtu — balā waʿdan ʿalayhi ḥaqqan wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et ils ont juré par Allaah, de leurs serments les plus intenses (jahda aymānihim), qu'Allaah ne ressuscite pas celui qui meurt — Que si ! C'est une promesse qui Lui incombe, en toute vérité (ḥaqqan) — mais la plupart des humains ne savent pas."
+   trad="Et ils ont juré par Allaah, de leurs serments les plus intenses (jahda aymānihim), qu'Allaah ne ressuscite pas celui qui meurt — Que si ! C'est une promesse qui Lui incombe, en toute vérité (ḥaqqan) — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -270,6 +270,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">waʿdan ʿalayhi ḥaqqan</span></dt>
 <dd>construction *ʿalayhi* (« sur Lui », « qui Lui incombe ») proche de S6:12 (*kataba ʿalā nafsihi r-raḥmata*) pour une détermination qu'Allaah prend envers Lui-même — même principe : une promesse posée comme incombance qu'Allaah S'impose, non un lieu ni un poids extérieur qui s'exercerait sur Lui.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

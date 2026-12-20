@@ -211,7 +211,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:52"
    ar="فَتِلْكَ بُيُوتُهُمْ خَاوِيَةً بِمَا ظَلَمُوا ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً لِقَوْمٍ يَعْلَمُونَ"
    trl="Fa-tilka buyūtuhum khāwiyatan bimā ẕalamū inna fī dhālika la-āyatan li-qawmin yaʿlamūn"
-   trad="Voilà donc leurs maisons, laissées vides (khāwiyatan), pour prix de leur ẕulm (bimā ẕalamū) — il y a certes en cela un signe (āya) pour un peuple qui sait."
+   trad="Voilà donc leurs maisons, laissées vides (khāwiyatan), pour prix de leur ẕulm (bimā ẕalamū) — il y a certes en cela un signe (āya) pour un peuple qui discerne."
 %}
 
 <div class="notes-lexicales">
@@ -224,6 +224,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">bimā ẕalamū</span></dt>
 <dd>racine *ẕ-l-m*, très largement établie : placer une chose hors de sa juste place. **Dit** : le texte rattache explicitement la ruine de ces maisons au *ẕulm* commis — la manœuvre nocturne et le mensonge préparé par avance (S27:49, ce Bloc) en sont les actes concrets.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -132,7 +132,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:38"
    ar="قَالَ ادْخُلُوا فِي أُمَمٍ قَدْ خَلَتْ مِنْ قَبْلِكُمْ مِنَ الْجِنِّ وَالْإِنْسِ فِي النَّارِ ۖ كُلَّمَا دَخَلَتْ أُمَّةٌ لَعَنَتْ أُخْتَهَا ۖ حَتَّىٰ إِذَا ادَّارَكُوا فِيهَا جَمِيعًا قَالَتْ أُخْرَاهُمْ لِأُولَاهُمْ رَبَّنَا هَٰؤُلَاءِ أَضَلُّونَا فَآتِهِمْ عَذَابًا ضِعْفًا مِنَ النَّارِ ۖ قَالَ لِكُلٍّ ضِعْفٌ وَلَٰكِنْ لَا تَعْلَمُونَ"
    trl="Qāla dkhulū fī umamin qad khalat min qablikum mina l-jinni wa-l-insi fi n-nāri kullamā dakhalat ummatun laʿanat ukhtahā ḥattā idhā ddārakū fīhā jamīʿan qālat ukhrāhum li-ūlāhum rabbanā hāʾulāʾi aḍallūnā fa-ātihim ʿadhāban ḍiʿfan mina n-nāri qāla li-kullin ḍiʿfun wa-lākin lā taʿlamūn"
-   trad="Il dira : « Entrez dans le Feu, parmi des *umam* qui vous ont précédés (*khalat*), de *jinn* et d'humains. » Chaque fois qu'une *umma* y entre, elle maudit (*laʿanat*) sa sœur (*ukhtahā*) — jusqu'à ce que, s'y étant toutes rejointes (*iddārakū*), la dernière d'entre elles dise de la première : « Notre Rabb, ceux-là nous ont égarés (*aḍallūnā*) — donne-leur donc un châtiment double (*ḍiʿfan*) du Feu. » Il dira : « À chacune le double — mais vous ne savez pas. »"
+   trad="Il dira : « Entrez dans le Feu, parmi des *umam* qui vous ont précédés (*khalat*), de *jinn* et d'humains. » Chaque fois qu'une *umma* y entre, elle maudit (*laʿanat*) sa sœur (*ukhtahā*) — jusqu'à ce que, s'y étant toutes rejointes (*iddārakū*), la dernière d'entre elles dise de la première : « Notre Rabb, ceux-là nous ont égarés (*aḍallūnā*) — donne-leur donc un châtiment double (*ḍiʿfan*) du Feu. » Il dira : « À chacune le double — mais vous ne discernez pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -145,6 +145,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">iddārakū</span></dt>
 <dd>racine *d-r-k*, forme VI (se rejoindre, se rattraper mutuellement) — <strong>précision, par souci de clarté</strong> : même racine que *lā tudrikuhu l-abṣār* (S6:103), mais sens grammatical et contextuel entièrement distinct ; aucun lien de sens n'est à établir entre ces deux emplois.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

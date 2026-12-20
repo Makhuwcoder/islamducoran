@@ -208,7 +208,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.63:8"
    ar="يَقُولُونَ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ ۚ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ"
    trl="Yaqūlūna la-in rajaʿnā ila l-madīnati la-yukhrijanna l-aʿazzu minhā l-adhalla wa-lillāhi l-ʿizzatu wa-li-rasūlihi wa-li-l-muʾminīna wa-lākinna l-munāfiqīna lā yaʿlamūn."
-   trad="Ils disent : « Si nous retournons à la cité (al-madīna), le plus fort (al-aʿazzu) en expulsera assurément le plus faible (al-adhall). » Or c'est à Allaah qu'appartient la pleine force (al-ʿizza), et à Son rasūl, et aux croyants — mais les munāfiqūn ne savent pas (lā yaʿlamūn)."
+   trad="Ils disent : « Si nous retournons à la cité (al-madīna), le plus fort (al-aʿazzu) en expulsera assurément le plus faible (al-adhall). » Or c'est à Allaah qu'appartient la pleine force (al-ʿizza), et à Son rasūl, et aux croyants — mais les munāfiqūn ne discernent pas (lā yaʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -225,6 +225,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-lillāhi l-ʿizzatu wa-li-rasūlihi wa-li-l-muʾminīn</span></dt>
 <dd><strong>Cohérence intra-coranique</strong> avec S35:10 (Bloc I) : « <em>man kāna yurīdu l-ʿizzata fa-lillāhi l-ʿizzatu jamīʿan</em> » (qui veut la force, c'est à Allaah qu'appartient la force tout entière). Ce verset reprend le même principe, en y ajoutant explicitement le rasūl et les croyants dans l'ordre de cette attribution — une hiérarchie posée par le texte lui-même, retournant directement la prétention du début du verset.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

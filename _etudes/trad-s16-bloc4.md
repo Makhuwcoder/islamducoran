@@ -138,7 +138,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:101"
    ar="وَإِذَا بَدَّلْنَا آيَةً مَكَانَ آيَةٍ ۙ وَاللَّهُ أَعْلَمُ بِمَا يُنَزِّلُ قَالُوا إِنَّمَا أَنْتَ مُفْتَرٍ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ"
    trl="Wa-idhā baddalnā āyatan makāna āyatin — wa-llāhu aʿlamu bi-mā yunazzilu qālū innamā anta muftarin — bal aktharuhum lā yaʿlamūn"
-   trad="Et quand Nous substituons un signe à la place d'un signe (āyatan makāna āyatin) — Allaah sachant le mieux ce qu'Il fait descendre — ils disent : « Tu n'es qu'un inventeur (muftarin). » Mais la plupart d'entre eux ne savent pas."
+   trad="Et quand Nous substituons un signe à la place d'un signe (āyatan makāna āyatin) — Allaah sachant le mieux ce qu'Il fait descendre — ils disent : « Tu n'es qu'un inventeur (muftarin). » Mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -151,6 +151,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">muftarin</span></dt>
 <dd>racine *f-r-y*, forme VIII : inventer, forger de toutes pièces — même racine que *iftirāʾ* en S16:87.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

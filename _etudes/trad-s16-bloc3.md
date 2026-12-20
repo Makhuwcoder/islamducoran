@@ -313,7 +313,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:74"
    ar="فَلَا تَضْرِبُوا لِلَّهِ الْأَمْثَالَ ۚ إِنَّ اللَّهَ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ"
    trl="Fa-lā taḍribū lillāhi l-amthāla — inna llāha yaʿlamu wa-antum lā taʿlamūn"
-   trad="Ne dressez donc pas de comparaisons pour Allaah (lā taḍribū lillāhi l-amthāl) — Allaah sait, et vous ne savez pas."
+   trad="Ne dressez donc pas de comparaisons pour Allaah (lā taḍribū lillāhi l-amthāl) — Allaah sait, et vous ne discernez pas."
 %}
 
 <div class="notes-lexicales">
@@ -322,6 +322,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">taḍribū... l-amthāl</span></dt>
 <dd>racine *ḍ-r-b* dans son sens figuré : poser, présenter — *ḍaraba mathalan*, dresser une comparaison. Ce verset interdit d'assimiler Allaah à quoi que ce soit par comparaison ; les deux versets suivants inversent le procédé : c'est Allaah Lui-même qui pose des *mathal* pour instruire, non pour Se comparer à quoi que ce soit.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -336,7 +340,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:75"
    ar="۞ ضَرَبَ اللَّهُ مَثَلًا عَبْدًا مَمْلُوكًا لَا يَقْدِرُ عَلَىٰ شَيْءٍ وَمَنْ رَزَقْنَاهُ مِنَّا رِزْقًا حَسَنًا فَهُوَ يُنْفِقُ مِنْهُ سِرًّا وَجَهْرًا ۖ هَلْ يَسْتَوُونَ ۚ الْحَمْدُ لِلَّهِ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ"
    trl="Ḍaraba llāhu mathalan ʿabdan mamlūkan lā yaqdiru ʿalā shayʾin wa-man razaqnāhu minnā rizqan ḥasanan fa-huwa yunfiqu minhu sirran wa-jahran — hal yastawūn — al-ḥamdu lillāh — bal aktharuhum lā yaʿlamūn"
-   trad="Allaah présente une parabole (mathalan) : un esclave, possédé (ʿabdan mamlūkan), qui n'a pouvoir sur rien, et quelqu'un que Nous avons pourvu, de Notre part, d'une bonne subsistance, dont il dépense en secret comme ouvertement — sont-ils égaux (hal yastawūn) ? La louange revient à Allaah (al-ḥamdu lillāh) ! Mais la plupart d'entre eux ne savent pas."
+   trad="Allaah présente une parabole (mathalan) : un esclave, possédé (ʿabdan mamlūkan), qui n'a pouvoir sur rien, et quelqu'un que Nous avons pourvu, de Notre part, d'une bonne subsistance, dont il dépense en secret comme ouvertement — sont-ils égaux (hal yastawūn) ? La louange revient à Allaah (al-ḥamdu lillāh) ! Mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -349,6 +353,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ḥamdu lillāh</span></dt>
 <dd>même formule que l'ouverture du Coran (S1:2) : la louange totale et exclusive revenant à Allaah.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

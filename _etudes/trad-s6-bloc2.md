@@ -497,7 +497,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:37"
    ar="وَقَالُوا لَوْلَا نُزِّلَ عَلَيْهِ آيَةٌ مِنْ رَبِّهِ ۚ قُلْ إِنَّ اللَّهَ قَادِرٌ عَلَىٰ أَنْ يُنَزِّلَ آيَةً وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Wa-qālū lawlā nuzzila ʿalayhi āyatun min rabbihi qul inna llāha qādirun ʿalā an yunazzila āyatan wa-lākinna aktharahum lā yaʿlamūn"
-   trad="Et ils ont dit : « Pourquoi ne fait-on pas descendre sur lui un signe (*āya*) venant de son *Rabb* ? » Dis : « Allaah a pleinement la capacité (*qādir*) de faire descendre un signe » — mais la plupart d'entre eux ne savent pas."
+   trad="Et ils ont dit : « Pourquoi ne fait-on pas descendre sur lui un signe (*āya*) venant de son *Rabb* ? » Dis : « Allaah a pleinement la capacité (*qādir*) de faire descendre un signe » — mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -506,6 +506,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">qādirun ʿalā</span></dt>
 <dd>racine *q-d-r* (voir S6:17, Bloc I, *ʿalā kulli shayʾin qadīr*). <strong>Dit</strong> : la capacité d'Allaah à faire descendre un signe est affirmée sans réserve — ce verset ne dit pas pourquoi ce signe précis, demandé par eux, n'est pas descendu ; il déplace la question vers leur propre ignorance (*lā yaʿlamūn*) plutôt que vers une limite quelconque de cette capacité.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

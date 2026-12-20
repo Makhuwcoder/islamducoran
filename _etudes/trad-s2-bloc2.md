@@ -166,7 +166,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:42–44"
    ar="وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَأَنتُمْ تَعْلَمُونَ ۝ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ ۝ أَتَأْمُرُونَ النَّاسَ بِالْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ الْكِتَابَ ۚ أَفَلَا تَعْقِلُونَ"
    trl="*Wa-lā talbisū l-ḥaqqa bi-l-bāṭili wa-taktumū l-ḥaqqa wa-antum taʿlamūn · Wa-aqīmū ṣ-ṣalāta wa-ātū z-zakāta wa-rkaʿū maʿa r-rākiʿīn · A-taʾmurūna n-nāsa bi-l-birri wa-tansawna anfusakum wa-antum tatlūna l-kitāba a-fa-lā taʿqilūn*"
-   trad="Et ne recouvrez pas le *[ḥaqq](/etudes/trad-s2-bloc1/#haqq)* de *bāṭil* et ne dissimulez pas le *ḥaqq* alors que vous savez. — Établissez la *ṣalāt*, faites parvenir la *zakāt*, et inclinez-vous avec ceux qui s'inclinent. — Commandez-vous aux gens le *birr* tout en vous oubliant vous-mêmes, alors que vous récitez le Livre ? Ne raisonnez-vous pas ?"
+   trad="Et ne recouvrez pas le *[ḥaqq](/etudes/trad-s2-bloc1/#haqq)* de *bāṭil* et ne dissimulez pas le *ḥaqq* en toute lucidité. — Établissez la *ṣalāt*, faites parvenir la *zakāt*, et inclinez-vous avec ceux qui s'inclinent. — Commandez-vous aux gens le *birr* tout en vous oubliant vous-mêmes, alors que vous récitez le Livre ? Ne raisonnez-vous pas ?"
 %}
 
 <div class="notes-lexicales">
@@ -179,6 +179,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="birr">
 <dt><span class="lex-trl">birr</span></dt>
 <dd>racine *b-r-r* : l'étendue vaste et dégagée (la terre ferme, par opposition à la mer) ; par extension, l'accomplissement large et généreux du bien. Non réduit à « la bonté » ou « la piété » : le verset reproche ici de commander aux autres le *birr* tout en s'oubliant soi-même — l'écart entre la parole et l'acte.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

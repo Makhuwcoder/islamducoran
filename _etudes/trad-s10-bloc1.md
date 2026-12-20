@@ -172,8 +172,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:5"
    ar="هُوَ الَّذِي جَعَلَ الشَّمْسَ ضِيَاءً وَالْقَمَرَ نُورًا وَقَدَّرَهُ مَنَازِلَ لِتَعْلَمُوا عَدَدَ السِّنِينَ وَالْحِسَابَ ۚ مَا خَلَقَ اللَّهُ ذَٰلِكَ إِلَّا بِالْحَقِّ ۚ يُفَصِّلُ الْآيَاتِ لِقَوْمٍ يَعْلَمُونَ"
    trl="Huwa lladhī jaʿala sh-shamsa ḍiyāʾan wa-l-qamara nūran wa-qaddarahu manāzila li-taʿlamū ʿadada s-sinīna wa-l-ḥisāb — mā khalaqa llāhu dhālika illā bi-l-ḥaqqi — yufaṣṣilu l-āyāti li-qawmin yaʿlamūn"
-   trad="C'est Lui qui a fait du soleil une clarté [rayonnante] et de la lune une lumière [réfléchie], et Il lui a déterminé des stations, pour que vous connaissiez le nombre des années et le calcul [du temps]. Allaah n'a créé cela que porté par le *ḥaqq* — Il détaille les *āyāt* pour un peuple qui sait."
+   trad="C'est Lui qui a fait du soleil une clarté [rayonnante] et de la lune une lumière [réfléchie], et Il lui a déterminé des stations, pour que vous connaissiez le nombre des années et le calcul [du temps]. Allaah n'a créé cela que porté par le *ḥaqq* — Il détaille les *āyāt* pour un peuple qui discerne."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.10:6"

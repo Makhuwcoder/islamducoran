@@ -215,7 +215,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.24:19"
    ar="إِنَّ الَّذِينَ يُحِبُّونَ أَنْ تَشِيعَ الْفَاحِشَةُ فِي الَّذِينَ آمَنُوا لَهُمْ عَذَابٌ أَلِيمٌ فِي الدُّنْيَا وَالْآخِرَةِ ۚ وَاللَّهُ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ"
    trl="Inna lladhīna yuḥibbūna an tashīʿa l-fāḥishatu fi lladhīna āmanū lahum ʿadhābun alīmun fi d-dunyā wa-l-ākhirati — wa-llāhu yaʿlamu wa-antum lā taʿlamūn"
-   trad="Certes, ceux qui aiment (yuḥibbūna) que la fāḥisha se répande (tashīʿa) parmi ceux qui ont cru auront un châtiment douloureux, dans la vie d'ici-bas et dans l'Au-delà. Et Allaah sait, tandis que vous ne savez pas."
+   trad="Certes, ceux qui aiment (yuḥibbūna) que la fāḥisha se répande (tashīʿa) parmi ceux qui ont cru auront un châtiment douloureux, dans la vie d'ici-bas et dans l'Au-delà. Et Allaah sait, tandis que vous ne discernez pas."
 %}
 
 <div class="notes-lexicales">
@@ -232,6 +232,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="fahisha-s24-bloc2">
 <dt><span class="lex-trl">al-fāḥisha</span></dt>
 <dd>racine *f-ḥ-sh*, précédent établi (S4:15) : un acte dont la laideur dépasse la mesure — terme générique. <strong>Non-dit</strong> : ce seul verset ne précise pas, par lui-même, si ce terme renvoie ici spécifiquement à l'accusation de *zinā* déjà traitée en S24:2–3 (Bloc I de cette sourate) ou à un sens plus large ; le rapprochement avec l'incident de l'*ifk*, objet de ce Bloc entier, rend la première lecture la plus naturelle sans que ce seul mot ne la rende exclusive.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

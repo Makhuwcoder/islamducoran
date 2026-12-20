@@ -44,7 +44,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:21"
    ar="وَقَالَ الَّذِي اشْتَرَاهُ مِنْ مِصْرَ لِامْرَأَتِهِ أَكْرِمِي مَثْوَاهُ عَسَىٰ أَنْ يَنْفَعَنَا أَوْ نَتَّخِذَهُ وَلَدًا ۚ وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِي الْأَرْضِ وَلِنُعَلِّمَهُ مِنْ تَأْوِيلِ الْأَحَادِيثِ ۚ وَاللَّهُ غَالِبٌ عَلَىٰ أَمْرِهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-qāla lladhī shtarāhu min miṣra li-mraʾatihi akrimī mathwāhu ʿasā an yanfaʿanā aw nattakhidhahu waladan wa-kadhālika makkannā li-yūsufa fi l-arḍi wa-li-nuʿallimahu min taʾwīli l-aḥādīthi wa-llāhu ghālibun ʿalā amrihi wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et celui qui l'acheta, d'Égypte (*miṣra*), dit à sa femme : « Réserve-lui un séjour digne (*akrimī mathwāhu*) — peut-être nous sera-t-il utile, ou le prendrons-nous pour enfant (*waladan*). » Ainsi avons-Nous affermi (*makkannā*) Yūsuf sur cette terre, et pour lui enseigner une part de l'aboutissement des récits — Allaah a pleine maîtrise de Son dessein (*ghālibun ʿalā amrihi*), mais la plupart des humains ne savent pas."
+   trad="Et celui qui l'acheta, d'Égypte (*miṣra*), dit à sa femme : « Réserve-lui un séjour digne (*akrimī mathwāhu*) — peut-être nous sera-t-il utile, ou le prendrons-nous pour enfant (*waladan*). » Ainsi avons-Nous affermi (*makkannā*) Yūsuf sur cette terre, et pour lui enseigner une part de l'aboutissement des récits — Allaah a pleine maîtrise de Son dessein (*ghālibun ʿalā amrihi*), mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -69,6 +69,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-llāhu ghālibun ʿalā amrihi</span></dt>
 <dd>racine *gh-l-b* (l'emporter sur, prévaloir malgré une résistance). **Dit** : rien ne peut faire obstacle au dessein (*amr*) qu'Allaah a formé pour Yūsuf — ce Bloc rend *ghālib* par « a pleine maîtrise », pour exprimer la prévalence sans introduire aucune image de lutte physique. **Non-dit** : la nature précise de ce dessein n'est pas détaillée par ce seul verset ; la suite du récit en manifestera l'aboutissement.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

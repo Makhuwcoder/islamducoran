@@ -357,7 +357,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:56-57"
    ar="إِنَّ الَّذِينَ يُجَادِلُونَ فِي آيَاتِ اللَّهِ بِغَيْرِ سُلْطَانٍ أَتَاهُمْ ۙ إِنْ فِي صُدُورِهِمْ إِلَّا كِبْرٌ مَا هُمْ بِبَالِغِيهِ ۚ فَاسْتَعِذْ بِاللَّهِ ۖ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ لَخَلْقُ السَّمَاوَاتِ وَالْأَرْضِ أَكْبَرُ مِنْ خَلْقِ النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Inna lladhīna yujādilūna fī āyāti llāhi bi-ghayri sulṭānin atāhum in fī ṣudūrihim illā kibrun mā hum bi-bālighīhi — fa-staʿidh billāhi innahu huwa s-samīʿu l-baṣīr — la-khalqu s-samāwāti wa-l-arḑi akbaru min khalqi n-nāsi wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Ceux qui disputent au sujet des āyāt d'Allaah, sans aucune autorité (sulṭān) qui leur soit venue — il n'y a dans leurs poitrines qu'un orgueil (kibr) qu'ils n'atteindront jamais (mā hum bi-bālighīhi) — cherche donc refuge (fa-staʿidh) en Allaah ; c'est Lui, certes, as-Samīʿ, al-Baṣīr. La création des cieux et de la terre est assurément plus grande (akbar) que la création des humains — mais la plupart des humains ne savent pas."
+   trad="Ceux qui disputent au sujet des āyāt d'Allaah, sans aucune autorité (sulṭān) qui leur soit venue — il n'y a dans leurs poitrines qu'un orgueil (kibr) qu'ils n'atteindront jamais (mā hum bi-bālighīhi) — cherche donc refuge (fa-staʿidh) en Allaah ; c'est Lui, certes, as-Samīʿ, al-Baṣīr. La création des cieux et de la terre est assurément plus grande (akbar) que la création des humains — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -374,6 +374,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="khalq-samawat-nas-s40-57">
 <dt><span class="lex-trl">la-khalqu s-samāwāti wa-l-arḑi akbaru min khalqi n-nās</span></dt>
 <dd>**Inférence, non certitude** : ce verset ne mentionne pas explicitement la résurrection, mais sa position — entre un rappel sur ceux qui disputent les āyāt et, plus loin dans ce Bloc, l'affirmation de l'Heure à venir (S40:59) — rend cohérente une lecture où la grandeur reconnue de la création première des cieux et de la terre rendrait, par comparaison, celle d'une seconde création des hommes d'autant moins improbable ; ce Bloc signale cette cohérence sans l'imposer comme le sens unique du seul verset.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

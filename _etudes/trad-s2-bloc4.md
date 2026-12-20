@@ -168,7 +168,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:113"
    ar="وَقَالَتِ الْيَهُودُ لَيْسَتِ النَّصَارَىٰ عَلَىٰ شَيْءٍ وَقَالَتِ النَّصَارَىٰ لَيْسَتِ الْيَهُودُ عَلَىٰ شَيْءٍ وَهُمْ يَتْلُونَ الْكِتَابَ ۗ كَذَٰلِكَ قَالَ الَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَاللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ"
    trl="*Wa-qālati l-yahūdu laysati n-naṣārā ʿalā shayʾin wa-qālati n-naṣārā laysati l-yahūdu ʿalā shayʾin wa-hum yatlūna l-kitāba ka-dhālika qāla lladhīna lā yaʿlamūna mithla qawlihim fa-llāhu yaḥkumu baynahum yawma l-qiyāmati fīmā kānū fīhi yakhtalifūn*"
-   trad="Les Juifs ont dit : « Les *naṣārā* ne reposent sur rien », et les *naṣārā* ont dit : « Les Juifs ne reposent sur rien » — alors qu'ils récitent le Livre. De la même manière, ceux qui ne savent pas ont tenu des paroles semblables aux leurs. Allaah tranchera entre eux, au jour de la *Qiyāma*, sur ce en quoi ils divergeaient."
+   trad="Les Juifs ont dit : « Les *naṣārā* ne reposent sur rien », et les *naṣārā* ont dit : « Les Juifs ne reposent sur rien » — alors qu'ils récitent le Livre. De la même manière, ceux qui ne discernent pas ont tenu des paroles semblables aux leurs. Allaah tranchera entre eux, au jour de la *Qiyāma*, sur ce en quoi ils divergeaient."
 %}
 
 <div class="notes-lexicales">
@@ -195,6 +195,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="aslama">
 <dt><span class="lex-trl">aslama wajhahu li-llāh</span></dt>
 <dd>*aslama* (forme IV de *s-l-m*, remettre entièrement, se placer sans réserve sous la sauvegarde d'un autre) appliqué au *wajh* — racine qui recouvre, chez les lexicographes classiques, trois axes convergents : l'orientation (al-Farāhīdī), la primauté/l'essence de la chose (Ibn Fāris), le rang conféré (Ibn Manẓūr). *Aslama wajhahu li-llāh* porte donc une remise de soi totale et exclusive, non une image corporelle. Même construction en S3:20 et S4:125 ; à distinguer de *wajhu llāh* (S2:115), qui désigne l'objet visé et non le sujet qui se voue.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -275,7 +279,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:118"
    ar="وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ ۗ كَذَٰلِكَ قَالَ الَّذِينَ مِنْ قَبْلِهِمْ مِثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ ۗ قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ"
    trl="*Wa-qāla lladhīna lā yaʿlamūna lawlā yukallimunā llāhu aw taʾtīnā āyatun ka-dhālika qāla lladhīna min qablihim mithla qawlihim tashābahat qulūbuhum qad bayyannā l-āyāti li-qawmin yūqinūn*"
-   trad="Et ceux qui ne savent pas ont dit : « Que ne nous adresse la parole Allaah, ou qu'une *āya* nous vienne ! » De la même manière, ceux d'avant eux ont tenu des paroles semblables aux leurs : leurs cœurs se ressemblent. Nous avons rendu les *āyāt* claires pour un peuple qui a la certitude."
+   trad="Et ceux qui ne discernent pas ont dit : « Que ne nous adresse la parole Allaah, ou qu'une *āya* nous vienne ! » De la même manière, ceux d'avant eux ont tenu des paroles semblables aux leurs : leurs cœurs se ressemblent. Nous avons rendu les *āyāt* claires pour un peuple qui a la certitude."
 %}
 
 <div class="notes-lexicales">
@@ -284,6 +288,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yūqinūn</span></dt>
 <dd>racine *y-q-n* : la certitude ancrée. Voir la note sur *yaqīn* au Bloc I.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

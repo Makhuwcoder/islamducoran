@@ -86,7 +86,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:131"
    ar="فَإِذَا جَاءَتْهُمُ الْحَسَنَةُ قَالُوا لَنَا هَٰذِهِ ۖ وَإِنْ تُصِبْهُمْ سَيِّئَةٌ يَطَّيَّرُوا بِمُوسَىٰ وَمَنْ مَعَهُ ۗ أَلَا إِنَّمَا طَائِرُهُمْ عِنْدَ اللَّهِ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Fa-idhā jāʾathumu l-ḥasanatu qālū lanā hādhihi wa-in tuṣibhum sayyiʾatun yaṭṭayyarū bi-mūsā wa-man maʿahu alā innamā ṭāʾiruhum ʿinda llāhi wa-lākinna aktharahum lā yaʿlamūn"
-   trad="Or, quand le bien (*al-ḥasana*) leur venait, ils disaient : « Cela nous revient. » Et si un mal les atteignait, ils y voyaient un mauvais présage attaché à Mūsā et à ceux qui étaient avec lui (*yaṭṭayyarū bi-mūsā*). N'est-il pas vrai que leur sort (*ṭāʾiruhum*) est auprès d'Allaah seul ? Mais la plupart d'entre eux ne savent pas."
+   trad="Or, quand le bien (*al-ḥasana*) leur venait, ils disaient : « Cela nous revient. » Et si un mal les atteignait, ils y voyaient un mauvais présage attaché à Mūsā et à ceux qui étaient avec lui (*yaṭṭayyarū bi-mūsā*). N'est-il pas vrai que leur sort (*ṭāʾiruhum*) est auprès d'Allaah seul ? Mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -95,6 +95,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yaṭṭayyarū bi-mūsā … ṭāʾiruhum</span></dt>
 <dd>racine *ṭ-y-r* (l'oiseau) — *Lisān al-ʿArab* : usage étendu, attesté avant l'islam, de l'observation du vol des oiseaux (pratique divinatoire) au sens dérivé de « présage, sort attaché à un événement ». Le verbe à la forme V (*yaṭṭayyaru*, chercher un mauvais présage) et le substantif *ṭāʾir* (littéralement « l'oiseau », ici « le sort ») portent cette même extension de sens. <strong>Dit</strong> : le texte réfute explicitement que ce sort dépende de Mūsā, en l'attribuant uniquement à Allaah — sans développer davantage la notion elle-même de *ṭāʾir* au-delà de cette réfutation.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

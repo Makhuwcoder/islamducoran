@@ -60,7 +60,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:230"
    ar="فَإِن طَلَّقَهَا فَلَا تَحِلُّ لَهُ مِن بَعْدُ حَتَّىٰ تَنكِحَ زَوْجًا غَيْرَهُ ۗ فَإِن طَلَّقَهَا فَلَا جُنَاحَ عَلَيْهِمَا أَن يَتَرَاجَعَا إِن ظَنَّا أَن يُقِيمَا حُدُودَ اللَّهِ ۗ وَتِلْكَ حُدُودُ اللَّهِ يُبَيِّنُهَا لِقَوْمٍ يَعْلَمُونَ"
    trl="Fa-in ṭallaqahā fa-lā taḥillu lahu min baʿdu ḥattā tankiḥa zawjan ghayrah — fa-in ṭallaqahā fa-lā junāḥa ʿalayhimā an yatarājaʿā in ẓannā an yuqīmā ḥudūda llāh — wa-tilka ḥudūdu llāhi yubayyinuhā li-qawmin yaʿlamūn"
-   trad="S'il la répudie une troisième fois, elle ne lui est plus licite ensuite, jusqu'à ce qu'elle épouse un autre époux qu'elle. Si celui-ci la répudie à son tour, nulle faute sur eux deux à se reprendre mutuellement, s'ils estiment tenir les limites d'Allaah. Voilà les limites d'Allaah — Il les explicite pour un peuple qui sait."
+   trad="S'il la répudie une troisième fois, elle ne lui est plus licite ensuite, jusqu'à ce qu'elle épouse un autre époux qu'elle. Si celui-ci la répudie à son tour, nulle faute sur eux deux à se reprendre mutuellement, s'ils estiment tenir les limites d'Allaah. Voilà les limites d'Allaah — Il les explicite pour un peuple qui discerne."
 %}
 
 <div class="notes-lexicales">
@@ -102,6 +102,10 @@ methode: "Dit / Non-dit / Inférence"
 <dt><span class="lex-ar">تَنكِحَ زَوْجًا غَيْرَه</span><span class="lex-trl">tankiḥa zawjan ghayrahu</span></dt>
 <dd>**non-dit à respecter.** Le texte pose une condition factuelle (un remariage réel avec un autre époux, puis une éventuelle séparation) sans indiquer d'intention ni de procédure au-delà de cette condition elle-même ; toute lecture qui y ajouterait une intention spécifique irait au-delà du texte.</dd>
 </div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
 </dl>
 <div class="notes-lexicales__synthese">
 <p><strong>Ce que le texte dit :</strong> trois répudiations marquent un seuil ; avant ce seuil, la retenue ou la libération doivent se faire selon le maʿrūf/iḥsān sans reprise de ce qui a été donné, sauf rachat mutuel motivé par la crainte de ne pas tenir les limites d'Allaah.</p>
@@ -126,7 +130,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:232"
    ar="وَإِذَا طَلَّقْتُمُ النِّسَاءَ فَبَلَغْنَ أَجَلَهُنَّ فَلَا تَعْضُلُوهُنَّ أَن يَنكِحْنَ أَزْوَاجَهُنَّ إِذَا تَرَاضَوْا بَيْنَهُم بِالْمَعْرُوفِ ۗ ذَٰلِكَ يُوعَظُ بِهِ مَن كَانَ مِنكُمْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۗ ذَٰلِكُمْ أَزْكَىٰ لَكُمْ وَأَطْهَرُ ۗ وَاللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ"
    trl="Wa-idhā ṭallaqtumu l-nisāʾa fa-balaghna ajalahunna fa-lā taʿḍulūhunna an yankiḥna azwājahunna idhā tarāḍaw baynahum bi-l-maʿrūf — dhālika yūʿaẓu bihi man kāna minkum yuʾminu bi-llāhi wa-l-yawmi l-ākhir — dhālikum azkā lakum wa-aṭhar — wa-llāhu yaʿlamu wa-antum lā taʿlamūn"
-   trad="Et quand vous répudiez les femmes et qu'elles atteignent leur terme, ne leur faites pas obstacle à épouser leurs [anciens] époux, dès lors qu'ils s'accordent mutuellement selon le maʿrūf. Voilà ce par quoi est exhorté quiconque parmi vous croit en Allaah et au Jour dernier — c'est plus pur et plus intègre pour vous. Allaah sait, alors que vous ne savez pas."
+   trad="Et quand vous répudiez les femmes et qu'elles atteignent leur terme, ne leur faites pas obstacle à épouser leurs [anciens] époux, dès lors qu'ils s'accordent mutuellement selon le maʿrūf. Voilà ce par quoi est exhorté quiconque parmi vous croit en Allaah et au Jour dernier — c'est plus pur et plus intègre pour vous. Allaah sait, alors que vous ne discernez pas."
 %}
 
 <div class="notes-lexicales">
@@ -163,6 +167,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-ar">أَزْكَىٰ / أَطْهَر</span><span class="lex-trl">azkā / aṭhar</span></dt>
 <dd>comparatifs de z-k-w (pureté qui croît) et ṭ-h-r (intégrité retrouvée) : deux qualificatifs de supériorité morale accolés à la conduite prescrite.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 <div class="notes-lexicales__synthese">

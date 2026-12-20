@@ -288,7 +288,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:9"
    ar="أَمَّنْ هُوَ قَانِتٌ آنَاءَ اللَّيْلِ سَاجِدًا وَقَائِمًا يَحْذَرُ الْآخِرَةَ وَيَرْجُو رَحْمَةَ رَبِّهِ ۗ قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُولُو الْأَلْبَابِ"
    trl="Amman huwa qānitun ānāʾa l-layli sājidan wa-qāʾiman yaḥdharu l-ākhirata wa-yarjū raḥmata rabbihi qul hal yastawī lladhīna yaʿlamūna wa-lladhīna lā yaʿlamūna innamā yatadhakkaru ulū l-albāb"
-   trad="[Qu'en est-il alors de] qui se tient qānit [en soumission constante] dans les veilles de la nuit (ānāʾa l-layl), prosterné (sājidan) et debout (qāʾiman), redoutant l'au-delà (al-ākhira) et espérant la raḥma de son Rabb ? Dis : « Sont-ils égaux (hal yastawī), ceux qui savent et ceux qui ne savent pas ? » Seuls se rappellent (yatadhakkaru) les ulū al-albāb."
+   trad="[Qu'en est-il alors de] qui se tient qānit [en soumission constante] dans les veilles de la nuit (ānāʾa l-layl), prosterné (sājidan) et debout (qāʾiman), redoutant l'au-delà (al-ākhira) et espérant la raḥma de son Rabb ? Dis : « Sont-ils égaux (hal yastawī), ceux qui discernent et ceux qui ne discernent pas ? » Seuls se rappellent (yatadhakkaru) les ulū al-albāb."
 %}
 
 <div class="notes-lexicales">
@@ -305,6 +305,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="ulu-albab-s39-9">
 <dt><span class="lex-trl">ulū l-albāb</span></dt>
 <dd>étude dédiée <a href="/etudes/ulu-albab/">Ulū l-Albāb</a>, déjà établie : ni une élite intellectuelle, ni une capacité acquise par l'étude, mais le socle de raison inhérent à tout être humain.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">yaʿlamūna / lā yaʿlamūna</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -720,7 +724,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:29"
    ar="ضَرَبَ اللَّهُ مَثَلًا رَجُلًا فِيهِ شُرَكَاءُ مُتَشَاكِسُونَ وَرَجُلًا سَلَمًا لِرَجُلٍ هَلْ يَسْتَوِيَانِ مَثَلًا ۚ الْحَمْدُ لِلَّهِ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ"
    trl="Ḑaraba llāhu mathalan rajulan fīhi shurakāʾu mutashākisūna wa-rajulan salaman li-rajulin hal yastawiyāni mathalan al-ḥamdu lillāhi bal aktharuhum lā yaʿlamūn"
-   trad="Allaah pose une parabole (mathal) : un homme en qui des associés (shurakāʾ) sont en désaccord acharné (mutashākisūn), et un homme qui appartient tout entier (salaman), sans partage, à un seul homme — sont-ils égaux (hal yastawiyān), en parabole ? Al-ḥamdu lillāh — mais la plupart d'entre eux ne savent pas."
+   trad="Allaah pose une parabole (mathal) : un homme en qui des associés (shurakāʾ) sont en désaccord acharné (mutashākisūn), et un homme qui appartient tout entier (salaman), sans partage, à un seul homme — sont-ils égaux (hal yastawiyān), en parabole ? Al-ḥamdu lillāh — mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -733,6 +737,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="salaman-s39-29">
 <dt><span class="lex-trl">rajulan salaman li-rajulin</span></dt>
 <dd>racine <em>s-l-m</em>, voir l'encadré ci-dessus — ici au sens concret d'une appartenance entière, sans indivision ni dispute.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

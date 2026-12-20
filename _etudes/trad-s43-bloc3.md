@@ -388,7 +388,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.43:86"
    ar="وَلَا يَمْلِكُ الَّذِينَ يَدْعُونَ مِنْ دُونِهِ الشَّفَاعَةَ إِلَّا مَنْ شَهِدَ بِالْحَقِّ وَهُمْ يَعْلَمُونَ"
    trl="Wa lā yamliku l-ladhīna yadʿūna min dūnihi sh-shafāʿata illā man shahida bi-l-ḥaqqi wa hum yaʿlamūn."
-   trad="Et ceux qu'ils invoquent en dehors de Lui ne détiennent (lā yamliku) aucune capacité d'intercession (ash-shafāʿa) — sauf qui a témoigné en vérité (shahida bi-l-ḥaqq), et cela en pleine connaissance (wa hum yaʿlamūn)."
+   trad="Et ceux qu'ils invoquent en dehors de Lui ne détiennent (lā yamliku) aucune capacité d'intercession (ash-shafāʿa) — sauf qui a témoigné en vérité (shahida bi-l-ḥaqq), et cela en toute lucidité (wa hum yaʿlamūn)."
 %}
 
 <div class="notes-lexicales">
@@ -397,6 +397,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="shafaa-s43-86">
 <dt><span class="lex-trl">ash-shafāʿata illā man shahida bi-l-ḥaqqi wa hum yaʿlamūn</span></dt>
 <dd>voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

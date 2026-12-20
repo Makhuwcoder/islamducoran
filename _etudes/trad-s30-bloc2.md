@@ -334,7 +334,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:30"
    ar="فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Fa-aqim wajhaka lid-dīni ḥanīfan fiṭrata llāhi llatī faṭara n-nāsa ʿalayhā lā tabdīla li-khalqi llāhi dhālika d-dīnu l-qayyimu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Oriente donc ton visage résolument (wajhaka … ḥanīfan) vers le dīn — [c'est] la fiṭra d'Allaah, celle selon laquelle Il a fait exister les humains (fiṭrata llāhi … faṭara n-nāsa ʿalayhā). Nulle substitution (tabdīl) au khalq d'Allaah. Voilà le dīn al-qayyim (fermement établi) — mais la plupart des humains ne savent pas."
+   trad="Oriente donc ton visage résolument (wajhaka … ḥanīfan) vers le dīn — [c'est] la fiṭra d'Allaah, celle selon laquelle Il a fait exister les humains (fiṭrata llāhi … faṭara n-nāsa ʿalayhā). Nulle substitution (tabdīl) au khalq d'Allaah. Voilà le dīn al-qayyim (fermement établi) — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -355,6 +355,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ad-dīnu l-qayyimu</span></dt>
 <dd>voir l'encadré de méthode en tête de ce Bloc. **Dit, transition** : le constat final sur l'ignorance de la plupart des gens reprend, mot pour mot, la clôture de S30:6 (Bloc I).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

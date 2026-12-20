@@ -75,7 +75,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.41:2-3"
    ar="تَنْزِيلٌ مِنَ الرَّحْمَٰنِ الرَّحِيمِ كِتَابٌ فُصِّلَتْ آيَاتُهُ قُرْآنًا عَرَبِيًّا لِقَوْمٍ يَعْلَمُونَ"
    trl="Tanzīlun mina r-raḥmāni r-raḥīm — kitābun fuṣṣilat āyātuhu qurʾānan ʿarabiyyan li-qawmin yaʿlamūn"
-   trad="Une descente (*tanzīl*) venant d'ar-Raḥmān, ar-Raḥīm — un Kitāb dont les *āyāt* sont détaillées (*fuṣṣilat*), [en] *qurʾān* arabe, pour un peuple qui sait."
+   trad="Une descente (*tanzīl*) venant d'ar-Raḥmān, ar-Raḥīm — un Kitāb dont les *āyāt* sont détaillées (*fuṣṣilat*), [en] *qurʾān* arabe, pour un peuple qui discerne."
 %}
 
 <div class="notes-lexicales">
@@ -88,6 +88,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">qurʾānan ʿarabiyyan li-qawmin yaʿlamūn</span></dt>
 <dd>précédent extensivement établi (S12:2 ; S39:28) : le *qurʾān* qualifié d'arabe, et la portée de cette qualification — un texte donné dans la langue de ceux à qui il s'adresse d'abord, afin qu'ils en saisissent le sens sans détour.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

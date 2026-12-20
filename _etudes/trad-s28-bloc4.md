@@ -185,7 +185,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.28:57"
    ar="وَقَالُوا إِنْ نَتَّبِعِ الْهُدَىٰ مَعَكَ نُتَخَطَّفْ مِنْ أَرْضِنَا ۚ أَوَلَمْ نُمَكِّنْ لَهُمْ حَرَمًا آمِنًا يُجْبَىٰ إِلَيْهِ ثَمَرَاتُ كُلِّ شَيْءٍ رِزْقًا مِنْ لَدُنَّا وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Wa-qālū in nattabiʿi l-hudā maʿaka nutakhaṭṭaf min arḍinā awalam numakkin lahum ḥaraman āminan yujbā ilayhi thamarātu kulli shayʾin rizqan min ladunnā wa-lākinna aktharahum lā yaʿlamūn"
-   trad="Et ils dirent : « Si nous suivons la guidance (al-hudā) avec toi, nous serons arrachés (nutakhaṭṭaf) de notre terre » — ne les avons-Nous pas établis fermement (numakkin) dans un ḥaram sûr (ḥaraman āminan), où sont apportés (yujbā) les fruits de toute chose, comme rizq venant de Nous-mêmes (min ladunnā) ? Mais la plupart d'entre eux ne savent pas."
+   trad="Et ils dirent : « Si nous suivons la guidance (al-hudā) avec toi, nous serons arrachés (nutakhaṭṭaf) de notre terre » — ne les avons-Nous pas établis fermement (numakkin) dans un ḥaram sûr (ḥaraman āminan), où sont apportés (yujbā) les fruits de toute chose, comme rizq venant de Nous-mêmes (min ladunnā) ? Mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -202,6 +202,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yujbā ilayhi thamarātu kulli shayʾin rizqan min ladunnā</span></dt>
 <dd>*Jabā*, racine *j-b-y* : faire venir, rassembler, faire affluer vers un lieu — première occurrence développée. *Min ladunnā* : « de par Nous-mêmes », déjà rencontré (S21:17) pour une origine qui vient directement d'Allaah, sans intermédiaire nommé.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

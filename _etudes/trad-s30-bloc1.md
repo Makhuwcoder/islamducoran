@@ -184,7 +184,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:6"
    ar="وَعْدَ اللَّهِ ۖ لَا يُخْلِفُ اللَّهُ وَعْدَهُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Waʿda llāhi lā yukhlifu llāhu waʿdahu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="C'est la promesse (waʿd) d'Allaah — Allaah ne manque jamais à Sa promesse (lā yukhlifu) — mais la plupart des humains ne savent pas."
+   trad="C'est la promesse (waʿd) d'Allaah — Allaah ne manque jamais à Sa promesse (lā yukhlifu) — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -197,6 +197,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">akthara n-nāsi lā yaʿlamūn</span></dt>
 <dd>**Dit, transition** : ce constat sur l'ignorance de la plupart des gens ouvre directement sur le verset suivant (S30:7, ce Bloc), qui précise la nature de cette ignorance.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

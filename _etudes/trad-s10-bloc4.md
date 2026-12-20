@@ -381,7 +381,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:89"
    ar="قَالَ قَدْ أُجِيبَتْ دَعْوَتُكُمَا فَاسْتَقِيمَا وَلَا تَتَّبِعَانِّ سَبِيلَ الَّذِينَ لَا يَعْلَمُونَ"
    trl="Qāla qad ujībat daʿwatukumā fa-staqīmā wa-lā tattabiʿānni sabīla lladhīna lā yaʿlamūn"
-   trad="Il dit : « Votre invocation (*daʿwatukumā*) est certes exaucée (*ujībat*) — restez donc fermes (*fa-staqīmā*), vous deux, et ne suivez pas, tous deux, le chemin de ceux qui ne savent pas. »"
+   trad="Il dit : « Votre invocation (*daʿwatukumā*) est certes exaucée (*ujībat*) — restez donc fermes (*fa-staqīmā*), vous deux, et ne suivez pas, tous deux, le chemin de ceux qui ne discernent pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -390,6 +390,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-staqīmā</span></dt>
 <dd><strong>Dit</strong> : la réponse à l'exaucement de l'invocation n'est pas seulement une confirmation, mais un ordre adressé aux deux frères — la fermeté (*istiqāma*), non un simple constat d'attente passive.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

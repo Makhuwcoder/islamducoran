@@ -779,7 +779,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:32"
    ar="قُلْ مَنْ حَرَّمَ زِينَةَ اللَّهِ الَّتِي أَخْرَجَ لِعِبَادِهِ وَالطَّيِّبَاتِ مِنَ الرِّزْقِ ۚ قُلْ هِيَ لِلَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا خَالِصَةً يَوْمَ الْقِيَامَةِ ۗ كَذَٰلِكَ نُفَصِّلُ الْآيَاتِ لِقَوْمٍ يَعْلَمُونَ"
    trl="Qul man ḥarrama zīnata llāhi llatī akhraja li-ʿibādihi wa-ṭ-ṭayyibāti mina r-rizqi qul hiya li-lladhīna āmanū fi l-ḥayāti d-dunyā khāliṣatan yawma l-qiyāmati ka-dhālika nufaṣṣilu l-āyāti li-qawmin yaʿlamūn"
-   trad="Dis : « Qui a interdit (*ḥarrama*) la *zīna* d'Allaah, qu'Il a produite (*akhraja*) pour Ses *ʿibād*, et les *ṭayyibāt* de la subsistance ? » Dis : « Cela est [destiné], dans la vie d'ici-bas, à ceux qui ont cru — et [leur sera] exclusivement (*khāliṣatan*) [réservé] au jour de la résurrection. » Ainsi Nous détaillons (*nufaṣṣilu*) les *āyāt* pour un peuple qui sait."
+   trad="Dis : « Qui a interdit (*ḥarrama*) la *zīna* d'Allaah, qu'Il a produite (*akhraja*) pour Ses *ʿibād*, et les *ṭayyibāt* de la subsistance ? » Dis : « Cela est [destiné], dans la vie d'ici-bas, à ceux qui ont cru — et [leur sera] exclusivement (*khāliṣatan*) [réservé] au jour de la résurrection. » Ainsi Nous détaillons (*nufaṣṣilu*) les *āyāt* pour un peuple qui discerne."
 %}
 
 <div class="notes-lexicales">
@@ -792,6 +792,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">li-lladhīna āmanū … khāliṣatan yawma l-qiyāmati</span></dt>
 <dd><strong>Non-dit</strong> : la part exacte de jouissance partagée entre croyants et non-croyants dans la vie d'ici-bas n'est pas développée davantage — le verset affirme un partage de fait dans le monde présent (non exclusif) et une exclusivité au jour de la résurrection, sans en détailler le mécanisme.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

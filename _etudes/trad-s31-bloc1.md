@@ -618,7 +618,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.31:25-26"
    ar="وَلَئِنْ سَأَلْتَهُمْ مَنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ ۚ قُلِ الْحَمْدُ لِلَّهِ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ ۝ لِلَّهِ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۚ إِنَّ اللَّهَ هُوَ الْغَنِيُّ الْحَمِيدُ"
    trl="Wa-la-in saʾaltahum man khalaqa s-samāwāti wa-l-arḑa la-yaqūlunna llāhu quli l-ḥamdu li-llāhi bal aktharuhum lā yaʿlamūn — Li-llāhi mā fi s-samāwāti wa-l-arḑi inna llāha huwa l-ghaniyyu l-ḥamīd"
-   trad="Et si tu leur demandes qui a créé les cieux et la terre, ils diront certainement : « Allaah. » Dis : « La louange (al-ḥamd) est à Allaah ! » Mais la plupart d'entre eux ne savent pas — à Allaah [appartient] ce qui est dans les cieux et la terre — Allaah est certes, Lui, al-Ghaniyy, al-Ḥamīd."
+   trad="Et si tu leur demandes qui a créé les cieux et la terre, ils diront certainement : « Allaah. » Dis : « La louange (al-ḥamd) est à Allaah ! » Mais la plupart d'entre eux ne discernent pas — à Allaah [appartient] ce qui est dans les cieux et la terre — Allaah est certes, Lui, al-Ghaniyy, al-Ḥamīd."
 %}
 
 <div class="notes-lexicales">
@@ -631,6 +631,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ghaniyyu l-ḥamīd</span></dt>
 <dd>reprise des deux mêmes noms déjà rencontrés en S31:12 (ce Bloc), ici appliqués non plus à l'alternative *shukr*/*kufr* individuelle, mais à la possession exclusive par Allaah de tout ce qui est dans les cieux et la terre.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

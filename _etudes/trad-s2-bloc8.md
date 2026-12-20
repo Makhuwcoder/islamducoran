@@ -486,8 +486,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:216"
    ar="كُتِبَ عَلَيْكُمُ الْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ ۖ وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ ۖ وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ ۗ وَاللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ"
    trl="Kutiba ʿalaykumu l-qitālu wa-huwa kurhun lakum — wa-ʿasā an takrahū shayʾan wa-huwa khayrun lakum — wa-ʿasā an tuḥibbū shayʾan wa-huwa sharrun lakum — wa-llāhu yaʿlamu wa-antum lā taʿlamūn"
-   trad="Le qitāl vous a été prescrit, alors qu'il est répulsion pour vous. Or il se peut que vous répugniez à une chose alors qu'elle est un bien pour vous, et il se peut que vous aimiez une chose alors qu'elle est un mal pour vous. Et Allaah sait, alors que vous ne savez pas."
+   trad="Le qitāl vous a été prescrit, alors qu'il est répulsion pour vous. Or il se peut que vous répugniez à une chose alors qu'elle est un bien pour vous, et il se peut que vous aimiez une chose alors qu'elle est un mal pour vous. Et Allaah sait, alors que vous ne discernez pas."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-antum lā taʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.2:217"

@@ -207,7 +207,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:6"
    ar="وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَعْلَمُونَ"
    trl="Wa-in aḥadun mina l-mushrikīna staʾjāraka fa-ajirhu ḥattā yasmaʿa kalāma llāhi thumma abligh-hu maʾmanahu — dhālika bi-annahum qawmun lā yaʿlamūn"
-   trad="Et si l'un des mushrikūn te demande protection, accorde-lui protection jusqu'à ce qu'il entende la Parole (kalām) d'Allaah, puis fais-le parvenir à son lieu de sécurité. Cela, parce que ce sont des gens qui ne savent pas."
+   trad="Et si l'un des mushrikūn te demande protection, accorde-lui protection jusqu'à ce qu'il entende la Parole (kalām) d'Allaah, puis fais-le parvenir à son lieu de sécurité. Cela, parce que ce sont des gens qui ne discernent pas."
 %}
 
 {:.callout .callout--pivot}
@@ -223,6 +223,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">maʾmanahu</span></dt>
 <dd>racine *ʾ-m-n* (sécurité) — ici au sens concret d'un lieu où la sécurité de la personne est assurée.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -301,7 +305,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:11–12"
    ar="فَإِنْ تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَإِخْوَانُكُمْ فِي الدِّينِ ۗ وَنُفَصِّلُ الْآيَاتِ لِقَوْمٍ يَعْلَمُونَ ۝ وَإِنْ نَكَثُوا أَيْمَانَهُمْ مِنْ بَعْدِ عَهْدِهِمْ وَطَعَنُوا فِي دِينِكُمْ فَقَاتِلُوا أَئِمَّةَ الْكُفْرِ ۙ إِنَّهُمْ لَا أَيْمَانَ لَهُمْ لَعَلَّهُمْ يَنْتَهُونَ"
    trl="Fa-in tābū wa-aqāmū ṣ-ṣalāta wa-ātawū z-zakāta fa-ikhwānukum fi d-dīn — wa-nufaṣṣilu l-āyāti li-qawmin yaʿlamūn — wa-in nakathū aymānahum min baʿdi ʿahdihim wa-ṭaʿanū fī dīnikum fa-qātilū aʾimmata l-kufri — innahum lā aymāna lahum laʿallahum yantahūn"
-   trad="S'ils se repentent, établissent la ṣalāt et donnent la zakāt, alors ils sont vos frères dans le dīn — Nous exposons en détail les āyāt pour un peuple qui sait. Mais s'ils rompent leurs serments après leur ʿahd et attaquent votre dīn, alors combattez les meneurs (aʾimma) du kufr — ils n'ont, en vérité, aucun serment qui tienne — peut-être cesseront-ils."
+   trad="S'ils se repentent, établissent la ṣalāt et donnent la zakāt, alors ils sont vos frères dans le dīn — Nous exposons en détail les āyāt pour un peuple qui discerne. Mais s'ils rompent leurs serments après leur ʿahd et attaquent votre dīn, alors combattez les meneurs (aʾimma) du kufr — ils n'ont, en vérité, aucun serment qui tienne — peut-être cesseront-ils."
 %}
 
 <div class="notes-lexicales">
@@ -326,6 +330,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lā aymāna lahum</span></dt>
 <dd>jeu de reprise avec *aymānahum* qui précède dans le même verset (pluriel de *yamīn*, serment) : leurs serments n'ont, de fait, aucune valeur contraignante, puisqu'ils les rompent — non une négation de leur capacité à jurer, mais de la fiabilité de ce qu'ils jurent.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-qawmin yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *li-qawmin yaʿlamūn* est rendu par « pour un peuple qui discerne » plutôt que « qui sait » : les *āyāt* détaillées s'adressent à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

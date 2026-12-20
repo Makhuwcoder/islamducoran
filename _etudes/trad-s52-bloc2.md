@@ -241,7 +241,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.52:45-47"
    ar="فَذَرْهُمْ حَتَّىٰ يُلَاقُوا يَوْمَهُمُ الَّذِي فِيهِ يُصْعَقُونَ يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا وَلَا هُمْ يُنْصَرُونَ وَإِنَّ لِلَّذِينَ ظَلَمُوا عَذَابًا دُونَ ذَٰلِكَ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Fa-dharhum ḥattā yulāqū yawmahumu l-ladhī fīhi yuṣʿaqūn. Yawma lā yughnī ʿanhum kayduhum shayʾan wa-lā hum yunṣarūn. Wa-inna lilladhīna ẕalamū ʿadhāban dūna dhālika wa-lākinna aktharahum lā yaʿlamūn."
-   trad="Laisse-les donc, jusqu'à ce qu'ils rencontrent leur jour où ils seront foudroyés (yuṣʿaqūn) — le jour où leur ruse ne leur sera d'aucune utilité, et où ils ne seront pas secourus. Et il y a, pour ceux qui ont commis l'injustice, un châtiment en deçà de celui-là (ʿadhāban dūna dhālika) — mais la plupart d'entre eux ne savent pas."
+   trad="Laisse-les donc, jusqu'à ce qu'ils rencontrent leur jour où ils seront foudroyés (yuṣʿaqūn) — le jour où leur ruse ne leur sera d'aucune utilité, et où ils ne seront pas secourus. Et il y a, pour ceux qui ont commis l'injustice, un châtiment en deçà de celui-là (ʿadhāban dūna dhālika) — mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -262,6 +262,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿadhāban dūna dhālika</span></dt>
 <dd>voir l'encadré ci-dessus. Racine *d-w-n* : ce qui est en deçà, au-dessous, ou à part de.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

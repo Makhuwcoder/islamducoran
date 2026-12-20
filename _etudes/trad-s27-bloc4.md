@@ -115,7 +115,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:61"
    ar="أَمَّنْ جَعَلَ الْأَرْضَ قَرَارًا وَجَعَلَ خِلَالَهَا أَنْهَارًا وَجَعَلَ لَهَا رَوَاسِيَ وَجَعَلَ بَيْنَ الْبَحْرَيْنِ حَاجِزًا ۗ أَإِلَٰهٌ مَعَ اللَّهِ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ"
    trl="Amman jaʿala l-arḍa qarāran wa-jaʿala khilālahā anhāran wa-jaʿala lahā rawāsiya wa-jaʿala bayna l-baḥrayni ḥājizan a-ilāhun maʿa llāhi bal aktharuhum lā yaʿlamūn"
-   trad="Ou bien, qui a fait de la terre une assise stable (qarāran), y a placé des rivières en son sein (khilālahā), y a placé des montagnes-ancrages (rawāsiya), et a placé entre les deux mers une barrière (ḥājizan) ? Y a-t-il un ilāh avec Allaah ? Ils sont plutôt, pour la plupart, dans l'ignorance."
+   trad="Ou bien, qui a fait de la terre une assise stable (qarāran), y a placé des rivières en son sein (khilālahā), y a placé des montagnes-ancrages (rawāsiya), et a placé entre les deux mers une barrière (ḥājizan) ? Y a-t-il un ilāh avec Allaah ? Plutôt, la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -136,6 +136,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">bayna l-baḥrayni ḥājizan</span></dt>
 <dd>racine *ḥ-j-z* : ce qui empêche le passage, l'obstacle qui sépare — première occurrence de cette racine précise. **Point de transparence** : ce même phénomène — une séparation entre deux mers — est déjà nommé ailleurs par un terme distinct, *barzakh*, conservé en translittération (S25:53 : « *jaʿala baynahumā barzakhan wa-ḥijran maḥjūrā* »). Ce Bloc ne confond pas les deux termes arabes (*ḥājiz* et *barzakh*) sous une seule traduction : chacun est rendu pour lui-même, bien qu'ils visent ici un même type de phénomène.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

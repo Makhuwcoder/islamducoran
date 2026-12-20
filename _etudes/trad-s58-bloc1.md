@@ -351,7 +351,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.58:14-15"
    ar="۞ أَلَمْ تَرَ إِلَى الَّذِينَ تَوَلَّوْا قَوْمًا غَضِبَ اللَّهُ عَلَيْهِمْ مَا هُمْ مِنْكُمْ وَلَا مِنْهُمْ وَيَحْلِفُونَ عَلَى الْكَذِبِ وَهُمْ يَعْلَمُونَ ۝ أَعَدَّ اللَّهُ لَهُمْ عَذَابًا شَدِيدًا ۖ إِنَّهُمْ سَاءَ مَا كَانُوا يَعْمَلُونَ"
    trl="A-lam tara ila lladhīna tawallaw qawman ghaḑiba llāhu ʿalayhim mā hum minkum wa-lā minhum wa-yaḥlifūna ʿala l-kadhibi wa-hum yaʿlamūn. Aʿadda llāhu lahum ʿadhāban shadīdan innahum sāʾa mā kānū yaʿmalūn."
-   trad="Ne vois-tu pas ceux qui ont pris pour alliés (tawallaw) un peuple sur lequel s'est abattu le ghaḍab d'Allaah (ghaḑiba) ? Ils ne sont ni des vôtres, ni des leurs ; et ils jurent sur le mensonge (al-kadhib), tout en sachant (wa-hum yaʿlamūn). Allaah leur a préparé un châtiment sévère : ils ont certes agi de façon détestable (sāʾa mā kānū yaʿmalūn)."
+   trad="Ne vois-tu pas ceux qui ont pris pour alliés (tawallaw) un peuple sur lequel s'est abattu le ghaḍab d'Allaah (ghaḑiba) ? Ils ne sont ni des vôtres, ni des leurs ; et ils jurent sur le mensonge (al-kadhib), en toute lucidité (wa-hum yaʿlamūn). Allaah leur a préparé un châtiment sévère : ils ont certes agi de façon détestable (sāʾa mā kānū yaʿmalūn)."
 %}
 
 <div class="notes-lexicales">
@@ -364,6 +364,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">mā hum minkum wa-lā minhum</span></dt>
 <dd>**Dit** : le texte décrit une position d'entre-deux, sans appartenance pleine à aucun des deux camps.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

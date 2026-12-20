@@ -309,7 +309,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.45:18-19"
    ar="ثُمَّ جَعَلْنَاكَ عَلَىٰ شَرِيعَةٍ مِنَ الْأَمْرِ فَاتَّبِعْهَا وَلَا تَتَّبِعْ أَهْوَاءَ الَّذِينَ لَا يَعْلَمُونَ ۝ إِنَّهُمْ لَنْ يُغْنُوا عَنْكَ مِنَ اللَّهِ شَيْئًا ۚ وَإِنَّ الظَّالِمِينَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ ۖ وَاللَّهُ وَلِيُّ الْمُتَّقِينَ"
    trl="Thumma jaʿalnāka ʿalā sharīʿatin mina l-amri fa-ttabiʿhā wa-lā tattabiʿ ahwāʾa lladhīna lā yaʿlamūn. Innahum lan yughnū ʿanka mina llāhi shayʾan wa-inna ẕ-ẕālimīna baʿḑuhum awliyāʾu baʿḑin wa-llāhu waliyyu l-muttaqīn."
-   trad="Puis Nous t'avons placé sur une voie clairement tracée (sharīʿa), issue de l'Ordre (al-amr) — suis-la donc, et ne suis pas les désirs (ahwāʾ) de ceux qui ne savent pas. Ils ne te seront, face à Allaah, d'aucun secours — et les injustes sont, les uns des autres, des protecteurs (awliyāʾ) ; et Allaah est le walī des muttaqīn."
+   trad="Puis Nous t'avons placé sur une voie clairement tracée (sharīʿa), issue de l'Ordre (al-amr) — suis-la donc, et ne suis pas les désirs (ahwāʾ) de ceux qui ne discernent pas. Ils ne te seront, face à Allaah, d'aucun secours — et les injustes sont, les uns des autres, des protecteurs (awliyāʾ) ; et Allaah est le walī des muttaqīn."
 %}
 
 <div class="notes-lexicales">
@@ -326,6 +326,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ẕ-ẕālimīna baʿḑuhum awliyāʾu baʿḑin wa-llāhu waliyyu l-muttaqīn</span></dt>
 <dd>*Walī*/*awliyāʾ* conservés en translittération, précédents extensivement établis.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -469,7 +473,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.45:25-27"
    ar="وَإِذَا تُتْلَىٰ عَلَيْهِمْ آيَاتُنَا بَيِّنَاتٍ مَا كَانَ حُجَّتَهُمْ إِلَّا أَنْ قَالُوا ائْتُوا بِآبَائِنَا إِنْ كُنْتُمْ صَادِقِينَ ۝ قُلِ اللَّهُ يُحْيِيكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يَجْمَعُكُمْ إِلَىٰ يَوْمِ الْقِيَامَةِ لَا رَيْبَ فِيهِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ ۝ وَلِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۚ وَيَوْمَ تَقُومُ السَّاعَةُ يَوْمَئِذٍ يَخْسَرُ الْمُبْطِلُونَ"
    trl="Wa-idhā tutlā ʿalayhim āyātunā bayyinātin mā kāna ḥujjatahum illā an qālū ītū bi-ābāʾinā in kuntum ṣādiqīn. Quli llāhu yuḥyīkum thumma yumītukum thumma yajmaʿukum ilā yawmi l-qiyāmati lā rayba fīhi wa-lākinna akthara n-nāsi lā yaʿlamūn. Wa-li-llāhi mulku s-samāwāti wa-l-arḑi wa-yawma taqūmu s-sāʿatu yawmaʾidhin yakhsaru l-mubṭilūn."
-   trad="Et quand on leur récite Nos āyāt manifestes (bayyināt), leur seul argument (ḥujja) est de dire : « Faites venir nos pères, si vous êtes véridiques ! » Dis : « Allaah vous donne la vie, puis vous donne la mort, puis vous rassemble vers le Jour de la Résurrection, sans aucun doute (rayb) possible à son sujet » — mais la plupart des humains ne savent pas. Et à Allaah [appartient] la royauté (mulk) des cieux et de la terre. Et le jour où l'Heure se lèvera, ce jour-là, ceux qui s'attachent au bāṭil (al-mubṭilūn) seront en perte."
+   trad="Et quand on leur récite Nos āyāt manifestes (bayyināt), leur seul argument (ḥujja) est de dire : « Faites venir nos pères, si vous êtes véridiques ! » Dis : « Allaah vous donne la vie, puis vous donne la mort, puis vous rassemble vers le Jour de la Résurrection, sans aucun doute (rayb) possible à son sujet » — mais la plupart des humains ne discernent pas. Et à Allaah [appartient] la royauté (mulk) des cieux et de la terre. Et le jour où l'Heure se lèvera, ce jour-là, ceux qui s'attachent au bāṭil (al-mubṭilūn) seront en perte."
 %}
 
 <div class="notes-lexicales">
@@ -482,6 +486,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-mubṭilūn</span></dt>
 <dd>racine *b-ṭ-l*, même racine qu'*al-bāṭil* — précédent établi (S34:49 : « *wa-mā yubdiʾu l-bāṭilu wa-mā yuʿīd* »).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">lā yaʿlamūn</span></dt>
+<dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
