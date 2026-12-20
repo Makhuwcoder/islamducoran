@@ -289,7 +289,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.58:11"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي الْمَجَالِسِ فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ انْشُزُوا فَانْشُزُوا يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ"
    trl="Yā ayyuhā lladhīna āmanū idhā qīla lakum tafassaḥū fi l-majālisi fa-fsaḥū yafsaḥi llāhu lakum wa-idhā qīla nshuzū fa-nshuzū yarfaʿi llāhu lladhīna āmanū minkum wa-lladhīna ūtū l-ʿilma darajātin wa-llāhu bimā taʿmalūna khabīr."
-   trad="Ô vous qui avez cru, quand il vous est dit : « Faites de la place (tafassaḥū) dans les assemblées (al-majālis) », faites de la place : Allaah vous en fera, à vous [en retour]. Et quand il vous est dit : « Levez-vous (nshuzū) », levez-vous : Allaah élèvera (yarfaʿ) en degrés (darajāt) ceux qui ont cru parmi vous, et ceux à qui le savoir a été donné. Et Allaah, de ce que vous faites, est pleinement informé (Khabīr)."
+   trad="Ô vous qui avez cru, quand il vous est dit : « Faites de la place (tafassaḥū) dans les assemblées (al-majālis) », faites de la place : Allaah vous en fera, à vous [en retour]. Et quand il vous est dit : « Levez-vous (nshuzū) », levez-vous : Allaah élèvera (yarfaʿ) en degrés (darajāt) ceux qui ont cru parmi vous, et ceux à qui le *ʿilm* a été donné. Et Allaah, de ce que vous faites, est pleinement informé (Khabīr)."
 %}
 
 <div class="notes-lexicales">
@@ -306,6 +306,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="yarfau-darajat-s58-11">
 <dt><span class="lex-trl">yarfaʿi llāhu … darajātin</span></dt>
 <dd>racine *r-f-ʿ* (élever) suivie de *darajāt* (degrés, rangs) — précédent établi dans ce corpus (S2:253 : *rafaʿa baʿḑahum darajāt*) : une élévation de rang, non de position spatiale, le mot *daraja* portant par lui-même ce sens de degré hiérarchique plutôt que de hauteur physique.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

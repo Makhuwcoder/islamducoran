@@ -580,7 +580,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.28:80"
    ar="وَقَالَ الَّذِينَ أُوتُوا الْعِلْمَ وَيْلَكُمْ ثَوَابُ اللَّهِ خَيْرٌ لِمَنْ آمَنَ وَعَمِلَ صَالِحًا وَلَا يُلَقَّاهَا إِلَّا الصَّابِرُونَ"
    trl="Wa-qāla lladhīna ūtu l-ʿilma waylakum thawābu llāhi khayrun li-man āmana wa-ʿamila ṣāliḥan wa-lā yulaqqāhā illā ṣ-ṣābirūn"
-   trad="Et ceux à qui la science avait été donnée dirent : « Malheur à vous (waylakum) ! La rétribution d'Allaah (thawābu llāh) est meilleure, pour qui a cru et agi droitement — et nul n'y parvient (lā yulaqqāhā), sinon les ṣābirūn. »"
+   trad="Et ceux à qui le *ʿilm* avait été donné dirent : « Malheur à vous (waylakum) ! La rétribution d'Allaah (thawābu llāh) est meilleure, pour qui a cru et agi droitement — et nul n'y parvient (lā yulaqqāhā), sinon les ṣābirūn. »"
 %}
 
 <div class="notes-lexicales">
@@ -593,6 +593,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yulaqqāhā illā ṣ-ṣābirūn</span></dt>
 <dd>racine *l-q-y* (forme passive) : être amené à rencontrer, recevoir. *Ṣābirūn*, racine *ṣ-b-r*, extensivement établie : ceux qui tiennent dans l'endurance patiente — ici posée comme condition de cette rétribution, en contraste direct avec l'empressement convoiteux de S28:79.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

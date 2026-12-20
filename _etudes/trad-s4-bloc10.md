@@ -236,7 +236,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:162"
    ar="لَٰكِنِ الرَّاسِخُونَ فِي الْعِلْمِ مِنْهُمْ وَالْمُؤْمِنُونَ يُؤْمِنُونَ بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ ۚ وَالْمُقِيمِينَ الصَّلَاةَ ۚ وَالْمُؤْتُونَ الزَّكَاةَ وَالْمُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ أُولَٰئِكَ سَنُؤْتِيهِمْ أَجْرًا عَظِيمًا"
    trl="Lākini r-rāsikhūna fi l-ʿilmi minhum wa-l-muʾminūna yuʾminūna bimā unzila ilayka wa-mā unzila min qablika — wa-l-muqīmīna ṣ-ṣalāta — wa-l-muʾtūna z-zakāta wa-l-muʾminūna bi-llāhi wa-l-yawmi l-ākhiri ulāʾika sa-nuʾtīhim ajran ʿaẓīmā"
-   trad="Mais ceux qui sont enracinés (*rāsikhūn*) dans le savoir parmi eux, et les croyants, croient en ce qui t'a été révélé et en ce qui a été révélé avant toi — ceux qui établissent la *ṣalāt*, ceux qui donnent la *zakāt*, et les croyants en Allaah et au Jour dernier — à ceux-là Nous donnerons une immense rétribution."
+   trad="Mais ceux qui sont enracinés (*rāsikhūn*) dans le *ʿilm* parmi eux, et les croyants, croient en ce qui t'a été révélé et en ce qui a été révélé avant toi — ceux qui établissent la *ṣalāt*, ceux qui donnent la *zakāt*, et les croyants en Allaah et au Jour dernier — à ceux-là Nous donnerons une immense rétribution."
 %}
 
 <div class="notes-lexicales">
@@ -245,6 +245,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ar-rāsikhūn fi l-ʿilm</span></dt>
 <dd>racine <em>r-s-kh</em> : être fermement enraciné, stable comme une racine profonde — appliqué ici au savoir (*al-ʿilm*), par opposition implicite à ceux qui, dans les versets précédents, ont agi par *ẓann* (conjecture) plutôt que par *ʿilm*.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

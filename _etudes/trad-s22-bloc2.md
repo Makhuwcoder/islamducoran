@@ -793,7 +793,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.22:54"
    ar="وَلِيَعْلَمَ الَّذِينَ أُوتُوا الْعِلْمَ أَنَّهُ الْحَقُّ مِنْ رَبِّكَ فَيُؤْمِنُوا بِهِ فَتُخْبِتَ لَهُ قُلُوبُهُمْ ۗ وَإِنَّ اللَّهَ لَهَادِ الَّذِينَ آمَنُوا إِلَىٰ صِرَاطٍ مُسْتَقِيمٍ"
    trl="Wa-li-yaʿlama lladhīna ūtu l-ʿilma annahu l-ḥaqqu min rabbika fa-yuʾminū bihi fa-tukhbita lahu qulūbuhum wa-inna llāha la-hādi lladhīna āmanū ilā ṣirāṭin mustaqīm"
-   trad="— et afin que ceux à qui la science a été donnée sachent que c'est le *ḥaqq* venant de ton Rabb, qu'ils y croient, et que leurs cœurs s'en apaisent dans l'humilité (fa-tukhbita) — et Ce qui guide (la-hādi) ceux qui ont cru, c'est certes Allaah, vers un chemin droit (ṣirāṭ mustaqīm)."
+   trad="— et afin que ceux à qui le *ʿilm* a été donné sachent que c'est le *ḥaqq* venant de ton Rabb, qu'ils y croient, et que leurs cœurs s'en apaisent dans l'humilité (fa-tukhbita) — et Ce qui guide (la-hādi) ceux qui ont cru, c'est certes Allaah, vers un chemin droit (ṣirāṭ mustaqīm)."
 %}
 
 <div class="notes-lexicales">
@@ -806,6 +806,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">la-hādi lladhīna āmanū</span></dt>
 <dd>La construction qui attribue à Allaah l'action de guider est rendue par « Ce qui guide » plutôt que « Celui qui guide » : en français, le neutre s'exprime par « ce qui »/« ce que », non par « celui qui », pronom masculin qui désigne une personne.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

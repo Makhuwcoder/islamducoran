@@ -367,7 +367,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.20:114"
    ar="فَتَعَالَى اللَّهُ الْمَلِكُ الْحَقُّ ۗ وَلَا تَعْجَلْ بِالْقُرْآنِ مِنْ قَبْلِ أَنْ يُقْضَىٰ إِلَيْكَ وَحْيُهُ ۖ وَقُلْ رَبِّ زِدْنِي عِلْمًا"
    trl="Fa-taʿālā llāhu l-maliku l-ḥaqqu — wa-lā taʿjal bi-l-qurʾāni min qabli an yuqḍā ilayka waḥyuhu — wa-qul rabbi zidnī ʿilmā"
-   trad="*Taʿālā* Allaah, al-Malik, al-Ḥaqq — et ne te hâte pas avec le Qurʾān avant que sa révélation (*waḥy*) ne te soit menée à son terme (*yuqḍā*) — et dis : « Mon *Rabb*, accrois-moi en science (*ʿilm*). »"
+   trad="*Taʿālā* Allaah, al-Malik, al-Ḥaqq — et ne te hâte pas avec le Qurʾān avant que sa révélation (*waḥy*) ne te soit menée à son terme (*yuqḍā*) — et dis : « Mon *Rabb*, accrois-moi en *ʿilm*. »"
 %}
 
 <div class="notes-lexicales">
@@ -388,6 +388,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbi zidnī ʿilman</span></dt>
 <dd>racine *z-y-d* : accroître, ajouter à ce qui existe déjà. **Dit** : le verset clôt cette section sur une demande d'accroissement, non sur une affirmation de savoir déjà acquis et suffisant.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

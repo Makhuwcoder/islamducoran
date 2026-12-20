@@ -359,7 +359,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.42:14"
    ar="وَمَا تَفَرَّقُوا إِلَّا مِنْ بَعْدِ مَا جَاءَهُمُ الْعِلْمُ بَغْيًا بَيْنَهُمْ ۚ وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِنْ رَبِّكَ إِلَىٰ أَجَلٍ مُسَمًّى لَقُضِيَ بَيْنَهُمْ ۚ وَإِنَّ الَّذِينَ أُورِثُوا الْكِتَابَ مِنْ بَعْدِهِمْ لَفِي شَكٍّ مِنْهُ مُرِيبٍ"
    trl="Wa mā tafarraqū illā min baʿdi mā jāʾahumu l-ʿilmu baghyan baynahum. Wa law-lā kalimatun sabaqat min rabbika ila ajalin musamman la-quḑiya baynahum. Wa inna lladhīna ūrithu l-kitāba min baʿdihim la-fī shakkin minhu murīb."
-   trad="Et ils ne se sont divisés qu'après que le savoir leur est venu, par rivalité (baghy) entre eux. Et sans une parole déjà devancée de ton Rabb jusqu'à un terme nommé, il aurait déjà été tranché entre eux. Et ceux à qui le Kitāb a été laissé en héritage après eux sont bien, à son sujet, dans un doute qui trouble (shakk murīb)."
+   trad="Et ils ne se sont divisés qu'après que le *ʿilm* leur est venu, par rivalité (baghy) entre eux. Et sans une parole déjà devancée de ton Rabb jusqu'à un terme nommé, il aurait déjà été tranché entre eux. Et ceux à qui le Kitāb a été laissé en héritage après eux sont bien, à son sujet, dans un doute qui trouble (shakk murīb)."
 %}
 
 <div class="notes-lexicales">
@@ -372,6 +372,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="kalima-sabaqat-s42-14">
 <dt><span class="lex-trl">wa law-lā kalimatun sabaqat min rabbika … la-quḑiya baynahum</span></dt>
 <dd>construction déjà rencontrée (p. ex. S41:45) pour le report du jugement à un terme fixé plutôt qu'un règlement immédiat.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

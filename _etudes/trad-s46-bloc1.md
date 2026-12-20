@@ -100,7 +100,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.46:4-6"
    ar="قُلْ أَرَأَيْتُمْ مَا تَدْعُونَ مِنْ دُونِ اللَّهِ أَرُونِي مَاذَا خَلَقُوا مِنَ الْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِي السَّمَاوَاتِ ۖ ائْتُونِي بِكِتَابٍ مِنْ قَبْلِ هَٰذَا أَوْ أَثَارَةٍ مِنْ عِلْمٍ إِنْ كُنْتُمْ صَادِقِينَ ۝ وَمَنْ أَضَلُّ مِمَّنْ يَدْعُو مِنْ دُونِ اللَّهِ مَنْ لَا يَسْتَجِيبُ لَهُ إِلَىٰ يَوْمِ الْقِيَامَةِ وَهُمْ عَنْ دُعَائِهِمْ غَافِلُونَ ۝ وَإِذَا حُشِرَ النَّاسُ كَانُوا لَهُمْ أَعْدَاءً وَكَانُوا بِعِبَادَتِهِمْ كَافِرِينَ"
    trl="Qul araʾaytum mā tadʿūna min dūni llāhi arūnī mādhā khalaqū mina l-arḑi am lahum shirkun fi s-samāwāti ītūnī bi-kitābin min qabli hādhā aw athāratin min ʿilmin in kuntum ṣādiqīn. Wa-man aḑallu mimman yadʿū min dūni llāhi man lā yastajību lahu ilā yawmi l-qiyāmati wa-hum ʿan duʿāʾihim ghāfilūn. Wa-idhā ḥushira n-nāsu kānū lahum aʿdāʾan wa-kānū bi-ʿibādatihim kāfirīn."
-   trad="Dis : « Voyez-vous donc ce que vous invoquez en dehors d'Allaah ? Montrez-moi ce qu'ils ont créé de la terre, ou bien ont-ils une part (shirk) dans les cieux ? Apportez-moi un Kitāb antérieur à celui-ci, ou un vestige (athāra) de savoir, si vous êtes véridiques ! » Et qui est plus égaré (aḑallu) que celui qui invoque, en dehors d'Allaah, ce qui ne lui répondra jamais, jusqu'au Jour de la Résurrection, et [ces invoqués] sont, envers leur invocation même, dans l'inattention (ghāfilūn) ? Et quand les gens seront rassemblés (ḥushira), [ces invoqués] leur seront ennemis, et seront, envers leur culte même, dénégateurs (kāfirīn)."
+   trad="Dis : « Voyez-vous donc ce que vous invoquez en dehors d'Allaah ? Montrez-moi ce qu'ils ont créé de la terre, ou bien ont-ils une part (shirk) dans les cieux ? Apportez-moi un Kitāb antérieur à celui-ci, ou un vestige (athāra) de *ʿilm*, si vous êtes véridiques ! » Et qui est plus égaré (aḑallu) que celui qui invoque, en dehors d'Allaah, ce qui ne lui répondra jamais, jusqu'au Jour de la Résurrection, et [ces invoqués] sont, envers leur invocation même, dans l'inattention (ghāfilūn) ? Et quand les gens seront rassemblés (ḥushira), [ces invoqués] leur seront ennemis, et seront, envers leur culte même, dénégateurs (kāfirīn)."
 %}
 
 <div class="notes-lexicales">
@@ -121,6 +121,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">kānū lahum aʿdāʾan wa-kānū bi-ʿibādatihim kāfirīn</span></dt>
 <dd><strong>Point de structure</strong> : le texte retourne, au Jour du Rassemblement, la relation de culte elle-même — les invoqués devenant ennemis de leurs invocateurs, et reniant (*kāfirīn*, même racine que le *kufr* reproché aux humains) le culte qui leur fut rendu. Aucune identité précise n'est donnée à ces invoqués par ce seul verset.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

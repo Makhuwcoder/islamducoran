@@ -408,7 +408,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:85"
    ar="وَيَسْأَلُونَكَ عَنِ الرُّوحِ ۖ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَمَا أُوتِيتُمْ مِنَ الْعِلْمِ إِلَّا قَلِيلًا"
    trl="Wa-yasʾalūnaka ʿani r-rūḥi quli r-rūḥu min amri rabbī wa-mā ūtītum mina l-ʿilmi illā qalīlā"
-   trad="Et ils t'interrogent sur le Rūḥ — dis : « Le Rūḥ relève de l'amr (l'affaire, l'ordre propre) de mon Rabb — et vous n'avez reçu de la science que peu de chose. »"
+   trad="Et ils t'interrogent sur le Rūḥ — dis : « Le Rūḥ relève de l'amr (l'affaire, l'ordre propre) de mon Rabb — et vous n'avez reçu du *ʿilm* que peu de chose. »"
 %}
 
 <div class="notes-lexicales">
@@ -421,6 +421,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">mā ūtītum mina l-ʿilmi illā qalīlā</span></dt>
 <dd><strong>Dit</strong> : une limite est posée à la science humaine, sans lien nécessaire avec la seule question du *Rūḥ* — la formule vaut par sa portée générale. <strong>Non-dit</strong> : la mesure exacte de ce « peu » n'est pas quantifiée par ce seul verset.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

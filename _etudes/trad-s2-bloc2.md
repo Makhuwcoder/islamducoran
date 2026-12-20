@@ -66,7 +66,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:32"
    ar="قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا ۖ إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ"
    trl="*Qālū subḥānaka lā ʿilma lanā illā mā ʿallamtanā innaka anta l-ʿalīmu l-ḥakīm*"
-   trad="Ils dirent : « *[Subḥānaka](#subhana)* — nulle connaissance pour nous sinon ce que Tu nous as enseigné — Tu es *al-ʿalīmu l-ḥakīm*. »"
+   trad="Ils dirent : « *[Subḥānaka](#subhana)* — nul *ʿilm* pour nous sinon ce que Tu nous as enseigné — Tu es *al-ʿalīmu l-ḥakīm*. »"
 %}
 
 <div class="notes-lexicales">
@@ -75,6 +75,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="subhana">
 <dt><span class="lex-trl">subḥāna</span></dt>
 <dd>racine *s-b-ḥ* : nager, se mouvoir librement dans un vaste espace. *Subḥāna llāh* : ce que l'on peut dire lorsqu'on parle d'Allaah comme entièrement dégagé de toute limitation, entièrement au-delà de toute imperfection. Non traduit par « gloire à » : cette formule fait de la phrase une louange adressée à Allaah, alors que *subḥāna* dit d'abord ce qu'on peut dire d'Allaah lui-même : dégagé de toute imperfection. La louange est une autre notion, exprimée par le mot *ḥamd*.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

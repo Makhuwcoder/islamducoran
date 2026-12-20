@@ -261,7 +261,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:143"
    ar="ثَمَانِيَةَ أَزْوَاجٍ ۖ مِنَ الضَّأْنِ اثْنَيْنِ وَمِنَ الْمَعْزِ اثْنَيْنِ ۗ قُلْ آلذَّكَرَيْنِ حَرَّمَ أَمِ الْأُنْثَيَيْنِ أَمَّا اشْتَمَلَتْ عَلَيْهِ أَرْحَامُ الْأُنْثَيَيْنِ ۖ نَبِّئُونِي بِعِلْمٍ إِنْ كُنْتُمْ صَادِقِينَ"
    trl="Thamāniyata azwājin mina ḍ-ḍaʾni thnayni wa-mina l-maʿzi thnayni qul ā-dh-dhakarayni ḥarrama ami l-unthayayni amma shtamalat ʿalayhi arḥāmu l-unthayayni nabbiʾūnī bi-ʿilmin in kuntum ṣādiqīn"
-   trad="Huit couples (*azwāj*) — du mouton (*ḍaʾn*), deux ; de la chèvre (*maʿz*), deux. Dis : « Est-ce les deux mâles qu'Il a interdits, ou les deux femelles, ou ce que renferment (*ishtamalat*) les matrices (*arḥām*) des deux femelles ? Informez-moi avec savoir (*bi-ʿilm*), si vous êtes véridiques. »"
+   trad="Huit couples (*azwāj*) — du mouton (*ḍaʾn*), deux ; de la chèvre (*maʿz*), deux. Dis : « Est-ce les deux mâles qu'Il a interdits, ou les deux femelles, ou ce que renferment (*ishtamalat*) les matrices (*arḥām*) des deux femelles ? Informez-moi avec *ʿilm* (*bi-ʿilm*), si vous êtes véridiques. »"
 %}
 
 <div class="notes-lexicales">
@@ -274,6 +274,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">nabbiʾūnī bi-ʿilmin</span></dt>
 <dd><strong>Dit</strong> : le texte construit un dilemme logique à quatre branches (mâle seul, femelle seule, les deux, ou le contenu des matrices indépendamment du sexe) pour exposer l'absence de fondement des tabous alimentaires évoqués aux versets précédents — l'exigence de « savoir » (*ʿilm*) reprend le diagnostic posé en S6:119 (Bloc VI) et S6:140 (ce Bloc) : ces interdits sont *bi-ghayri ʿilm*.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -395,7 +399,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.6:148"
    ar="سَيَقُولُ الَّذِينَ أَشْرَكُوا لَوْ شَاءَ اللَّهُ مَا أَشْرَكْنَا وَلَا آبَاؤُنَا وَلَا حَرَّمْنَا مِنْ شَيْءٍ ۚ كَذَٰلِكَ كَذَّبَ الَّذِينَ مِنْ قَبْلِهِمْ حَتَّىٰ ذَاقُوا بَأْسَنَا ۗ قُلْ هَلْ عِنْدَكُمْ مِنْ عِلْمٍ فَتُخْرِجُوهُ لَنَا ۖ إِنْ تَتَّبِعُونَ إِلَّا الظَّنَّ وَإِنْ أَنْتُمْ إِلَّا تَخْرُصُونَ"
    trl="Sa-yaqūlu lladhīna ashrakū law shāʾa llāhu mā ashraknā wa-lā ābāʾunā wa-lā ḥarramnā min shayʾin kadhālika kadhdhaba lladhīna min qablihim ḥattā dhāqū baʾsanā qul hal ʿindakum min ʿilmin fa-tukhrijūhu lanā in tattabiʿūna illā ẓ-ẓanna wa-in antum illā takhruṣūn"
-   trad="Ceux qui ont pratiqué le *shirk* diront : « Si Allaah avait voulu, nous n'aurions pas pratiqué le *shirk*, ni nos pères, et nous n'aurions rien interdit. » Ainsi ceux d'avant eux ont traité de menteur, jusqu'à ce qu'ils goûtent Notre rigueur. Dis : « Avez-vous quelque savoir, que vous puissiez nous produire ? Vous ne suivez que la conjecture (*aẓ-ẓann*), et vous ne faites que supposer à tort (*takhruṣūn*). »"
+   trad="Ceux qui ont pratiqué le *shirk* diront : « Si Allaah avait voulu, nous n'aurions pas pratiqué le *shirk*, ni nos pères, et nous n'aurions rien interdit. » Ainsi ceux d'avant eux ont traité de menteur, jusqu'à ce qu'ils goûtent Notre rigueur. Dis : « Avez-vous quelque *ʿilm*, que vous puissiez nous produire ? Vous ne suivez que la conjecture (*aẓ-ẓann*), et vous ne faites que supposer à tort (*takhruṣūn*). »"
 %}
 
 <div class="notes-lexicales">
@@ -408,6 +412,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">aẓ-ẓanna … takhruṣūn</span></dt>
 <dd>même couple de racines qu'en S6:116 (Bloc VI : « *in yattabiʿūna illā ẓ-ẓanna wa-in hum illā yakhruṣūn* »), repris ici presque mot pour mot.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

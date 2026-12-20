@@ -333,7 +333,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.47:16-17"
    ar="وَمِنْهُمْ مَنْ يَسْتَمِعُ إِلَيْكَ حَتَّىٰ إِذَا خَرَجُوا مِنْ عِنْدِكَ قَالُوا لِلَّذِينَ أُوتُوا الْعِلْمَ مَاذَا قَالَ آنِفًا ۚ أُولَٰئِكَ الَّذِينَ طَبَعَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَاتَّبَعُوا أَهْوَاءَهُمْ ۝ وَالَّذِينَ اهْتَدَوْا زَادَهُمْ هُدًى وَآتَاهُمْ تَقْوَاهُمْ"
    trl="Wa-minhum man yastamiʿu ilayka ḥattā idhā kharajū min ʿindika qālū li-lladhīna ūtū l-ʿilma mādhā qāla ānifan ulāʾika lladhīna ṭabaʿa llāhu ʿalā qulūbihim wa-ttabaʿū ahwāʾahum. Wa-lladhīna htadaw zādahum hudan wa-ātāhum taqwāhum."
-   trad="Et il en est, parmi eux, qui t'écoutent — jusqu'à, une fois sortis de chez toi, dire à ceux qui ont reçu le savoir (al-ʿilm) : « Qu'a-t-il dit à l'instant (ānifan) ? » Ceux-là sont ceux sur le cœur de qui Allaah a scellé (ṭabaʿa), et qui ont suivi leurs passions. Et ceux qui se sont [laissé] guider — Il les a accrus en guidance (hudan) et leur a donné leur piété scrupuleuse (taqwāhum)."
+   trad="Et il en est, parmi eux, qui t'écoutent — jusqu'à, une fois sortis de chez toi, dire à ceux qui ont reçu le *ʿilm* : « Qu'a-t-il dit à l'instant (ānifan) ? » Ceux-là sont ceux sur le cœur de qui Allaah a scellé (ṭabaʿa), et qui ont suivi leurs passions. Et ceux qui se sont [laissé] guider — Il les a accrus en guidance (hudan) et leur a donné leur piété scrupuleuse (taqwāhum)."
 %}
 
 <div class="notes-lexicales">
@@ -354,6 +354,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">zādahum hudan wa-ātāhum taqwāhum</span></dt>
 <dd>racine <em>h-d-y</em> et racine <em>w-q-y</em> (<em>taqwā</em>, conservé en translittération selon la méthode constante retenue, faute d'équivalent français unique fidèle). <strong>Dit</strong> : la guidance et la piété scrupuleuse sont ici présentées comme un accroissement accordé à ceux qui se sont déjà engagés dans la voie de la guidance — non comme un don initial sans disposition préalable de leur part.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

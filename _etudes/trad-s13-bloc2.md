@@ -530,7 +530,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.13:37"
    ar="وَكَذَٰلِكَ أَنْزَلْنَاهُ حُكْمًا عَرَبِيًّا ۚ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُمْ بَعْدَمَا جَاءَكَ مِنَ الْعِلْمِ مَا لَكَ مِنَ اللَّهِ مِنْ وَلِيٍّ وَلَا وَاقٍ"
    trl="Wa-kadhālika anzalnāhu ḥukman ʿarabiyyan wa-la-ini ttabaʿta ahwāʾahum baʿdamā jāʾaka mina l-ʿilmi mā laka mina llāhi min waliyyin wa-lā wāq"
-   trad="Et c'est ainsi que Nous l'avons fait descendre comme un jugement (ḥukm) en langue arabe — et si tu suivais leurs penchants (ahwāʾahum) après que la connaissance te soit venue, tu n'aurais, contre Allaah, ni walī ni protecteur (wāq)."
+   trad="Et c'est ainsi que Nous l'avons fait descendre comme un jugement (ḥukm) en langue arabe — et si tu suivais leurs penchants (ahwāʾahum) après que le *ʿilm* te soit venu, tu n'aurais, contre Allaah, ni walī ni protecteur (wāq)."
 %}
 
 <div class="notes-lexicales">
@@ -543,6 +543,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ahwāʾahum</span></dt>
 <dd>voir S2:120/145, S5:48 : « leurs penchants », racine *h-w-y*, ce qui incline sans fondement de savoir.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -679,7 +683,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.13:43"
    ar="وَيَقُولُ الَّذِينَ كَفَرُوا لَسْتَ مُرْسَلًا ۚ قُلْ كَفَىٰ بِاللَّهِ شَهِيدًا بَيْنِي وَبَيْنَكُمْ وَمَنْ عِنْدَهُ عِلْمُ الْكِتَابِ"
    trl="Wa-yaqūlu lladhīna kafarū lasta mursalan qul kafā bi-llāhi shahīdan baynī wa-baynakum wa-man ʿindahu ʿilmu l-kitāb"
-   trad="Et ceux qui sont kāfirūn disent : « Tu n'es pas mursal (envoyé). » Dis : « Allaah suffit comme shahīd (témoin) entre moi et vous — ainsi que quiconque détient la science du Kitāb (man ʿindahu ʿilmu l-kitāb). »"
+   trad="Et ceux qui sont kāfirūn disent : « Tu n'es pas mursal (envoyé). » Dis : « Allaah suffit comme shahīd (témoin) entre moi et vous — ainsi que quiconque détient le *ʿilm* du Kitāb (man ʿindahu ʿilmu l-kitāb). »"
 %}
 
 <div class="notes-lexicales">
@@ -696,6 +700,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">man ʿindahu ʿilmu l-kitāb</span></dt>
 <dd>voir l'encadré dédié ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

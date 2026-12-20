@@ -558,7 +558,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:26–27"
    ar="قَدْ مَكَرَ الَّذِينَ مِنْ قَبْلِهِمْ فَأَتَى اللَّهُ بُنْيَانَهُمْ مِنَ الْقَوَاعِدِ فَخَرَّ عَلَيْهِمُ السَّقْفُ مِنْ فَوْقِهِمْ وَأَتَاهُمُ الْعَذَابُ مِنْ حَيْثُ لَا يَشْعُرُونَ ۝ ثُمَّ يَوْمَ الْقِيَامَةِ يُخْزِيهِمْ وَيَقُولُ أَيْنَ شُرَكَائِيَ الَّذِينَ كُنْتُمْ تُشَاقُّونَ فِيهِمْ ۚ قَالَ الَّذِينَ أُوتُوا الْعِلْمَ إِنَّ الْخِزْيَ الْيَوْمَ وَالسُّوءَ عَلَى الْكَافِرِينَ"
    trl="Qad makara lladhīna min qablihim fa-atā llāhu bunyānahum mina l-qawāʿidi fa-kharra ʿalayhimu s-saqfu min fawqihim wa-atāhumu l-ʿadhābu min ḥaythu lā yashʿurūn · Thumma yawma l-qiyāmati yukhzīhim wa-yaqūlu ayna shurakāʾiya lladhīna kuntum tushāqqūna fīhim — qāla lladhīna ūtū l-ʿilma inna l-khizya l-yawma wa-s-sūʾa ʿalā l-kāfirīn"
-   trad="Ceux d'avant eux ont certes usé de manœuvre (makara) — Allaah a alors atteint leur édifice (bunyān) par ses fondations (qawāʿid) : le toit s'est effondré sur eux d'en haut, et le châtiment (al-ʿadhāb) leur est venu d'où ils ne le pressentaient pas (min ḥaythu lā yashʿurūn). Puis, au Jour de la Résurrection, Il les couvre d'ignominie (yukhzīhim) et dit : « Où sont Mes associés (shurakāʾiya), au sujet desquels vous vous opposiez (tushāqqūna) ? » Ceux à qui la connaissance (al-ʿilm) a été donnée disent : « L'ignominie (al-khizy), aujourd'hui, et le mal (as-sūʾ), sont sur les kāfirīn. »"
+   trad="Ceux d'avant eux ont certes usé de manœuvre (makara) — Allaah a alors atteint leur édifice (bunyān) par ses fondations (qawāʿid) : le toit s'est effondré sur eux d'en haut, et le châtiment (al-ʿadhāb) leur est venu d'où ils ne le pressentaient pas (min ḥaythu lā yashʿurūn). Puis, au Jour de la Résurrection, Il les couvre d'ignominie (yukhzīhim) et dit : « Où sont Mes associés (shurakāʾiya), au sujet desquels vous vous opposiez (tushāqqūna) ? » Ceux à qui le *ʿilm* a été donné disent : « L'ignominie (al-khizy), aujourd'hui, et le mal (as-sūʾ), sont sur les kāfirīn. »"
 %}
 
 <div class="notes-lexicales">
@@ -579,6 +579,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-kāfirīn</span></dt>
 <dd>conservé en translittération.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

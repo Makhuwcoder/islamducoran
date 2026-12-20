@@ -396,7 +396,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.17:107"
    ar="قُلْ آمِنُوا بِهِ أَوْ لَا تُؤْمِنُوا ۚ إِنَّ الَّذِينَ أُوتُوا الْعِلْمَ مِنْ قَبْلِهِ إِذَا يُتْلَىٰ عَلَيْهِمْ يَخِرُّونَ لِلْأَذْقَانِ سُجَّدًا"
    trl="Qul āminū bihi aw lā tuʾminū inna lladhīna ūtū l-ʿilma min qablihi idhā yutlā ʿalayhim yakhirrūna li-l-adhqāni sujjadā"
-   trad="Dis : « Croyez-y, ou n'y croyez pas » — ceux à qui la science (al-ʿilm) fut donnée avant lui (min qablihi), quand il leur est récité, tombent sur le menton (li-l-adhqān), prosternés (sujjadā)."
+   trad="Dis : « Croyez-y, ou n'y croyez pas » — ceux à qui le *ʿilm* fut donné avant lui (min qablihi), quand il leur est récité, tombent sur le menton (li-l-adhqān), prosternés (sujjadā)."
 %}
 
 <div class="notes-lexicales">
@@ -409,6 +409,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">yakhirrūna li-l-adhqāni sujjadā</span></dt>
 <dd>*adhqān*, pluriel de *dhaqan* (le menton). *Sujjad*, racine *s-j-d* : se prosterner.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

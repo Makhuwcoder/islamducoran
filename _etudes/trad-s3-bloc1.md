@@ -271,14 +271,25 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:18"
    ar="شَهِدَ اللَّهُ أَنَّهُ لَا إِلَٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ ۚ لَا إِلَٰهَ إِلَّا هُوَ الْعَزِيزُ الْحَكِيمُ"
    trl="Shahida llāhu annahu lā ilāha illā huwa wa-l-malāʾikatu wa-ulū l-ʿilmi qāʾiman bi-l-qisṭ — lā ilāha illā huwa l-ʿAzīzu l-Ḥakīm"
-   trad="Allaah atteste — ainsi que les malāʾika et ceux qui possèdent le savoir — qu'il n'y a nul ilāh que Lui, se maintenant dans l'équité. Nul ilāh que Lui, al-ʿAzīz, al-Ḥakīm."
+   trad="Allaah atteste — ainsi que les malāʾika et ceux qui possèdent le *ʿilm* — qu'il n'y a nul ilāh que Lui, se maintenant dans l'équité. Nul ilāh que Lui, al-ʿAzīz, al-Ḥakīm."
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.3:19"
    ar="إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ ۗ وَمَا اخْتَلَفَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِن بَعْدِ مَا جَاءَهُمُ الْعِلْمُ بَغْيًا بَيْنَهُمْ ۗ وَمَن يَكْفُرْ بِآيَاتِ اللَّهِ فَإِنَّ اللَّهَ سَرِيعُ الْحِسَابِ"
    trl="Inna l-dīna ʿinda llāhi l-islām — wa-mā khtalafa lladhīna ūtu l-kitāba illā min baʿdi mā jāʾahumu l-ʿilmu baghyan baynahum — wa-man yakfur bi-āyāti llāhi fa-inna llāha sarīʿu l-ḥisāb"
-   trad="Le dīn, dans le registre d'Allaah, est l'islām — et ceux à qui le Livre a été donné n'ont divergé qu'après que le savoir leur soit parvenu, par rivalité entre eux. Quiconque est kāfir envers les āyāt d'Allaah — Allaah est prompt dans le compte."
+   trad="Le dīn, dans le registre d'Allaah, est l'islām — et ceux à qui le Livre a été donné n'ont divergé qu'après que le *ʿilm* leur soit parvenu, par rivalité entre eux. Quiconque est kāfir envers les āyāt d'Allaah — Allaah est prompt dans le compte."
 %}
 
 <div class="notes-lexicales">
@@ -304,6 +315,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-ar">سَرِيعُ الْحِسَاب</span><span class="lex-trl">sarīʿu l-ḥisāb</span></dt>
 <dd>(ḥ-s-b, S2:284 : demander compte).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -192,7 +192,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.18:65"
    ar="فَوَجَدَا عَبْدًا مِنْ عِبَادِنَا آتَيْنَاهُ رَحْمَةً مِنْ عِنْدِنَا وَعَلَّمْنَاهُ مِنْ لَدُنَّا عِلْمًا"
    trl="Fa-wajadā ʿabdan min ʿibādinā ātaynāhu raḥmatan min ʿindinā wa-ʿallamnāhu min ladunnā ʿilmā"
-   trad="Ils trouvèrent alors un serviteur (ʿabd) parmi Nos serviteurs, à qui Nous avions donné une raḥma venue de Nous (min ʿindinā), et à qui Nous avions enseigné, directement de Nous (min ladunnā), une science (ʿilm)."
+   trad="Ils trouvèrent alors un serviteur (ʿabd) parmi Nos serviteurs, à qui Nous avions donné une raḥma venue de Nous (min ʿindinā), et à qui Nous avions enseigné, directement de Nous (min ladunnā), un *ʿilm*."
 %}
 
 <div class="notes-lexicales">
@@ -205,6 +205,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">min ladunnā ʿilmā</span></dt>
 <dd>racine *l-d-n* : la présence immédiate, la proximité directe. Même construction que *min ladunka raḥmatan* (S3:8) ; voir aussi l'étude <a href="/etudes/ilm-ulama/">Al-ʿIlm</a> : *min ladunnā* désigne une transmission de savoir qui court-circuite tout intermédiaire humain — le serviteur n'a pas appris par étude, il a reçu directement. <strong>Dit</strong> : le texte affirme cette provenance immédiate. <strong>Non-dit</strong> : le mécanisme précis de cette transmission (waḥy, ilhām, ou toute autre modalité) n'est pas nommé par ce seul verset ; ce Bloc n'importe aucune précision au-delà de ce que le texte affirme.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

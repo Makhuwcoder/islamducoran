@@ -360,7 +360,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:49"
    ar="فَإِذَا مَسَّ الْإِنْسَانَ ضُرٌّ دَعَانَا ثُمَّ إِذَا خَوَّلْنَاهُ نِعْمَةً مِنَّا قَالَ إِنَّمَا أُوتِيتُهُ عَلَىٰ عِلْمٍ ۚ بَلْ هِيَ فِتْنَةٌ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ"
    trl="Fa-idhā massa l-insāna ḑurrun daʿānā thumma idhā khawwalnāhu niʿmatan minnā qāla innamā ūtītuhu ʿalā ʿilmin bal hiya fitnatun wa-lākinna aktharahum lā yaʿlamūn"
-   trad="Et quand un dommage touche l'humain, il Nous invoque (daʿānā) — puis, quand Nous lui accordons (khawwalnāhu) un bienfait venant de Nous, il dit : « Il ne m'a été donné que par science (ʿalā ʿilmin) ! » — plutôt, c'est une fitna, mais la plupart d'entre eux ne discernent pas."
+   trad="Et quand un dommage touche l'humain, il Nous invoque (daʿānā) — puis, quand Nous lui accordons (khawwalnāhu) un bienfait venant de Nous, il dit : « Il ne m'a été donné que par *ʿilm* (ʿalā ʿilmin) ! » — plutôt, c'est une fitna, mais la plupart d'entre eux ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -377,6 +377,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yaʿlamūn</span></dt>
 <dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

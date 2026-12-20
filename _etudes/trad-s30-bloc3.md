@@ -450,7 +450,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:56"
    ar="وَقَالَ الَّذِينَ أُوتُوا الْعِلْمَ وَالْإِيمَانَ لَقَدْ لَبِثْتُمْ فِي كِتَابِ اللَّهِ إِلَىٰ يَوْمِ الْبَعْثِ ۖ فَهَٰذَا يَوْمُ الْبَعْثِ وَلَٰكِنَّكُمْ كُنْتُمْ لَا تَعْلَمُونَ"
    trl="Wa-qāla lladhīna ūtū l-ʿilma wa-l-īmāna la-qad labithtum fī kitābi llāhi ilā yawmi l-baʿthi fa-hādhā yawmu l-baʿthi wa-lākinnakum kuntum lā taʿlamūn"
-   trad="Et ceux à qui le savoir (al-ʿilm) et la foi (al-īmān) ont été donnés diront : « Vous êtes certes restés, dans le Kitāb d'Allaah, jusqu'au Jour de la Résurrection (yawm al-baʿth) — et voici le Jour de la Résurrection — mais vous ne discerniez pas. »"
+   trad="Et ceux à qui le *ʿilm* et la foi (al-īmān) ont été donnés diront : « Vous êtes certes restés, dans le Kitāb d'Allaah, jusqu'au Jour de la Résurrection (yawm al-baʿth) — et voici le Jour de la Résurrection — mais vous ne discerniez pas. »"
 %}
 
 <div class="notes-lexicales">
@@ -471,6 +471,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lākinnakum kuntum lā taʿlamūn</span></dt>
 <dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernez pas » plutôt que « ne savez pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

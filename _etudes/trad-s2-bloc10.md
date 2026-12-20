@@ -116,8 +116,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:247"
    ar="وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ اللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًا ۚ قَالُوا أَنَّىٰ يَكُونُ لَهُ الْمُلْكُ عَلَيْنَا وَنَحْنُ أَحَقُّ بِالْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةً مِّنَ الْمَالِ ۚ قَالَ إِنَّ اللَّهَ اصْطَفَاهُ عَلَيْكُمْ وَزَادَهُ بَسْطَةً فِي الْعِلْمِ وَالْجِسْمِ ۖ وَاللَّهُ يُؤْتِي مُلْكَهُ مَن يَشَاءُ ۚ وَاللَّهُ وَاسِعٌ عَلِيمٌ"
    trl="Wa-qāla lahum nabiyyuhum inna llāha qad baʿatha lakum ṭālūta malikā — qālū annā yakūnu lahu l-mulku ʿalaynā wa-naḥnu aḥaqqu bi-l-mulki minhu wa-lam yuʾta saʿatan mina l-māl — qāla inna llāha ṣṭafāhu ʿalaykum wa-zādahu basṭatan fī l-ʿilmi wa-l-jism — wa-llāhu yuʾtī mulkahu man yashāʾ — wa-llāhu Wāsiʿun ʿAlīm"
-   trad="Et leur nabī leur dit : « Allaah a suscité pour vous Ṭālūt comme roi. » Ils dirent : « Comment aurait-il la royauté sur nous, alors que nous sommes plus fondés qu'lui à la royauté, et qu'il ne lui a pas été donné d'ampleur dans les biens ? » Il dit : « Allaah l'a élu sur vous, et Il lui a accru un surcroît dans le savoir et la constitution. Allaah donne Sa royauté à qui Il veut. Allaah est al-Wāsiʿ, al-ʿAlīm. »"
+   trad="Et leur nabī leur dit : « Allaah a suscité pour vous Ṭālūt comme roi. » Ils dirent : « Comment aurait-il la royauté sur nous, alors que nous sommes plus fondés qu'lui à la royauté, et qu'il ne lui a pas été donné d'ampleur dans les biens ? » Il dit : « Allaah l'a élu sur vous, et Il lui a accru un surcroît dans le *ʿilm* et la constitution. Allaah donne Sa royauté à qui Il veut. Allaah est al-Wāsiʿ, al-ʿAlīm. »"
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.2:248"

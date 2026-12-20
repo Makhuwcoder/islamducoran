@@ -46,7 +46,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.5:109"
    ar="۞ يَوْمَ يَجْمَعُ اللَّهُ الرُّسُلَ فَيَقُولُ مَاذَا أُجِبْتُمْ ۖ قَالُوا لَا عِلْمَ لَنَا ۖ إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ"
    trl="Yawma yajmaʿu llāhu r-rusula fa-yaqūlu mādhā ujibtum — qālū lā ʿilma lanā — innaka anta ʿallāmu l-ghuyūb"
-   trad="Le jour où Allaah rassemble les *rusul*, et dit : « Quelle réponse vous a-t-on faite (*mādhā ujibtum*) ? » — ils disent : « Nous n'avons aucun savoir (*lā ʿilma lanā*) — c'est Toi, en vérité, Ce qui connaît parfaitement (*ʿallām*) les réalités inconnaissables (*al-ghuyūb*). »"
+   trad="Le jour où Allaah rassemble les *rusul*, et dit : « Quelle réponse vous a-t-on faite (*mādhā ujibtum*) ? » — ils disent : « Nous n'avons aucun *ʿilm* (*lā ʿilma lanā*) — c'est Toi, en vérité, Ce qui connaît parfaitement (*ʿallām*) les réalités inconnaissables (*al-ghuyūb*). »"
 %}
 
 <div class="notes-lexicales">
@@ -63,6 +63,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">innaka anta ʿallāmu l-ghuyūb</span></dt>
 <dd>pronom renforcé (*anta* après le suffixe *-ka*) : insistance. *ʿAllām*, forme intensive (*fiʿʿāl*) de la racine *ʿ-l-m* : connaître de façon parfaite et complète. *Ghuyūb*, pluriel de *ghayb* (voir l'étude <a href="/etudes/muhkam-mutashabih/">Muḥkam et Mutashābih</a>, sur S27:65 : « nul, dans les cieux et sur la terre, ne connaît l'inconnaissable, sauf Allaah ») : le pluriel intensifie la portée du terme, visant l'ensemble de ce qui échappe à la perception. Traduction retenue par cohérence avec l'étude <a href="/etudes/heure-signes/">L'Heure et ses signes</a>, sur S72:26 : « *ʿālimu l-ghaybi* » rendu « Ce qui connaît l'invisible » — même construction ici pour l'épithète appliquée à Allaah, en 2e personne d'adresse directe. <strong>Dit</strong> : la réponse des *rusul* pose la limite de leur propre savoir et renvoie explicitement à un savoir qui, seul, embrasse ce qui échappe à toute connaissance.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

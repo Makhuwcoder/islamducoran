@@ -317,8 +317,19 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:61"
    ar="فَمَنْ حَآجَّكَ فِيهِ مِنۢ بَعْدِ مَا جَآءَكَ مِنَ ٱلْعِلْمِ فَقُلْ تَعَالَوْا۟ نَدْعُ أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ وَأَنفُسَنَا وَأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَتَ ٱللَّهِ عَلَى ٱلْكَـٰذِبِينَ"
    trl="Fa-man ḥājjaka fīhi min baʿdi mā jāʾaka mina l-ʿilmi fa-qul taʿālaw nadʿu abnāʾanā wa-abnāʾakum wa-nisāʾanā wa-nisāʾakum wa-anfusanā wa-anfusakum thumma nabtahil fa-najʿal laʿnata llāhi ʿalā l-kādhibīn"
-   trad="Quiconque argumente avec toi à ce sujet, après que le savoir te soit parvenu, dis alors : « Venez, appelons nos fils et vos fils, nos femmes et vos femmes, nous-mêmes et vous-mêmes, puis invoquons ensemble avec ferveur, et plaçons la malédiction d'Allaah sur les menteurs. »"
+   trad="Quiconque argumente avec toi à ce sujet, après que le *ʿilm* te soit parvenu, dis alors : « Venez, appelons nos fils et vos fils, nos femmes et vos femmes, nous-mêmes et vous-mêmes, puis invoquons ensemble avec ferveur, et plaçons la malédiction d'Allaah sur les menteurs. »"
 %}
+
+<div class="notes-lexicales">
+<span class="notes-lexicales__titre">Notes lexicales</span>
+<dl class="lexique">
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+</dl>
+</div>
+
 
 {% include verset.html
    ref="S.3:62–63"

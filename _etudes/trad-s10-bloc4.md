@@ -469,7 +469,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.10:93"
    ar="وَلَقَدْ بَوَّأْنَا بَنِي إِسْرَائِيلَ مُبَوَّأَ صِدْقٍ وَرَزَقْنَاهُمْ مِنَ الطَّيِّبَاتِ فَمَا اخْتَلَفُوا حَتَّىٰ جَاءَهُمُ الْعِلْمُ ۚ إِنَّ رَبَّكَ يَقْضِي بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ"
    trl="Wa-la-qad bawwaʾnā banī isrāʾīla mubawwaʾa ṣidqin wa-razaqnāhum mina ṭ-ṭayyibāti fa-mā khtalafū ḥattā jāʾahumu l-ʿilmu — inna rabbaka yaqḑī baynahum yawma l-qiyāmati fīmā kānū fīhi yakhtalifūn"
-   trad="Et Nous avons certes établi (*bawwaʾnā*) les Banū Isrāʾīl dans une installation de vérité (*mubawwaʾa ṣidq*), et Nous les avons pourvus (*razaqnāhum*) des bonnes choses (*aṭ-ṭayyibāt*) — ils ne divergèrent (*ikhtalafū*) qu'après que le savoir (*al-ʿilm*) leur fut venu — ton Rabb tranchera (*yaqḑī*) certes entre eux, au Jour de la Résurrection, sur ce en quoi ils divergeaient."
+   trad="Et Nous avons certes établi (*bawwaʾnā*) les Banū Isrāʾīl dans une installation de vérité (*mubawwaʾa ṣidq*), et Nous les avons pourvus (*razaqnāhum*) des bonnes choses (*aṭ-ṭayyibāt*) — ils ne divergèrent (*ikhtalafū*) qu'après que le *ʿilm* leur fut venu — ton Rabb tranchera (*yaqḑī*) certes entre eux, au Jour de la Résurrection, sur ce en quoi ils divergeaient."
 %}
 
 <div class="notes-lexicales">
@@ -482,6 +482,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-mā khtalafū ḥattā jāʾahumu l-ʿilm</span></dt>
 <dd><strong>Non-dit</strong> : ce seul verset ne détaille pas la teneur de ce désaccord ultérieur (*ikhtilāf*) — seulement sa cause temporelle (survenu après que le savoir leur fut donné, non par ignorance).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

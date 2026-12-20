@@ -256,7 +256,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.19:42–45"
    ar="إِذْ قَالَ لِأَبِيهِ يَا أَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِي عَنْكَ شَيْئًا يَا أَبَتِ إِنِّي قَدْ جَاءَنِي مِنَ الْعِلْمِ مَا لَمْ يَأْتِكَ فَاتَّبِعْنِي أَهْدِكَ صِرَاطًا سَوِيًّا يَا أَبَتِ لَا تَعْبُدِ الشَّيْطَانَ ۖ إِنَّ الشَّيْطَانَ كَانَ لِلرَّحْمَٰنِ عَصِيًّا يَا أَبَتِ إِنِّي أَخَافُ أَنْ يَمَسَّكَ عَذَابٌ مِنَ الرَّحْمَٰنِ فَتَكُونَ لِلشَّيْطَانِ وَلِيًّا"
    trl="Idh qāla li-abīhi yā abati lima taʿbudu mā lā yasmaʿu wa-lā yubṣiru wa-lā yughnī ʿanka shayʾā — yā abati innī qad jāʾanī mina l-ʿilmi mā lam yaʾtika fa-ttabiʿnī ahdika ṣirāṭan sawiyyā — yā abati lā taʿbudi sh-shayṭāna inna sh-shayṭāna kāna li-r-raḥmāni ʿaṣiyyā — yā abati innī akhāfu an yamassaka ʿadhābun mina r-raḥmāni fa-takūna li-sh-shayṭāni waliyyā"
-   trad="Quand il dit à son père : « Ô mon père, pourquoi adores-tu ce qui n'entend pas, ne voit pas, et ne te profite en rien (lā yughnī ʿanka shayʾā) ? Ô mon père, il m'est venu, de la science (al-ʿilm), ce qui ne t'est pas venu — suis-moi donc, je te guiderai vers un chemin droit et sûr (ṣirāṭan sawiyyā). Ô mon père, n'adore pas ash-shayṭān — ash-shayṭān a toujours été rebelle (ʿaṣiyy) envers ar-Raḥmān. Ô mon père, je crains qu'un châtiment venant d'ar-Raḥmān ne te touche, et que tu ne deviennes alors un allié (walī) pour ash-shayṭān. »"
+   trad="Quand il dit à son père : « Ô mon père, pourquoi adores-tu ce qui n'entend pas, ne voit pas, et ne te profite en rien (lā yughnī ʿanka shayʾā) ? Ô mon père, il m'est venu, du *ʿilm*, ce qui ne t'est pas venu — suis-moi donc, je te guiderai vers un chemin droit et sûr (ṣirāṭan sawiyyā). Ô mon père, n'adore pas ash-shayṭān — ash-shayṭān a toujours été rebelle (ʿaṣiyy) envers ar-Raḥmān. Ô mon père, je crains qu'un châtiment venant d'ar-Raḥmān ne te touche, et que tu ne deviennes alors un allié (walī) pour ash-shayṭān. »"
 %}
 
 <div class="notes-lexicales">
@@ -277,6 +277,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">waliyyan</span></dt>
 <dd>même racine *w-l-y* que *al-mawāliya* (S19:5, Bloc I), dans un sens distinct ici : non les proches par le sang, mais l'allié, le protégé d'ash-shayṭān — ce Bloc ne fusionne pas les deux emplois.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

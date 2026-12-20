@@ -98,7 +98,7 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
    ref="S.102:5"
    ar="كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ"
    trl="Kallā law taʿlamūna ʿilma l-yaqīn."
-   trad="Non, pas du tout ! Si vous saviez d'un savoir de certitude (ʿilma l-yaqīn)..."
+   trad="Non, pas du tout ! Si vous saviez du *ʿilm* de la certitude (ʿilma l-yaqīn)..."
 %}
 
 <div class="notes-lexicales">
@@ -107,6 +107,10 @@ Sourate mecquoise. Trois mouvements resserrés : la surenchère (*at-takāthur*,
 <div class="lex-entree" id="law-talamuna-ilm-yaqin-s102-5">
 <dt><span class="lex-trl">law taʿlamūna ʿilma l-yaqīn</span></dt>
 <dd>voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

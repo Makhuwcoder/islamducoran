@@ -647,7 +647,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.53:30"
    ar="ذَٰلِكَ مَبْلَغُهُمْ مِنَ الْعِلْمِ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيلِهِ وَهُوَ أَعْلَمُ بِمَنِ اهْتَدَىٰ"
    trl="Dhālika mablaghuhum mina l-ʿilmi — inna rabbaka huwa aʿlamu bi-man ḑalla ʿan sabīlihi wa-huwa aʿlamu bimani htadā"
-   trad="Voilà l'étendue de leur savoir. Ton Rabb sait mieux qui s'est égaré de Son chemin, et Il sait mieux qui s'est bien guidé."
+   trad="Voilà l'étendue de leur *ʿilm*. Ton Rabb sait mieux qui s'est égaré de Son chemin, et Il sait mieux qui s'est bien guidé."
 %}
 
 <div class="notes-lexicales">
@@ -656,6 +656,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">inna rabbaka huwa aʿlamu bi-man ḑalla ʿan sabīlihi wa-huwa aʿlamu bimani htadā</span></dt>
 <dd>précédent quasi exact, presque mot pour mot, déjà établi (S16:125 : « *inna rabbaka huwa aʿlamu bi-man ḑalla ʿan sabīlihi wa-huwa aʿlamu bi-l-muhtadīn* ») — légère variation grammaticale relevée sans portée de sens différente (*bi-l-muhtadīn*, nom, contre *bimani htadā*, proposition verbale). Referme le Bloc sur le même constat que S53:28 : l'étendue réelle, et limitée, du savoir de ceux qui suivent la conjecture, mise en regard du savoir total que ce verset attribue au Rabb.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

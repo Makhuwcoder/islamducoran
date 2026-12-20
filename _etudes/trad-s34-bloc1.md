@@ -191,7 +191,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.34:6"
    ar="وَيَرَى الَّذِينَ أُوتُوا الْعِلْمَ الَّذِي أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ هُوَ الْحَقَّ وَيَهْدِي إِلَىٰ صِرَاطِ الْعَزِيزِ الْحَمِيدِ"
    trl="Wa-yarā lladhīna ūtu l-ʿilma lladhī unzila ilayka min rabbika huwa l-ḥaqqa wa-yahdī ilā ṣirāṭi l-ʿazīzi l-ḥamīd"
-   trad="Et ceux à qui le savoir a été donné voient que ce qui t'a été descendu de la part de ton Rabb est, lui, le ḥaqq, et qu'il guide vers le chemin (ṣirāṭ) d'al-ʿAzīz, al-Ḥamīd."
+   trad="Et ceux à qui le *ʿilm* a été donné voient que ce qui t'a été descendu de la part de ton Rabb est, lui, le ḥaqq, et qu'il guide vers le chemin (ṣirāṭ) d'al-ʿAzīz, al-Ḥamīd."
 %}
 
 <div class="notes-lexicales">
@@ -200,6 +200,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lladhīna ūtu l-ʿilma</span></dt>
 <dd>**Dit, contraste intra-Bloc** : ce groupe, qui « voit » (*yarā*) le ḥaqq dans ce qui est descendu, s'oppose directement aux « ceux qui ont commis le kufr » des versets 3, 7 et 8 (ce Bloc), qui le nient ou l'accusent d'invention.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

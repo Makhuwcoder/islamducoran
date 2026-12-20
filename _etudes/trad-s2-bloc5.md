@@ -456,7 +456,7 @@ Répétition exacte de S.2:134. La double occurrence encadre les versets S.2:134
    ref="S.2:145"
    ar="وَلَئِن أَتَيْتَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ بِكُلِّ ءَايَةٍ مَّا تَبِعُوا۟ قِبْلَتَكَ ۚ وَمَآ أَنتَ بِتَابِعٍ قِبْلَتَهُمْ ۚ وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ ۚ وَلَئِنِ ٱتَّبَعْتَ أَهْوَآءَهُم مِّنۢ بَعْدِ مَا جَآءَكَ مِنَ ٱلْعِلْمِ إِنَّكَ إِذًا لَّمِنَ ٱلظَّٰلِمِينَ"
    trl="Wa-la-in atayta lladhīna ūtū l-kitāba bi-kulli āyatin mā tabiʿū qiblatak — wa-mā anta bi-tābiʿin qiblatahum wa-mā baʿḍuhum bi-tābiʿin qiblata baʿḍ — wa-la-ini ttabaʿta ahwāʾahum min baʿdi mā jāʾaka mina l-ʿilmi innaka idhan la-mina l-ẓālimīn"
-   trad="Même si tu apportais à ceux à qui le Kitāb a été donné toute āya, ils ne suivraient pas ta qibla — et tu ne suis pas leur qibla, et les uns ne suivent pas la qibla des autres — et si tu suivais leurs ahwāʾ après que la connaissance te soit venue, tu serais alors assurément parmi les ẓālimūn."
+   trad="Même si tu apportais à ceux à qui le Kitāb a été donné toute āya, ils ne suivraient pas ta qibla — et tu ne suis pas leur qibla, et les uns ne suivent pas la qibla des autres — et si tu suivais leurs ahwāʾ après que le *ʿilm* te soit venu, tu serais alors assurément parmi les ẓālimūn."
 %}
 
 <div class="notes-lexicales">
@@ -469,6 +469,10 @@ Répétition exacte de S.2:134. La double occurrence encadre les versets S.2:134
 <div class="lex-entree">
 <dt><span class="lex-ar">أَهْوَاء</span><span class="lex-trl">ahwāʾ</span></dt>
 <dd>pluriel de hawā, racine h-w-y : tomber, déchoir vers le bas. L'hawā est ce qui attire vers le bas, ce que l'être suit quand il n'est plus guidé par la connaissance (ʿilm).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 <div class="notes-lexicales__synthese">

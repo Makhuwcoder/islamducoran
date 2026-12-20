@@ -316,7 +316,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:68"
    ar="وَلَمَّا دَخَلُوا مِنْ حَيْثُ أَمَرَهُمْ أَبُوهُمْ مَا كَانَ يُغْنِي عَنْهُمْ مِنَ اللَّهِ مِنْ شَيْءٍ إِلَّا حَاجَةً فِي نَفْسِ يَعْقُوبَ قَضَاهَا ۚ وَإِنَّهُ لَذُو عِلْمٍ لِمَا عَلَّمْنَاهُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ"
    trl="Wa-lammā dakhalū min ḥaythu amarahum abūhum mā kāna yughnī ʿanhum mina llāhi min shayʾin illā ḥājatan fī nafsi yaʿqūba qaḍāhā wa-innahu la-dhū ʿilmin li-mā ʿallamnāhu wa-lākinna akthara n-nāsi lā yaʿlamūn"
-   trad="Et lorsqu'ils furent entrés comme leur père le leur avait ordonné, cela ne leur servait en rien (*mā kāna yughnī ʿanhum*) face à Allaah — si ce n'est un besoin dans l'âme de Yaʿqūb, qu'il satisfit ainsi (*ḥājatan fī nafsihi qaḍāhā*) ; et il était certes détenteur d'une science pour ce que Nous lui avions enseigné — mais la plupart des humains ne discernent pas."
+   trad="Et lorsqu'ils furent entrés comme leur père le leur avait ordonné, cela ne leur servait en rien (*mā kāna yughnī ʿanhum*) face à Allaah — si ce n'est un besoin dans l'âme de Yaʿqūb, qu'il satisfit ainsi (*ḥājatan fī nafsihi qaḍāhā*) ; et il était certes détenteur d'un *ʿilm* pour ce que Nous lui avions enseigné — mais la plupart des humains ne discernent pas."
 %}
 
 <div class="notes-lexicales">
@@ -333,6 +333,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yaʿlamūn</span></dt>
 <dd>racine *ʿ-l-m* : *lā yaʿlamūn*, employé sans complément d'objet, est rendu par « ne discernent pas » plutôt que « ne savent pas » : le texte ne désigne pas ici une information à posséder. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -485,7 +489,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:76"
    ar="فَبَدَأَ بِأَوْعِيَتِهِمْ قَبْلَ وِعَاءِ أَخِيهِ ثُمَّ اسْتَخْرَجَهَا مِنْ وِعَاءِ أَخِيهِ ۚ كَذَٰلِكَ كِدْنَا لِيُوسُفَ ۖ مَا كَانَ لِيَأْخُذَ أَخَاهُ فِي دِينِ الْمَلِكِ إِلَّا أَنْ يَشَاءَ اللَّهُ ۚ نَرْفَعُ دَرَجَاتٍ مَنْ نَشَاءُ ۗ وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ"
    trl="Fa-badaʾa bi-awʿiyatihim qabla wiʿāʾi akhīhi thumma-stakhrajahā min wiʿāʾi akhīhi kadhālika kidnā li-yūsufa mā kāna li-yaʾkhudha akhāhu fī dīni l-maliki illā an yashāʾa llāhu narfaʿu darajātin man nashāʾu wa-fawqa kulli dhī ʿilmin ʿalīm"
-   trad="Il commença par leurs bagages (*awʿiya*) avant le bagage de son frère, puis il l'extirpa du bagage de son frère — ainsi avons-Nous manœuvré (*kidnā*) en faveur de Yūsuf : il ne lui était pas possible de retenir son frère selon le *dīn* du roi, à moins qu'Allaah ne l'ait voulu. Nous élevons en degrés (*narfaʿu darajātin*) qui Nous voulons, et au-dessus (*fawqa*) de tout détenteur de science, il en est un qui connaît davantage."
+   trad="Il commença par leurs bagages (*awʿiya*) avant le bagage de son frère, puis il l'extirpa du bagage de son frère — ainsi avons-Nous manœuvré (*kidnā*) en faveur de Yūsuf : il ne lui était pas possible de retenir son frère selon le *dīn* du roi, à moins qu'Allaah ne l'ait voulu. Nous élevons en degrés (*narfaʿu darajātin*) qui Nous voulons, et au-dessus (*fawqa*) de tout détenteur de *ʿilm*, il en est un qui connaît davantage."
 %}
 
 <div class="notes-lexicales">
@@ -510,6 +514,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-fawqa kulli dhī ʿilmin ʿalīm</span></dt>
 <dd>*fawqa* est employé ici au sens figuré d'une supériorité en science, sans aucune connotation de lieu. **Dit** : ce seul verset pose un principe général — au-dessus de tout détenteur de science se trouve un détenteur plus grand encore. **Non-dit** : le texte ne précise pas ici, à lui seul, si ce principe vise uniquement la hiérarchie humaine de la science (culminant en Allaah, seul véritablement *ʿAlīm* sans limite) ou s'il inclut un rapprochement avec la propre élévation de Yūsuf sur ses semblables — ce Bloc ne tranche pas au-delà de la portée générale que le texte affirme lui-même.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

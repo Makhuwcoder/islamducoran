@@ -327,7 +327,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:40"
    ar="قَالَ الَّذِي عِنْدَهُ عِلْمٌ مِنَ الْكِتَابِ أَنَا آتِيكَ بِهِ قَبْلَ أَنْ يَرْتَدَّ إِلَيْكَ طَرْفُكَ ۚ فَلَمَّا رَآهُ مُسْتَقِرًّا عِنْدَهُ قَالَ هَٰذَا مِنْ فَضْلِ رَبِّي لِيَبْلُوَنِي أَأَشْكُرُ أَمْ أَكْفُرُ ۖ وَمَنْ شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِ ۖ وَمَنْ كَفَرَ فَإِنَّ رَبِّي غَنِيٌّ كَرِيمٌ"
    trl="Qāla lladhī ʿindahu ʿilmun mina l-kitābi anā ātīka bihi qabla an yartadda ilayka ṭarfuka — fa-lammā raʾāhu mustaqirran ʿindahu qāla hādhā min faḍli rabbī li-yabluwanī a-ashkuru am akfuru — wa-man shakara fa-innamā yashkuru li-nafsihi wa-man kafara fa-inna rabbī ghaniyyun karīm"
-   trad="Celui qui avait une science venant du Kitāb dit : « Moi, je te l'apporterai avant que ton regard ne revienne à toi (qabla an yartadda ilayka ṭarfuka). » Puis, quand [Sulaymān] le vit installé devant lui (mustaqirran ʿindahu), il dit : « Ceci est de la faveur de mon Rabb (min faḍli rabbī), pour m'éprouver (li-yabluwanī) : serai-je reconnaissant (a-ashkuru), ou serai-je ingrat (am akfuru) ? Quiconque est reconnaissant (shakara) ne l'est que pour lui-même (li-nafsihi) ; et quiconque est ingrat (kafara) — mon Rabb est certes Ghaniyy, Karīm. »"
+   trad="Celui qui avait un *ʿilm* venant du Kitāb dit : « Moi, je te l'apporterai avant que ton regard ne revienne à toi (qabla an yartadda ilayka ṭarfuka). » Puis, quand [Sulaymān] le vit installé devant lui (mustaqirran ʿindahu), il dit : « Ceci est de la faveur de mon Rabb (min faḍli rabbī), pour m'éprouver (li-yabluwanī) : serai-je reconnaissant (a-ashkuru), ou serai-je ingrat (am akfuru) ? Quiconque est reconnaissant (shakara) ne l'est que pour lui-même (li-nafsihi) ; et quiconque est ingrat (kafara) — mon Rabb est certes Ghaniyy, Karīm. »"
 %}
 
 <div class="notes-lexicales">
@@ -356,6 +356,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbī ghaniyyun karīm</span></dt>
 <dd>*al-Ghaniyy*, racine *gh-n-y* : ce qui n'a besoin de rien, l'absence de tout manque — ce que l'on peut dire lorsqu'on parle d'Allaah, conservé en translittération, première occurrence développée sous cette forme nominale précise. *Karīm*, même racine que *kitābun karīm* (S27:29, ce Bloc), ici appliqué à Allaah : la générosité et la noblesse qui ne dépendent d'aucune contrepartie attendue — **dit** : même si la reconnaissance (*shukr*) est due, Allaah n'en a Lui-même aucun besoin (*ghaniyy*).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -395,7 +399,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:42"
    ar="فَلَمَّا جَاءَتْ قِيلَ أَهَٰكَذَا عَرْشُكِ ۖ قَالَتْ كَأَنَّهُ هُوَ ۚ وَأُوتِينَا الْعِلْمَ مِنْ قَبْلِهَا وَكُنَّا مُسْلِمِينَ"
    trl="Fa-lammā jāʾat qīla a-hākadhā ʿarshuki qālat ka-annahu huwa — wa-ūtīnā l-ʿilma min qablihā wa-kunnā muslimīn"
-   trad="Puis, lorsqu'elle vint, il lui fut dit : « Est-ce ainsi ton trône ? » Elle dit : « C'est comme si c'était lui (ka-annahu huwa). » — « Et on nous a donné la science avant cela (wa-ūtīnā l-ʿilma min qablihā), et nous étions déjà de ceux qui se soumettent (wa-kunnā muslimīn). »"
+   trad="Puis, lorsqu'elle vint, il lui fut dit : « Est-ce ainsi ton trône ? » Elle dit : « C'est comme si c'était lui (ka-annahu huwa). » — « Et on nous a donné le *ʿilm* avant cela (wa-ūtīnā l-ʿilma min qablihā), et nous étions déjà de ceux qui se soumettent (wa-kunnā muslimīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -408,6 +412,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ūtīnā l-ʿilma min qablihā wa-kunnā muslimīn</span></dt>
 <dd>**Crux grammatical.** Ce seul verset ne nomme pas explicitement le locuteur de cette seconde phrase : la construction à la première personne du pluriel (« on nous a donné », « nous étions ») peut se lire comme la suite de la parole de la reine elle-même — elle affirmerait alors que, elle et les siens, avaient déjà quelque connaissance et une disposition à la soumission avant même cette épreuve du trône — ou comme une intervention distincte, rapportée par le texte à la troisième personne sur l'ensemble de la scène. Ce Bloc ne tranche pas entre ces deux lectures. *Muslimīn*, même racine *s-l-m* que S27:31/38, ce Bloc : le fil de la soumission, annoncé depuis la lettre de Sulaymān, se referme presque sur ce mot, avant la déclaration finale et sans ambiguïté de la reine elle-même (S27:44, ce Bloc).</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

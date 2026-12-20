@@ -273,7 +273,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.45:16-17"
    ar="وَلَقَدْ آتَيْنَا بَنِي إِسْرَائِيلَ الْكِتَابَ وَالْحُكْمَ وَالنُّبُوَّةَ وَرَزَقْنَاهُمْ مِنَ الطَّيِّبَاتِ وَفَضَّلْنَاهُمْ عَلَى الْعَالَمِينَ ۝ وَآتَيْنَاهُمْ بَيِّنَاتٍ مِنَ الْأَمْرِ ۖ فَمَا اخْتَلَفُوا إِلَّا مِنْ بَعْدِ مَا جَاءَهُمُ الْعِلْمُ بَغْيًا بَيْنَهُمْ ۚ إِنَّ رَبَّكَ يَقْضِي بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ"
    trl="Wa-laqad ātaynā banī isrāʾīla l-kitāba wa-l-ḥukma wa-n-nubūwata wa-razaqnāhum mina ṭ-ṭayyibāti wa-faḑḑalnāhum ʿalā l-ʿālamīn. Wa-ātaynāhum bayyinātin mina l-amri fa-mā khtalafū illā min baʿdi mā jāʾahumu l-ʿilmu baghyan baynahum inna rabbaka yaqḑī baynahum yawma l-qiyāmati fīmā kānū fīhi yakhtalifūn."
-   trad="Et Nous avons certes donné à Banū Isrāʾīl le Kitāb, le jugement (al-ḥukm) et la prophétie (an-nubūwa), et Nous les avons pourvus des bonnes choses (aṭ-ṭayyibāt), et Nous les avons favorisés (faḑḑalnāhum) au-dessus des ʿālamīn. Et Nous leur avons donné des preuves manifestes (bayyinātin) issues de l'Ordre (al-amr) — et ils ne divergèrent qu'après que le savoir leur fut venu, par transgression entre eux (baghyan baynahum). Ton Rabb tranchera certes entre eux, au Jour de la Résurrection, sur ce en quoi ils divergeaient."
+   trad="Et Nous avons certes donné à Banū Isrāʾīl le Kitāb, le jugement (al-ḥukm) et la prophétie (an-nubūwa), et Nous les avons pourvus des bonnes choses (aṭ-ṭayyibāt), et Nous les avons favorisés (faḑḑalnāhum) au-dessus des ʿālamīn. Et Nous leur avons donné des preuves manifestes (bayyinātin) issues de l'Ordre (al-amr) — et ils ne divergèrent qu'après que le *ʿilm* leur fut venu, par transgression entre eux (baghyan baynahum). Ton Rabb tranchera certes entre eux, au Jour de la Résurrection, sur ce en quoi ils divergeaient."
 %}
 
 <div class="notes-lexicales">
@@ -294,6 +294,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">baghyan baynahum</span></dt>
 <dd>racine *b-gh-y* : la transgression, l'excès qui dépasse la mesure due, souvent par rivalité ou convoitise entre pairs — voir l'encadré ci-dessus.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

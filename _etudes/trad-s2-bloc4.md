@@ -321,7 +321,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:120"
    ar="وَلَنْ تَرْضَىٰ عَنْكَ الْيَهُودُ وَلَا النَّصَارَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ إِنَّ هُدَى اللَّهِ هُوَ الْهُدَىٰ ۗ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُمْ بَعْدَ الَّذِي جَاءَكَ مِنَ الْعِلْمِ ۙ مَا لَكَ مِنَ اللَّهِ مِنْ وَلِيٍّ وَلَا نَصِيرٍ"
    trl="*Wa-lan tarḍā ʿanka l-yahūdu wa-lā n-naṣārā ḥattā tattabiʿa millatahum qul inna hudā llāhi huwa l-hudā wa-la-ini ttabaʿta ahwāʾahum baʿda lladhī jāʾaka mina l-ʿilmi mā laka mina llāhi min waliyyin wa-lā naṣīr*"
-   trad="Ni les Juifs ni les *naṣārā* ne seront jamais satisfaits de toi jusqu'à ce que tu suives leur *milla*. Dis : « Le *hudā* d'Allaah est le seul *hudā*. » Et si tu suivais leurs *ahwāʾ* après ce qui t'est venu de la connaissance, tu n'aurais, du côté d'Allaah, ni *walī* ni *naṣīr*."
+   trad="Ni les Juifs ni les *naṣārā* ne seront jamais satisfaits de toi jusqu'à ce que tu suives leur *milla*. Dis : « Le *hudā* d'Allaah est le seul *hudā*. » Et si tu suivais leurs *ahwāʾ* après ce qui t'est venu du *ʿilm*, tu n'aurais, du côté d'Allaah, ni *walī* ni *naṣīr*."
 %}
 
 <div class="notes-lexicales">
@@ -342,6 +342,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">mina llāhi</span></dt>
 <dd>**deux lectures** possibles de la préposition *min* : « de la part d'Allaah » (aucun *walī* ni *naṣīr* ne te viendrait de Lui) ou « face à Allaah » (aucun ne pourrait te protéger contre ce qui vient de Lui). Les deux sont compatibles avec S.2:107 ; le verset ne tranche pas. Traduit par « du côté d'Allaah », qui reste ouvert aux deux ; **à relire**, car « côté » a une connotation spatiale que la méthode écarte.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

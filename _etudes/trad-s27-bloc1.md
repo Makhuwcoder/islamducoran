@@ -388,7 +388,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:15"
    ar="وَلَقَدْ آتَيْنَا دَاوُودَ وَسُلَيْمَانَ عِلْمًا ۖ وَقَالَا الْحَمْدُ لِلَّهِ الَّذِي فَضَّلَنَا عَلَىٰ كَثِيرٍ مِنْ عِبَادِهِ الْمُؤْمِنِينَ"
    trl="Wa-la-qad ātaynā dāwūda wa-sulaymāna ʿilman wa-qālā l-ḥamdu lillāhi lladhī faḍḍalanā ʿalā kathīrin min ʿibādihi l-muʾminīn"
-   trad="Et Nous avons certes donné à Dāwūd et à Sulaymān une science (ʿilman) — et tous deux dirent : « La ḥamd est à Allaah, Ce qui nous a favorisés (faḍḍalanā) au-dessus de beaucoup de Ses ʿibād muʾminūn. »"
+   trad="Et Nous avons certes donné à Dāwūd et à Sulaymān un *ʿilm* — et tous deux dirent : « La ḥamd est à Allaah, Ce qui nous a favorisés (faḍḍalanā) au-dessus de beaucoup de Ses ʿibād muʾminūn. »"
 %}
 
 <div class="notes-lexicales">
@@ -401,6 +401,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ḥamdu lillāhi lladhī faḍḍalanā</span></dt>
 <dd>*al-ḥamd*, déjà établi dès l'ouverture de ce corpus (S1:2) : la louange qui reconnaît une qualité, distincte du *shukr* (la gratitude pour un bienfait reçu, S6:1). **Première occurrence, dans ce Bloc, de la construction épithète attribuant à Allaah l'action par une proposition relative** (« Ce qui nous a favorisés », *al-ladhī faḍḍalanā*) : conformément à la règle retenue, elle est rendue par « Ce qui » plutôt que par « Celui qui » — en français, le neutre absolu s'exprime par la locution « ce qui »/« ce que », et non par « celui qui », pronom masculin qui désigne ordinairement une personne. Le pronom ordinaire « Il » reste employé normalement pour les verbes dont Allaah est sujet ; seule cette construction épithète est ici visée.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

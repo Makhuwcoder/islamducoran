@@ -453,7 +453,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.40:83"
    ar="فَلَمَّا جَاءَتْهُمْ رُسُلُهُمْ بِالْبَيِّنَاتِ فَرِحُوا بِمَا عِنْدَهُمْ مِنَ الْعِلْمِ وَحَاقَ بِهِمْ مَا كَانُوا بِهِ يَسْتَهْزِئُونَ"
    trl="Fa-lammā jāʾathum rusuluhum bi-l-bayyināti fariḥū bimā ʿindahum mina l-ʿilmi wa-ḥāqa bihim mā kānū bihi yastahziʾūn"
-   trad="Et quand leurs rusul leur vinrent avec les preuves manifestes, ils se réjouirent (fariḥū) de ce qu'ils avaient eux-mêmes comme savoir (ʿilm) — et les enveloppa (ḥāqa) ce dont ils se moquaient (yastahziʾūn)."
+   trad="Et quand leurs rusul leur vinrent avec les preuves manifestes, ils se réjouirent (fariḥū) de ce qu'ils avaient eux-mêmes comme *ʿilm* — et les enveloppa (ḥāqa) ce dont ils se moquaient (yastahziʾūn)."
 %}
 
 <div class="notes-lexicales">
@@ -466,6 +466,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree" id="haqa-bihim-s40-83">
 <dt><span class="lex-trl">wa-ḥāqa bihim mā kānū bihi yastahziʾūn</span></dt>
 <dd>précédent exact (S11:8) et dans ce Bloc de sourate même (S40:45, Bloc II : <em>wa-ḥāqa bi-āli firʿawna sūʾu l-ʿadhāb</em>) : la même racine <em>ḥ-w-q</em> (envelopper de toutes parts, sans échappée) appliquée ici à la moquerie qui se retourne contre ceux qui la tenaient.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">ʿilm</span></dt>
+<dd>racine *ʿ-l-m* : *ʿilm* est conservé en translittération : dans cette formule (reçu, donné, venu, partitif ou revendiqué), il désigne ce qui est acquis ou reçu et qui permet de distinguer ; aucun mot français unique ne couvre ses emplois, et « savoir » ou « science » les réduisent à un stock d'informations. Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
