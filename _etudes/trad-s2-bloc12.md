@@ -88,7 +88,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:273"
    ar="لِلْفُقَرَاءِ الَّذِينَ أُحْصِرُوا فِي سَبِيلِ اللَّهِ لَا يَسْتَطِيعُونَ ضَرْبًا فِي الْأَرْضِ يَحْسَبُهُمُ الْجَاهِلُ أَغْنِيَاءَ مِنَ التَّعَفُّفِ تَعْرِفُهُم بِسِيمَاهُمْ لَا يَسْأَلُونَ النَّاسَ إِلْحَافًا ۗ وَمَا تُنفِقُوا مِنْ خَيْرٍ فَإِنَّ اللَّهَ بِهِ عَلِيمٌ"
    trl="Li-l-fuqarāʾi lladhīna uḥṣirū fī sabīli llāhi lā yastaṭīʿūna ḍarban fī l-arḍ — yaḥsabuhumu l-jāhilu aghniyāʾa mina l-taʿaffuf — taʿrifuhum bi-sīmāhum — lā yasʾalūna l-nāsa ilḥāfā — wa-mā tunfiqū min khayrin fa-inna llāha bihi ʿalīm"
-   trad="Aux fuqarāʾ qui sont retenus sur la voie d'Allaah, sans pouvoir mener une activité sur la terre — celui qui manque de discernement (*al-jāhil*) les croirait aghniyāʾ à cause de leur retenue (taʿaffuf) — tu les reconnais à leur sīmā — ils ne sollicitent pas les gens avec insistance. Et tout bien que vous dépensez, Allaah en est certes ʿAlīm."
+   trad="Aux fuqarāʾ qui sont retenus sur la voie d'Allaah, sans pouvoir mener une activité sur la terre — l'ignorant (*al-jāhil*) les croirait aghniyāʾ à cause de leur retenue (taʿaffuf) — tu les reconnais à leur sīmā — ils ne sollicitent pas les gens avec insistance. Et tout bien que vous dépensez, Allaah en est certes ʿAlīm."
 %}
 
 <div class="notes-lexicales">
@@ -96,7 +96,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-jāhil</span></dt>
-<dd>racine *j-h-l* : rendu par « celui qui manque de discernement ». **Dit** : le *jāhil* juge d'après l'apparence (*yaḥsabuhum aghniyāʾa*). Ce verset est l'un des deux (avec S49:6) où le contexte indique un manque d'information factuelle ; mais le défaut porte sur le fait de ne pas distinguer ce qui est de ce qui paraît. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *j-h-l* : rendu ici par « l'ignorant », car le contexte indique un manque d'information factuelle (il juge d'après l'apparence, *yaḥsabuhum aghniyāʾa*, sans rien savoir de leur situation réelle). Rendu possible : « celui qui manque de discernement », le défaut portant sur le fait de ne pas distinguer ce qui est de ce qui paraît. Ce verset est, avec S49:6, l'un des deux sur 24 où le contexte indique un manque d'information ; ailleurs, la racine est rendue par « manque de discernement ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

@@ -114,7 +114,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.30:22"
    ar="وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِلْعَالِمِينَ"
    trl="Wa-min āyātihi khalqu s-samāwāti wa-l-arḑi wa-khtilāfu alsinatikum wa-alwānikum inna fī dhālika la-āyātin li-l-ʿālimīn"
-   trad="Et parmi Ses āyāt : la création des cieux et de la terre, et la diversité (ikhtilāf) de vos langues et de vos couleurs. Il y a certes là des āyāt pour les ʿālimūn (ceux qui savent)."
+   trad="Et parmi Ses āyāt : la création des cieux et de la terre, et la diversité (ikhtilāf) de vos langues et de vos couleurs. Il y a certes là des āyāt pour ceux qui discernent (al-ʿālimīn)."
 %}
 
 <div class="notes-lexicales">
@@ -123,6 +123,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">ikhtilāfu alsinatikum wa-alwānikum</span></dt>
 <dd>*ikhtilāf*, racine *kh-l-f*, précédent établi pour cette même construction appliquée à un autre couple (S23:80 : *ikhtilāfu l-layli wa-n-nahār*, l'alternance de la nuit et du jour) — ici appliquée non à une alternance temporelle, mais à une diversité synchronique entre les humains. *Alwān*, racine *l-w-n* : les couleurs. Première occurrence développée de cette racine dans ce Bloc. **Dit** : le texte pose cette diversité elle-même, linguistique et de couleur, comme un signe — sans hiérarchiser aucune langue ni aucune couleur entre elles.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">li-l-ʿālimīn</span></dt>
+<dd>racine *ʿ-l-m* : *ʿālim* est rendu par « ceux qui discernent » plutôt que « savants ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. Les *āyāt* de la création sont destinées à ceux qui savent les lire. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

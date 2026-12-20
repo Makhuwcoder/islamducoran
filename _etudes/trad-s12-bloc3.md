@@ -300,7 +300,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:44"
    ar="قَالُوا أَضْغَاثُ أَحْلَامٍ ۖ وَمَا نَحْنُ بِتَأْوِيلِ الْأَحْلَامِ بِعَالِمِينَ"
    trl="Qālū aḍghāthu aḥlāmin wa-mā naḥnu bi-taʾwīli l-aḥlāmi bi-ʿālimīn"
-   trad="Ils dirent : « Des songes confus (*aḍghāthu aḥlām*) — et nous ne sommes pas savants de l'aboutissement de tels songes. »"
+   trad="Ils dirent : « Des songes confus (*aḍghāthu aḥlām*) — et nous ne sommes pas de ceux qui discernent l'aboutissement (*bi-ʿālimīn*) de tels songes. »"
 %}
 
 <div class="notes-lexicales">
@@ -309,6 +309,10 @@ methode: "Dit / Non-dit / Inférence"
 <div class="lex-entree">
 <dt><span class="lex-trl">aḍghāthu aḥlām</span></dt>
 <dd>*aḍghāth*, racine *ḍ-gh-th* (Ibn Manẓūr : à l'origine, une brassée de fourrage composée de plantes mêlées) — d'où, au figuré, un amas confus, sans cohérence. *Aḥlām*, pluriel de *ḥulm*, à distinguer de *ruʾyā* (S12:5, S12:43) : le *ḥulm*, chez les lexicographes classiques, désigne le songe ordinaire, parfois sans signification propre ou de source trouble, quand *ruʾyā* désigne la vision reçue comme véridique. **Point de style** : ce sont les notables eux-mêmes, non le texte, qui déclassent ainsi le songe du roi, présenté pourtant au verset précédent comme une *ruʾyā* — un jugement rapporté, non une affirmation du narrateur sur la nature réelle de ce songe.</dd>
+</div>
+<div class="lex-entree">
+<dt><span class="lex-trl">bi-ʿālimīn</span></dt>
+<dd>racine *ʿ-l-m* : *ʿālim* est rendu par « ceux qui discernent » plutôt que « savants ». Ibn Fāris (*Maqāyīs*) rattache le *ʿilm* à la marque par laquelle une chose se distingue d'une autre. Ici, la capacité de lire la suite des songes est niée, non un stock d'informations. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

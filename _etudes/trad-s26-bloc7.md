@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.26:192 | Un tanzīl du Rabb des ʿālamīn |
 | S.26:193–195 | Ar-Rūḥ al-Amīn descend sur ton cœur, en langue arabe manifeste |
 | S.26:196 | Déjà dans les zubur des anciens |
-| S.26:197 | Le signe que savent les savants des Banī Isrāʾīl |
+| S.26:197 | Le signe que savent ceux qui discernent parmi les Banī Isrāʾīl |
 | S.26:198–199 | Même descendu à un non-arabophone, ils n'auraient pas cru |
 | S.26:200–201 | Pénétré dans les cœurs des mujrimūn, jusqu'au châtiment vu |
 | S.26:202–204 | Le châtiment soudain — hâter ce qu'on ne peut éviter |
@@ -117,13 +117,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.26:197 · Le signe que savent les savants des Banī Isrāʾīl
+### S.26:197 · Le signe que savent ceux qui discernent parmi les Banī Isrāʾīl
 
 {% include verset.html
    ref="S.26:197"
    ar="أَوَلَمْ يَكُنْ لَهُمْ آيَةً أَنْ يَعْلَمَهُ عُلَمَاءُ بَنِي إِسْرَائِيلَ"
    trl="A-wa-lam yakun lahum āyatan an yaʿlamahu ʿulamāʾu banī isrāʾīl"
-   trad="N'est-ce donc pas pour eux un signe (āya), que les savants des Banī Isrāʾīl le sachent (yaʿlamahu) ?"
+   trad="N'est-ce donc pas pour eux un signe (āya), que ceux qui discernent parmi les Banī Isrāʾīl (*ʿulamāʾ*) le sachent (yaʿlamahu) ?"
 %}
 
 <div class="notes-lexicales">
@@ -131,7 +131,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿulamāʾu banī isrāʾīl</span></dt>
-<dd>**Dit** : le texte pose l'existence de « savants des Banī Isrāʾīl » qui savent/reconnaissent (*yaʿlamahu*) ce *tanzīl*, comme prolongement de l'argument du verset précédent (S26:196, ce Bloc). **Non-dit** : ni l'identité nommée de ces savants, ni la teneur exacte de ce savoir ne sont donnés par ce seul verset — ce Bloc n'importe, conformément à la méthode déjà appliquée face à des identifications individuelles non données par le texte (S13:43), aucun récit biographique au-delà de cette affirmation générale.</dd>
+<dd>**Dit** : le texte pose l'existence de « ceux qui discernent parmi les Banī Isrāʾīl » (*ʿulamāʾ*), qui savent/reconnaissent (*yaʿlamahu*) ce *tanzīl*, comme prolongement de l'argument du verset précédent (S26:196, ce Bloc). **Non-dit** : ni l'identité nommée de ces personnes, ni la teneur exacte de ce savoir ne sont donnés par ce seul verset — ce Bloc n'importe, conformément à la méthode déjà appliquée face à des identifications individuelles non données par le texte (S13:43), aucun récit biographique au-delà de cette affirmation générale. *ʿUlamāʾ* est rendu par « ceux qui discernent » plutôt que « savants » : <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

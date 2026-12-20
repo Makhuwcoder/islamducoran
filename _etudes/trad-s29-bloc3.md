@@ -481,7 +481,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:43"
    ar="وَتِلْكَ الْأَمْثَالُ نَضْرِبُهَا لِلنَّاسِ ۖ وَمَا يَعْقِلُهَا إِلَّا الْعَالِمُونَ"
    trl="Wa-tilka l-amthālu naḑribuhā li-n-nāsi wa-mā yaʿqiluhā illā l-ʿālimūn"
-   trad="Et ces paraboles (al-amthāl), Nous les proposons (naḑribuhā) aux humains — mais seuls les détenteurs du savoir (al-ʿālimūn) en saisissent le sens (yaʿqiluhā)."
+   trad="Et ces paraboles (al-amthāl), Nous les proposons (naḑribuhā) aux humains — mais seuls ceux qui discernent (al-ʿālimūn) en saisissent le sens (yaʿqiluhā)."
 %}
 
 <div class="notes-lexicales">
@@ -493,7 +493,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā yaʿqiluhā illā l-ʿālimūn</span></dt>
-<dd><strong>Dit, clôture du Bloc</strong> : le verbe *yaʿqilu* (racine *ʿ-q-l*) referme ici la série ouverte par *li-qawmin yaʿqilūn* (S29:35, ce Bloc) : un même fil — la raison requise pour saisir le sens d'un signe ou d'une parabole — court sur l'ensemble de ce Bloc. <strong>Non-dit</strong> : ce seul verset ne précise pas davantage ce qui distingue *al-ʿālimūn* (les détenteurs du savoir) du reste des gens à qui la parabole est pourtant proposée également (« *li-n-nās* ») — il affirme seulement que la portée pleine de la parabole n'est saisie que par eux.</dd>
+<dd><strong>Dit, clôture du Bloc</strong> : le verbe *yaʿqilu* (racine *ʿ-q-l*) referme ici la série ouverte par *li-qawmin yaʿqilūn* (S29:35, ce Bloc) : un même fil — la raison requise pour saisir le sens d'un signe ou d'une parabole — court sur l'ensemble de ce Bloc. <strong>Non-dit</strong> : ce seul verset ne précise pas davantage ce qui distingue *al-ʿālimūn* (ceux qui discernent) du reste des gens à qui la parabole est pourtant proposée également (« *li-n-nās* ») — il affirme seulement que la portée pleine de la parabole n'est saisie que par eux. *Al-ʿālimūn* est rendu par « ceux qui discernent » : le verset les relie à l'opération du *ʿaql* sur les paraboles. <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
