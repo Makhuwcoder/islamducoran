@@ -41,7 +41,7 @@ statut: "brouillon — étude lexicale transversale, non intégrée au pipeline 
 
 ## 1. La thèse, décomposée en hypothèses testables
 
-**Formulation de départ (Makhuw).** Les traductions courantes rendent *ʿilm*/*ʿālim*/*yaʿlamūn*, lorsqu'il s'agit d'un peuple ou d'un groupe humain, par « ceux qui savent », « un peuple qui sait », « les savants ». Makhuw n'est pas convaincu : en analysant les contextes, il penche pour un sens porté vers la **conscience**. Symétriquement, *jāhil*/*jāhilīn*/*jahl* seraient mieux rendus par « inconscience/inconscient » que par « ignorance/ignorant » : les contextes ne suggéreraient pas une quantité de connaissance acquise ou non, mais un **seuil minimum de conscience** atteint ou non.
+**Formulation de départ.** Les traductions courantes rendent *ʿilm*/*ʿālim*/*yaʿlamūn*, lorsqu'il s'agit d'un peuple ou d'un groupe humain, par « ceux qui savent », « un peuple qui sait », « les savants ». Ces traductions ne convainquent pas : l'analyse des contextes oriente plutôt vers un sens porté vers la **conscience**. Symétriquement, *jāhil*/*jāhilīn*/*jahl* seraient mieux rendus par « inconscience/inconscient » que par « ignorance/ignorant » : les contextes ne suggéreraient pas une quantité de connaissance acquise ou non, mais un **seuil minimum de conscience** atteint ou non.
 
 Pour que la thèse puisse être éprouvée honnêtement, elle est décomposée ici en cinq hypothèses, chacune pouvant être étayée ou contredite indépendamment des autres :
 
