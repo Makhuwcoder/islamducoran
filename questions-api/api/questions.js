@@ -1,5 +1,6 @@
 // POST /api/questions : envoi d'une question. Renvoie un code de suivi (affiché une seule fois).
 const L = require('./_lib');
+const { prevenir } = require('./_notify');
 
 async function turnstileOk(token, ip) {
   const secret = process.env.TURNSTILE_SECRET;
@@ -36,6 +37,7 @@ module.exports = async (req, res) => {
         await p.query(
           `INSERT INTO questions (code_hash, texte_lecteur, reformulation_de) VALUES ($1,$2,$3)`,
           [L.codeHash(code), texte, refo]);
+        try { await prevenir(texte); } catch (e) { console.error('notification', e.message); }
         return res.status(201).json({ code: L.fmtCode(code) });
       } catch (e) { if (e.code !== '23505') throw e; }
     }
