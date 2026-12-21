@@ -18,7 +18,7 @@ button{cursor:pointer;background:#7a5a1c;color:#fff;border-color:#7a5a1c}button.
 <input id="cle" type="password" autocomplete="off" placeholder="Clé"> <button id="ok">Entrer</button></div>
 <div id="app" hidden>
 <p><span id="moi"></span> · <select id="filtre"><option value="">À traiter</option><option value="nouvelle">Nouvelles</option><option value="verification">En attente du lecteur</option><option value="comprise">Comprises</option><option value="prise_en_charge">En rédaction</option><option value="redigee">À relire</option><option value="relue">Relues, à publier</option><option value="publiee">Publiées</option><option value="refusee">Refusées</option><option value="sans_suite">Sans suite</option></select>
-<span id="comptes" class="meta"></span></p>
+<span id="comptes" class="meta"></span> <button class="sec" id="reinit" title="Remet à zéro le compteur de 3 questions par jour">Réinitialiser les limites du jour</button></p>
 <div id="liste"></div></div>
 <script>
 let KEY='';const API=location.origin+'/api/admin';
@@ -65,6 +65,7 @@ $('#liste').addEventListener('click',async e=>{const b=e.target.closest('button[
  if(a==='refuser'){body.motif=prompt('Motif public : personnelle, polemique, injurieuse ou autre');if(!body.motif)return}
  if(a==='sans_suite'&&!confirm('Classer cette question sans suite ?'))return;
  try{await call({body});charger()}catch(err){alert(err.message)}});
+$('#reinit').onclick=async()=>{if(!confirm('Remettre à zéro la limite de questions par jour pour tout le monde ?'))return;try{await call({body:{action:'reinit_limites'}});alert('Limites remises à zéro.')}catch(e){alert(e.message)}};
 $('#ok').onclick=()=>{KEY=$('#cle').value;$('#cle').value='';charger()};
 $('#cle').addEventListener('keydown',e=>{if(e.key==='Enter')$('#ok').click()});
 $('#filtre').onchange=charger;

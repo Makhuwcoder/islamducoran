@@ -38,6 +38,10 @@ module.exports = async (req, res) => {
     if (req.method !== 'POST') return res.status(405).json({ erreur: 'Méthode non autorisée' });
 
     const b = await L.corps(req);
+    if (b.action === 'reinit_limites') {
+      await p.query('DELETE FROM limites');
+      return res.status(200).json({ ok: true });
+    }
     const q = await p.query('SELECT * FROM questions WHERE id = $1', [b.id]);
     if (!q.rows.length) return res.status(404).json({ erreur: 'Question introuvable.' });
     const r = q.rows[0];
