@@ -17,7 +17,7 @@ button{cursor:pointer;background:#7a5a1c;color:#fff;border-color:#7a5a1c}button.
 <div id="login"><p>Saisissez votre clé personnelle (elle reste dans cet onglet, jamais enregistrée).</p>
 <input id="cle" type="password" autocomplete="off" placeholder="Clé"> <button id="ok">Entrer</button></div>
 <div id="app" hidden>
-<p><span id="moi"></span> · <select id="filtre"><option value="">À traiter</option><option value="nouvelle">Nouvelles</option><option value="verification">En attente du lecteur</option><option value="comprise">Comprises</option><option value="prise_en_charge">En rédaction</option><option value="redigee">Rédigées</option><option value="publiee">Publiées</option><option value="refusee">Refusées</option><option value="sans_suite">Sans suite</option></select>
+<p><span id="moi"></span> · <select id="filtre"><option value="">À traiter</option><option value="nouvelle">Nouvelles</option><option value="verification">En attente du lecteur</option><option value="comprise">Comprises</option><option value="prise_en_charge">En rédaction</option><option value="redigee">À relire</option><option value="relue">Relues, à publier</option><option value="publiee">Publiées</option><option value="refusee">Refusées</option><option value="sans_suite">Sans suite</option></select>
 <span id="comptes" class="meta"></span></p>
 <div id="liste"></div></div>
 <script>
@@ -31,20 +31,36 @@ async function charger(){try{const st=$('#filtre').value;const j=await call({q:s
  $('#comptes').textContent=' · '+j.comptes.map(c=>c.statut+' '+c.n).join(' · ');
  $('#liste').innerHTML=j.questions.map(card).join('')||'<p>Rien à traiter.</p>';}catch(e){alert(e.message);}}
 function jours(d){return Math.ceil((new Date(d)-Date.now())/864e5)}
+const CATS={methode:'Méthode et sources',traduction:'Traduction et vocabulaire',croyance:'Croyance',prescriptions:'Prescriptions du Coran',quotidien:'Vie quotidienne',site:'À propos du site'};
+function slugify(t){return String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').split('-').slice(0,8).join('-').slice(0,80)}
 function card(q){const prec=q.precisions||[];const cur=prec.length?prec[prec.length-1]:q.texte_lecteur;
  const ech=q.echeance?(jours(q.echeance)<0?'<span class="late">en retard de '+(-jours(q.echeance))+' j</span>':'échéance dans '+jours(q.echeance)+' j'):'';
- return `<div class="q" data-id="${q.id}"><div class="meta"><span class="tag">${esc(q.statut)}</span> reçue le ${new Date(q.recu_le).toLocaleDateString('fr-FR')} · tour ${q.tours_verification}/2 ${ech} ${q.redacteur?'· '+esc(q.redacteur):''}</div>
- <p><strong>${esc(cur)}</strong></p>${prec.length?'<p class="meta">Question initiale : '+esc(q.texte_lecteur)+'</p>':''}
- ${q.comprehension_proposee?'<p>Reformulation proposée : '+esc(q.comprehension_proposee)+'</p>':''}
- ${q.texte_valide?'<p>Validée : '+esc(q.texte_valide)+'</p>':''}
- <textarea rows="2" placeholder="Reformulation à proposer au lecteur" class="ref"></textarea>
+ const redac=['prise_en_charge','redigee','relue','publiee'].includes(q.statut);
+ const quest=q.texte_valide||cur;
+ let h=`<div class="q" data-id="${q.id}"><div class="meta"><span class="tag">${esc(q.statut)}</span> reçue le ${new Date(q.recu_le).toLocaleDateString('fr-FR')} · tour ${q.tours_verification}/2 ${ech} ${q.redacteur?'· rédacteur : '+esc(q.redacteur):''} ${q.relecteur?'· relecteur : '+esc(q.relecteur):''}</div>
+ <p><strong>${esc(quest)}</strong></p>${prec.length?'<p class="meta">Question initiale : '+esc(q.texte_lecteur)+'</p>':''}
+ ${q.comprehension_proposee&&!redac?'<p>Reformulation proposée : '+esc(q.comprehension_proposee)+'</p>':''}`;
+ if(!redac){h+=`<textarea rows="2" placeholder="Reformulation à proposer au lecteur" class="ref"></textarea>
  <div class="bar"><button data-a="comprise">Claire : la valider telle quelle</button><button data-a="proposer">Proposer la reformulation</button><button data-a="prendre" class="sec">Prendre en charge</button>
- <button data-a="doublon" class="sec">Doublon…</button><button data-a="refuser" class="sec">Refuser…</button><button data-a="sans_suite" class="sec">Sans suite</button></div>
- <textarea rows="1" class="note" placeholder="Note interne">${esc(q.note||'')}</textarea><button data-a="note" class="sec">Enregistrer la note</button></div>`}
+ <button data-a="doublon" class="sec">Doublon…</button><button data-a="refuser" class="sec">Refuser…</button><button data-a="sans_suite" class="sec">Sans suite</button></div>`;
+ if(q.statut==='comprise')h+=`<p class="meta">Question validée : cliquez « Prendre en charge » pour la rédiger.</p>`;}
+ else{h+=`<label class="meta">Réponse (markdown : **gras**, *italique*, listes, > citations)</label><textarea rows="10" class="rep">${esc(q.reponse||'')}</textarea>
+ <div class="bar"><select class="cat">${Object.keys(CATS).map(k=>`<option value="${k}"${q.categorie===k?' selected':''}>${CATS[k]}</option>`).join('')}</select>
+ <input class="slug" placeholder="identifiant-de-la-page" value="${esc(q.slug_publie||slugify(quest))}" size="40"></div>
+ <div class="bar">`;
+ if(q.statut==='publiee')h+=`<button data-a="corriger">Enregistrer la correction</button><a href="https://islamducoran.fr/questions/${esc(q.slug_publie)}/" target="_blank">Voir la page</a>`;
+ else{h+=`<button data-a="rediger">Enregistrer la réponse</button>`;
+  if(q.statut==='redigee')h+=`<button data-a="relire" class="sec">Marquer comme relue (par l’autre personne)</button><button data-a="renvoyer" class="sec">Renvoyer pour correction…</button>`;
+  if(q.statut==='relue')h+=`<button data-a="publier">Publier</button><button data-a="renvoyer" class="sec">Renvoyer pour correction…</button>`;}
+ h+=`</div>`;}
+ return h+`<textarea rows="1" class="note" placeholder="Note interne">${esc(q.note||'')}</textarea><button data-a="note" class="sec">Enregistrer la note</button></div>`}
 $('#liste').addEventListener('click',async e=>{const b=e.target.closest('button[data-a]');if(!b)return;
  const c=b.closest('.q'),id=c.dataset.id,a=b.dataset.a;const body={id,action:a};
  if(a==='proposer')body.texte=c.querySelector('.ref').value;
  if(a==='note')body.note=c.querySelector('.note').value;
+ if(['rediger','corriger'].includes(a)){body.reponse=c.querySelector('.rep').value;body.categorie=c.querySelector('.cat').value;body.slug=c.querySelector('.slug').value}
+ if(a==='renvoyer'){body.note=prompt('Motif du renvoi (visible de l’équipe) :')||'';if(!body.note)return}
+ if(a==='publier'&&!confirm('Publier cette réponse sur le site ? Elle apparaîtra à la prochaine construction du site (au plus tard le lendemain à 6 h).'))return;
  if(a==='doublon'){body.slug=prompt('Identifiant (slug) de la réponse déjà publiée :');if(!body.slug)return}
  if(a==='refuser'){body.motif=prompt('Motif public : personnelle, polemique, injurieuse ou autre');if(!body.motif)return}
  if(a==='sans_suite'&&!confirm('Classer cette question sans suite ?'))return;

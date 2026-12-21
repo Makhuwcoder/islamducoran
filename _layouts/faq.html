@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="site-main">
+  <header class="page-header">
+    <div class="page-header__categorie"><a href="/questions/">Questions</a> · {{ page.categorie }}</div>
+    <h1 class="page-header__title">{{ page.title }}</h1>
+    <p class="page-header__subtitle">Réponse vérifiée par l’équipe islamducoran.fr · publiée le {{ page.date | date: "%d/%m/%Y" }}{% if page.maj != page.date %} · mise à jour le {{ page.maj | date: "%d/%m/%Y" }}{% endif %}</p>
+  </header>
+  <article class="faq-reponse">
+    {{ content }}
+  </article>
+  <p class="lab-exemples">Cette réponse ne vous satisfait pas ? <a href="/questions/?reformuler={{ page.url | split: '/' | last }}">Reformulez votre question</a> · <a href="/questions/">Toutes les questions</a></p>
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":{{ page.title | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ content | strip_html | strip_newlines | jsonify }}}}]}
+</script>

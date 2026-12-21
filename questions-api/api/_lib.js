@@ -28,6 +28,9 @@ CREATE TABLE IF NOT EXISTS questions (
   note text,
   maj_le timestamptz NOT NULL DEFAULT now()
 );
+ALTER TABLE questions ADD COLUMN IF NOT EXISTS reponse text;
+ALTER TABLE questions ADD COLUMN IF NOT EXISTS reponse_le timestamptz;
+ALTER TABLE questions ADD COLUMN IF NOT EXISTS publie_le timestamptz;
 CREATE INDEX IF NOT EXISTS questions_statut_echeance ON questions (statut, echeance);
 CREATE TABLE IF NOT EXISTS limites (
   cle text PRIMARY KEY,
@@ -106,6 +109,12 @@ async function corps(req) {
   try { return JSON.parse(req.body || '{}'); } catch (e) { return {}; }
 }
 
+const CATEGORIES = {
+  methode: 'Méthode et sources', traduction: 'Traduction et vocabulaire', croyance: 'Croyance',
+  prescriptions: 'Prescriptions du Coran', quotidien: 'Vie quotidienne', site: 'À propos du site'
+};
+const SLUGS_RESERVES = ['suivi', 'non-retenues', 'index'];
+
 const LABELS = {
   nouvelle: 'Reçue : l’équipe va la lire',
   verification: 'Votre confirmation est attendue',
@@ -120,4 +129,4 @@ const LABELS = {
 };
 
 module.exports = { ensure, cors, sha, newCode, fmtCode, normCode, codeHash, limite, nettoyer,
-  verifierTexte, corps, LABELS };
+  verifierTexte, corps, LABELS, CATEGORIES, SLUGS_RESERVES };

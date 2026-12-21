@@ -59,6 +59,43 @@ module.exports = async (req, res) => {
                tours_verification = tours_verification + 1, maj_le = now() WHERE id = $1 RETURNING *`;
         args = [r.id, t]; break;
       }
+      case 'rediger': {
+        if (!['prise_en_charge', 'redigee', 'relue'].includes(r.statut))
+          return res.status(409).json({ erreur: 'La rédaction n’est possible qu’après la prise en charge.' });
+        const rep = String(b.reponse || '').replace(/\r/g, '').trim();
+        if (rep.length < 80 || rep.length > 12000) return res.status(400).json({ erreur: 'La réponse doit compter entre 80 et 12 000 caractères.' });
+        if (!L.CATEGORIES[b.categorie]) return res.status(400).json({ erreur: 'Catégorie invalide.' });
+        const slug = String(b.slug || '');
+        if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length < 3 || slug.length > 80 || L.SLUGS_RESERVES.includes(slug))
+          return res.status(400).json({ erreur: 'Identifiant invalide (minuscules, chiffres et tirets, 3 à 80 caractères).' });
+        const dup = await p.query('SELECT 1 FROM questions WHERE slug_publie = $1 AND id <> $2', [slug, r.id]);
+        if (dup.rows.length) return res.status(409).json({ erreur: 'Cet identifiant est déjà utilisé.' });
+        sql = `UPDATE questions SET reponse = $2, categorie = $3, slug_publie = $4, statut = 'redigee',
+               redacteur = COALESCE(redacteur, $5), relecteur = NULL, reponse_le = now(), maj_le = now()
+               WHERE id = $1 RETURNING *`;
+        args = [r.id, rep, b.categorie, slug, nom]; break;
+      }
+      case 'relire':
+        if (r.statut !== 'redigee') return res.status(409).json({ erreur: 'Aucune réponse rédigée à relire.' });
+        if (r.redacteur === nom) return res.status(403).json({ erreur: 'La relecture doit être faite par l’autre personne de l’équipe.' });
+        sql = `UPDATE questions SET statut = 'relue', relecteur = $2, maj_le = now() WHERE id = $1 RETURNING *`;
+        args = [r.id, nom]; break;
+      case 'renvoyer':
+        if (!['redigee', 'relue'].includes(r.statut)) return res.status(409).json({ erreur: 'Rien à renvoyer.' });
+        sql = `UPDATE questions SET statut = 'prise_en_charge', relecteur = NULL, note = $2, maj_le = now() WHERE id = $1 RETURNING *`;
+        args = [r.id, String(b.note || '').slice(0, 2000)]; break;
+      case 'publier':
+        if (r.statut !== 'relue' || !r.reponse || !r.slug_publie || !r.categorie)
+          return res.status(409).json({ erreur: 'Une réponse doit être rédigée puis relue avant publication.' });
+        sql = `UPDATE questions SET statut = 'publiee', publie_le = now(), maj_le = now() WHERE id = $1 RETURNING *`;
+        args = [r.id]; break;
+      case 'corriger': {
+        if (r.statut !== 'publiee') return res.status(409).json({ erreur: 'Seule une réponse publiée peut être corrigée.' });
+        const rep = String(b.reponse || '').replace(/\r/g, '').trim();
+        if (rep.length < 80 || rep.length > 12000) return res.status(400).json({ erreur: 'La réponse doit compter entre 80 et 12 000 caractères.' });
+        sql = `UPDATE questions SET reponse = $2, reponse_le = now(), maj_le = now() WHERE id = $1 RETURNING *`;
+        args = [r.id, rep]; break;
+      }
       case 'prendre':
         if (r.statut !== 'comprise') return res.status(409).json({ erreur: 'Seule une question comprise peut être prise en charge.' });
         sql = `UPDATE questions SET statut = 'prise_en_charge', redacteur = $2, maj_le = now() WHERE id = $1 RETURNING *`;

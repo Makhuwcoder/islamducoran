@@ -22,7 +22,17 @@ search: false
     </ol>
   </div>
 
-  <div id="qs-reponses"></div>
+  {% assign faq = site.faq | sort: "date" | reverse %}
+  {% if faq.size > 0 %}
+  <h2 class="qs-h2">Questions déjà traitées</h2>
+  {% assign cats = faq | map: "categorie" | uniq | sort %}
+  {% for c in cats %}
+  <h3 class="qs-h3">{{ c }}</h3>
+  <ul class="qs-liste">
+    {% for r in faq %}{% if r.categorie == c %}<li><span class="qs-date">{{ r.date | date: "%d/%m/%Y" }}</span><a href="{{ r.url | relative_url }}">{{ r.title }}</a></li>{% endif %}{% endfor %}
+  </ul>
+  {% endfor %}
+  {% endif %}
 
   <form class="qs-form" id="qs-form" novalidate>
     <label class="qs-label" for="qs-texte">Votre question</label>

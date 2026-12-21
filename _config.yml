@@ -23,6 +23,9 @@ collections:
   etudes:
     output: true
     permalink: /etudes/:name/
+  faq:
+    output: true
+    permalink: /questions/:name/
 
 # Defaults
 defaults:
@@ -31,6 +34,11 @@ defaults:
       type: "etudes"
     values:
       layout: "etude"
+  - scope:
+      path: ""
+      type: "faq"
+    values:
+      layout: "faq"
 
 # Mesure d'audience (Umami Cloud)
 umami_website_id: "2df4177b-fbbe-4757-b530-c59062d26d7c"
