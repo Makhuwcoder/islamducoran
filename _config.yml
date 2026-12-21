@@ -47,6 +47,7 @@ exclude:
   - node_modules
   - vendor
   - _internal
+  - questions-api
 
 # SEO
 author: "islamducoran.fr"
@@ -67,6 +68,8 @@ nav_items:
     url: "/laboratoire/"
   - title: "Atelier"
     url: "/atelier/"
+  - title: "Questions"
+    url: "/questions/"
   - title: "Assistant"
     url: "/assistant/"
   - title: "Baraa"
@@ -96,6 +99,9 @@ nav_sidebar:
       - title: "Analyseur de document"
         url: "/atelier/analyseur/"
         ar: "الْمُحَلِّل"
+      - title: "Questions"
+        url: "/questions/"
+        ar: "سُؤَال"
       - title: "Fréquentation"
         url: "/frequentation/"
         ar: "الزِّيَارَات"
@@ -140,3 +146,7 @@ nav_sidebar:
       - title: "Espace de debats"
         url: "/debats/"
         ar: "فَضَاءُ الْحِجَاج"
+
+# Questions (FAQ) : adresse du service de réception (projet Vercel) et clé publique Turnstile (facultative)
+questions_api_url: "https://islamducoran-questions-makhuw-code-foot-factory-pro.vercel.app"
+turnstile_site_key: ""

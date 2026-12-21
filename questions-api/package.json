@@ -1,0 +1,8 @@
+{
+  "name": "islamducoran-questions",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Réception, vérification de compréhension et suivi des questions de la FAQ islamducoran.fr",
+  "dependencies": { "pg": "^8.13.0" },
+  "engines": { "node": ">=20" }
+}

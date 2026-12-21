@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Questions · administration</title>
+<style>
+body{font:16px/1.5 Georgia,serif;background:#f5efe3;color:#2b2418;margin:0;padding:1rem;max-width:960px;margin:auto}
+h1{font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase;color:#7a5a1c}
+input,textarea,select,button{font:inherit;padding:.45rem .6rem;border:1px solid #cdbf9f;border-radius:4px;background:#fffdf8}
+button{cursor:pointer;background:#7a5a1c;color:#fff;border-color:#7a5a1c}button.sec{background:#fffdf8;color:#7a5a1c}
+.q{background:#fffdf8;border:1px solid #d9ccae;border-radius:6px;padding:.9rem 1rem;margin:.8rem 0}
+.q p{margin:.3rem 0}.meta{font-size:.8rem;color:#7b6f58}.late{color:#a02020;font-weight:bold}
+.bar{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0}textarea{width:100%;box-sizing:border-box}
+.tag{display:inline-block;background:#eadfc4;border-radius:3px;padding:0 .4rem;font-size:.8rem}
+</style></head><body>
+<h1>Questions · administration</h1>
+<div id="login"><p>Saisissez votre clé personnelle (elle reste dans cet onglet, jamais enregistrée).</p>
+<input id="cle" type="password" autocomplete="off" placeholder="Clé"> <button id="ok">Entrer</button></div>
+<div id="app" hidden>
+<p><span id="moi"></span> · <select id="filtre"><option value="">À traiter</option><option value="nouvelle">Nouvelles</option><option value="verification">En attente du lecteur</option><option value="comprise">Comprises</option><option value="prise_en_charge">En rédaction</option><option value="redigee">Rédigées</option><option value="publiee">Publiées</option><option value="refusee">Refusées</option><option value="sans_suite">Sans suite</option></select>
+<span id="comptes" class="meta"></span></p>
+<div id="liste"></div></div>
+<script>
+let KEY='';const API=location.origin+'/api/admin';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function call(opt){const r=await fetch(API+(opt.q||''),{method:opt.body?'POST':'GET',headers:{'x-admin-key':KEY,'Content-Type':'application/json'},body:opt.body?JSON.stringify(opt.body):undefined});
+ const j=await r.json();if(!r.ok)throw new Error(j.erreur||r.status);return j}
+async function charger(){try{const st=$('#filtre').value;const j=await call({q:st?'?statut='+st:''});
+ $('#login').hidden=true;$('#app').hidden=false;$('#moi').textContent=j.moi;
+ $('#comptes').textContent=' · '+j.comptes.map(c=>c.statut+' '+c.n).join(' · ');
+ $('#liste').innerHTML=j.questions.map(card).join('')||'<p>Rien à traiter.</p>';}catch(e){alert(e.message);}}
+function jours(d){return Math.ceil((new Date(d)-Date.now())/864e5)}
+function card(q){const prec=q.precisions||[];const cur=prec.length?prec[prec.length-1]:q.texte_lecteur;
+ const ech=q.echeance?(jours(q.echeance)<0?'<span class="late">en retard de '+(-jours(q.echeance))+' j</span>':'échéance dans '+jours(q.echeance)+' j'):'';
+ return `<div class="q" data-id="${q.id}"><div class="meta"><span class="tag">${esc(q.statut)}</span> reçue le ${new Date(q.recu_le).toLocaleDateString('fr-FR')} · tour ${q.tours_verification}/2 ${ech} ${q.redacteur?'· '+esc(q.redacteur):''}</div>
+ <p><strong>${esc(cur)}</strong></p>${prec.length?'<p class="meta">Question initiale : '+esc(q.texte_lecteur)+'</p>':''}
+ ${q.comprehension_proposee?'<p>Reformulation proposée : '+esc(q.comprehension_proposee)+'</p>':''}
+ ${q.texte_valide?'<p>Validée : '+esc(q.texte_valide)+'</p>':''}
+ <textarea rows="2" placeholder="Reformulation à proposer au lecteur" class="ref"></textarea>
+ <div class="bar"><button data-a="comprise">Claire : la valider telle quelle</button><button data-a="proposer">Proposer la reformulation</button><button data-a="prendre" class="sec">Prendre en charge</button>
+ <button data-a="doublon" class="sec">Doublon…</button><button data-a="refuser" class="sec">Refuser…</button><button data-a="sans_suite" class="sec">Sans suite</button></div>
+ <textarea rows="1" class="note" placeholder="Note interne">${esc(q.note||'')}</textarea><button data-a="note" class="sec">Enregistrer la note</button></div>`}
+$('#liste').addEventListener('click',async e=>{const b=e.target.closest('button[data-a]');if(!b)return;
+ const c=b.closest('.q'),id=c.dataset.id,a=b.dataset.a;const body={id,action:a};
+ if(a==='proposer')body.texte=c.querySelector('.ref').value;
+ if(a==='note')body.note=c.querySelector('.note').value;
+ if(a==='doublon'){body.slug=prompt('Identifiant (slug) de la réponse déjà publiée :');if(!body.slug)return}
+ if(a==='refuser'){body.motif=prompt('Motif public : personnelle, polemique, injurieuse ou autre');if(!body.motif)return}
+ if(a==='sans_suite'&&!confirm('Classer cette question sans suite ?'))return;
+ try{await call({body});charger()}catch(err){alert(err.message)}});
+$('#ok').onclick=()=>{KEY=$('#cle').value;$('#cle').value='';charger()};
+$('#cle').addEventListener('keydown',e=>{if(e.key==='Enter')$('#ok').click()});
+$('#filtre').onchange=charger;
+</script></body></html>

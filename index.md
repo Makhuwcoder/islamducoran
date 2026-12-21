@@ -20,6 +20,7 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
     <a class="porte" href="/laboratoire/"><span class="attr-arabic">جَذْر</span><strong>Laboratoire</strong><em>Racines et occurrences</em></a>
     <a class="porte" href="/etudes/"><span class="attr-arabic">دِرَاسَة</span><strong>Études</strong><em>Investigations documentées</em></a>
     <a class="porte porte--accent" href="/atelier/"><span class="attr-arabic">وَرْشَة</span><strong>Atelier d'étude</strong><em>Composer une étude à votre mesure</em></a>
+    <a class="porte" href="/questions/"><span class="attr-arabic">سُؤَال</span><strong>Questions</strong><em>Poser une question, consulter les réponses</em></a>
     <a class="porte" href="/debats/"><span class="attr-arabic">حِوَار</span><strong>Débattre</strong><em>Argumenter et confronter</em></a>
   </div>
   <p class="portes__atelier"><a class="portes__cta" href="/atelier/"><strong>Composer ma propre étude</strong><span>selon mon âge, mon niveau et la profondeur voulue</span><b aria-hidden="true">→</b></a></p>
