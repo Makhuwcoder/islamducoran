@@ -76,8 +76,6 @@ nav_items:
     url: "/laboratoire/"
   - title: "Atelier"
     url: "/atelier/"
-  - title: "Questions"
-    url: "/questions/"
   - title: "Assistant"
     url: "/assistant/"
   - title: "Baraa"
