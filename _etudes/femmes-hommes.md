@@ -146,7 +146,7 @@ L'impératif *ʿāshirūhunna* est prescriptif, sans exception. Même dans la r�
 | **Ibn Fāris** (*Maqāyīs*) | Deux axes : (1) l'impact/collision (*al-waqʿ*) ; (2) l'extension/dispersion (*al-imtidād*) | Voyager (axe 2) ; imposer (une taxe) ; battre (monnaie) |
 | **Ibn Manẓūr** (*Lisān*) | *Ḍaraba sh-shayʾa ḍarban* : **frapper quelque chose.** Sens premier incontesté. | Plus de vingt extensions : voyager, donner un exemple, sceller, imposer |
 
-{% include callout.html type="dit" label="Consensus lexicographique" content="Le sens premier, originel et lexicalement dominant de *ḍaraba* appliqué à une personne comme objet direct est le **frappement physique**. Ce consensus ne peut être nié sans violer la méthode lexicographique elle-même." %}
+{% include callout.html type="dit" label="Consensus lexicographique" content="Le sens premier, originel et lexicalement dominant de *ḍaraba* appliqué à une personne comme objet direct est le **[frappement physique](/etudes/daraba-s4-34/)**. Ce consensus ne peut être nié sans violer la méthode lexicographique elle-même." %}
 
 ### B · La question grammaticale décisive
 
@@ -169,7 +169,7 @@ L'impératif *ʿāshirūhunna* est prescriptif, sans exception. Même dans la r�
 {% include callout.html type="dit" label="Ce que le texte dit — position honnête de la méthode" content="
 **Dit :** *wa-ḍribūhunna* est le troisième acte d'une séquence progressive, applicable lorsqu'on craint le *nushūz*. Lexicalement, la construction désigne en priorité un **acte physique**. La clause limitative est immédiate et ferme : *fa-in aṭaʿnakum fa-lā tabghū ʿalayhinna sabīlan*. La séquence se clôt sur *inna llāha kāna ʿaliyyan kabīran* — signal fort : toute autorité humaine est relative.
 
-**Non-dit :** Le texte ne précise pas la nature, l'intensité, l'instrument ni le mode du frappement. Il ne dit pas que ce frappement est autorisé hors du cadre conditionnel strict. Il ne dit pas que ce frappement peut causer blessure ou préjudice.
+**Non-dit :** Le texte ne précise pas la nature, l'intensité, l'instrument ni le mode du [frappement](/etudes/daraba-s4-34/). Il ne dit pas que ce frappement est autorisé hors du cadre conditionnel strict. Il ne dit pas que ce frappement peut causer blessure ou préjudice.
 
 **Position honnête :** Le verset 4:34 autorise textuellement un acte physique dans un cadre conditionnel précis. Cette autorisation est réelle et ne peut être effacée par un détour sémantique. Ce *dit* crée une dissymétrie avec l'exigence du *maʿrūf*, du *sakana* et de la *mawadda* énoncés ailleurs — dissymétrie que le texte ne résout pas lui-même." %}
 
@@ -201,7 +201,7 @@ L'impératif *ʿāshirūhunna* est prescriptif, sans exception. Même dans la r�
 - Le Coran ne précise pas la nature du *faḍl* (distinction) mentionné en 4:34a.
 - La *darajah* n'est pas une supériorité générale ni ontologique.
 - La *qiwāma* n'est pas une domination absolue.
-- L'intensité, l'instrument, le mode du frappement ne sont pas précisés.
+- L'intensité, l'instrument, le mode du [frappement](/etudes/daraba-s4-34/) ne sont pas précisés.
 - Aucune permission de nuire — la prohibition du *ḍirār* et du *ʿudwān* s'applique.
 - Aucune supériorité spirituelle masculine n'est énoncée.
 " %}

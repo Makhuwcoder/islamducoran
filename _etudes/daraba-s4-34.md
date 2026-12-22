@@ -109,6 +109,45 @@ La sourate 4 est publiée sur ce site : en lecture continue ([/sourate/4/](/sour
 
 ---
 
+
+## 5. S4:34 face à S4:35 et S4:128–130 : y a-t-il une symétrie ?
+
+**Correction préalable.** La peine de la zinā (24:2) se dit avec *jalada* (*fa-jlidū*), jamais avec *ḑaraba*. Sur les 58 emplois de la racine *ḍ-r-b*, aucun ne désigne une peine légale : 4:34 ne peut donc pas être lu comme une peine par analogie avec 24:2. Il n'a ni nombre, ni témoin, ni juge, ni acte défini ; il s'adresse au mari, dans un désaccord conjugal.
+
+{% include verset.html
+   ref="S.4:35"
+   ar="وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَابْعَثُوا حَكَمًا مِّنْ أَهْلِهِ وَحَكَمًا مِّنْ أَهْلِهَا إِن يُرِيدَا إِصْلَاحًا يُوَفِّقِ اللَّهُ بَيْنَهُمَا ۗ إِنَّ اللَّهَ كَانَ عَلِيمًا خَبِيرًا"
+   trl="Wa-in khiftum shiqāqa baynihimā fa-bʿathū ḥakaman min ahlihi wa-ḥakaman min ahlihā — in yurīdā iṣlāḥan yuwaffiqi llāhu baynahumā — inna llāha kāna ʿalīman khabīrā"
+   trad="Et si vous craignez un *shiqāq* (rupture, scission) entre les deux, envoyez un *ḥakam* (arbitre) de la famille de l'un et un *ḥakam* de la famille de l'autre. S'ils veulent tous deux un *iṣlāḥ* (réconciliation), Allaah accordera l'harmonie entre eux — Allaah est *ʿAlīm*, *Khabīr*."
+%}
+
+{% include verset.html
+   ref="S.4:128"
+   ar="وَإِنِ امْرَأَةٌ خَافَتْ مِن بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا فَلَا جُنَاحَ عَلَيْهِمَا أَن يُصْلِحَا بَيْنَهُمَا صُلْحًا ۚ وَالصُّلْحُ خَيْرٌ ۗ وَأُحْضِرَتِ الْأَنفُسُ الشُّحَّ ۚ وَإِن تُحْسِنُوا وَتَتَّقُوا فَإِنَّ اللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا"
+   trl="Wa-ini mraʾatun khāfat min baʿlihā nushūzan aw iʿrāḍan fa-lā junāḥa ʿalayhimā an yuṣliḥā baynahumā ṣulḥan — wa-ṣ-ṣulḥu khayrun — wa-uḥḍirati l-anfusu sh-shuḥḥa — wa-in tuḥsinū wa-tattaqū fa-inna llāha kāna bimā taʿmalūna khabīrā"
+   trad="Et si une femme craint de la part de son époux (*baʿl*) un *nushūz* ou un détournement (*iʿrāḍ*), nul grief à leur porter s'ils trouvent entre eux un arrangement (*yuṣliḥā... ṣulḥan*) — l'arrangement (*ṣulḥ*) est meilleur. Les âmes (*al-anfus*) sont portées (*uḥḍirat*) à l'avarice (*shuḥḥ*). Mais si vous agissez avec excellence (*tuḥsinū*) et vous constituez une taqwā, Allaah est, de ce que vous faites, *khabīr* (pleinement informé)."
+%}
+
+{% include verset.html
+   ref="S.4:129"
+   ar="وَلَن تَسْتَطِيعُوا أَن تَعْدِلُوا بَيْنَ النِّسَاءِ وَلَوْ حَرَصْتُمْ ۖ فَلَا تَمِيلُوا كُلَّ الْمَيْلِ فَتَذَرُوهَا كَالْمُعَلَّقَةِ ۚ وَإِن تُصْلِحُوا وَتَتَّقُوا فَإِنَّ اللَّهَ كَانَ غَفُورًا رَحِيمًا"
+   trl="Wa-lan tastaṭīʿū an taʿdilū bayna n-nisāʾi wa-law ḥaraṣtum — fa-lā tamīlū kulla l-mayli fa-tadharūhā ka-l-muʿallaqati — wa-in tuṣliḥū wa-tattaqū fa-inna llāha kāna ghafūran raḥīmā"
+   trad="Vous ne pourrez jamais être équitables (*taʿdilū*) entre les femmes, même si vous y tenez (*ḥaraṣtum*) — ne penchez donc pas d'un penchant total (*kulla l-mayl*), au point de la laisser comme suspendue (*ka-l-muʿallaqa*). Et si vous trouvez un arrangement (*tuṣliḥū*) et vous constituez une taqwā, Allaah est *ghafūr*, *raḥīm*."
+%}
+
+{% include verset.html
+   ref="S.4:130"
+   ar="وَإِن يَتَفَرَّقَا يُغْنِ اللَّهُ كُلًّا مِن سَعَتِهِ ۚ وَكَانَ اللَّهُ وَاسِعًا حَكِيمًا"
+   trl="Wa-in yatafarraqā yughni llāhu kullan min saʿatihi — wa-kāna llāhu wāsiʿan ḥakīmā"
+   trad="Et s'ils se séparent (*yatafarraqā*), Allaah rendra chacun autonome (*yughni*) par Son ampleur (*saʿatihi*) — Allaah est *Wāsiʿ*, *Ḥakīm*."
+%}
+
+**Dit.** Le mot *nushūz* vaut des deux côtés : celui de la femme (4:34, « celles dont vous craignez le *nushūz* »), celui du mari (4:128, « si une femme craint de la part de son époux un *nushūz* ou un détournement »), avec le même verbe *khāfa*, craindre. Les réponses diffèrent. Pour la femme, 4:34 donne trois mesures prises par le mari. Pour le mari, 4:128 donne un *ṣulḥ* (arrangement), « meilleur ». 4:35 prévoit, en cas de *shiqāq* entre les deux, un *ḥakam* de chaque famille. 4:129 interdit de laisser une épouse « comme suspendue ». 4:130 : « s'ils se séparent, Allaah rendra chacun autonome ».
+
+**Non-dit.** Le texte ne donne à la femme aucune mesure d'un type équivalent à *ḑarb* envers un mari. Il ne dit pas explicitement qu'elle peut, seule, mettre fin au mariage en dehors du rachat de 2:229 (*iftadat*) et de la séparation de 4:130 ; il ne dit pas non plus qu'elle ne le peut pas.
+
+**Inférence.** Il y a une symétrie de constat (le *nushūz* existe des deux côtés) et une asymétrie de réponses. Les recours de la femme passent par l'arrangement (4:128), l'arbitrage des familles (4:35) et la séparation (4:130, 2:229). Le texte n'est pas symétrique, et cette étude ne le rend pas symétrique.
+
 {% include callout.html type="pivot" label="Rappel méthodologique (à lire après)" content="Cette étude ne s'est prononcée, à chaque étape, que sur ce que la morphologie, la syntaxe et la cohérence intra-coranique permettent d'établir ou d'exclure. Elle n'évalue ni la portée éthique ou juridique du verset, ni sa place dans un cadre normatif quelconque. Comme pour les autres cruces déjà relevés dans ce corpus (S27:8, S30:30, S33:33-37, S35:32-33), le constat est livré pour ce qu'il est : un résultat d'analyse grammaticale et comparative, non un verdict." %}
 
 **Limites explicitement assumées.** (1) L'argument de l'Étape 1 repose sur l'orthographe consonantique de huit éditions/riwāyāt consultées via l'API `ara-quran-api` (fawazahmed0), non sur un manuscrit ancien numérisé. (2) Le recoupement du §4 a été reconfirmé sur le fichier publié de S4:34 : la translittération de *ḍribūhunna* et les deux « [puis] » y figurent bien.
