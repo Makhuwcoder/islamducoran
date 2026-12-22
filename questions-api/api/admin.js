@@ -115,6 +115,10 @@ module.exports = async (req, res) => {
       case 'sans_suite':
         sql = `UPDATE questions SET statut = 'sans_suite', maj_le = now() WHERE id = $1 RETURNING *`;
         args = [r.id]; break;
+      case 'depublier':
+        if (r.statut !== 'publiee') return res.status(409).json({ erreur: 'Seule une réponse publiée peut être retirée.' });
+        sql = `UPDATE questions SET statut = 'sans_suite', slug_publie = NULL, maj_le = now() WHERE id = $1 RETURNING *`;
+        args = [r.id]; break;
       case 'note':
         sql = `UPDATE questions SET note = $2, maj_le = now() WHERE id = $1 RETURNING *`;
         args = [r.id, String(b.note || '').slice(0, 2000)]; break;

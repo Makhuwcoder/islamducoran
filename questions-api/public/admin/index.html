@@ -48,7 +48,7 @@ function card(q){const prec=q.precisions||[];const cur=prec.length?prec[prec.len
  <div class="bar"><select class="cat">${Object.keys(CATS).map(k=>`<option value="${k}"${q.categorie===k?' selected':''}>${CATS[k]}</option>`).join('')}</select>
  <input class="slug" placeholder="identifiant-de-la-page" value="${esc(q.slug_publie||slugify(quest))}" size="40"></div>
  <div class="bar">`;
- if(q.statut==='publiee')h+=`<button data-a="corriger">Enregistrer la correction</button><a href="https://islamducoran.fr/questions/${esc(q.slug_publie)}/" target="_blank">Voir la page</a>`;
+ if(q.statut==='publiee')h+=`<button data-a="corriger">Enregistrer la correction</button><button data-a="depublier" class="sec">Retirer de la publication</button><a href="https://islamducoran.fr/questions/${esc(q.slug_publie)}/" target="_blank">Voir la page</a>`;
  else{h+=`<button data-a="rediger">Enregistrer la réponse</button>`;
   if(q.statut==='redigee')h+=`<button data-a="relire" class="sec">Marquer comme relue (par l’autre personne)</button><button data-a="renvoyer" class="sec">Renvoyer pour correction…</button>`;
   if(q.statut==='relue')h+=`<button data-a="publier">Publier</button><button data-a="renvoyer" class="sec">Renvoyer pour correction…</button>`;}
@@ -63,6 +63,7 @@ $('#liste').addEventListener('click',async e=>{const b=e.target.closest('button[
  if(a==='publier'&&!confirm('Publier cette réponse sur le site ? Elle apparaîtra à la prochaine construction du site (au plus tard le lendemain à 6 h).'))return;
  if(a==='doublon'){body.slug=prompt('Identifiant (slug) de la réponse déjà publiée :');if(!body.slug)return}
  if(a==='refuser'){body.motif=prompt('Motif public : personnelle, polemique, injurieuse ou autre');if(!body.motif)return}
+ if(a==='depublier'&&!confirm('Retirer cette réponse de la publication ? Elle disparaîtra du site à la prochaine construction.'))return;
  if(a==='sans_suite'&&!confirm('Classer cette question sans suite ?'))return;
  try{await call({body});charger()}catch(err){alert(err.message)}});
 $('#reinit').onclick=async()=>{if(!confirm('Remettre à zéro la limite de questions par jour pour tout le monde ?'))return;try{await call({body:{action:'reinit_limites'}});alert('Limites remises à zéro.')}catch(e){alert(e.message)}};
