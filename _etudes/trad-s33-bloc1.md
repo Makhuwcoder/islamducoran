@@ -556,7 +556,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.33:20"
    ar="يَحْسَبُونَ الْأَحْزَابَ لَمْ يَذْهَبُوا ۖ وَإِنْ يَأْتِ الْأَحْزَابُ يَوَدُّوا لَوْ أَنَّهُمْ بَادُونَ فِي الْأَعْرَابِ يَسْأَلُونَ عَنْ أَنْبَائِكُمْ ۖ وَلَوْ كَانُوا فِيكُمْ مَا قَاتَلُوا إِلَّا قَلِيلًا"
    trl="Yaḥsabūna l-aḥzāba lam yadhhabū — wa-in yaʾti l-aḥzābu yawaddū law annahum bādūna fi l-aʿrābi yasʾalūna ʿan anbāʾikum — wa-law kānū fīkum mā qātalū illā qalīlā"
-   trad="Ils estiment (yaḥsabūna) que les Aḥzāb (les partis coalisés) ne sont pas partis. Et si les Aḥzāb revenaient, ils voudraient (yawaddū) être des nomades (bādūna) parmi les aʿrāb, s'informant de vos nouvelles (anbāʾikum). Et s'ils étaient parmi vous, ils n'auraient combattu que peu."
+   trad="Ils estiment (yaḥsabūna) que les Aḥzāb (les partis coalisés) ne sont pas partis. Et si les Aḥzāb revenaient, ils voudraient (yawaddū) être des bédouins (bādūna) parmi les Arabes, s'informant de vos nouvelles (anbāʾikum). Et s'ils étaient parmi vous, ils n'auraient combattu que peu."
 %}
 
 <div class="notes-lexicales">
@@ -568,7 +568,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="arab-s33">
 <dt><span class="lex-trl">al-aʿrābi</span></dt>
-<dd>racine *ʿ-r-b* — voir l'étude dédiée <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>, et le précédent établi (S9:97–100) : les Arabes nomades du désert (*al-bādiya*), distincts des Arabes sédentaires — non « Bédouins » au sens folklorique, d'où la conservation du terme translittéré. **Dit** : ce verset associe ce même groupe, par la racine *b-d-w* (*bādūna*, être nomade), à un souhait de retrait et d'éloignement du combat, sans porter sur l'ensemble des *aʿrāb* la qualification générale que S9:97 formule par ailleurs — ce Bloc ne fusionne pas les deux passages au-delà de ce rapprochement lexical.</dd>
+<dd>racine *ʿ-r-b* — voir l'étude dédiée <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>. Rendu « les Arabes », comme en S9:97–100 et S48:11. **Dit** : ce verset associe ce même groupe, par la racine *b-d-w* (*bādūna*, rendu « bédouins »), à un souhait de retrait et d'éloignement du combat, sans porter sur l'ensemble des Arabes la qualification générale que S9:97 formule par ailleurs — ce Bloc ne fusionne pas les deux passages au-delà de ce rapprochement lexical.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yasʾalūna ʿan anbāʾikum</span></dt>

@@ -478,7 +478,7 @@ permalink: /traduction/
       <option value="/etudes/trad-s9-bloc1/">↓ Bloc I · S9:1–28 — La barāʾa et les quatre mois · Le sillage sacré expiré · Le ʿahd tenu ou rompu · Les mosquées d'Allaah · Ḥunayn</option>
       <option value="/etudes/trad-s9-bloc2/">↓ Bloc II · S9:29–60 — Le combat jusqu'à la jizya · Uzayr et al-Masīḥ « ibn Allaah » · Les aḥbār et ruhbān pris comme arbāb · Le kanz de l'or et de l'argent · Les quatre mois et le nasīʾ · L'épreuve de ceux qui restent en arrière · Les huit catégories de la zakāt</option>
       <option value="/etudes/trad-s9-bloc3/">↓ Bloc III · S9:61–89 — Le nabī qualifié d'oreille · Munāfiqūn et munāfiqāt, muʾminūn et muʾmināt · Fermeté envers kuffār et munāfiqūn · Le serment nié · La joie des différés et l'absence de prière sur leurs tombes</option>
-      <option value="/etudes/trad-s9-bloc4/">↓ Bloc IV · S9:90–110 — Excuseurs bédouins · Sābiqūn al-awwalūn · Munāfiqūn connus d'Allaah seul · Ṣadaqa et at-Tawwāb · Masjid ḍirār</option>
+      <option value="/etudes/trad-s9-bloc4/">↓ Bloc IV · S9:90–110 — Excuseurs arabes · Sābiqūn al-awwalūn · Munāfiqūn connus d'Allaah seul · Ṣadaqa et at-Tawwāb · Masjid ḍirār</option>
       <option value="/etudes/trad-s9-bloc5/">↓ Bloc V · S9:111–129 — L'achat des croyants · Istighfar interdit et Ibrāhīm · Le retour accueilli · Le rasūl issu de vous-mêmes</option>
     </optgroup>
     <optgroup label="Sourate 10 · Yūnus — S10:1–109 (complète)">

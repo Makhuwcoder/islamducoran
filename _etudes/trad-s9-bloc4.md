@@ -1,7 +1,7 @@
 ---
 layout: etude
 title: "Sourate 9 · At-Tawba · Bloc IV — S9:90–110"
-subtitle: "Excuseurs bédouins · Sābiqūn al-awwalūn · Munāfiqūn connus d'Allaah seul · Ṣadaqa et at-Tawwāb · Masjid ḍirār"
+subtitle: "Excuseurs arabes · Sābiqūn al-awwalūn · Munāfiqūn connus d'Allaah seul · Ṣadaqa et at-Tawwāb · Masjid ḍirār"
 categorie: "Traduction Linguistique"
 categorie_slug: "traduction"
 categorie_url: "/traduction/"
@@ -14,21 +14,21 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc IV.** Dix ensembles. D'abord les excuseurs bédouins venus demander permission, contrastés à ceux qui ont menti sans même s'excuser (S9:90), puis l'exemption explicite des faibles, des malades et de ceux qui ne trouvent rien à dépenser, sincères et affligés de ne pouvoir donner (S9:91–92), et le reproche réservé, à l'inverse, aux riches qui demandent dispense (S9:93). Puis les excuses présentées après le retour et le renvoi au jugement d'Allaah et de Son rasūl, les serments des munāfiqūn pour être laissés tranquilles, qualifiés de rijs (S9:94–96). Puis les Bédouins dits plus intenses en kufr et en nifāq, et — dans le même mouvement — ceux d'entre eux qui croient et donnent avec sincérité (S9:97–99), et les sābiqūn al-awwalūn parmi les Muhājirūn et les Anṣār (S9:100). Puis les munāfiqūn connus d'Allaah seul, et ceux qui reconnaissent leurs fautes (S9:101–102), la ṣadaqa à prendre sur les biens des seconds et l'invocation apaisante du nabī, at-Tawwāb ar-Raḥīm (S9:103–106). Enfin le masjid pris par nuisance et division, opposé au masjid fondé sur la taqwā depuis le premier jour (S9:107–108), et la parabole des deux fondations — sur la taqwā, ou sur une falaise crevassée (S9:109–110).
+**Structure du Bloc IV.** Dix ensembles. D'abord les excuseurs arabes venus demander permission, contrastés à ceux qui ont menti sans même s'excuser (S9:90), puis l'exemption explicite des faibles, des malades et de ceux qui ne trouvent rien à dépenser, sincères et affligés de ne pouvoir donner (S9:91–92), et le reproche réservé, à l'inverse, aux riches qui demandent dispense (S9:93). Puis les excuses présentées après le retour et le renvoi au jugement d'Allaah et de Son rasūl, les serments des munāfiqūn pour être laissés tranquilles, qualifiés de rijs (S9:94–96). Puis les Arabes dits plus intenses en kufr et en nifāq, et — dans le même mouvement — ceux d'entre eux qui croient et donnent avec sincérité (S9:97–99), et les sābiqūn al-awwalūn parmi les Muhājirūn et les Anṣār (S9:100). Puis les munāfiqūn connus d'Allaah seul, et ceux qui reconnaissent leurs fautes (S9:101–102), la ṣadaqa à prendre sur les biens des seconds et l'invocation apaisante du nabī, at-Tawwāb ar-Raḥīm (S9:103–106). Enfin le masjid pris par nuisance et division, opposé au masjid fondé sur la taqwā depuis le premier jour (S9:107–108), et la parabole des deux fondations — sur la taqwā, ou sur une falaise crevassée (S9:109–110).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — plusieurs points exigeant la prudence la plus stricte.** *S9:100* : « *as-sābiqūna l-awwalūn* » (les précédents, les premiers) — ce Bloc isole strictement ce que le verset affirme lui-même : deux catégories désignées par leur rôle dans l'histoire de la communauté (les Muhājirūn et les Anṣār), et une troisième non bornée dans le temps (ceux qui les ont suivis avec excellence), un agrément mutuel affirmé, et une récompense promise — sans qu'aucune frontière précise ne soit posée par ce seul verset entre « précédents » et les autres croyants, ni qu'aucune hiérarchie de mérite individuel n'en soit tirée au-delà de cette description collective ; point sensible dans l'histoire de la communauté. *S9:97* : « *al-aʿrāb ashaddu kufran wa-nifāqan* » — une qualification générale portée sur un groupe (les Arabes nomades du désert) ; ce Bloc la rapporte telle qu'elle est énoncée, sans l'atténuer, mais signale qu'elle est immédiatement suivie, dans le même ensemble de versets, par la mention explicite de Bédouins qui croient et donnent avec sincérité (S9:99) — un contrepoint textuel direct, à lire dans le même mouvement. *S9:101* : « *sa-nuʿadhdhibuhum marratayni* » (Nous les châtierons deux fois) — ce seul verset ne précise pas la nature exacte des deux châtiments visés ; toute identification (par exemple à une peine de ce bas monde suivie d'une peine de l'Ākhira) relève de l'inférence, non du texte lui-même. *S9:107–108* : le masjid pris « par nuisance, par kufr, par division entre les muʾminūn » — la tradition biographique rattache cet épisode à un groupe et un lieu précis ; ce Bloc n'importe aucun nom, aucun récit de construction ni de démolition au-delà de ce que le texte affirme par lui-même (l'interdiction faite au nabī de s'y tenir debout). *S9:110* : « *ḥattā tuqaṭṭaʿa qulūbuhum* » (jusqu'à ce que leurs cœurs se disloquent) — deux lectures lexicographiques attestées coexistent, l'une entendant la mort elle-même, l'autre une dissolution du doute par un autre moyen non précisé ; ce Bloc ne tranche pas arbitrairement entre les deux.
+**Avertissement de méthode — plusieurs points exigeant la prudence la plus stricte.** *S9:100* : « *as-sābiqūna l-awwalūn* » (les précédents, les premiers) — ce Bloc isole strictement ce que le verset affirme lui-même : deux catégories désignées par leur rôle dans l'histoire de la communauté (les Muhājirūn et les Anṣār), et une troisième non bornée dans le temps (ceux qui les ont suivis avec excellence), un agrément mutuel affirmé, et une récompense promise — sans qu'aucune frontière précise ne soit posée par ce seul verset entre « précédents » et les autres croyants, ni qu'aucune hiérarchie de mérite individuel n'en soit tirée au-delà de cette description collective ; point sensible dans l'histoire de la communauté. *S9:97* : « *al-aʿrāb ashaddu kufran wa-nifāqan* » — une qualification générale portée sur un groupe (les Arabes) ; ce Bloc la rapporte telle qu'elle est énoncée, sans l'atténuer, mais signale qu'elle est immédiatement suivie, dans le même ensemble de versets, par la mention explicite de Arabes qui croient et donnent avec sincérité (S9:99) — un contrepoint textuel direct, à lire dans le même mouvement. *S9:101* : « *sa-nuʿadhdhibuhum marratayni* » (Nous les châtierons deux fois) — ce seul verset ne précise pas la nature exacte des deux châtiments visés ; toute identification (par exemple à une peine de ce bas monde suivie d'une peine de l'Ākhira) relève de l'inférence, non du texte lui-même. *S9:107–108* : le masjid pris « par nuisance, par kufr, par division entre les muʾminūn » — la tradition biographique rattache cet épisode à un groupe et un lieu précis ; ce Bloc n'importe aucun nom, aucun récit de construction ni de démolition au-delà de ce que le texte affirme par lui-même (l'interdiction faite au nabī de s'y tenir debout). *S9:110* : « *ḥattā tuqaṭṭaʿa qulūbuhum* » (jusqu'à ce que leurs cœurs se disloquent) — deux lectures lexicographiques attestées coexistent, l'une entendant la mort elle-même, l'autre une dissolution du doute par un autre moyen non précisé ; ce Bloc ne tranche pas arbitrairement entre les deux.
 
 ### Sommaire du bloc
 
 | Réf. | Titre thématique |
 |------|-----------------|
-| S.9:90 | Les excuseurs bédouins — et ceux qui ont menti sans s'excuser |
+| S.9:90 | Les excuseurs arabes — et ceux qui ont menti sans s'excuser |
 | S.9:91–92 | L'exemption des faibles, des malades, des indigents sincères |
 | S.9:93 | Le reproche réservé aux riches qui demandent dispense |
 | S.9:94 | Les excuses après le retour — le renvoi au jugement d'Allaah |
 | S.9:95–96 | Les serments des munāfiqūn pour être laissés tranquilles — rijs |
-| S.9:97 | Les Bédouins, plus intenses en kufr et en nifāq |
+| S.9:97 | Les Arabes, plus intenses en kufr et en nifāq |
 | S.9:98 | Celui qui considère sa dépense comme une perte forcée |
 | S.9:99 | Celui qui croit et considère sa dépense comme un rapprochement |
 | S.9:100 | Les sābiqūn al-awwalūn — Muhājirūn, Anṣār, et ceux qui les ont suivis |
@@ -45,7 +45,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Les excuseurs bédouins, et ceux qui ont menti · S9:90
+## Les excuseurs arabes, et ceux qui ont menti · S9:90
 
 ### S.9:90 · Ils sont venus demander permission — et ceux qui ont menti sont restés assis
 
@@ -53,7 +53,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:90"
    ar="وَجَاءَ الْمُعَذِّرُونَ مِنَ الْأَعْرَابِ لِيُؤْذَنَ لَهُمْ وَقَعَدَ الَّذِينَ كَذَبُوا اللَّهَ وَرَسُولَهُ ۚ سَيُصِيبُ الَّذِينَ كَفَرُوا مِنْهُمْ عَذَابٌ أَلِيمٌ"
    trl="Wa-jāʾa l-muʿadhdhirūna mina l-aʿrābi li-yuʾdhana lahum wa-qaʿada lladhīna kadhabū llāha wa-rasūlahu — sa-yuṣību lladhīna kafarū minhum ʿadhābun alīm"
-   trad="Et les excuseurs (al-muʿadhdhirūn), parmi les aʿrāb, sont venus pour qu'on leur accorde permission [de rester] — et ceux qui ont menti à Allaah et à Son rasūl [n'ont même pas cherché à s'excuser :] ils sont restés assis. Un châtiment douloureux atteindra ceux d'entre eux qui ont commis le kufr."
+   trad="Et les excuseurs (al-muʿadhdhirūn), parmi les Arabes, sont venus pour qu'on leur accorde permission [de rester] — et ceux qui ont menti à Allaah et à Son rasūl [n'ont même pas cherché à s'excuser :] ils sont restés assis. Un châtiment douloureux atteindra ceux d'entre eux qui ont commis le kufr."
 %}
 
 <div class="notes-lexicales">
@@ -65,7 +65,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-aʿrāb</span></dt>
-<dd>racine *ʿ-r-b* (voir l'étude <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>, sur S49:14) : les habitants nomades du désert (*al-bādiya*), distincts des Arabes sédentaires des villes — non « Bédouins » au sens folklorique, mais bien des Arabes, d'où la conservation du terme translittéré.</dd>
+<dd>racine *ʿ-r-b* (voir l'étude <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>, sur S49:14) : rendu « les Arabes ». *Bādūn* (S33:20) est rendu « bédouins ».</dd>
 </div>
 </dl>
 </div>
@@ -194,15 +194,15 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Les Bédouins, entre kufr intense et croyance sincère · S9:97–99
+## Les Arabes, entre kufr intense et croyance sincère · S9:97–99
 
-### S.9:97 · Les Bédouins, plus intenses en kufr et en nifāq
+### S.9:97 · Les Arabes, plus intenses en kufr et en nifāq
 
 {% include verset.html
    ref="S.9:97"
    ar="الْأَعْرَابُ أَشَدُّ كُفْرًا وَنِفَاقًا وَأَجْدَرُ أَلَّا يَعْلَمُوا حُدُودَ مَا أَنْزَلَ اللَّهُ عَلَىٰ رَسُولِهِ ۗ وَاللَّهُ عَلِيمٌ حَكِيمٌ"
    trl="Al-aʿrābu ashaddu kufran wa-nifāqan wa-ajdaru allā yaʿlamū ḥudūda mā anzala llāhu ʿalā rasūlihi — wa-llāhu ʿalīmun ḥakīm"
-   trad="Les aʿrāb sont plus intenses en kufr et en nifāq, et plus portés (ajdaru) à ne pas connaître les limites (ḥudūd) de ce qu'Allaah a fait descendre sur Son rasūl. Allaah est ʿAlīm, Ḥakīm."
+   trad="Les Arabes sont plus intenses en kufr et en nifāq, et plus portés (ajdaru) à ne pas connaître les limites (ḥudūd) de ce qu'Allaah a fait descendre sur Son rasūl. Allaah est ʿAlīm, Ḥakīm."
 %}
 
 <div class="notes-lexicales">
@@ -210,7 +210,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ashaddu kufran wa-nifāqan</span></dt>
-<dd><strong>Dit</strong> : un jugement porté sur ce groupe dans son ensemble (leur éloignement matériel des lieux d'enseignement direct du nabī étant, dans la suite du verset, corrélé à leur méconnaissance des *ḥudūd*). <strong>Non-dit, et contrepoint textuel immédiat</strong> : voir l'encadré de méthode en tête de ce Bloc — ce même ensemble de versets nomme, deux versets plus loin (S9:99), des aʿrāb qui croient et donnent avec sincérité ; ce Bloc rapporte l'un et l'autre sans les opposer artificiellement.</dd>
+<dd><strong>Dit</strong> : un jugement porté sur ce groupe dans son ensemble (leur éloignement matériel des lieux d'enseignement direct du nabī étant, dans la suite du verset, corrélé à leur méconnaissance des *ḥudūd*). <strong>Non-dit, et contrepoint textuel immédiat</strong> : voir l'encadré de méthode en tête de ce Bloc — ce même ensemble de versets nomme, deux versets plus loin (S9:99), des Arabes qui croient et donnent avec sincérité ; ce Bloc rapporte l'un et l'autre sans les opposer artificiellement.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ajdaru allā yaʿlamū</span></dt>
@@ -227,7 +227,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:98"
    ar="وَمِنَ الْأَعْرَابِ مَنْ يَتَّخِذُ مَا يُنْفِقُ مَغْرَمًا وَيَتَرَبَّصُ بِكُمُ الدَّوَائِرَ ۚ عَلَيْهِمْ دَائِرَةُ السَّوْءِ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ"
    trl="Wa-mina l-aʿrābi man yattakhidhu mā yunfiqu maghraman wa-yatarabbaṣu bikumu d-dawāʾira — ʿalayhim dāʾiratu s-sawʾi — wa-llāhu samīʿun ʿalīm"
-   trad="Et parmi les aʿrāb, il en est qui considère ce qu'il dépense comme une perte forcée (maghraman), et qui attend, à votre sujet, les revers de fortune (ad-dawāʾir) — sur eux [retombera] le revers funeste (dāʾiratu s-sūʾ). Allaah est Samīʿ, ʿAlīm."
+   trad="Et parmi les Arabes, il en est qui considère ce qu'il dépense comme une perte forcée (maghraman), et qui attend, à votre sujet, les revers de fortune (ad-dawāʾir) — sur eux [retombera] le revers funeste (dāʾiratu s-sūʾ). Allaah est Samīʿ, ʿAlīm."
 %}
 
 <div class="notes-lexicales">
@@ -252,7 +252,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:99"
    ar="وَمِنَ الْأَعْرَابِ مَنْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَيَتَّخِذُ مَا يُنْفِقُ قُرُبَاتٍ عِنْدَ اللَّهِ وَصَلَوَاتِ الرَّسُولِ ۚ أَلَا إِنَّهَا قُرْبَةٌ لَهُمْ ۚ سَيُدْخِلُهُمُ اللَّهُ فِي رَحْمَتِهِ ۗ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"
    trl="Wa-mina l-aʿrābi man yuʾminu billāhi wa-l-yawmi l-ākhiri wa-yattakhidhu mā yunfiqu qurubātin ʿinda llāhi wa-ṣalawāti r-rasūli — alā innahā qurbatun lahum — sa-yudkhiluhumu llāhu fī raḥmatihi — inna llāha ghafūrun raḥīm"
-   trad="Et parmi les aʿrāb, il en est qui croit en Allaah et au Jour Dernier, et qui considère ce qu'il dépense comme des rapprochements (qurubāt) auprès d'Allaah, et [une occasion] des invocations du rasūl (ṣalawāt ar-rasūl) — cela est, assurément, un rapprochement (qurba) pour eux. Allaah va les faire entrer dans Sa raḥma — Allaah est, assurément, Ghafūr, Raḥīm."
+   trad="Et parmi les Arabes, il en est qui croit en Allaah et au Jour Dernier, et qui considère ce qu'il dépense comme des rapprochements (qurubāt) auprès d'Allaah, et [une occasion] des invocations du rasūl (ṣalawāt ar-rasūl) — cela est, assurément, un rapprochement (qurba) pour eux. Allaah va les faire entrer dans Sa raḥma — Allaah est, assurément, Ghafūr, Raḥīm."
 %}
 
 <div class="notes-lexicales">
@@ -310,13 +310,13 @@ methode: "Dit / Non-dit / Inférence"
 {:.callout .callout--pivot}
 **Point de méthode — S9:101, « Nous les châtierons deux fois ».** **Dit** : le texte affirme un double châtiment (*marratayni*) réservé à des munāfiqūn que le nabī lui-même ne peut identifier (« *lā taʿlamuhum, naḥnu naʿlamuhum* », « tu ne les connais pas, Nous, Nous les connaissons ») — une connaissance exclusive à Allaah. **Non-dit** : la nature exacte des deux châtiments visés (un châtiment de ce bas monde suivi d'un châtiment de l'Ākhira, ou deux épreuves distinctes de ce bas monde) n'est pas précisée par ce seul verset ; toute identification relève de l'inférence, non du texte lui-même.
 
-### S.9:101 · Munāfiqūn parmi les Bédouins et les gens de Médine — connus d'Allaah seul
+### S.9:101 · Munāfiqūn parmi les Arabes et les gens de Médine — connus d'Allaah seul
 
 {% include verset.html
    ref="S.9:101"
    ar="وَمِمَّنْ حَوْلَكُمْ مِنَ الْأَعْرَابِ مُنَافِقُونَ ۖ وَمِنْ أَهْلِ الْمَدِينَةِ ۖ مَرَدُوا عَلَى النِّفَاقِ لَا تَعْلَمُهُمْ ۖ نَحْنُ نَعْلَمُهُمْ ۚ سَنُعَذِّبُهُمْ مَرَّتَيْنِ ثُمَّ يُرَدُّونَ إِلَىٰ عَذَابٍ عَظِيمٍ"
    trl="Wa-mimman ḥawlakum mina l-aʿrābi munāfiqūna — wa-min ahli l-madīnati — maradū ʿalā n-nifāqi lā taʿlamuhum — naḥnu naʿlamuhum — sa-nuʿadhdhibuhum marratayni thumma yuraddūna ilā ʿadhābin ʿaẓīm"
-   trad="Et parmi ceux qui vous entourent, parmi les aʿrāb, il y a des munāfiqūn — et parmi les gens de Médine [aussi] : ils se sont endurcis dans le nifāq — tu ne les connais pas, Nous, Nous les connaissons. Nous les châtierons deux fois, puis ils seront ramenés vers un châtiment immense."
+   trad="Et parmi ceux qui vous entourent, parmi les Arabes, il y a des munāfiqūn — et parmi les gens de Médine [aussi] : ils se sont endurcis dans le nifāq — tu ne les connais pas, Nous, Nous les connaissons. Nous les châtierons deux fois, puis ils seront ramenés vers un châtiment immense."
 %}
 
 <div class="notes-lexicales">
