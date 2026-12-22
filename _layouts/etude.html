@@ -17,6 +17,10 @@ layout: default
     {% else %}
     <a href="{{ '/etudes/' | append: page.categorie_slug | append: '/' | relative_url }}">{{ page.categorie }}</a>
     {% endif %}
+    {% if page.categorie_2 %}
+    <span class="breadcrumb__sep">·</span>
+    <a href="{{ '/etudes/' | append: page.categorie_slug_2 | append: '/' | relative_url }}">{{ page.categorie_2 }}</a>
+    {% endif %}
     {% endif %}
     <span class="breadcrumb__sep">›</span>
     <span class="breadcrumb__current">{{ page.title | truncate: 45 }}</span>
@@ -25,7 +29,7 @@ layout: default
   <!-- ── EN-TÊTE DE L'ÉTUDE ── -->
   <header class="page-header">
     {% if page.categorie %}
-    <div class="page-header__categorie">{{ page.categorie }}</div>
+    <div class="page-header__categorie">{{ page.categorie }}{% if page.categorie_2 %} · {{ page.categorie_2 }}{% endif %}</div>
     {% endif %}
     {% if page.racine_ar %}
     <div class="page-header__racine">{{ page.racine_ar }}</div>

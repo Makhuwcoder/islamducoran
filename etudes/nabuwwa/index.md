@@ -17,7 +17,7 @@ permalink: /etudes/nabuwwa/
   </p>
 
   <div class="etudes-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;margin-top:2rem;">
-    {% assign cat_etudes = site.etudes | where: "categorie_slug", "nabuwwa" | sort: "order" %}
+    {% assign cat_etudes = site.etudes | where: "categorie_slug", "nabuwwa" %}{% assign cat_etudes_2 = site.etudes | where: "categorie_slug_2", "nabuwwa" %}{% assign cat_etudes = cat_etudes | concat: cat_etudes_2 | sort: "order" %}
     {% for etude in cat_etudes %}
     {% unless etude.coming_soon %}
     <a class="etude-card" href="{{ etude.url | relative_url }}">

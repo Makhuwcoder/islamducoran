@@ -162,7 +162,8 @@ permalink: /etudes/
       {slug:'zakat',title:"La simplicité de la Zakāt"},
       {slug:'riba',title:"Ar-Ribā — L'incrément usuraire"},
       {slug:'lapidation',title:"Al-Rajm — La Lapidation"},
-      {slug:'fasad-mufsidun',title:"Le fasād et les mufsidūn"}
+      {slug:'fasad-mufsidun',title:"Le fasād et les mufsidūn"},
+      {slug:'peines-legales-interdits',title:"Peines légales et interdits : qui est engagé ?"}
     ],
     communaute: [
       {slug:'shirk',title:"Le Shirk — Définition coranique"},
@@ -184,7 +185,8 @@ permalink: /etudes/
       {slug:'qassam-la-uqsimu',title:"Le qassam coranique — lā uqsimu"}
     ],
     constructions: [
-      {slug:'basmalah-intratextuelle',title:"La Basmalah à la lumière du Coran"}
+      {slug:'basmalah-intratextuelle',title:"La Basmalah à la lumière du Coran"},
+      {slug:'peines-legales-interdits',title:"Peines légales et interdits : qui est engagé ?"}
     ]
   };
 
@@ -210,7 +212,7 @@ permalink: /etudes/
   }
   </script>
 
-{% assign g_livre_allah = site.etudes | where: "categorie_slug", "livre-allah" | sort: "order" %}
+{% assign g_livre_allah = site.etudes | where: "categorie_slug", "livre-allah" %}{% assign g_livre_allah_2 = site.etudes | where: "categorie_slug_2", "livre-allah" %}{% assign g_livre_allah = g_livre_allah | concat: g_livre_allah_2 | sort: "order" %}
 {% if g_livre_allah.size > 0 %}
 <div class="categorie-header" id="livre-allah">
   <span class="categorie-header__fr">Le Livre d'Allaah VS Les livres des humains</span>
@@ -236,7 +238,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_nabuwwa = site.etudes | where: "categorie_slug", "nabuwwa" | sort: "order" %}
+{% assign g_nabuwwa = site.etudes | where: "categorie_slug", "nabuwwa" %}{% assign g_nabuwwa_2 = site.etudes | where: "categorie_slug_2", "nabuwwa" %}{% assign g_nabuwwa = g_nabuwwa | concat: g_nabuwwa_2 | sort: "order" %}
 {% if g_nabuwwa.size > 0 %}
 <div class="categorie-header" id="nabuwwa">
   <span class="categorie-header__fr">Nabuwwa &amp; Risāla</span>
@@ -264,7 +266,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_calendrier = site.etudes | where: "categorie_slug", "calendrier" | sort: "order" %}
+{% assign g_calendrier = site.etudes | where: "categorie_slug", "calendrier" %}{% assign g_calendrier_2 = site.etudes | where: "categorie_slug_2", "calendrier" %}{% assign g_calendrier = g_calendrier | concat: g_calendrier_2 | sort: "order" %}
 {% if g_calendrier.size > 0 %}
 <div class="categorie-header" id="calendrier">
   <span class="categorie-header__fr">Calendrier &amp; Temps cosmique</span>
@@ -292,7 +294,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_ibadaat = site.etudes | where: "categorie_slug", "ibadaat" | sort: "order" %}
+{% assign g_ibadaat = site.etudes | where: "categorie_slug", "ibadaat" %}{% assign g_ibadaat_2 = site.etudes | where: "categorie_slug_2", "ibadaat" %}{% assign g_ibadaat = g_ibadaat | concat: g_ibadaat_2 | sort: "order" %}
 {% if g_ibadaat.size > 0 %}
 <div class="categorie-header" id="ibadaat">
   <span class="categorie-header__fr">Pratiques rituelles</span>
@@ -320,7 +322,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_sources = site.etudes | where: "categorie_slug", "sources" | sort: "order" %}
+{% assign g_sources = site.etudes | where: "categorie_slug", "sources" %}{% assign g_sources_2 = site.etudes | where: "categorie_slug_2", "sources" %}{% assign g_sources = g_sources | concat: g_sources_2 | sort: "order" %}
 {% if g_sources.size > 0 %}
 <div class="categorie-header" id="sources">
   <span class="categorie-header__fr">Autorité légifératrice &amp; Sources</span>
@@ -348,7 +350,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_universalite = site.etudes | where: "categorie_slug", "universalite" | sort: "order" %}
+{% assign g_universalite = site.etudes | where: "categorie_slug", "universalite" %}{% assign g_universalite_2 = site.etudes | where: "categorie_slug_2", "universalite" %}{% assign g_universalite = g_universalite | concat: g_universalite_2 | sort: "order" %}
 {% if g_universalite.size > 0 %}
 <div class="categorie-header" id="universalite">
   <span class="categorie-header__fr">Universalité du message</span>
@@ -374,7 +376,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_societe = site.etudes | where: "categorie_slug", "societe" | sort: "order" %}
+{% assign g_societe = site.etudes | where: "categorie_slug", "societe" %}{% assign g_societe_2 = site.etudes | where: "categorie_slug_2", "societe" %}{% assign g_societe = g_societe | concat: g_societe_2 | sort: "order" %}
 {% if g_societe.size > 0 %}
 <div class="categorie-header" id="societe">
   <span class="categorie-header__fr">Corps, Famille &amp; Société</span>
@@ -402,7 +404,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_droit = site.etudes | where: "categorie_slug", "droit" | sort: "order" %}
+{% assign g_droit = site.etudes | where: "categorie_slug", "droit" %}{% assign g_droit_2 = site.etudes | where: "categorie_slug_2", "droit" %}{% assign g_droit = g_droit | concat: g_droit_2 | sort: "order" %}
 {% if g_droit.size > 0 %}
 <div class="categorie-header" id="droit">
   <span class="categorie-header__fr">Droit pénal &amp; Économie islamique</span>
@@ -430,7 +432,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_communaute = site.etudes | where: "categorie_slug", "communaute" | sort: "order" %}
+{% assign g_communaute = site.etudes | where: "categorie_slug", "communaute" %}{% assign g_communaute_2 = site.etudes | where: "categorie_slug_2", "communaute" %}{% assign g_communaute = g_communaute | concat: g_communaute_2 | sort: "order" %}
 {% if g_communaute.size > 0 %}
 <div class="categorie-header" id="communaute">
   <span class="categorie-header__fr">Communauté religieuse &amp; Identité</span>
@@ -458,7 +460,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_eschatologie = site.etudes | where: "categorie_slug", "eschatologie" | sort: "order" %}
+{% assign g_eschatologie = site.etudes | where: "categorie_slug", "eschatologie" %}{% assign g_eschatologie_2 = site.etudes | where: "categorie_slug_2", "eschatologie" %}{% assign g_eschatologie = g_eschatologie | concat: g_eschatologie_2 | sort: "order" %}
 {% if g_eschatologie.size > 0 %}
 <div class="categorie-header" id="eschatologie">
   <span class="categorie-header__fr">Eschatologie &amp; Métaphysique</span>
@@ -486,7 +488,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_approche = site.etudes | where: "categorie_slug", "approche" | sort: "order" %}
+{% assign g_approche = site.etudes | where: "categorie_slug", "approche" %}{% assign g_approche_2 = site.etudes | where: "categorie_slug_2", "approche" %}{% assign g_approche = g_approche | concat: g_approche_2 | sort: "order" %}
 {% if g_approche.size > 0 %}
 <div class="categorie-header" id="approche">
   <span class="categorie-header__fr">Comment aborder le Coran</span>
@@ -514,7 +516,7 @@ permalink: /etudes/
 </div>
 {% endif %}
 
-{% assign g_constructions = site.etudes | where: "categorie_slug", "constructions" | sort: "order" %}
+{% assign g_constructions = site.etudes | where: "categorie_slug", "constructions" %}{% assign g_constructions_2 = site.etudes | where: "categorie_slug_2", "constructions" %}{% assign g_constructions = g_constructions | concat: g_constructions_2 | sort: "order" %}
 {% if g_constructions.size > 0 %}
 <div class="categorie-header" id="constructions">
   <span class="categorie-header__fr">Constructions remarquables du Livre</span>
