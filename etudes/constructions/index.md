@@ -9,7 +9,7 @@ permalink: /etudes/constructions/
   <div class="page-header">
     <div class="page-header__categorie" style="font-family:var(--font-arabe);font-size:1.4rem;color:var(--or3);margin-bottom:.5rem;direction:rtl;">نَظْمُ الْكِتَابِ</div>
     <h1 class="page-header__titre">Constructions remarquables du Livre</h1>
-    <p class="page-header__subtitle">Faits de composition du texte, relevés et mis à l\'épreuve par la lecture intratextuelle : ce que le Livre construit, répète, ouvre ou laisse ouvert.</p>
+    <p class="page-header__subtitle">Faits de composition du texte, relevés et mis à l’épreuve par la lecture intratextuelle : ce que le Livre construit, répète, ouvre ou laisse ouvert.</p>
   </div>
 
   <p style="text-align:center;margin:2rem 0;">
