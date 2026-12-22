@@ -463,7 +463,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:41"
    ar="۞ وَقَالَ ارْكَبُوا فِيهَا بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا ۚ إِنَّ رَبِّي لَغَفُورٌ رَحِيمٌ"
    trl="Wa-qāla rkabū fīhā bismi llāhi majrāhā wa-mursāhā inna rabbī la-ghafūrun raḥīm"
-   trad="Et il dit : « Embarquez en elle — au nom d'Allaah sa course (majrāhā) et son mouillage (mursāhā) ! Mon Rabb est certes Ghafūr, Raḥīm. »"
+   trad="Et il dit : « Embarquez en elle. Au nom d'Allaah sa course (majrāhā) et son mouillage (mursāhā) ! Mon Rabb est certes Ghafūr, Raḥīm. »"
 %}
 
 <div class="notes-lexicales">
