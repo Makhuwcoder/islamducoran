@@ -83,6 +83,9 @@ permalink: /etudes/
         <optgroup label="كَيْفَ تَتَعَامَلُ مَعَ الْقُرْآنِ">
           <option value="approche">Comment aborder le Coran</option>
         </optgroup>
+        <optgroup label="نَظْمُ الْكِتَابِ">
+          <option value="constructions">Constructions remarquables du Livre</option>
+        </optgroup>
       </select>
       <select id="etude-filter" onchange="goToEtude(this.value)" style="display:none">
         <option value="">― Aller à une étude ―</option>
@@ -179,6 +182,9 @@ permalink: /etudes/
       {slug:'comprendre-memoriser',title:"Comprendre avant de mémoriser"},
       {slug:'protocole-lecture-coran',title:"Protocole de lecture du Coran"},
       {slug:'qassam-la-uqsimu',title:"Le qassam coranique — lā uqsimu"}
+    ],
+    constructions: [
+      {slug:'basmalah-intratextuelle',title:"La Basmalah à la lumière du Coran"}
     ]
   };
 
@@ -489,6 +495,19 @@ permalink: /etudes/
 </div>
 <div class="etudes-grid">
   {% for etude in g_approche %}
+  {% if etude.coming_soon %}
+  <div class="etude-card etude-card--soon">
+    {% if etude.racine_ar %}<div class="etude-card__racine" dir="rtl">{{ etude.racine_ar }}</div>{% endif %}
+
+{% assign g_constructions = site.etudes | where: "categorie_slug", "constructions" | sort: "order" %}
+{% if g_constructions.size > 0 %}
+<div class="categorie-header" id="constructions">
+  <span class="categorie-header__fr">Constructions remarquables du Livre</span>
+  <span class="categorie-header__ar" dir="rtl">نَظْمُ الْكِتَابِ</span>
+  <span class="tag">{{ g_constructions | size }}</span>
+</div>
+<div class="etudes-grid">
+  {% for etude in g_constructions %}
   {% if etude.coming_soon %}
   <div class="etude-card etude-card--soon">
     {% if etude.racine_ar %}<div class="etude-card__racine" dir="rtl">{{ etude.racine_ar }}</div>{% endif %}

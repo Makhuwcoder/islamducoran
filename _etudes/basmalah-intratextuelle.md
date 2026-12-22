@@ -2,11 +2,11 @@
 layout: etude
 title: "La Basmalah à la lumière du Coran"
 subtitle: "Étude intratextuelle — bi-smi / dhikr ism / basmala complète · Test de l'hypothèse du marqueur de révélation · Dit / Non-dit / Inférence"
-categorie: "Traduction Linguistique"
-categorie_slug: "traduction"
+categorie: "Constructions remarquables du Livre"
+categorie_slug: "constructions"
 racine: "س-م-و · ذ-ك-ر"
 racine_ar: "بِسْمِ اللَّهِ · اسْم · ذِكْر"
-order: 10
+order: 1
 date: 2026-12-21
 methode: "Dit / Non-dit / Inférence"
 ---
