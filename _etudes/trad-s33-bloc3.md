@@ -254,7 +254,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.33:56"
    ar="إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا"
    trl="Inna llāha wa-malāʾikatahu yuṣallūna ʿala n-nabiyyi yā ayyuhā lladhīna āmanū ṣallū ʿalayhi wa-sallimū taslīmā"
-   trad="Allaah et Ses malāʾika se tournent, certes, vers le nabī avec faveur (yuṣallūna ʿalayhi). Ô vous qui croyez, invoquez en sa faveur (ṣallū ʿalayhi), et saluez-le (sallimū) d'une salutation entière (taslīmā)."
+   trad="Allaah et Ses malāʾika soutiennent le nabī (yuṣallūna ʿalayhi). Ô vous qui croyez, soutenez-le (ṣallū ʿalayhi), et saluez-le (sallimū) d'une salutation entière (taslīmā)."
 %}
 
 <div class="notes-lexicales">
