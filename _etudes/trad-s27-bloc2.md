@@ -102,7 +102,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.27:29–31"
    ar="قَالَتْ يَا أَيُّهَا الْمَلَأُ إِنِّي أُلْقِيَ إِلَيَّ كِتَابٌ كَرِيمٌ إِنَّهُ مِنْ سُلَيْمَانَ وَإِنَّهُ بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ أَلَّا تَعْلُوا عَلَيَّ وَأْتُونِي مُسْلِمِينَ"
    trl="Qālat yā ayyuhā l-malaʾu innī ulqiya ilayya kitābun karīm — innahu min sulaymāna wa-innahu bismi llāhi r-raḥmāni r-raḥīm — allā taʿlū ʿalayya wa-ʾtūnī muslimīn"
-   trad="Elle dit : « Ô vous, l'assemblée (al-malaʾ) ! Une lettre noble (kitābun karīm) m'a été jetée (ulqiya ilayya). Elle vient de Sulaymān, et elle est : \"Au nom d'Allaah, ar-Raḥmān, ar-Raḥīm — ne vous exaltez pas contre moi (allā taʿlū ʿalayya), et venez à moi en vous soumettant (wa-ʾtūnī muslimīn).\" »"
+   trad="Elle dit : « Ô vous, l'assemblée (al-malaʾ) ! Une lettre noble (kitābun karīm) m'a été jetée (ulqiya ilayya). Elle vient de Sulaymān, et elle est : \"Au nom d'Allaah, ar-Raḥmān, ar-Raḥīm. Ne vous exaltez pas contre moi (allā taʿlū ʿalayya), et venez à moi en vous soumettant (wa-ʾtūnī muslimīn).\" »"
 %}
 
 <div class="notes-lexicales">

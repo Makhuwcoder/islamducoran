@@ -76,7 +76,7 @@ Et il dit : « Embarquez en elle. Au nom d’Allaah sa course (majrāhā) et son
 
 *Qālat yā ayyuhā l-malaʾu innī ulqiya ilayya kitābun karīm — innahu min sulaymāna wa-innahu bismi llāhi r-raḥmāni r-raḥīm — allā taʿlū ʿalayya wa-ʾtūnī muslimīn*
 
-Elle dit : « Ô vous, l’assemblée (al-malaʾ) ! Une lettre noble (kitābun karīm) m’a été jetée (ulqiya ilayya). Elle vient de Sulaymān, et elle est : “Au nom d’Allaah, ar-Raḥmān, ar-Raḥīm — ne vous exaltez pas contre moi (allā taʿlū ʿalayya), et venez à moi en vous soumettant (wa-ʾtūnī muslimīn).” »
+Elle dit : « Ô vous, l’assemblée (al-malaʾ) ! Une lettre noble (kitābun karīm) m’a été jetée (ulqiya ilayya). Elle vient de Sulaymān, et elle est : “Au nom d’Allaah, ar-Raḥmān, ar-Raḥīm. Ne vous exaltez pas contre moi (allā taʿlū ʿalayya), et venez à moi en vous soumettant (wa-ʾtūnī muslimīn).” »
 
 **Dit.** Ici la basmala complète figure dans le corps de la sourate, à l’intérieur d’une lettre écrite par Sulaymān et rapportée par la reine. C’est le seul endroit des sourates publiées où la formule complète apparaît hors de S.1:1. Le site le signale comme « point de transparence » (S.27, Bloc II) : fait textuel noté, aucune conclusion n’en est tirée par le site.
 
