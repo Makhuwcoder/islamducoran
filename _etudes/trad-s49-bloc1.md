@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc unique — Sourate 49 (Al-Ḥujurāt), S49:1–18 (sourate entière).** Quatre mouvements. D'abord une étiquette envers Allaah et Son rasūl : ne pas devancer leur décision, ne pas élever la voix au-dessus de celle du nabī, contraste entre ceux qui baissent la voix *ʿinda* le rasūl et ceux qui l'appellent bruyamment de loin (S49:1–5). Puis une série de règles de vie collective : vérifier une nouvelle avant d'agir, rappel que le rasūl n'est pas à la disposition de tous les désirs, réconciliation entre croyants en conflit, fraternité, interdiction de la moquerie, du dénigrement, des sobriquets, de la conjecture, de l'espionnage et de la médisance (S49:6–12). Puis le sommet du Bloc : l'origine commune de l'humanité à partir d'un mâle et d'une femelle, la diversité en peuples et tribus donnée pour la reconnaissance mutuelle, et l'unique critère de noblesse *ʿinda* Allaah — la *taqwā* (S49:13). Enfin le cas des Arabes qui prétendent à l'*īmān*, la distinction entre *aslama* et *āmana*, et la clôture sur le savoir total d'Allaah — *ghayb* des cieux et de la terre, *baṣīr* de ce que vous faites (S49:14–18).
+**Structure du Bloc unique — Sourate 49 (Al-Ḥujurāt), S49:1–18 (sourate entière).** Quatre mouvements. D'abord une étiquette envers Allaah et Son rasūl : ne pas devancer leur décision, ne pas élever la voix au-dessus de celle du nabī, contraste entre ceux qui baissent la voix *ʿinda* le rasūl et ceux qui l'appellent bruyamment de loin (S49:1–5). Puis une série de règles de vie collective : vérifier une nouvelle avant d'agir, rappel que le rasūl n'est pas à la disposition de tous les désirs, réconciliation entre croyants en conflit, fraternité, interdiction de la moquerie, du dénigrement, des sobriquets, de la conjecture, de l'espionnage et de la médisance (S49:6–12). Puis le sommet du Bloc : l'origine commune de l'humanité à partir d'un mâle et d'une femelle, la diversité en peuples et tribus donnée pour la reconnaissance mutuelle, et l'unique critère de noblesse *ʿinda* Allaah — la *taqwā* (S49:13). Enfin le cas des [Arabes](/etudes/clarification-aarab/) qui prétendent à l'*īmān*, la distinction entre *aslama* et *āmana*, et la clôture sur le savoir total d'Allaah — *ghayb* des cieux et de la terre, *baṣīr* de ce que vous faites (S49:14–18).
 
 {:.callout .callout--avertissement}
 **Avertissement de méthode — quatre points de vigilance signalés, aucun crux théologique majeur dans ce Bloc.** Cette sourate porte sur l'éthique de la vie collective, non sur des *ṣifāt* sensibles d'Allaah ; les points suivants relèvent de la méthode lexicale et grammaticale, non d'un désaccord doctrinal. *Premier point* : S49:1, l'idiome *bayna yaday* (« devant »), appliqué ici à Allaah et à Son rasūl conjointement, est distingué de l'idiome *Yad Allaah* déjà traité (S5:64 ; S36:71, Bloc III ; S38:75 ; S39:67 ; S48:10, Bloc unique) — deux emplois distincts de la racine *y-d*, non fusionnés, voir la note dédiée. *Second point* : S49:7, *ḥabbaba ilaykumu l-īmān* — ce verbe causatif, où le cœur humain est le siège de l'affect rendu aimable par Allaah, est distingué de la construction *yuḥibbu* + Allaah pour sujet (rendue par « honorer ») — voir la note dédiée. *Troisième point*, le plus important du Bloc sur le plan éthique : S49:13, l'unique critère de noblesse *ʿinda* Allaah posé par ce verset (la *taqwā*, à l'exclusion de toute hiérarchie fondée sur le sexe, le peuple ou la tribu) — ce Bloc rapporte ce que le texte affirme explicitement, sans lui ajouter de portée sociale ou politique qu'il ne formule pas lui-même. *Quatrième point* : S49:14, la distinction grammaticale entre *aslamnā* et *āmannā* — rapportée telle que le texte la pose, sans qualification supplémentaire (le terme *munāfiqūn*, par exemple, n'apparaît pas dans ce verset et n'est pas importé).
@@ -32,7 +32,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.49:11 | Moquerie, dénigrement, sobriquets |
 | S.49:12 | Conjecture, espionnage, médisance (*ightiyāb*) |
 | S.49:13 | **Origine commune, diversité des peuples, seul critère de noblesse : la *taqwā*** |
-| S.49:14 | **Les Arabes disent « nous avons cru » — *aslamnā* ≠ *āmannā*** |
+| S.49:14 | **Les [Arabes](/etudes/clarification-aarab/) disent « nous avons cru » — *aslamnā* ≠ *āmannā*** |
 | S.49:15 | Les véritables croyants — certitude et *jihād* |
 | S.49:16 | « Informez-vous Allaah de votre *dīn* ? » |
 | S.49:17 | Le rappel de faveur retourné — c'est Allaah qui dispense la vraie faveur |
@@ -343,13 +343,13 @@ methode: "Dit / Non-dit / Inférence"
 ## Les Arabes disent « nous avons cru » — aslamnā ≠ āmannā · S49:14
 
 {:.callout .callout--pivot}
-**Point majeur de méthode — la distinction grammaticale entre *aslama* et *āmana*, posée par le texte lui-même.** **Dit** : les Arabes affirment *āmannā* (« nous avons cru », racine *ʾ-m-n*) ; le texte leur fait répondre que cette affirmation est fausse (*lam tuʾminū*), et leur prescrit à la place un énoncé différent : *aslamnā* (« nous nous sommes soumis », racine *s-l-m*) — le motif donné étant que « l'*īmān* n'est pas encore entré (*wa-lammā yadkhul*) dans [leurs] cœurs ». **Point de grammaire signalé** : la particule *lammā* porte le sens de « pas encore », distincte d'une négation absolue (*lan*, « jamais ») — la porte reste, par la construction grammaticale même de ce verset, ouverte à une entrée ultérieure de l'*īmān*, que ce seul verset ne referme pas. **Non-dit** : le texte ne qualifie ici ce groupe par aucun autre terme (le mot *munāfiqūn*, par exemple, n'apparaît pas dans ce verset) — ce Bloc rapporte la seule distinction qu'il pose, sans lui substituer une catégorie théologique empruntée à un autre passage.
+**Point majeur de méthode — la distinction grammaticale entre *aslama* et *āmana*, posée par le texte lui-même.** **Dit** : les [Arabes](/etudes/clarification-aarab/) affirment *āmannā* (« nous avons cru », racine *ʾ-m-n*) ; le texte leur fait répondre que cette affirmation est fausse (*lam tuʾminū*), et leur prescrit à la place un énoncé différent : *aslamnā* (« nous nous sommes soumis », racine *s-l-m*) — le motif donné étant que « l'*īmān* n'est pas encore entré (*wa-lammā yadkhul*) dans [leurs] cœurs ». **Point de grammaire signalé** : la particule *lammā* porte le sens de « pas encore », distincte d'une négation absolue (*lan*, « jamais ») — la porte reste, par la construction grammaticale même de ce verset, ouverte à une entrée ultérieure de l'*īmān*, que ce seul verset ne referme pas. **Non-dit** : le texte ne qualifie ici ce groupe par aucun autre terme (le mot *munāfiqūn*, par exemple, n'apparaît pas dans ce verset) — ce Bloc rapporte la seule distinction qu'il pose, sans lui substituer une catégorie théologique empruntée à un autre passage.
 
 {% include verset.html
    ref="S.49:14"
    ar="۞ قَالَتِ الْأَعْرَابُ آمَنَّا ۖ قُلْ لَمْ تُؤْمِنُوا وَلَٰكِنْ قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ ۖ وَإِنْ تُطِيعُوا اللَّهَ وَرَسُولَهُ لَا يَلِتْكُمْ مِنْ أَعْمَالِكُمْ شَيْئًا ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"
    trl="Qālati l-aʿrābu āmannā qul lam tuʾminū wa-lākin qūlū aslamnā wa-lammā yadkhuli l-īmānu fī qulūbikum wa-in tuṭīʿū llāha wa-rasūlahu lā yalitkum min aʿmālikum shayʾan inna llāha ghafūrun raḥīm."
-   trad="Les Arabes ont dit : « Nous avons cru (āmannā). » Dis : « Vous n'avez pas cru — mais dites plutôt : \"Nous nous sommes soumis (aslamnā)\" — car l'īmān n'est pas encore entré (wa-lammā yadkhul) dans vos cœurs. » Et si vous obéissez à Allaah et à Son rasūl, Il ne retranchera (lā yalitkum) rien de vos œuvres. Allaah est, assurément, Ghafūr, Raḥīm."
+   trad="Les [Arabes](/etudes/clarification-aarab/) ont dit : « Nous avons cru (āmannā). » Dis : « Vous n'avez pas cru — mais dites plutôt : \"Nous nous sommes soumis (aslamnā)\" — car l'īmān n'est pas encore entré (wa-lammā yadkhul) dans vos cœurs. » Et si vous obéissez à Allaah et à Son rasūl, Il ne retranchera (lā yalitkum) rien de vos œuvres. Allaah est, assurément, Ghafūr, Raḥīm."
 %}
 
 <div class="notes-lexicales">
@@ -357,7 +357,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">al-aʿrābu</span></dt>
-<dd>racine *ʿ-r-b* : rendu « les Arabes » (S9:97–100, S33:20, S48:11) ; voir l'étude <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>.</dd>
+<dd>racine *ʿ-r-b* : rendu « les [Arabes](/etudes/clarification-aarab/) » (S9:97–100, S33:20, S48:11) ; voir l'étude <a href="/etudes/clarification-aarab/">Clarification du mot « aʿrāb »</a> et <a href="/etudes/definition-croyant/">La définition du croyant selon le Coran</a>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lam tuʾminū wa-lākin qūlū aslamnā</span></dt>
@@ -390,7 +390,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">jāhadū bi-amwālihim wa-anfusihim fī sabīli llāhi</span></dt>
-<dd>formule extensivement établie. **Point de structure** : ce verset répond directement au précédent (S49:14, ce Bloc) — là où les Arabes ne disposaient que d'une parole (*āmannā*) démentie par l'état de leurs cœurs, ce verset définit le vrai croyant par une parole doublée d'un engagement effectif (*jāhadū*), sans que ce Bloc n'établisse pour autant une équivalence stricte entre les deux passages au-delà de ce contraste.</dd>
+<dd>formule extensivement établie. **Point de structure** : ce verset répond directement au précédent (S49:14, ce Bloc) — là où les [Arabes](/etudes/clarification-aarab/) ne disposaient que d'une parole (*āmannā*) démentie par l'état de leurs cœurs, ce verset définit le vrai croyant par une parole doublée d'un engagement effectif (*jāhadū*), sans que ce Bloc n'établisse pour autant une équivalence stricte entre les deux passages au-delà de ce contraste.</dd>
 </div>
 </dl>
 </div>
@@ -411,7 +411,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">a-tuʿallimūna llāha bi-dīnikum</span></dt>
-<dd>*dīn*, racine *d-y-n* : sans équivalent français à un seul mot (jamais « religion »), conservé en translittération, précédent extensivement établi. **Dit** : ce *dīn* reprend ici, par continuité directe avec S49:14–15 de ce Bloc, la question de ce que les Arabes prétendent professer — le verset leur oppose, par une question rhétorique, l'absurdité de vouloir informer Allaah de quelque chose qu'Il connaît déjà jusqu'au détail le plus vaste (les cieux et la terre).</dd>
+<dd>*dīn*, racine *d-y-n* : sans équivalent français à un seul mot (jamais « religion »), conservé en translittération, précédent extensivement établi. **Dit** : ce *dīn* reprend ici, par continuité directe avec S49:14–15 de ce Bloc, la question de ce que les [Arabes](/etudes/clarification-aarab/) prétendent professer — le verset leur oppose, par une question rhétorique, l'absurdité de vouloir informer Allaah de quelque chose qu'Il connaît déjà jusqu'au détail le plus vaste (les cieux et la terre).</dd>
 </div>
 </dl>
 </div>
@@ -432,7 +432,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yamunnūna ʿalayka … lā tamunnū ʿalayya … llāhu yamunnu ʿalaykum</span></dt>
-<dd>racine *m-n-n* — Ibn Fāris (*Maqāyīs al-Lugha*) : compter une faveur accordée et la faire valoir auprès de qui l'a reçue. **Dit** : le texte retourne exactement ce verbe — employé d'abord pour dénoncer la prétention des Arabes à avoir fait une faveur en se soumettant, puis réemployé, à l'identique, pour affirmer que la véritable faveur revient à Allaah, qui les a guidés vers l'*īmān*. **Point de continuité directe** : ce verset prolonge, par ce retournement, la correction déjà posée en S49:14 de ce Bloc (*aslamnā*, non *āmannā*) — la soumission (*islām*) qu'ils revendiquent comme un mérite propre n'est pas niée dans son existence, mais son origine est attribuée à Allaah, non à eux.</dd>
+<dd>racine *m-n-n* — Ibn Fāris (*Maqāyīs al-Lugha*) : compter une faveur accordée et la faire valoir auprès de qui l'a reçue. **Dit** : le texte retourne exactement ce verbe — employé d'abord pour dénoncer la prétention des [Arabes](/etudes/clarification-aarab/) à avoir fait une faveur en se soumettant, puis réemployé, à l'identique, pour affirmer que la véritable faveur revient à Allaah, qui les a guidés vers l'*īmān*. **Point de continuité directe** : ce verset prolonge, par ce retournement, la correction déjà posée en S49:14 de ce Bloc (*aslamnā*, non *āmannā*) — la soumission (*islām*) qu'ils revendiquent comme un mérite propre n'est pas niée dans son existence, mais son origine est attribuée à Allaah, non à eux.</dd>
 </div>
 </dl>
 </div>

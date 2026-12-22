@@ -186,7 +186,8 @@ permalink: /etudes/
     ],
     constructions: [
       {slug:'basmalah-intratextuelle',title:"La Basmalah à la lumière du Coran"},
-      {slug:'peines-legales-interdits',title:"Peines légales et interdits : qui est engagé ?"}
+      {slug:'peines-legales-interdits',title:"Peines légales et interdits : qui est engagé ?"},
+      {slug:'clarification-aarab',title:"Clarification du mot « aʿrāb » : Arabes, bédouins et bādūn"}
     ]
   };
 

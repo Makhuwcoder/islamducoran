@@ -559,7 +559,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">mina l-badw</span></dt>
-<dd>racine *b-d-w* (l'espace ouvert, la vie sous la tente, hors des cités établies) ; à mettre en regard, sans les confondre, de la distinction entre *ahl al-qurā* (les gens des cités) et les Arabes (S9:97–99 ; voir l'étude <a href="/etudes/definition-croyant/">Définition du croyant</a>) — la famille de Yaʿqūb vivait donc, avant son installation en Égypte, hors des cités sédentaires.</dd>
+<dd>racine *b-d-w* (l'espace ouvert, la vie sous la tente, hors des cités établies) ; à mettre en regard, sans les confondre, de la distinction entre *ahl al-qurā* (les gens des cités) et les [Arabes](/etudes/clarification-aarab/) (S9:97–99 ; voir l'étude <a href="/etudes/definition-croyant/">Définition du croyant</a>) — la famille de Yaʿqūb vivait donc, avant son installation en Égypte, hors des cités sédentaires.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nazagha sh-shayṭānu baynī wa-bayna ikhwatī</span></dt>
@@ -764,7 +764,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">illā rijālan ... min ahli l-qurā</span></dt>
-<dd>**Dit** : le texte affirme explicitement que les *rusul* envoyés furent des hommes, non des *malāʾika* (voir S6:8–9) — et qu'ils provenaient des « gens des cités » (*ahl al-qurā*), non de la vie nomade du désert (*al-badw*, S12:100, ce Bloc) ni des Arabes (S9:97–99 ; voir l'étude <a href="/etudes/definition-croyant/">Définition du croyant</a>).</dd>
+<dd>**Dit** : le texte affirme explicitement que les *rusul* envoyés furent des hommes, non des *malāʾika* (voir S6:8–9) — et qu'ils provenaient des « gens des cités » (*ahl al-qurā*), non de la vie nomade du désert (*al-badw*, S12:100, ce Bloc) ni des [Arabes](/etudes/clarification-aarab/) (S9:97–99 ; voir l'étude <a href="/etudes/definition-croyant/">Définition du croyant</a>).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">a-fa-lam yasīrū fi l-arḍi fa-yanẓurū kayfa kāna ʿāqibatu ...</span></dt>
