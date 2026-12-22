@@ -15,9 +15,9 @@ methode: "Dit / Non-dit / Inférence"
 
 ## 1. Cadre et méthode
 
-**Source des versets.** Tous les versets cités, avec leur traduction française, proviennent des données publiées de islamducoran.fr (`_data/verses`). Aucune autre traduction n’est utilisée.
+**Source des versets.** Tous les versets cités, avec leur traduction française, proviennent des données publiées de islamducoran.fr. Aucune autre traduction n’est utilisée.
 
-**Lexicographie.** Outil de langue sans autorité normative. Trois dictionnaires, pour les deux racines utiles ici (*s-m-w* pour *ism*, *dh-k-r* pour *dhikr*) : Ibn Fāris, *Maqāyīs al-Lugha* ; al-Farāhīdī, *Kitāb al-ʿAyn* ; Ibn Manẓūr, *Lisān al-ʿArab*. Les entrées ont été lues dans les trois ouvrages ; elles sont rapportées aux sections 2 et 3.2 et ne servent qu’à éclairer le sens des mots, jamais à trancher ce que le texte dit ou ne dit pas.
+**Lexicographie.** Outil de langue sans autorité normative. Trois dictionnaires, pour les deux racines utiles ici (*s-m-w* pour *ism*, *dh-k-r* pour *dhikr*) : Ibn Fāris, *Maqāyīs al-Lugha* ; al-Farāhīdī, *Kitāb al-ʿAyn* ; Ibn Manẓūr, *Lisān al-ʿArab*. Les entrées ont été lues dans les trois ouvrages ; elles sont rapportées aux sections 2 et 3.2 et ne servent qu’à éclairer le sens des mots, jamais à trancher ce que le texte dit ou ne dit pas. Pour la langue d’arrivée, la traduction française reprise du site suit, pour le choix des termes, le *Dictionnaire de l’Académie française* (9ᵉ éd.), référence de langue du site au même titre que les trois ouvrages ci-dessus ; il n’a pas été consulté à nouveau pour cette étude.
 
 **Exclusions.** Ni tafsīr, ni ḥadīth, ni fiqh, ni école de lecture. Les positions de la tradition sur la basmala ne sont pas rapportées.
 
@@ -66,7 +66,7 @@ Dit (lexique) : trois sources, une même racine, *s-m-w*. Non-dit : aucune de ce
 
 *Wa-qāla rkabū fīhā bismi llāhi majrāhā wa-mursāhā inna rabbī la-ghafūrun raḥīm*
 
-Et il dit : « Embarquez en elle — au nom d’Allaah sa course (majrāhā) et son mouillage (mursāhā) ! Mon Rabb est certes Ghafūr, Raḥīm. »
+Et il dit : « Embarquez en elle. Au nom d’Allaah sa course (majrāhā) et son mouillage (mursāhā) ! Mon Rabb est certes Ghafūr, Raḥīm. »
 
 *majrāhā wa-mursāhā* : racines *j-r-y* (courir) et *r-s-w* (jeter l’ancre). Le mouvement et l’arrêt de l’arche sont tous deux placés sous le nom d’Allaah (note du site). **Dit** : la formule est dans la bouche d’un humain et porte sur un acte, embarquer et naviguer. La formule n’est ici **pas complète** : ni *ar-raḥmān* ni *ar-raḥīm*.
 
@@ -334,4 +334,4 @@ Et ils dirent : « Ceci est du bétail et de la culture protégés (*ḥijr*) �
 
 **Études du site liées :** Ḥalāl et Ḥarām dans le Coran · Protocole de lecture du Coran · ʿIlm / jahl · La voix dans la ṣalāt
 
-**Sources :** islamducoran.fr (versets et notes lexicales) · Ibn Fāris, *Maqāyīs al-Lugha*, racines *s-m-w* (vol. 3, p. 99) et *dh-k-r* (vol. 2, p. 358) · al-Farāhīdī, *Kitāb al-ʿAyn*, *s-m-w* (vol. 7, p. 318) et chapitre *dh-k-r* ([Shamela, livre 1682, p. 1918](https://shamela.ws/book/1682/1918)) · Ibn Manẓūr, *Lisān al-ʿArab*, entrée *samā* ([IslamWeb](https://www.islamweb.net/ar/library/content/122/3995/سما)) et *dh-k-r* (vol. 4, p. 307).
+**Sources :** islamducoran.fr (versets, traduction et notes lexicales ; *Dictionnaire de l’Académie française*, 9ᵉ éd., pour les termes français) · Ibn Fāris, *Maqāyīs al-Lugha*, racines *s-m-w* (vol. 3, p. 99) et *dh-k-r* (vol. 2, p. 358) · al-Farāhīdī, *Kitāb al-ʿAyn*, *s-m-w* (vol. 7, p. 318) et chapitre *dh-k-r* ([Shamela, livre 1682, p. 1918](https://shamela.ws/book/1682/1918)) · Ibn Manẓūr, *Lisān al-ʿArab*, entrée *samā* ([IslamWeb](https://www.islamweb.net/ar/library/content/122/3995/سما)) et *dh-k-r* (vol. 4, p. 307).
