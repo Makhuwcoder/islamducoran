@@ -16,6 +16,7 @@
         {{ item.title }}
       </a>
     </li>
+    {% if forloop.index == 5 %}<li class="site-nav__break" aria-hidden="true"></li>{% endif %}
     {% endfor %}
   </ul>
 

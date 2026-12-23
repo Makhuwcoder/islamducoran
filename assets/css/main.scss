@@ -176,6 +176,7 @@ body::before {
 
 @media (max-width: 768px) {
   .site-nav__links { display: none; }
+  .site-nav__break { display: none; }
   .site-nav__links.open {
     display: flex; flex-direction: column;
     position: absolute; top: var(--nav-h); left: 0; right: 0;
@@ -189,13 +190,16 @@ body::before {
 
 /* Barre du haut sur deux lignes (écran large) */
 @media (min-width: 769px) {
+  /* deux lignes de 5, centrées, sans colonnes alignées (pas de « trous ») */
   .site-nav__links {
-    display: grid; grid-template-columns: repeat(5, auto);
+    display: flex; flex-wrap: wrap;
     justify-content: center; align-content: center;
-    gap: .55rem 1.6rem; flex: 1;
+    gap: .5rem 1.2rem; flex: 1; min-width: 0;
   }
   .site-nav__links li { text-align: center; }
-  .site-nav__links a { font-size: .76rem; letter-spacing: .08em; }
+  .site-nav__break { flex-basis: 100%; height: 0; margin: 0; padding: 0; }
+  .site-nav__links a { font-size: .76rem; letter-spacing: .07em; }
+  .site-nav__logo { width: 200px; }
 }
 
 /* ═══════════ HEADER SITE ═══════════ */

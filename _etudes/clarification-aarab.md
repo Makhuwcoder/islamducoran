@@ -19,7 +19,7 @@ methode: "Dit / Non-dit / Inférence"
 
 **Source du texte.** Relevé des emplois par l'outil Qawlat (قَولات — qawlat.com, CC BY 4.0, analyse du Coran seul) : racine *ʿ-r-b* (22 emplois) et racine *b-d-y* (31 emplois, qui comprend *al-badw*, *al-bādī*, *bādūn*). Les versets cités sont ceux des données publiées du site.
 
-**Lexicographie — ce qui a été et n'a pas été consulté.** Les dictionnaires classiques (*Lisān al-ʿArab* d'Ibn Manẓūr, *Tāj al-ʿArūs* d'al-Zabīdī) n'ont été vus que par **extraits** (résultats de recherche), non lus en entrée complète ; ils sont rapportés plus bas à titre d'information, hors de la démonstration. Le *Dictionnaire de l'Académie française* a été consulté pour **« bédouin »** (9ᵉ édition, extrait de l'article), **non** pour « Arabe ».
+**Lexicographie — ce qui a été et n'a pas été consulté.** Dans le *Lisān al-ʿArab* d'Ibn Manẓūr, le **passage sur *al-aʿrāb*** de l'entrée *ʿ-r-b* a été lu dans le texte (édition en ligne de dorar-aliraq.net), mais pas l'entrée entière ; le *Tāj al-ʿArūs* d'al-Zabīdī n'a été vu que par extrait. Ces données sont rapportées plus bas à titre d'information, hors de la démonstration. Le *Dictionnaire de l'Académie française* a été consulté pour **« bédouin »** (9ᵉ édition, extrait de l'article), **non** pour « Arabe ».
 
 **Exclusions.** Ni tafsīr, ni ḥadīth, ni fiqh, ni histoire des tribus, ni généalogie. Ce que la tradition ou l'histoire disent des « Arabes » n'est pas rapporté.
 
@@ -182,12 +182,30 @@ Trois lectures restent compatibles avec la phrase :
 
 {% include callout.html type="inf" label="Inférence" content="La lecture 1 est une inférence : être « parmi » un groupe peut s'entendre comme en faire partie. Elle n'est pas écrite, et *fī* s'emploie aussi pour un simple lieu. La différence entre *fī* (ici) et *min* (partout ailleurs) est le seul indice textuel, et il va plutôt vers la **situation** que vers l'appartenance stricte. Le site fait de la lecture 1 sa **décision de traduction**, non une démonstration." %}
 
-## 7. Ce que disent les dictionnaires (information, hors démonstration)
+## 7. Statut grammatical de *aʿrāb* : « pluriel d'un pluriel » ?
 
-- Selon des extraits du *Lisān al-ʿArab*, *al-aʿrāb* désigne les habitants de la *bādiya* ; le mot n'a pas de singulier propre (relatif : *aʿrābī*) et n'est **pas présenté comme le pluriel de *ʿarab*** ; selon le *Tāj al-ʿArūs*, *al-aʿrābī* se glose par *al-badawī*. Ces entrées n'ont pas été relues en entier pour cette étude.
-- *Dictionnaire de l'Académie française*, 9ᵉ édition, article « bédouin » : « Nomade des déserts d'Afrique du Nord et du Proche-Orient. » La 7ᵉ édition disait : nom donné aux Arabes qui vivent dans le désert. Le mot français associe donc **nomadisme et désert** ; c'est un apport de la langue française, non du Coran.
+**La thèse examinée.** *Aʿrāb* serait le pluriel d'un pluriel : *ʿarab* désigne déjà un ensemble, et *aʿrāb* désignerait des **sous-groupes d'Arabes réunis**.
 
-{% include callout.html type="warn" label="À retenir" content="Les dictionnaires cités rapprochent *aʿrāb* et *bādiya* (« la steppe »). Le Coran seul ne donne pas ce rapprochement. Quand le site écrit « bédouins » pour *bādūn*, il choisit le mot français qui désigne des Arabes vivant au désert ; il ne prétend pas que le Coran définit ainsi les *bādūn*." %}
+**Ce que dit le *Lisān al-ʿArab* (passage lu).** Quatre éléments, dans la même entrée :
+
+1. *Al-aʿrābī* est « le bédouin » (*al-badawī*), et *hum al-aʿrāb* : ils sont les *aʿrāb*.
+2. *Al-aʿārīb* est présenté comme **le pluriel de *al-aʿrāb***, attesté dans la poésie éloquente.
+3. Il est rapporté (« on a dit ») que *al-aʿrāb* **n'est pas un pluriel de *ʿarab***, comme *al-anbāṭ* l'était de *nabaṭ* : *al-ʿarab* serait un **nom d'espèce** (*ism jins*, nom collectif).
+4. Sībawayh est cité : on dit *aʿrābī* pour le relatif de *al-aʿrāb* **parce que ce mot n'a pas de singulier** en ce sens. Si c'était le pluriel de *ʿarab*, le relatif se ferait sur *ʿarab* (*ʿarabī*), qui a un autre sens.
+
+{% include callout.html type="dit" label="Dit (par le Lisān, rapporté)" content="Le *Lisān* connaît la thèse « *aʿrāb* pluriel de *ʿarab* » et la rapporte comme **contestée** (« on a dit que ce n'est pas… »). La position qu'il appuie par Sībawayh est : *aʿrāb* est un mot **sans singulier**, avec son propre relatif *aʿrābī* et son propre pluriel *aʿārīb*. *ʿArab* est un nom collectif. Ce que le *Lisān* ne dit pas : que *aʿrāb* soit un « pluriel de pluriel » au sens de « sous-groupes »." %}
+
+**Évaluation.**
+
+- **Ce qui rend la thèse plausible** : *afʿāl* est un schème de pluriel ; *ʿarab* est collectif ; et le *Lisān* cite lui-même *anbāṭ* (pluriel du collectif *nabaṭ*) comme exemple d'un pluriel bâti sur un nom collectif. Une formation *ʿarab → aʿrāb* serait donc possible en principe, comme *qawm → aqwām*.
+- **Ce qui la fragilise** : (1) le relatif *aʿrābī* de Sībawayh, qui suppose l'absence d'un singulier lié à *ʿarab* ; (2) le sens différent des deux mots dans le *Lisān* (*aʿrābī* = bédouin ; *ʿarabī* = lié aux Arabes, « même s'il n'est pas bédouin ») ; (3) l'existence d'un pluriel propre *aʿārīb*.
+- **Ce que le Coran seul apporte** : ni schème ni explication grammaticale. Il montre seulement que *al-aʿrāb* est un nom de groupe toujours défini et pluriel, **jamais** un pluriel de *ʿarab* dans le texte, puisque *ʿarab* n'y figure pas. Le fait que les emplois disent *min al-aʿrāb* (« certains d'entre eux », S9:98, 9:99) et *ḥawlakum* (« autour de vous », S9:101) **est compatible** avec « groupes », sans le prouver.
+
+{% include callout.html type="inf" label="Inférence — verdict honnête" content="La thèse « pluriel d'un pluriel = sous-groupes d'Arabes réunis » est **possible grammaticalement mais non établie** : elle contredit la position que le *Lisān* appuie par Sībawayh (mot sans singulier, nom propre) et ne trouve aucun appui dans le Coran seul. Elle reste une lecture parmi d'autres. Le seul point que le texte coranique rend solide est que *al-aʿrāb* désigne un **groupe déterminé par le contexte** (S9:101, 9:120), non « les Arabes » en général." %}
+
+**Conséquence pour la traduction.** Si l'on suit la thèse des « sous-groupes », « les Arabes » est une approximation et « les groupes arabes » serait plus exact. Si l'on suit Sībawayh (sans singulier, nom propre), « les Arabes » est une convention commode. Dans les deux cas, le texte n'impose pas le mot français : c'est le choix du site.
+
+**Autres éléments rapportés, hors démonstration.** Selon le *Tāj al-ʿArūs* (extrait seulement), *al-aʿrābī* se glose par *al-badawī*. *Dictionnaire de l'Académie française*, 9ᵉ édition, article « bédouin » : « Nomade des déserts d'Afrique du Nord et du Proche-Orient. » La 7ᵉ disait : nom donné aux Arabes qui vivent dans le désert. Le mot français associe nomadisme et désert ; c'est un apport du français, non du Coran.
 
 ## 8. Ce que le site retient
 
@@ -207,7 +225,7 @@ Chaque occurrence, sur le site, de **aʿrāb**, **bādūn**, **Arabes** (comme t
 
 ## 10. Limites
 
-- Dictionnaires classiques non relus en entrée complète ; ils ne servent pas à la démonstration.
+- Du *Lisān*, seul le passage sur *aʿrāb* a été lu, non l'entrée entière ; il ne sert pas à la démonstration. Les grammairiens postérieurs et les autres dictionnaires (*al-Ṣiḥāḥ*, *Maqāyīs*, *Kitāb al-ʿAyn*) n'ont pas été relus ici.
 - *Al-aʿrāb* hors de ces dix emplois n'existe pas dans le Coran : aucun autre verset ne peut préciser le sens.
 - La lecture « les *bādūn* sont une partie des *aʿrāb* » est une décision de traduction appuyée sur S33:20, non une preuve par le texte seul.
 - Cette étude ne dit rien de l'identité historique ou ethnique des *aʿrāb* au-delà de ce que le contexte coranique en donne.
