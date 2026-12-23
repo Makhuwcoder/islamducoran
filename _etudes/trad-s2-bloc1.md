@@ -350,7 +350,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:22"
    ar="الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا وَالسَّمَاءَ بِنَاءً وَأَنزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ"
    trl="*Alladhī jaʿala lakumu l-arḍa firāshan wa-s-samāʾa binīʾan wa-anzala mina s-samāʾi māʾan fa-akhraja bihi mina th-thamarāti rizqan lakum — fa-lā tajʿalū li-llāhi andādan wa-antum taʿlamūn*"
-   trad="Ce qui a fait de la terre un *firāsh* pour vous et du ciel un *bināʾ* ; Ce qui a fait descendre du ciel une eau et par elle a fait sortir des *thamarāt* comme *rizq* pour vous — n'assignez donc pas à Allaah des *andād*, en toute lucidité."
+   trad="Ce qui a fait de la terre un *firāsh* pour vous et du ciel un *bināʾ* ; Ce qui a fait descendre du ciel une eau et par elle a fait sortir des *thamarāt* comme *rizq* pour vous — n'assignez donc pas à Allaah des *andād*, alors que vous savez."
 %}
 
 <div class="notes-lexicales">
@@ -378,7 +378,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *taʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

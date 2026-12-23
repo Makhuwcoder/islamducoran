@@ -307,7 +307,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:188"
    ar="وَلَا تَأْكُلُوا أَمْوَالَكُم بَيْنَكُم بِالْبَاطِلِ وَتُدْلُوا بِهَا إِلَى الْحُكَّامِ لِتَأْكُلُوا فَرِيقًا مِّنْ أَمْوَالِ النَّاسِ بِالْإِثْمِ وَأَنتُمْ تَعْلَمُونَ"
    trl="Wa-lā taʾkulū amwālakum baynakum bi-l-bāṭili wa-tudlū bihā ilā l-ḥukkāmi li-taʾkulū farīqan min amwāli l-nāsi bi-l-ithmi wa-antum taʿlamūn"
-   trad="Et ne consommez pas vos biens entre vous par le bāṭil, et n'en usez pas auprès des ḥukkām pour consommer une partie des biens des gens par l'ithm, en toute lucidité."
+   trad="Et ne consommez pas vos biens entre vous par le bāṭil, et n'en usez pas auprès des ḥukkām pour consommer une partie des biens des gens par l'ithm, alors que vous savez."
 %}
 
 <div class="notes-lexicales">
@@ -327,7 +327,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *taʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 <div class="notes-lexicales__synthese">

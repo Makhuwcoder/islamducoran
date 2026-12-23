@@ -125,7 +125,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:70–71"
    ar="يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَكْفُرُونَ بِـَٔايَـٰتِ ٱللَّهِ وَأَنتُمْ تَشْهَدُونَ ۝ يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَلْبِسُونَ ٱلْحَقَّ بِٱلْبَـٰطِلِ وَتَكْتُمُونَ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ"
    trl="Yā-ahla l-kitābi lima takfurūna bi-āyāti llāhi wa-antum tashhadūn — yā-ahla l-kitābi lima talbisūna l-ḥaqqa bi-l-bāṭili wa-taktumūna l-ḥaqqa wa-antum taʿlamūn"
-   trad="Ô Ahl al-Kitāb, pourquoi refusez-vous de reconnaître les āyāt d'Allaah, alors que vous en êtes témoins ? Ô Ahl al-Kitāb, pourquoi habillez-vous le ḥaqq du bāṭil, et dissimulez-vous le ḥaqq, en toute lucidité ?"
+   trad="Ô Ahl al-Kitāb, pourquoi refusez-vous de reconnaître les āyāt d'Allaah, alors que vous en êtes témoins ? Ô Ahl al-Kitāb, pourquoi habillez-vous le ḥaqq du bāṭil, et dissimulez-vous le ḥaqq, alors que vous savez ?"
 %}
 
 <div class="notes-lexicales">
@@ -133,7 +133,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *taʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -157,7 +157,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:75"
    ar="وَمِنْ أَهْلِ ٱلْكِتَـٰبِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍ يُؤَدِّهِۦٓ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍ لَّا يُؤَدِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِمًا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَيْسَ عَلَيْنَا فِى ٱلْأُمِّيِّـۧنَ سَبِيلٌ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ"
    trl="Wa-min ahli l-kitābi man in taʾmanhu bi-qinṭārin yuʾaddihi ilayka wa-minhum man in taʾmanhu bi-dīnārin lā yuʾaddihi ilayka illā mā dumta ʿalayhi qāʾiman — dhālika bi-annahum qālū laysa ʿalaynā fi l-ummiyyīna sabīlun wa-yaqūlūna ʿala llāhi l-kadhiba wa-hum yaʿlamūn"
-   trad="Parmi les Ahl al-Kitāb, il en est qui, si tu lui confies un qinṭār, te le rend — et il en est qui, si tu lui confies un dīnār, ne te le rend pas, sauf si tu restes sans relâche à le réclamer. Cela, parce qu'ils ont dit : « Il n'y a pour nous aucune voie [de reproche] à l'égard des ummiyyīn » — et ils disent le mensonge sur Allaah, en toute lucidité."
+   trad="Parmi les Ahl al-Kitāb, il en est qui, si tu lui confies un qinṭār, te le rend — et il en est qui, si tu lui confies un dīnār, ne te le rend pas, sauf si tu restes sans relâche à le réclamer. Cela, parce qu'ils ont dit : « Il n'y a pour nous aucune voie [de reproche] à l'égard des ummiyyīn » — et ils disent le mensonge sur Allaah, alors qu'ils savent."
 %}
 
 <div class="notes-lexicales">
@@ -165,7 +165,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *yaʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>
@@ -196,7 +196,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:78"
    ar="وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَـٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَـٰبِ وَمَا هُوَ مِنَ ٱلْكِتَـٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ"
    trl="Wa-inna minhum la-farīqan yalwūna alsinatahum bi-l-kitābi li-taḥsabūhu mina l-kitābi wa-mā huwa mina l-kitābi wa-yaqūlūna huwa min ʿindi llāhi wa-mā huwa min ʿindi llāhi wa-yaqūlūna ʿala llāhi l-kadhiba wa-hum yaʿlamūn"
-   trad="Et parmi eux, il y a certes un groupe qui tord sa langue avec le Kitāb, pour que vous le comptiez comme faisant partie du Kitāb, alors qu'il n'en fait pas partie — et ils disent : « Cela vient d'auprès d'Allaah », alors que cela ne vient pas d'auprès d'Allaah — et ils disent le mensonge sur Allaah, en toute lucidité."
+   trad="Et parmi eux, il y a certes un groupe qui tord sa langue avec le Kitāb, pour que vous le comptiez comme faisant partie du Kitāb, alors qu'il n'en fait pas partie — et ils disent : « Cela vient d'auprès d'Allaah », alors que cela ne vient pas d'auprès d'Allaah — et ils disent le mensonge sur Allaah, alors qu'ils savent."
 %}
 
 <div class="notes-lexicales">
@@ -228,7 +228,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *yaʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 <div class="notes-lexicales__synthese">

@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:75"
    ar="أَفَتَطْمَعُونَ أَن يُؤْمِنُوا لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَامَ اللَّهِ ثُمَّ يُحَرِّفُونَهُ مِن بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ"
    trl="*A-fa-taṭmaʿūna an yuʾminū lakum wa-qad kāna farīqun minhum yasmaʿūna kalāma llāhi thumma yuḥarrifūnahu min baʿdi mā ʿaqalūhu wa-hum yaʿlamūn*"
-   trad="Espérez-vous qu'ils vous croient alors qu'un groupe d'entre eux entendait la parole d'Allaah puis la déformait après l'avoir pleinement intégré par leur raison, en toute lucidité ?"
+   trad="Espérez-vous qu'ils vous croient alors qu'un groupe d'entre eux entendait la parole d'Allaah puis la déformait après l'avoir pleinement intégré par leur raison, alors qu'ils savent ?"
 %}
 
 <div class="notes-lexicales">
@@ -38,7 +38,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *yaʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

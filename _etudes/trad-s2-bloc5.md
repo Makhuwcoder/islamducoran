@@ -488,7 +488,7 @@ Répétition exacte de S.2:134. La double occurrence encadre les versets S.2:134
    ref="S.2:146"
    ar="ٱلَّذِينَ ءَاتَيْنَٰهُمُ ٱلْكِتَٰبَ يَعْرِفُونَهُۥ كَمَا يَعْرِفُونَ أَبْنَآءَهُمْ ۖ وَإِنَّ فَرِيقًا مِّنْهُمْ لَيَكْتُمُونَ ٱلْحَقَّ وَهُمْ يَعْلَمُونَ"
    trl="Alladhīna ātaynāhumu l-kitāba yaʿrifūnahu ka-mā yaʿrifūna abnāʾahum — wa-inna farīqan minhum la-yaktumūna l-ḥaqqa wa-hum yaʿlamūn"
-   trad="Ceux à qui Nous avons donné le Kitāb le reconnaissent comme ils reconnaissent leurs propres fils — et un groupe d'entre eux dissimule certes al-ḥaqq, en toute lucidité."
+   trad="Ceux à qui Nous avons donné le Kitāb le reconnaissent comme ils reconnaissent leurs propres fils — et un groupe d'entre eux dissimule certes al-ḥaqq, alors qu'ils savent."
 %}
 
 <div class="notes-lexicales">
@@ -504,7 +504,7 @@ Répétition exacte de S.2:134. La double occurrence encadre les versets S.2:134
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *yaʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

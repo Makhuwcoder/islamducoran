@@ -587,7 +587,7 @@ Voir S2:12-13 au §7. **[Dit]** Le Coran a un verbe de la **conscience de ce qui
 | Forme | Emploi | Rendu proposé (provisoire) | Limites / à trancher |
 |---|---|---|---|
 | *yaʿlamūn / lā yaʿlamūn* (absolu, sans objet) | S2:13 ; S30:6 ; *akthar-hum lā yaʿlamūn* | « ils discernent / ne discernent pas » | « ne se rendent pas compte » est pris par *shuʿūr* (S2:12) |
-| *wa-hum / wa-antum yaʿlamūn* (état) | S2:42, S2:75, S2:146, S3:71, S3:135 … | « en toute lucidité » ou « en pleine connaissance » (au choix) | À arbitrer ; les deux évitent « en sachant », qui ne dit pas l'état |
+| *wa-hum / wa-antum yaʿlamūn* (état) | S2:42, S2:75, S2:146, S3:71, S3:135 … | « alors que vous savez / qu'ils savent » (rendu retenu pour les 12 clauses d'état publiées) ; « en toute lucidité » reste une variante | À arbitrer ; les deux évitent « en sachant », qui ne dit pas l'état |
 | *li-qawmin yaʿlamūn* | S6:97, S2:230… | « pour des gens qui discernent » | Parallèles *yafqahūn*/*yaʿqilūn* non recomptés |
 | *ʿilm* (nominal, avec objet de fondement) | *bi-ghayri ʿilm* ; *mā laysa laka bihi ʿilm* | « sans fondement discerné » / « ce sur quoi tu n'as pas d'assise » ; ou garder *ʿilm* en translittération avec note | Aucun mot français unique ne convient dans ces constructions |
 | *ʿilm* (nominal, partitif, donné) | S17:85, S19:43, S40:83, S2:247 | garder *ʿilm* en translittération + note | Ces emplois portent sur un contenu/aptitude |

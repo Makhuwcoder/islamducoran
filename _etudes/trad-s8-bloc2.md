@@ -183,7 +183,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.8:27"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَخُونُوا اللَّهَ وَالرَّسُولَ وَتَخُونُوا أَمَانَاتِكُمْ وَأَنْتُمْ تَعْلَمُونَ"
    trl="Yā ayyuhā lladhīna āmanū lā takhūnū llāha wa-r-rasūla wa-takhūnū amānātikum wa-antum taʿlamūn"
-   trad="Ô vous qui avez cru, ne trahissez pas Allaah et le rasūl, et ne trahissez pas vos amānāt, en toute lucidité."
+   trad="Ô vous qui avez cru, ne trahissez pas Allaah et le rasūl, et ne trahissez pas vos amānāt, alors que vous savez."
 %}
 
 <div class="notes-lexicales">
@@ -195,7 +195,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-antum taʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *taʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 </div>

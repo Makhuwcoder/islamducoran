@@ -64,7 +64,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.3:135–136"
    ar="وَٱلَّذِينَ إِذَا فَعَلُوا۟ فَـٰحِشَةً أَوْ ظَلَمُوٓا۟ أَنفُسَهُمْ ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ وَلَمْ يُصِرُّوا۟ عَلَىٰ مَا فَعَلُوا۟ وَهُمْ يَعْلَمُونَ ۝ أُو۟لَـٰٓئِكَ جَزَآؤُهُم مَّغْفِرَةٌ مِّن رَّبِّهِمْ وَجَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا ۚ وَنِعْمَ أَجْرُ ٱلْعَـٰمِلِينَ"
    trl="Wa-lladhīna idhā faʿalū fāḥishatan aw ẓalamū anfusahum dhakaru llāha fa-staghfarū li-dhunūbihim wa-man yaghfiru l-dhunūba illā llāhu wa-lam yuṣirrū ʿalā mā faʿalū wa-hum yaʿlamūn — ulāʾika jazāʾuhum maghfiratun min rabbihim wa-jannātun tajrī min taḥtihā l-anhāru khālidīna fīhā — wa-niʿma ajru l-ʿāmilīn"
-   trad="Et ceux qui, lorsqu'ils commettent une fāḥisha ou se font tort à eux-mêmes, se souviennent d'Allaah et implorent le pardon de leurs fautes — et qui d'autre qu'Allaah pardonne les fautes ? — et qui ne persistent pas en toute lucidité dans ce qu'ils ont fait — ceux-là, leur rétribution est un pardon de leur Rabb, et des jardins sous lesquels coulent les rivières, y demeurant : quelle excellente rétribution pour ceux qui agissent !"
+   trad="Et ceux qui, lorsqu'ils commettent une fāḥisha ou se font tort à eux-mêmes, se souviennent d'Allaah et implorent le pardon de leurs fautes — et qui d'autre qu'Allaah pardonne les fautes ? — et qui ne persistent pas dans ce qu'ils ont fait, alors qu'ils savent — ceux-là, leur rétribution est un pardon de leur Rabb, et des jardins sous lesquels coulent les rivières, y demeurant : quelle excellente rétribution pour ceux qui agissent !"
 %}
 
 <div class="notes-lexicales">
@@ -92,7 +92,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-hum yaʿlamūn</span></dt>
-<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte ; elle est rendue par « en toute lucidité » plutôt que « alors qu'ils/vous savez ». Rendu possible : « en pleine connaissance de cause ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
+<dd>racine *ʿ-l-m* : la clause d'état qualifie l'état de l'agent au moment de l'acte. *yaʿlamūn* est rendu ici par « savoir » ; l'étude ne tranche pas entre « savoir » et « discerner » dans cet emploi. Variante possible : « en toute lucidité ». <a href="/etudes/ilm-jahl-discernement/">Étude complète : ʿilm / jahl, savoir accumulé ou discernement ?</a>.</dd>
 </div>
 </dl>
 <div class="notes-lexicales__synthese">
