@@ -92,7 +92,7 @@ p.barae{font-style:italic;text-align:center;margin-top:2em;color:#6b4e0f}
 .verset__trad{display:block;font-size:1em}
 """)
 subprocess.run(['pandoc', '/tmp/kitab.html', '-f', 'html', '-o', f'{OUT}/kitab.epub', '--toc', '--toc-depth=1', '--split-level=1',
-                '--css=/tmp/kitab.css', '--epub-cover-image=/tmp/logo.jpg', *embed,
+                '--css=/tmp/kitab.css', '--epub-cover-image=/tmp/logo.jpg', '--resource-path=/tmp', *embed,
                 '--metadata', 'title=Le Kitāb — traduction linguistique', '--metadata', 'author=islamducoran.fr',
                 '--metadata', 'lang=fr', '--metadata', 'publisher=islamducoran.fr'], check=True)
 print('EPUB', os.path.getsize(f'{OUT}/kitab.epub'), 'police arabe:', bool(fonts))
