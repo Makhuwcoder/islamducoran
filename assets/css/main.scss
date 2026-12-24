@@ -194,13 +194,24 @@ body::before {
   .site-nav__links {
     display: flex; flex-wrap: wrap;
     justify-content: center; align-content: center;
-    gap: .5rem 1.2rem; flex: 1; min-width: 0;
+    gap: 0 1.2rem; flex: 1; min-width: 0;
+    /* annule les marges générales des listes (qui remontaient le menu) et le descend un peu */
+    margin: 0; padding: .5rem 0 0;
   }
+  .site-nav__links li:not(.site-nav__break) { margin: 0; }
   .site-nav__links li { text-align: center; line-height: 1.25; }
   .site-nav__links a { display: inline-block; padding: .1rem 0; }
   .site-nav__break { flex-basis: 100%; height: 0; margin: 0; padding: 0; }
   .site-nav__links a { font-size: .76rem; letter-spacing: .07em; }
   .site-nav__logo { width: 200px; }
+}
+
+/* Écrans moyens : menu plus compact pour que la première ligne ne se coupe pas en deux */
+@media (min-width: 769px) and (max-width: 1099px) {
+  .site-nav { padding: 0 .8rem; }
+  .site-nav__logo { width: auto; padding: 0 .3rem 0 0; }
+  .site-nav__links { column-gap: .8rem; }
+  .site-nav__links a { font-size: .68rem; letter-spacing: .03em; }
 }
 
 /* ═══════════ HEADER SITE ═══════════ */
