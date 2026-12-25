@@ -2948,6 +2948,14 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .portes__cta strong { font-family:var(--font-titre); font-size:.9rem; letter-spacing:.12em; text-transform:uppercase; }
 .portes__cta span { font-size:1rem; opacity:.92; }
 .portes__cta b { font-size:1.4rem; }
+.portes__cta--cvh { flex-wrap:nowrap; gap:1.4rem; padding:.8rem 1.6rem; background:#133C43; color:#F8F5EE; border:2px solid #B78952; box-shadow:0 2px 0 #0b262b; }
+.portes__cta--cvh:hover { background:#1b4f58; color:#F8F5EE; }
+.portes__cta--cvh img { width:128px; height:auto; flex:none; }
+.portes__cta--cvh .cvh-txt { display:flex; flex-direction:column; gap:.25rem; text-align:left; opacity:1; }
+.portes__cta--cvh em { font-style:normal; font-family:var(--font-titre); font-size:1.25rem; letter-spacing:.14em; text-transform:uppercase; color:#d9aa6e; }
+.portes__cta--cvh em small { font-size:.65em; color:#F8F5EE; }
+.portes__cta--cvh b { flex:none; color:#d9aa6e; }
+@media (max-width:600px) { .portes__cta--cvh { gap:.7rem; padding:.7rem .8rem; } .portes__cta--cvh img { width:76px; } .portes__cta--cvh em { font-size:.95rem; letter-spacing:.08em; } .portes__cta--cvh strong { font-size:.72rem; letter-spacing:.06em; } .portes__cta--cvh b { display:none; } }
 .porte--accent { background:var(--bg3); border-top-width:4px; border-color:var(--or2); }
 
 .mt-tabs { display:flex; gap:.4rem; flex-wrap:wrap; margin:0 auto 1.2rem; max-width:1050px; padding:0 .9rem; border-bottom:1px solid var(--bg5); }
