@@ -27,30 +27,9 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
   <p class="portes__atelier"><a class="portes__cta" href="/atelier/"><strong>Composer ma propre étude</strong><span>selon mon âge, mon niveau et la profondeur voulue</span><b aria-hidden="true">→</b></a></p>
 </div></section>
 
-<!-- ═══════════════ HERO ═══════════════ -->
-<section class="hero" id="accueil"><div class="accueil-wrap">
-  <!-- Logo centré au-dessus du verset hero -->
-  <div style="text-align:center; margin-bottom:2.5rem;">
-    <img src="/assets/img/logo.png" alt="islamducoran.fr" style="max-width:320px; width:80%; height:auto; display:inline-block;">
-  </div>
-
-  <!-- Plainte du Nabi -->
-  <div class="complaint">
-    <div class="complaint-ref">Sourate Al-Furqān · 25:30</div>
-    <div class="arabic-verse">وَقَالَ الرَّسُولُ يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا</div>
-    <div class="transliteration">Wa-qāla r-rasūlu yā rabbi inna qawmī ttakhadhū hādhā l-qurʾāna mahjūrā</div>
-    <div class="translation">Et le Messager dira :<br>« Mon Seigneur, en vérité mon peuple a pris ce Coran comme quelque chose de délaissé. »</div>
-    <p style="margin-top:0.8rem; font-size:0.88rem; color:var(--or); font-family:'Cinzel',serif; font-size:0.7rem; letter-spacing:0.08em;">Le Messager comme témoin à charge de son propre peuple.</p>
-  
-  {% include audio.html
-     ref="Sourate Al-Furqān · 25:30"
-     src="https://everyayah.com/data/Husary_128kbps/025030.mp3"
-     lecteur="Maḥmūd Khalīl al-Ḥuṣarī"
-     note="Récitation fournie par everyayah.com"
-  %}
-  </div>
-
-  <div class="intro-text">Muslim — uniquement et seulement · Source normative unique : le Coran · Autorité unique : Allaah</div>
+<!-- ═══════════════ DEVISE ═══════════════ -->
+<section class="devise" id="accueil" aria-label="Devise du site"><div class="accueil-wrap">
+  <p class="devise__texte"><span>Muslim — uniquement et seulement</span><span>Source normative unique : le Coran</span><span>Autorité unique : Allaah</span></p>
 </div></section>
 
 <!-- ═══════════════ 9 ATTRIBUTS ═══════════════ -->

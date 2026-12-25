@@ -2937,6 +2937,11 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
   body.print-analyseur .an-lire { display:none; }
   body.print-analyseur .an-cpt, body.print-analyseur .an-fiche, body.print-analyseur .an-badge, body.print-analyseur .an-seg { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 }
+/* Devise de l'accueil, sous « Composer ma propre étude » */
+.devise { padding: 1.4rem 1.6rem 1.8rem; background: var(--bg); }
+.devise__texte { max-width: 1180px; margin: 0 auto; padding: 1rem 1.2rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem 0; border-top: 1px solid var(--or3); border-bottom: 1px solid var(--or3); font-family: var(--font-titre); font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; line-height: 1.6; color: var(--or-text); text-align: center; }
+.devise__texte span + span::before { content: "·"; padding: 0 .9rem; }
+@media (max-width: 900px) { .devise__texte { flex-direction: column; } .devise__texte span + span::before { content: none; } }
 .portes__atelier { margin:1.4rem auto 0; max-width:1180px; }
 .portes__cta { display:flex; align-items:center; justify-content:center; gap:1rem; flex-wrap:wrap; padding:1rem 1.6rem; background:var(--or); color:#fff; text-decoration:none; border-radius:3px; box-shadow:0 2px 0 var(--or-text); transition:background .15s, transform .15s; }
 .portes__cta:hover { background:var(--or-text); transform:translateY(-2px); }

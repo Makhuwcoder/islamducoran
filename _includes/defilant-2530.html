@@ -1,4 +1,4 @@
-{% comment %} Accueil : S.25:30, arabe fixe, traduction française en défilement continu. Arabe repris de _data/verses/s25.yml ; traduction retenue : celle du bloc 25:30 de l'accueil. {% endcomment %}
+{% comment %} Accueil : S.25:30, arabe fixe, traduction française en défilement continu. Arabe repris de _data/verses/s25.yml ; avec la mention et la récitation. Seule présentation de 25:30 sur l'accueil. {% endcomment %}
 {% assign v = site.data.verses.s25 | where: "ref", "S.25:30" | first %}
 {% assign trad = "Et le Messager dira : « Mon Seigneur, en vérité mon peuple a pris ce Coran comme quelque chose de délaissé. »" %}
 <div class="defil" id="defil-2530">
@@ -10,8 +10,17 @@
     <span class="defil__ar" lang="ar" dir="rtl" aria-hidden="true">{{ v.ar }}</span>
     <span class="defil__piste" aria-hidden="true"><span class="defil__train"><span>{{ trad }}</span></span></span>
   </a>
+  <p class="defil__mention">Le Messager comme témoin à charge de son propre peuple.</p>
+  <div class="defil__audio">
+    <audio controls preload="none" aria-label="Récitation de S.25:30 par Maḥmūd Khalīl al-Ḥuṣarī" src="https://everyayah.com/data/Husary_128kbps/025030.mp3">Votre navigateur ne supporte pas la lecture audio.</audio>
+    <p class="defil__note">Récitation : Maḥmūd Khalīl al-Ḥuṣarī · everyayah.com</p>
+  </div>
 </div>
 <style>
+.defil__mention { margin: .6rem 0 0; padding: 0 1rem; font-family: var(--font-titre); font-size: .76rem; letter-spacing: .08em; line-height: 1.7; color: var(--or-text); text-align: center; }
+.defil__audio { max-width: 520px; margin: .7rem auto 0; padding: 0 1rem; }
+.defil__audio audio { display: block; width: 100%; height: 38px; }
+.defil__note { margin: .35rem 0 0; font-size: .75rem; line-height: 1.5; color: var(--texte3); text-align: center; }
 .defil { max-width: 960px; margin: .9rem auto 1.1rem; background: var(--bg4); border: 1px solid var(--bg5); border-top: 2px solid var(--or3); border-radius: 2px; padding: .7rem 0 .8rem; overflow: hidden; }
 .defil__tete { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: 0 1rem; }
 .defil__ref { font-family: var(--font-titre); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--or-text); text-decoration: none; }
