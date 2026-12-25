@@ -72,6 +72,8 @@ nav_items:
     url: "/traduction/"
   - title: "Recherche"
     url: "/recherche/"
+  - title: "Coran vs Hadith"
+    url: "https://coranvshadith.islamducoran.fr/"
   - title: "Laboratoire"
     url: "/laboratoire/"
   - title: "Atelier"

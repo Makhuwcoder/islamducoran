@@ -14,7 +14,7 @@
       <div class="sidebar-group__title">{{ group.group }}</div>
       {% for item in group.items %}
       <a class="sidebar-link{% if page.url == item.url %} active{% endif %}"
-         href="{{ item.url | relative_url }}">
+         href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">
         {% if item.ar %}<span class="sidebar-ar" dir="rtl">{{ item.ar }}</span>{% endif %}
         <span class="sidebar-label">{{ item.title }}</span>
       </a>

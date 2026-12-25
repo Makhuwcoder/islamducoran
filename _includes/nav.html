@@ -9,7 +9,7 @@
   <ul class="site-nav__links" id="nav-links" role="list">
     {% for item in site.nav_items %}
     <li>
-      <a href="{{ item.url | relative_url }}"
+      <a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}"
          {% if page.url == item.url or page.url contains item.url and item.url != '/' %}
          class="active" aria-current="page"
          {% endif %}>
