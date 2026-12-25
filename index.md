@@ -25,6 +25,7 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
     <a class="porte" href="/debats/"><span class="attr-arabic">حِوَار</span><strong>Débattre</strong><em>Argumenter et confronter</em></a>
   </div>
   <p class="portes__atelier"><a class="portes__cta" href="/atelier/"><strong>Composer ma propre étude</strong><span>selon mon âge, mon niveau et la profondeur voulue</span><b aria-hidden="true">→</b></a></p>
+  <p class="portes__atelier"><a class="portes__cta" href="https://coranvshadith.islamducoran.fr/"><strong>Coran vs Hadith</strong><span>un ḥadīth face à l’ensemble du Coran</span><b aria-hidden="true">→</b></a></p>
 </div></section>
 
 <!-- ═══════════════ DEVISE ═══════════════ -->
