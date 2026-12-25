@@ -9,6 +9,7 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
 <section class="portes" id="portes"><div class="accueil-wrap">
   <div class="portes__ar attr-arabic">الْقُرْآنُ بِالْقُرْآنِ</div>
   <h1 class="portes__titre">Le Coran lu par lui-même</h1>
+  {% include defilant-2530.html %}
   <p class="portes__sous">Explorez le texte. Examinez les preuves. Construisez votre compréhension.</p>
   <form class="portes__form search-box" action="/recherche/" method="get" role="search">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>

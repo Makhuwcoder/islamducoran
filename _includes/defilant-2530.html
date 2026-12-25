@@ -1,0 +1,56 @@
+{% comment %} Accueil : S.25:30, arabe fixe, traduction française en défilement continu. Texte repris de _data/verses/s25.yml. {% endcomment %}
+{% assign v = site.data.verses.s25 | where: "ref", "S.25:30" | first %}
+<div class="defil" id="defil-2530">
+  <div class="defil__tete">
+    <a class="defil__ref" href="/sourate/25/#ayah-s-25-30">Sourate Al-Furqān · 25:30 →</a>
+    <button type="button" class="defil__btn" aria-pressed="false" hidden>❚❚ Pause</button>
+  </div>
+  <a class="defil__lien" href="/sourate/25/#ayah-s-25-30" aria-label="S.25:30 : {{ v.trad | escape }}">
+    <span class="defil__ar" lang="ar" dir="rtl" aria-hidden="true">{{ v.ar }}</span>
+    <span class="defil__piste" aria-hidden="true"><span class="defil__train"><span>{{ v.trad }}</span></span></span>
+  </a>
+</div>
+<style>
+.defil { max-width: 960px; margin: .9rem auto 1.1rem; background: var(--bg4); border: 1px solid var(--bg5); border-top: 2px solid var(--or3); border-radius: 2px; padding: .7rem 0 .8rem; overflow: hidden; }
+.defil__tete { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: 0 1rem; }
+.defil__ref { font-family: var(--font-titre); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--or-text); text-decoration: none; }
+.defil__ref:hover { text-decoration: underline; }
+.defil__btn { margin-left: auto; font-family: var(--font-titre); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--or-text); background: transparent; border: 1px solid var(--or3); border-radius: 3px; padding: .35rem .7rem; cursor: pointer; white-space: nowrap; }
+.defil__btn:hover { background: var(--bg3); }
+.defil__lien { display: block; text-decoration: none; color: var(--texte); }
+.defil__lien:focus-visible { outline: 2px solid var(--or2); outline-offset: -2px; }
+.defil__ar { display: block; font-family: var(--font-arabe); font-size: 1.9rem; line-height: 2; color: var(--arabe-c); text-align: center; padding: 0 1rem; }
+.defil__piste { display: block; direction: ltr; text-align: center; padding: 0 1rem; font-family: var(--font-corps); font-style: italic; font-size: 1.2rem; line-height: 1.6; color: var(--texte2); }
+.defil__train { display: block; }
+.defil--anime .defil__piste { padding: 0; white-space: nowrap; text-align: left; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.defil--anime .defil__train { display: inline-flex; width: max-content; animation: defil linear infinite; }
+.defil--anime .defil__train > span::after { content: "✦"; color: var(--or3); font-style: normal; font-size: .6em; padding: 0 2em; vertical-align: middle; }
+.defil--anime .defil__lien:hover .defil__train, .defil--anime .defil__lien:focus-visible .defil__train, .defil--anime.defil--pause .defil__train { animation-play-state: paused; }
+@keyframes defil { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (max-width: 600px) { .defil__ar { font-size: 1.5rem; } .defil__piste { font-size: 1.05rem; } .defil__ref { font-size: .6rem; letter-spacing: .08em; } }
+</style>
+<script>
+(function () {
+  var bloc = document.getElementById('defil-2530'), train = bloc.querySelector('.defil__train'), btn = bloc.querySelector('.defil__btn');
+  var calme = window.matchMedia('(prefers-reduced-motion: reduce)'), largeur = window.innerWidth;
+  function regler() {
+    while (train.children.length > 1) train.removeChild(train.lastChild);
+    bloc.classList.toggle('defil--anime', !calme.matches);
+    btn.hidden = calme.matches;
+    if (calme.matches) return;
+    var un = train.firstElementChild, w = un.getBoundingClientRect().width;
+    var n = Math.max(1, Math.ceil(train.parentElement.clientWidth / w));
+    for (var i = 1; i < 2 * n; i++) train.appendChild(un.cloneNode(true));
+    train.style.animationDuration = (n * w / 55) + 's';
+  }
+  btn.addEventListener('click', function () {
+    var arret = bloc.classList.toggle('defil--pause');
+    btn.setAttribute('aria-pressed', arret);
+    btn.textContent = arret ? '▶ Reprendre' : '❚❚ Pause';
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth !== largeur) { largeur = window.innerWidth; regler(); } });
+  if (calme.addEventListener) calme.addEventListener('change', regler);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(regler);
+  regler();
+})();
+</script>
