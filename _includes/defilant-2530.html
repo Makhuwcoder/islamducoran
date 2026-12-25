@@ -1,13 +1,14 @@
-{% comment %} Accueil : S.25:30, arabe fixe, traduction française en défilement continu. Texte repris de _data/verses/s25.yml. {% endcomment %}
+{% comment %} Accueil : S.25:30, arabe fixe, traduction française en défilement continu. Arabe repris de _data/verses/s25.yml ; traduction retenue : celle du bloc 25:30 de l'accueil. {% endcomment %}
 {% assign v = site.data.verses.s25 | where: "ref", "S.25:30" | first %}
+{% assign trad = "Et le Messager dira : « Mon Seigneur, en vérité mon peuple a pris ce Coran comme quelque chose de délaissé. »" %}
 <div class="defil" id="defil-2530">
   <div class="defil__tete">
     <a class="defil__ref" href="/sourate/25/#ayah-s-25-30">Sourate Al-Furqān · 25:30 →</a>
     <button type="button" class="defil__btn" aria-pressed="false" hidden>❚❚ Pause</button>
   </div>
-  <a class="defil__lien" href="/sourate/25/#ayah-s-25-30" aria-label="S.25:30 : {{ v.trad | escape }}">
+  <a class="defil__lien" href="/sourate/25/#ayah-s-25-30" aria-label="S.25:30 : {{ trad | escape }}">
     <span class="defil__ar" lang="ar" dir="rtl" aria-hidden="true">{{ v.ar }}</span>
-    <span class="defil__piste" aria-hidden="true"><span class="defil__train"><span>{{ v.trad }}</span></span></span>
+    <span class="defil__piste" aria-hidden="true"><span class="defil__train"><span>{{ trad }}</span></span></span>
   </a>
 </div>
 <style>
