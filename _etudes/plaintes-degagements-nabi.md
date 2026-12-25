@@ -16,7 +16,7 @@ description: "Étude exhaustive des plaintes, dégagements de responsabilité et
    ref="Sourate 25:30"
    ar="وَقَالَ الرَّسُولُ يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا"
    trl="Wa-qāla r-rasūlu yā rabbi inna qawmī ttakhadhū hādhā l-qurʾāna mahjūrā"
-   trad="Et le rasūl a dit : « Ô mon Rabb, mon peuple a pris ce Qurʾān en délaissement (mahjūrā). »"
+   trad="Et le Messager dira : « Mon Seigneur, en vérité mon peuple a pris ce Coran comme quelque chose de délaissé. »"
 %}
 
 
@@ -671,7 +671,7 @@ Le texte reconnaît la peine du rasūl (*bākhiʿun nafsaka*, S18:6 ; « que ton
    ref="Sourate 25:30"
    ar="وَقَالَ الرَّسُولُ يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا"
    trl="Wa-qāla r-rasūlu yā rabbi inna qawmī ttakhadhū hādhā l-qurʾāna mahjūrā"
-   trad="Et le rasūl a dit : « Ô mon Rabb, mon peuple a pris ce Qurʾān en délaissement (mahjūrā). »"
+   trad="Et le Messager dira : « Mon Seigneur, en vérité mon peuple a pris ce Coran comme quelque chose de délaissé. »"
 %}
 
 

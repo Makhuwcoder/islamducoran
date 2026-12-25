@@ -29,7 +29,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.25:27 | Le ẓālim se mord les mains — « Que n'ai-je pris un chemin avec le rasūl ! » |
 | S.25:28 | « Que n'ai-je pas pris un tel pour khalīl ! » |
 | S.25:29 | « Il m'a égaré du Dhikr » — le shayṭān, khadhūl envers l'être humain |
-| S.25:30 | La plainte du rasūl — « mon peuple a pris ce Qurʾān en délaissement » |
+| S.25:30 | La plainte du rasūl — « mon peuple a pris ce Coran comme quelque chose de délaissé » |
 | S.25:31 | Un ennemi pour chaque nabī, parmi les mujrimūn — ton Rabb suffit comme guide et secours |
 | S.25:32 | « Pourquoi pas en une seule fois ? » — affermir le cœur, réciter avec mesure |
 | S.25:33 | Nulle comparaison sans une réponse plus juste et mieux expliquée |
@@ -277,13 +277,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.25:30 · La plainte du rasūl — « mon peuple a pris ce Qurʾān en délaissement »
+### S.25:30 · La plainte du rasūl — « mon peuple a pris ce Coran comme quelque chose de délaissé »
 
 {% include verset.html
    ref="S.25:30"
    ar="وَقَالَ الرَّسُولُ يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا"
    trl="Wa-qāla r-rasūlu yā rabbi inna qawmī ttakhadhū hādhā l-qurʾāna mahjūrā"
-   trad="Et le rasūl a dit : « Ô mon Rabb, mon peuple a pris ce Qurʾān en délaissement (mahjūrā). »"
+   trad="Et le Messager dira : « Mon Seigneur, en vérité mon peuple a pris ce Coran comme quelque chose de délaissé. »"
 %}
 
 <div class="notes-lexicales">
