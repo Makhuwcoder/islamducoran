@@ -341,7 +341,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:87"
    ar="اللَّهُ لَا إِلَـٰهَ إِلَّا هُوَ ۚ لَيَجْمَعَنَّكُمْ إِلَىٰ يَوْمِ الْقِيَامَةِ لَا رَيْبَ فِيهِ ۗ وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا"
    trl="Allāhu lā ilāha illā huwa — la-yajmaʿannakum ilā yawmi l-qiyāmati lā rayba fīh — wa-man aṣdaqu mina llāhi ḥadīthā"
-   trad="Allaah — nulle *[ilāh](/etudes/trad-s2-bloc5/#ilah)* si ce n'est Lui — Il vous rassemblera certes vers le Jour de la Résurrection, sans doute possible en cela. Et qui est plus véridique qu'Allaah en parole ?"
+   trad="Allaah — nulle *[ilāh](/etudes/trad-s2-bloc5/#ilah)* si ce n'est Lui — Il vous rassemblera certes vers le Jour de la Résurrection, sans doute possible en cela. Et qui est plus véridique qu'Allaah en récit (*ḥadīth*) ?"
 %}
 
 ---

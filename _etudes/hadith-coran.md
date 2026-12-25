@@ -137,7 +137,7 @@ En dehors des usages précédents, le Coran emploie *ḥadīth* pour désigner d
   ref="Sourate 4 · Al-Nisāʾ · v. 87"
   ar="وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا"
   trl="*Wa-man aṣdaqu mina llāhi **ḥadīthan***"
-  trad="**Et qui est plus véridique qu'Allaah en *ḥadīth* ?**"
+  trad="**Et qui est plus véridique qu'Allaah en récit (*ḥadīth*) ?**"
 %}
 
 {% include callout.html type="dit" label="Dit — S.4:87" content="La réponse attendue : personne. Le *ḥadīth* d'Allaah — le Coran — est le *ḥadīth* le plus véridique." %}
