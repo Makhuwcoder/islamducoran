@@ -214,6 +214,35 @@ body::before {
   .site-nav__links a { font-size: .68rem; letter-spacing: .03em; }
 }
 
+/* Ordinateur (colonne latérale visible) : la barre suit la grille de la page.
+   Logo centré sur la colonne latérale, menu centré sur la zone de contenu,
+   seconde ligne plus légère, séparée par un filet doré. */
+@media (min-width: 961px) {
+  :root { --nav-h: 86px; }
+  .site-nav { padding: 0; }
+  .site-nav__logo {
+    width: 200px; align-self: stretch; justify-content: center;
+    padding: 0; border-right: 2px solid var(--bg5);
+  }
+  .site-nav__logo-img { height: 74px; }
+  /* la marge de gauche égale la place prise par la loupe : le menu est centré sur le contenu */
+  .with-sidebar .site-nav__links { padding: 0 0 0 56px; column-gap: 1.5rem; }
+  .site-nav__links a { font-size: .74rem; letter-spacing: .08em; }
+  .site-nav__break {
+    height: 1px; margin: .4rem 0 .35rem;
+    background: linear-gradient(90deg, transparent, rgba(138,104,16,.55), transparent) center / 340px 1px no-repeat;
+  }
+  .site-nav__break ~ li a { font-size: .66rem; font-weight: 600; letter-spacing: .12em; color: #5a4310; }
+  .site-nav__break ~ li a:hover, .site-nav__break ~ li a.active { color: #8a5c00; }
+  .site-nav__search-btn { width: 56px; margin: 0; padding: 0; display: flex; justify-content: center; }
+}
+
+@media (min-width: 961px) and (max-width: 1059px) {
+  .with-sidebar .site-nav__links { column-gap: .9rem; }
+  .site-nav__links a { font-size: .7rem; letter-spacing: .04em; }
+  .site-nav__break ~ li a { letter-spacing: .08em; }
+}
+
 /* ═══════════ HEADER SITE ═══════════ */
 .site-header {
   text-align: center;
