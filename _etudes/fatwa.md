@@ -57,10 +57,11 @@ La question décisive que pose le texte coranique est alors : **Qui est habilit�
 |---|---|---|---|
 | *yastaftūnaka* | يَسْتَفْتُونَكَ | ils te consultent / ils t'interrogent | S.4:127, S.4:176 |
 | *yuftīkum* | يُفْتِيكُمُ | Il vous répond / Il vous éclaire | S.4:127, S.4:176 |
-| *aftūnī · aftinī* | أَفْتُونِي · أَفْتِنِي | éclairez-moi / clarifiez pour moi | S.12:43, S.12:46 |
-| *ufti* | أُفْتِ | je clarifie / la chose est tranchée | S.12:41 |
-| *tustafti* | تَسْتَفْتِ | tu consultes / tu interroges | S.18:22 |
-| *fastaftihim* | فَاسْتَفْتِهِمْ | interroge-les (rhétorique) | S.37:11 |
+| *aftūnī* | أَفْتُونِي | éclairez-moi / donnez-moi votre avis | S.12:43, S.27:32 |
+| *aftinā* | أَفْتِنَا | éclaire-nous | S.12:46 |
+| *tastaftiyān* | تَسْتَفْتِيَانِ | vous demandez clarification (à deux) | S.12:41 |
+| *tastafti* | تَسْتَفْتِ | tu consultes / tu interroges | S.18:22 |
+| *fastaftihim* | فَاسْتَفْتِهِمْ | interroge-les (rhétorique) | S.37:11, S.37:149 |
 
 ---
 
@@ -167,13 +168,23 @@ La sourate Yūsuf (S.12) contient trois occurrences du radical ف-ت-و. Ces usa
 
 {% include verset.html ref="Sourate 12 · Yūsuf · v. 41" ar="قُضِيَ الْأَمْرُ الَّذِي فِيهِ تَسْتَفْتِيَانِ" trl="*Quḍiya l-amru lladhī fīhi **tastaftiyān***" trad="La chose sur laquelle vous demandiez **clarification** est tranchée." %}
 
-{% include callout.html type="inf" label="Ce que ces versets révèlent — par contraste" content="Dans le récit de Yūsuf, le radical ف-ت-و est employé dans un contexte d'interprétation de signes. Yūsuf répond — non pas au titre d'une autorité législative personnelle, mais parce qu'Allāh lui a accordé la connaissance (*ʿallamtanī min taʾwīli l-aḥādīth* — S.12:101). Dans les deux cas — S.4 et S.12 — la source ultime est Allāh. Le nabī Muḥammad et le nabī Yūsuf ne sont que des vecteurs de ce qu'Allāh leur a accordé, jamais des auteurs autonomes de clarification." %}
+{% include callout.html type="inf" label="Ce que ces versets révèlent — par contraste" content="Dans le récit de Yūsuf, le radical ف-ت-و est employé dans un contexte d'interprétation de signes. Yūsuf répond — non pas au titre d'une autorité législative personnelle, mais parce qu'Allāh lui a accordé la connaissance (*ʿallamtanī min taʾwīli l-aḥādīth* — S.12:101). Dans les deux cas — S.4 et S.12 — la source ultime est Allāh. Le nabī Muḥammad et le nabī Yūsuf ne sont que des vecteurs de ce qu'Allāh leur a accordé, jamais des auteurs autonomes de clarification.
+
+La réponse de Yūsuf est en elle-même un signe (*muʿjiza*) et vient clairement d'Allaah. Il est le seul humain dont le Livre dit qu'Allaah lui a enseigné le *taʾwīl al-aḥādīth* (S.12:6, 12:21, 12:101) : on est clairement dans ce qu'Allaah a fait savoir (*mimmā ʿallamanī rabbī* — S.12:37)." %}
+
+### S.27:32 — Une consultation politique
+
+{% include verset.html ref="Sourate 27 · An-Naml · v. 32" ar="قَالَتْ يَا أَيُّهَا الْمَلَأُ أَفْتُونِي فِي أَمْرِي مَا كُنْتُ قَاطِعَةً أَمْرًا حَتَّىٰ تَشْهَدُونِ" trl="*Qālat yā ayyuhā l-malaʾu **aftūnī** fī amrī mā kuntu qāṭiʿatan amran ḥattā tashhadūn*" trad="Elle dit : « Ô vous, l'assemblée ! **Donnez-moi votre avis** (*aftūnī*) dans mon affaire (*fī amrī*) — je ne suis pas de celles qui tranchent une affaire (*qāṭiʿatan amran*) sans que vous n'en soyez témoins (*ḥattā tashhadūn*). »" %}
+
+{% include callout.html type="inf" label="Une concertation humaine n'est pas du dīn" content="Les concertations humaines restent des concertations humaines et ne sont pas du *dīn*. Faire passer ces consultations humaines pour du *dīn* revient exactement à attribuer à Allaah ce sur quoi nous n'avons aucune connaissance (S.7:33)." %}
 
 ---
 
-## Section IX · S.37:11 — Usage rhétorique
+## Section IX · S.37:11 et 37:149 — Usage rhétorique
 
 {% include verset.html ref="Sourate 37 · Aṣ-Ṣāffāt · v. 11" ar="فَاسْتَفْتِهِمْ أَهُمْ أَشَدُّ خَلْقًا أَم مَّنْ خَلَقْنَا ۚ إِنَّا خَلَقْنَاهُم مِّن طِينٍ لَّازِبٍ" trl="***Fastaftihim** a-hum ashaddu khalqan am man khalaqnā — innā khalaqnāhum min ṭīnin lāzib*" trad="**Interroge-les** (*fastaftihim*) : sont-ils plus difficiles à créer, ou bien ceux que Nous avons créés ? Nous les avons créés d'une argile collante." %}
+
+{% include verset.html ref="Sourate 37 · Aṣ-Ṣāffāt · v. 149" ar="فَاسْتَفْتِهِمْ أَلِرَبِّكَ الْبَنَاتُ وَلَهُمُ الْبَنُونَ" trl="***Fa-staftihim** a-li-rabbika l-banātu wa-lahumu l-banūn*" trad="**Demande-leur donc un avis tranché** (*fa-staftihim*) : pour ton Rabb, les filles (*al-banāt*) — et pour eux, les fils (*al-banūn*) ?" %}
 
 L'impératif *fastaftihim* est ici un dispositif rhétorique : il ne s'agit pas de solliciter une *fatwā* juridique, mais de confronter les interlocuteurs à une évidence qu'ils ne peuvent nier. Cet usage confirme simplement que le radical couvre le champ sémantique large de « demander une clarification, interroger, consulter ».
 
@@ -211,7 +222,7 @@ Quand le juge tranche par *ijtihād* et dit vrai : deux récompenses. Quand il t
 2. Dans les deux occurrences normatives (S.4:127 · S.4:176), la structure est identique : question → *qul Allāhu yuftīkum*. Le sujet de *yuftī* est Allāh. Le nabi est ordonné de transmettre (*qul*), non d'émettre.
 3. En S.18:22, le nabi est interdit de consulter les humains (*lā tastafti… aḥadan*).
 4. En S.18:26, la raison est donnée : Allāh n'associe personne à Son *ḥukm* (*lā yushriku fī ḥukmihi aḥadan*). Le mot *aḥadan* tient les deux versets ensemble.
-5. S.12 (Yūsuf) et S.37:11 montrent des usages narratifs et rhétoriques — dans des registres distincts de la législation normative.
+5. S.12 (Yūsuf), S.27:32 et S.37:11 / 37:149 montrent des usages narratifs et rhétoriques — dans des registres distincts de la législation normative.
 6. S.16:116 et S.6:144 nomment la conséquence de prononcer *ḥalāl/ḥarām* sans fondement textuel : *iftirāʾ ʿalā llāh* — mensonge forgé sur Allāh.
 " %}
 
