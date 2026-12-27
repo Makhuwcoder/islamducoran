@@ -211,7 +211,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.5:38"
    ar="وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِنَ اللَّهِ ۗ وَاللَّهُ عَزِيزٌ حَكِيمٌ"
    trl="Wa-s-sāriqu wa-s-sāriqatu fa-qṭaʿū aydiyahumā jazāʾan bimā kasabā nakālan mina llāh — wa-llāhu ʿazīzun ḥakīm"
-   trad="Le voleur (*as-sāriq*) et la voleuse (*as-sāriqa*) : coupez-leur la main (*fa-qṭaʿū aydiyahumā*), en rétribution (*[jazāʾan](#jaza)*) de ce qu'ils ont acquis, en sanction dissuasive (*nakālan*) venant d'Allaah. Allaah est *ʿazīz*, *ḥakīm*."
+   trad="Le voleur (*as-sāriq*) et la voleuse (*as-sāriqa*) : [*fa-qṭaʿū aydiyahumā*](/etudes/trad-s5-bloc4/#qata-yad), en rétribution (*[jazāʾan](#jaza)*) de ce qu'ils ont acquis, en sanction dissuasive (*nakālan*) venant d'Allaah. Allaah est *ʿazīz*, *ḥakīm*."
 %}
 
 {:.callout .callout--pivot}
@@ -224,9 +224,13 @@ methode: "Dit / Non-dit / Inférence"
 <dt><span class="lex-trl">as-sāriq, as-sāriqa</span></dt>
 <dd>racine *s-r-q* : Ibn Fāris — s'emparer de ce qui appartient à autrui, en dissimulant l'acte. Le texte nomme la forme masculine et la forme féminine, sans distinction de traitement entre les deux dans la sentence énoncée.</dd>
 </div>
-<div class="lex-entree">
-<dt><span class="lex-trl">fa-qṭaʿū</span></dt>
-<dd>racine *q-ṭ-ʿ* (couper, sectionner) — voir la note déjà posée en S5:33 (ce Bloc) et le précédent de S2:27 (« rompre un lien »), déjà rencontrés.</dd>
+<div class="lex-entree" id="qata-yad">
+<dt><span class="lex-trl">fa-qṭaʿū aydiyahumā</span></dt>
+<dd>Racines <em>q-ṭ-ʿ</em> (séparer ce qui était joint) et <em>y-d-y</em> (la main ; au figuré, le pouvoir d'agir). <em>Aydī</em> est un pluriel : « les mains d'eux deux ». Trois traductions possibles, qui ne sont pas à égalité :<br>
+<strong>1.</strong> « Coupez-leur les mains » : la mieux soutenue par la langue.<br>
+<strong>2.</strong> « Entaillez-leur les mains » : possible (voir S12:31), moins probable.<br>
+<strong>3.</strong> « Retirez-leur les moyens de recommencer » : hypothèse ouverte, non démontrée.<br>
+→ <a href="/etudes/sanction-voleur-s5-38/">Lire l'étude complète</a></dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nakālan mina llāh</span></dt>

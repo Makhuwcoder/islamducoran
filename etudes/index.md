@@ -187,7 +187,8 @@ permalink: /etudes/
     constructions: [
       {slug:'basmalah-intratextuelle',title:"La Basmalah à la lumière du Coran"},
       {slug:'peines-legales-interdits',title:"Peines légales et interdits : qui est engagé ?"},
-      {slug:'clarification-aarab',title:"Clarification du mot « aʿrāb » : Arabes, bédouins et bādūn"}
+      {slug:'clarification-aarab',title:"Clarification du mot « aʿrāb » : Arabes, bédouins et bādūn"},
+      {slug:'sanction-voleur-s5-38',title:"La sanction du voleur (S5:38) : trois traductions possibles"}
     ]
   };
 

@@ -99,7 +99,7 @@ Voici ce que le texte demande à des humains d'exercer, avec, à chaque fois, qu
    ref="S.5:38"
    ar="وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِنَ اللَّهِ ۗ وَاللَّهُ عَزِيزٌ حَكِيمٌ"
    trl="Wa-s-sāriqu wa-s-sāriqatu fa-qṭaʿū aydiyahumā jazāʾan bimā kasabā nakālan mina llāh — wa-llāhu ʿazīzun ḥakīm"
-   trad="Le voleur (*as-sāriq*) et la voleuse (*as-sāriqa*) : coupez-leur la main (*fa-qṭaʿū aydiyahumā*), en rétribution (*jazāʾan*) de ce qu'ils ont acquis, en sanction dissuasive (*nakālan*) venant d'Allaah. Allaah est *ʿazīz*, *ḥakīm*."
+   trad="Le voleur (*as-sāriq*) et la voleuse (*as-sāriqa*) : [*fa-qṭaʿū aydiyahumā*](/etudes/trad-s5-bloc4/#qata-yad), en rétribution (*jazāʾan*) de ce qu'ils ont acquis, en sanction dissuasive (*nakālan*) venant d'Allaah. Allaah est *ʿazīz*, *ḥakīm*."
 %}
 
 {% include verset.html
