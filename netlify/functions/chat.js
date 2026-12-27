@@ -1,4 +1,4 @@
-const ALLOWED = ["https://islamducoran.fr", "https://www.islamducoran.fr"];
+const ALLOWED = ["https://islamducoran.fr", "https://www.islamducoran.fr", "https://coranvsfatwa.islamducoran.fr"];
 const MODELS = [process.env.CLAUDE_MODEL || "claude-sonnet-5-5", "claude-sonnet-4-6"];
 const MAX_SYSTEM = 40000;   // caractères
 const MAX_MESSAGES = 10;
