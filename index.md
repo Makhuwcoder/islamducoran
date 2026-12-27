@@ -20,11 +20,10 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
     <a class="porte" href="/traduction/"><span class="attr-arabic">اِقْرَأْ</span><strong>Explorer</strong><em>Traduction, lecture et audio</em></a>
     <a class="porte" href="/laboratoire/"><span class="attr-arabic">جَذْر</span><strong>Laboratoire</strong><em>Racines et occurrences</em></a>
     <a class="porte" href="/etudes/"><span class="attr-arabic">دِرَاسَة</span><strong>Études</strong><em>Investigations documentées</em></a>
-    <a class="porte porte--accent" href="/atelier/"><span class="attr-arabic">وَرْشَة</span><strong>Atelier d'étude</strong><em>Composer une étude à votre mesure</em></a>
+    <a class="porte porte--accent" href="/atelier/"><span class="attr-arabic">وَرْشَة</span><strong>Atelier d'étude</strong><em>Composer ma propre étude</em></a>
     <a class="porte" href="/questions/"><span class="attr-arabic">سُؤَال</span><strong>Questions</strong><em>Poser une question, consulter les réponses</em></a>
     <a class="porte" href="/debats/"><span class="attr-arabic">حِوَار</span><strong>Débattre</strong><em>Argumenter et confronter</em></a>
   </div>
-  <p class="portes__atelier"><a class="portes__cta" href="/atelier/"><strong>Composer ma propre étude</strong><span>selon mon âge, mon niveau et la profondeur voulue</span><b aria-hidden="true">→</b></a></p>
   <p class="portes__atelier"><a class="portes__cta portes__cta--cvh" href="https://coranvshadith.islamducoran.fr/"><img src="/assets/img/logo-coranvshadith.png" width="366" height="160" alt=""><span class="cvh-txt"><em>Coran <small>vs</small> Hadith</em><strong>Les ḥadīth humains face à l’ensemble du Coran</strong></span><b aria-hidden="true">→</b></a></p>
   <p class="portes__atelier"><a class="portes__cta portes__cta--cvh" href="https://coranvsfatwa.islamducoran.fr/"><img src="/assets/img/logo-coranvsfatwa.png" width="366" height="160" alt=""><span class="cvh-txt"><em>Coran <small>vs</small> Fatwā</em><strong>La fatwā humaine face à l’ensemble du Coran</strong></span><b aria-hidden="true">→</b></a></p>
 </div></section>
