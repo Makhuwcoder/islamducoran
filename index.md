@@ -48,7 +48,7 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
   border-bottom-color: var(--or2, #c9a84c);
 }
 .attr-card { transition: background .35s, border-color .35s, box-shadow .35s, transform .35s; }
-.attrs-section-title { text-wrap: balance; font-size: clamp(1.8rem, 5.2vw, 3rem); font-weight: 700; letter-spacing: .06em; line-height: 1.25; color: var(--texte); margin: 0 0 1rem; }
+.attrs-section-title { text-wrap: balance; font-size: clamp(1.45rem, 4.2vw, 2.4rem); font-weight: 700; letter-spacing: .06em; line-height: 1.25; color: var(--texte); margin: 0 0 1rem; }
 .attrs-section-title::before, .attrs-section-title::after { content: "❖"; display: inline-block; font-size: .5em; color: var(--or3); vertical-align: middle; margin: 0 .6em; }
 .attrs-section-subtitle { display: table; margin: 0 auto 1.6rem; padding: .7rem 1.6rem; border-radius: 40px; background: #3a2a0c; color: #f8e7b0; border: 2px solid var(--or3); font-size: clamp(.85rem, 2.2vw, 1.15rem); font-weight: 700; letter-spacing: .08em; line-height: 1.5; box-shadow: 0 6px 18px rgba(58,42,12,.25); }
 @media (max-width: 600px) { .attrs-section-title::before, .attrs-section-title::after { display: none; } }
