@@ -1,2 +1,6 @@
+[build]
+  publish = "netlify/public"
+  command = ""
+
 [functions]
   directory = "netlify/functions"
