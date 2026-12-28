@@ -26,6 +26,7 @@ description: "Le Coran lu par lui-même, en arabe classique : traduction frança
   </div>
   <p class="portes__atelier"><a class="portes__cta portes__cta--cvh" href="https://coranvshadith.islamducoran.fr/"><img src="/assets/img/logo-coranvshadith.png" width="366" height="160" alt=""><span class="cvh-txt"><em>Coran <small>vs</small> Hadith</em><strong>Les ḥadīth humains face à l’ensemble du Coran</strong></span><b aria-hidden="true">→</b></a></p>
   <p class="portes__atelier"><a class="portes__cta portes__cta--cvh" href="https://coranvsfatwa.islamducoran.fr/"><img src="/assets/img/logo-coranvsfatwa.png" width="366" height="160" alt=""><span class="cvh-txt"><em>Coran <small>vs</small> Fatwā</em><strong>La fatwā humaine face à l’ensemble du Coran</strong></span><b aria-hidden="true">→</b></a></p>
+  <p class="portes__atelier"><a class="portes__cta portes__cta--cvh" href="https://coranvssoufisme.islamducoran.fr/"><img src="/assets/img/logo-coranvssoufisme.png" width="366" height="160" alt=""><span class="cvh-txt"><em>Coran <small>vs</small> Soufisme</em><strong>Le soufisme face à l’ensemble du Coran</strong></span><b aria-hidden="true">→</b></a></p>
 </div></section>
 
 <!-- ═══════════════ DEVISE ═══════════════ -->
