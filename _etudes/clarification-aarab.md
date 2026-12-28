@@ -1,6 +1,6 @@
 ---
 layout: etude
-title: "Clarification du mot « aʿrāb » : Arabes, bédouins et bādūn"
+title: "Clarification du mot « aʿrāb » : groupes arabes, bédouins et bādūn"
 subtitle: "Ce que le Coran dit de al-aʿrāb, de ʿarabī, de bādūn et de al-badw — et ce que le site retient. Dit / Non-dit / Inférence"
 categorie: "Constructions remarquables du Livre"
 categorie_slug: "constructions"
@@ -15,7 +15,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ## 1. Cadre et méthode
 
-**La question.** Comment rendre en français *al-aʿrāb* et *bādūn* (S33:20) ? Le site avait d'abord translittéré, puis écrit « les Arabes nomades du désert ». Le choix retenu à ce jour est : ***al-aʿrāb* → « les Arabes »** et ***bādūn* → « bédouins »**. Cette étude consigne ce que le texte permet d'affirmer, ce qu'il ne dit pas, et ce qui relève d'une décision de traduction.
+**La question.** Comment rendre en français *al-aʿrāb* et *bādūn* (S33:20) ? Le site avait d'abord translittéré, puis écrit « les Arabes nomades du désert », puis « les Arabes ». Le choix retenu à ce jour (28 décembre 2026) est : ***al-aʿrāb* → « les groupes arabes »** et ***bādūn* → « bédouins » ([nomades](https://www.dictionnaire-academie.fr/article/A9N0541))**, le renvoi pointant vers l'article « nomade » du *Dictionnaire de l'Académie française*, 9ᵉ édition. Cette étude consigne ce que le texte permet d'affirmer, ce qu'il ne dit pas, et ce qui relève d'une décision de traduction.
 
 **Source du texte.** Relevé des emplois par l'outil Qawlat (قَولات — qawlat.com, CC BY 4.0, analyse du Coran seul) : racine *ʿ-r-b* (22 emplois) et racine *b-d-y* (31 emplois, qui comprend *al-badw*, *al-bādī*, *bādūn*). Les versets cités sont ceux des données publiées du site.
 
@@ -41,61 +41,61 @@ Le Coran compte **22 emplois** de cette racine, répartis en trois formes. Il n'
    ref="S.9:90"
    ar="وَجَاءَ الْمُعَذِّرُونَ مِنَ الْأَعْرَابِ لِيُؤْذَنَ لَهُمْ وَقَعَدَ الَّذِينَ كَذَبُوا اللَّهَ وَرَسُولَهُ ۚ سَيُصِيبُ الَّذِينَ كَفَرُوا مِنْهُمْ عَذَابٌ أَلِيمٌ"
    trl="Wa-jāʾa l-muʿadhdhirūna mina l-aʿrābi li-yuʾdhana lahum wa-qaʿada lladhīna kadhabū llāha wa-rasūlahu — sa-yuṣību lladhīna kafarū minhum ʿadhābun alīm"
-   trad="Et les excuseurs (al-muʿadhdhirūn), parmi les Arabes, sont venus pour qu'on leur accorde permission [de rester] — et ceux qui ont menti à Allaah et à Son rasūl [n'ont même pas cherché à s'excuser :] ils sont restés assis. Un châtiment douloureux atteindra ceux d'entre eux qui ont commis le kufr."
+   trad="Et les excuseurs (al-muʿadhdhirūn), parmi les groupes arabes, sont venus pour qu'on leur accorde permission [de rester] — et ceux qui ont menti à Allaah et à Son rasūl [n'ont même pas cherché à s'excuser :] ils sont restés assis. Un châtiment douloureux atteindra ceux d'entre eux qui ont commis le kufr."
 %}
 {% include verset.html
    ref="S.9:97"
    ar="الْأَعْرَابُ أَشَدُّ كُفْرًا وَنِفَاقًا وَأَجْدَرُ أَلَّا يَعْلَمُوا حُدُودَ مَا أَنْزَلَ اللَّهُ عَلَىٰ رَسُولِهِ ۗ وَاللَّهُ عَلِيمٌ حَكِيمٌ"
    trl="Al-aʿrābu ashaddu kufran wa-nifāqan wa-ajdaru allā yaʿlamū ḥudūda mā anzala llāhu ʿalā rasūlihi — wa-llāhu ʿalīmun ḥakīm"
-   trad="Les Arabes sont plus intenses en kufr et en nifāq, et plus portés (ajdaru) à ne pas connaître les limites (ḥudūd) de ce qu'Allaah a fait descendre sur Son rasūl. Allaah est ʿAlīm, Ḥakīm."
+   trad="Les groupes arabes sont plus intenses en kufr et en nifāq, et plus portés (ajdaru) à ne pas connaître les limites (ḥudūd) de ce qu'Allaah a fait descendre sur Son rasūl. Allaah est ʿAlīm, Ḥakīm."
 %}
 {% include verset.html
    ref="S.9:98"
    ar="وَمِنَ الْأَعْرَابِ مَنْ يَتَّخِذُ مَا يُنْفِقُ مَغْرَمًا وَيَتَرَبَّصُ بِكُمُ الدَّوَائِرَ ۚ عَلَيْهِمْ دَائِرَةُ السَّوْءِ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ"
    trl="Wa-mina l-aʿrābi man yattakhidhu mā yunfiqu maghraman wa-yatarabbaṣu bikumu d-dawāʾira — ʿalayhim dāʾiratu s-sawʾi — wa-llāhu samīʿun ʿalīm"
-   trad="Et parmi les Arabes, il en est qui considère ce qu'il dépense comme une perte forcée (maghraman), et qui attend, à votre sujet, les revers de fortune (ad-dawāʾir) — sur eux [retombera] le revers funeste (dāʾiratu s-sūʾ). Allaah est Samīʿ, ʿAlīm."
+   trad="Et parmi les groupes arabes, il en est qui considère ce qu'il dépense comme une perte forcée (maghraman), et qui attend, à votre sujet, les revers de fortune (ad-dawāʾir) — sur eux [retombera] le revers funeste (dāʾiratu s-sūʾ). Allaah est Samīʿ, ʿAlīm."
 %}
 {% include verset.html
    ref="S.9:99"
    ar="وَمِنَ الْأَعْرَابِ مَنْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَيَتَّخِذُ مَا يُنْفِقُ قُرُبَاتٍ عِنْدَ اللَّهِ وَصَلَوَاتِ الرَّسُولِ ۚ أَلَا إِنَّهَا قُرْبَةٌ لَهُمْ ۚ سَيُدْخِلُهُمُ اللَّهُ فِي رَحْمَتِهِ ۗ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"
    trl="Wa-mina l-aʿrābi man yuʾminu billāhi wa-l-yawmi l-ākhiri wa-yattakhidhu mā yunfiqu qurubātin ʿinda llāhi wa-ṣalawāti r-rasūli — alā innahā qurbatun lahum — sa-yudkhiluhumu llāhu fī raḥmatihi — inna llāha ghafūrun raḥīm"
-   trad="Et parmi les Arabes, il en est qui croit en Allaah et au Jour Dernier, et qui considère ce qu'il dépense comme des rapprochements (qurubāt) auprès d'Allaah, et [une occasion] des invocations du rasūl (ṣalawāt ar-rasūl) — cela est, assurément, un rapprochement (qurba) pour eux. Allaah va les faire entrer dans Sa raḥma — Allaah est, assurément, Ghafūr, Raḥīm."
+   trad="Et parmi les groupes arabes, il en est qui croit en Allaah et au Jour Dernier, et qui considère ce qu'il dépense comme des rapprochements (qurubāt) auprès d'Allaah, et [une occasion] des invocations du rasūl (ṣalawāt ar-rasūl) — cela est, assurément, un rapprochement (qurba) pour eux. Allaah va les faire entrer dans Sa raḥma — Allaah est, assurément, Ghafūr, Raḥīm."
 %}
 {% include verset.html
    ref="S.9:101"
    ar="وَمِمَّنْ حَوْلَكُمْ مِنَ الْأَعْرَابِ مُنَافِقُونَ ۖ وَمِنْ أَهْلِ الْمَدِينَةِ ۖ مَرَدُوا عَلَى النِّفَاقِ لَا تَعْلَمُهُمْ ۖ نَحْنُ نَعْلَمُهُمْ ۚ سَنُعَذِّبُهُمْ مَرَّتَيْنِ ثُمَّ يُرَدُّونَ إِلَىٰ عَذَابٍ عَظِيمٍ"
    trl="Wa-mimman ḥawlakum mina l-aʿrābi munāfiqūna — wa-min ahli l-madīnati — maradū ʿalā n-nifāqi lā taʿlamuhum — naḥnu naʿlamuhum — sa-nuʿadhdhibuhum marratayni thumma yuraddūna ilā ʿadhābin ʿaẓīm"
-   trad="Et parmi ceux qui vous entourent, parmi les Arabes, il y a des munāfiqūn — et parmi les gens de Médine [aussi] : ils se sont endurcis dans le nifāq — tu ne les connais pas, Nous, Nous les connaissons. Nous les châtierons deux fois, puis ils seront ramenés vers un châtiment immense."
+   trad="Et parmi ceux qui vous entourent, parmi les groupes arabes, il y a des munāfiqūn — et parmi les gens de Médine [aussi] : ils se sont endurcis dans le nifāq — tu ne les connais pas, Nous, Nous les connaissons. Nous les châtierons deux fois, puis ils seront ramenés vers un châtiment immense."
 %}
 {% include verset.html
    ref="S.9:120"
    ar="مَا كَانَ لِأَهْلِ الْمَدِينَةِ وَمَنْ حَوْلَهُمْ مِنَ الْأَعْرَابِ أَنْ يَتَخَلَّفُوا عَنْ رَسُولِ اللَّهِ وَلَا يَرْغَبُوا بِأَنْفُسِهِمْ عَنْ نَفْسِهِ ۚ ذَٰلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأٌ وَلَا نَصَبٌ وَلَا مَخْمَصَةٌ فِي سَبِيلِ اللَّهِ وَلَا يَطَئُونَ مَوْطِئًا يَغِيظُ الْكُفَّارَ وَلَا يَنَالُونَ مِنْ عَدُوٍّ نَيْلًا إِلَّا كُتِبَ لَهُمْ بِهِ عَمَلٌ صَالِحٌ ۚ إِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ"
    trl="Mā kāna li-ahli l-madīnati wa-man ḥawlahum mina l-aʿrābi an yatakhallafū ʿan rasūli llāhi wa-lā yarghabū bi-anfusihim ʿan nafsihi — dhālika bi-annahum lā yuṣībuhum ẓamaʾun wa-lā naṣabun wa-lā makhmaṣatun fī sabīli llāhi wa-lā yaṭaʾūna mawṭiʾan yaghīẓu l-kuffāra wa-lā yanālūna min ʿaduwwin naylan illā kutiba lahum bihi ʿamalun ṣāliḥun — inna llāha lā yuḍīʿu ajra l-muḥsinīn"
-   trad="Il n'appartenait pas aux gens de Médine, ni aux Arabes qui les entourent, de rester en arrière du rasūl d'Allaah (an yatakhallafū), ni de préférer leurs propres personnes à la sienne — car nulle soif (ẓamaʾ), nulle fatigue (naṣab), nulle faim (makhmaṣa) ne les atteint dans le sabīl d'Allaah, et ils ne posent aucun pas qui irrite les kuffār, et n'infligent à un ennemi aucune atteinte, sans que cela ne leur soit inscrit comme une œuvre saine (ʿamal ṣāliḥ) — Allaah ne laisse pas se perdre la récompense (ajr) des muḥsinūn."
+   trad="Il n'appartenait pas aux gens de Médine, ni aux groupes arabes qui les entourent, de rester en arrière du rasūl d'Allaah (an yatakhallafū), ni de préférer leurs propres personnes à la sienne — car nulle soif (ẓamaʾ), nulle fatigue (naṣab), nulle faim (makhmaṣa) ne les atteint dans le sabīl d'Allaah, et ils ne posent aucun pas qui irrite les kuffār, et n'infligent à un ennemi aucune atteinte, sans que cela ne leur soit inscrit comme une œuvre saine (ʿamal ṣāliḥ) — Allaah ne laisse pas se perdre la récompense (ajr) des muḥsinūn."
 %}
 {% include verset.html
    ref="S.33:20"
    ar="يَحْسَبُونَ الْأَحْزَابَ لَمْ يَذْهَبُوا ۖ وَإِنْ يَأْتِ الْأَحْزَابُ يَوَدُّوا لَوْ أَنَّهُمْ بَادُونَ فِي الْأَعْرَابِ يَسْأَلُونَ عَنْ أَنْبَائِكُمْ ۖ وَلَوْ كَانُوا فِيكُمْ مَا قَاتَلُوا إِلَّا قَلِيلًا"
    trl="Yaḥsabūna l-aḥzāba lam yadhhabū — wa-in yaʾti l-aḥzābu yawaddū law annahum bādūna fi l-aʿrābi yasʾalūna ʿan anbāʾikum — wa-law kānū fīkum mā qātalū illā qalīlā"
-   trad="Ils estiment (yaḥsabūna) que les Aḥzāb (les partis coalisés) ne sont pas partis. Et si les Aḥzāb revenaient, ils voudraient (yawaddū) être des bédouins (bādūna) parmi les Arabes, s'informant de vos nouvelles (anbāʾikum). Et s'ils étaient parmi vous, ils n'auraient combattu que peu."
+   trad="Ils estiment (yaḥsabūna) que les Aḥzāb (les partis coalisés) ne sont pas partis. Et si les Aḥzāb revenaient, ils voudraient (yawaddū) être des bédouins (nomades) (bādūna) parmi les groupes arabes, s'informant de vos nouvelles (anbāʾikum). Et s'ils étaient parmi vous, ils n'auraient combattu que peu."
 %}
 {% include verset.html
    ref="S.48:11-12"
    ar="سَيَقُولُ لَكَ الْمُخَلَّفُونَ مِنَ الْأَعْرَابِ شَغَلَتْنَا أَمْوَالُنَا وَأَهْلُونَا فَاسْتَغْفِرْ لَنَا ۚ يَقُولُونَ بِأَلْسِنَتِهِمْ مَا لَيْسَ فِي قُلُوبِهِمْ ۚ قُلْ فَمَنْ يَمْلِكُ لَكُمْ مِنَ اللَّهِ شَيْئًا إِنْ أَرَادَ بِكُمْ ضَرًّا أَوْ أَرَادَ بِكُمْ نَفْعًا ۚ بَلْ كَانَ اللَّهُ بِمَا تَعْمَلُونَ خَبِيرًا ۝ بَلْ ظَنَنْتُمْ أَنْ لَنْ يَنْقَلِبَ الرَّسُولُ وَالْمُؤْمِنُونَ إِلَىٰ أَهْلِيهِمْ أَبَدًا وَزُيِّنَ ذَٰلِكَ فِي قُلُوبِكُمْ وَظَنَنْتُمْ ظَنَّ السَّوْءِ وَكُنْتُمْ قَوْمًا بُورًا"
    trl="Sa-yaqūlu laka l-mukhallafūna mina l-aʿrābi shaghalatnā amwālunā wa-ahlūnā fa-staghfir lanā yaqūlūna bi-alsinatihim mā laysa fī qulūbihim qul fa-man yamliku lakum mina llāhi shayʾan in arāda bikum ḑarran aw arāda bikum nafʿan bal kāna llāhu bimā taʿmalūna khabīran. Bal ẕanantum an lan yanqaliba r-rasūlu wa-l-muʾminūna ilā ahlīhim abadan wa-zuyyina dhālika fī qulūbikum wa-ẕanantum ẕanna s-sawʾi wa-kuntum qawman būran."
-   trad="Les mukhallafūn (ceux restés en arrière) parmi les Arabes te diront : « Nos biens et nos familles nous ont occupés (shaghalatnā) — demande donc pardon pour nous. » Ils disent avec leurs langues ce qui n'est pas dans leurs cœurs. Dis : « Qui donc détient pour vous, face à Allaah, quoi que ce soit, s'Il voulait pour vous un tort, ou s'Il voulait pour vous un profit ? » Bien plutôt, Allaah est, de ce que vous faites, Khabīr. Bien plutôt, vous avez conjecturé (ẕanantum) que jamais le rasūl et les croyants ne retourneraient vers leurs familles — cela a été enjolivé (zuyyina) dans vos cœurs, et vous avez nourri la mauvaise conjecture (ẕanna s-sawʾi), et vous étiez un peuple voué à la perte (qawman būran)."
+   trad="Les mukhallafūn (ceux restés en arrière) parmi les groupes arabes te diront : « Nos biens et nos familles nous ont occupés (shaghalatnā) — demande donc pardon pour nous. » Ils disent avec leurs langues ce qui n'est pas dans leurs cœurs. Dis : « Qui donc détient pour vous, face à Allaah, quoi que ce soit, s'Il voulait pour vous un tort, ou s'Il voulait pour vous un profit ? » Bien plutôt, Allaah est, de ce que vous faites, Khabīr. Bien plutôt, vous avez conjecturé (ẕanantum) que jamais le rasūl et les croyants ne retourneraient vers leurs familles — cela a été enjolivé (zuyyina) dans vos cœurs, et vous avez nourri la mauvaise conjecture (ẕanna s-sawʾi), et vous étiez un peuple voué à la perte (qawman būran)."
 %}
 {% include verset.html
    ref="S.48:16"
    ar="قُلْ لِلْمُخَلَّفِينَ مِنَ الْأَعْرَابِ سَتُدْعَوْنَ إِلَىٰ قَوْمٍ أُولِي بَأْسٍ شَدِيدٍ تُقَاتِلُونَهُمْ أَوْ يُسْلِمُونَ ۖ فَإِنْ تُطِيعُوا يُؤْتِكُمُ اللَّهُ أَجْرًا حَسَنًا ۖ وَإِنْ تَتَوَلَّوْا كَمَا تَوَلَّيْتُمْ مِنْ قَبْلُ يُعَذِّبْكُمْ عَذَابًا أَلِيمًا"
    trl="Qul lil-mukhallafīna mina l-aʿrābi satudʿawna ilā qawmin ūlī baʾsin shadīdin tuqātilūnahum aw yuslimūna fa-in tuṭīʿū yuʾtikumu llāhu ajran ḥasanan wa-in tatawallaw kamā tawallaytum min qablu yuʿadhdhibkum ʿadhāban alīman."
-   trad="Dis à ceux des Arabes restés en arrière : « Vous serez appelés contre un peuple doté d'une force redoutable (baʾsin shadīdin) ; vous les combattrez, ou ils se soumettront (yuslimūna). Si vous obéissez, Allaah vous donnera une belle récompense ; et si vous vous détournez, comme vous vous êtes détournés auparavant, Il vous châtiera d'un châtiment douloureux. »"
+   trad="Dis à ceux des groupes arabes restés en arrière : « Vous serez appelés contre un peuple doté d'une force redoutable (baʾsin shadīdin) ; vous les combattrez, ou ils se soumettront (yuslimūna). Si vous obéissez, Allaah vous donnera une belle récompense ; et si vous vous détournez, comme vous vous êtes détournés auparavant, Il vous châtiera d'un châtiment douloureux. »"
 %}
 {% include verset.html
    ref="S.49:14"
    ar="۞ قَالَتِ الْأَعْرَابُ آمَنَّا ۖ قُلْ لَمْ تُؤْمِنُوا وَلَٰكِنْ قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ ۖ وَإِنْ تُطِيعُوا اللَّهَ وَرَسُولَهُ لَا يَلِتْكُمْ مِنْ أَعْمَالِكُمْ شَيْئًا ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"
    trl="Qālati l-aʿrābu āmannā qul lam tuʾminū wa-lākin qūlū aslamnā wa-lammā yadkhuli l-īmānu fī qulūbikum wa-in tuṭīʿū llāha wa-rasūlahu lā yalitkum min aʿmālikum shayʾan inna llāha ghafūrun raḥīm."
-   trad="Les Arabes ont dit : « Nous avons cru (āmannā). » Dis : « Vous n'avez pas cru — mais dites plutôt : \”Nous nous sommes soumis (aslamnā)\” — car l'īmān n'est pas encore entré (wa-lammā yadkhul) dans vos cœurs. » Et si vous obéissez à Allaah et à Son rasūl, Il ne retranchera (lā yalitkum) rien de vos œuvres. Allaah est, assurément, Ghafūr, Raḥīm."
+   trad="Les groupes arabes ont dit : « Nous avons cru (āmannā). » Dis : « Vous n'avez pas cru — mais dites plutôt : \”Nous nous sommes soumis (aslamnā)\” — car l'īmān n'est pas encore entré (wa-lammā yadkhul) dans vos cœurs. » Et si vous obéissez à Allaah et à Son rasūl, Il ne retranchera (lā yalitkum) rien de vos œuvres. Allaah est, assurément, Ghafūr, Raḥīm."
 %}
 
 **Ce que le texte dit de ce groupe**, emploi par emploi :
@@ -203,7 +203,7 @@ Trois lectures restent compatibles avec la phrase :
 
 {% include callout.html type="inf" label="Inférence — verdict honnête" content="La thèse « pluriel d'un pluriel = sous-groupes d'Arabes réunis » est **possible grammaticalement mais non établie** : elle contredit la position que le *Lisān* appuie par Sībawayh (mot sans singulier, nom propre) et ne trouve aucun appui dans le Coran seul. Elle reste une lecture parmi d'autres. Le seul point que le texte coranique rend solide est que *al-aʿrāb* désigne un **groupe déterminé par le contexte** (S9:101, 9:120), non « les Arabes » en général." %}
 
-**Conséquence pour la traduction.** Si l'on suit la thèse des « sous-groupes », « les Arabes » est une approximation et « les groupes arabes » serait plus exact. Si l'on suit Sībawayh (sans singulier, nom propre), « les Arabes » est une convention commode. Dans les deux cas, le texte n'impose pas le mot français : c'est le choix du site.
+**Conséquence pour la traduction.** Si l'on suit la thèse des « sous-groupes », « les Arabes » est une approximation et « les groupes arabes » est plus exact. Si l'on suit Sībawayh (sans singulier, nom propre), « les groupes arabes » reste une formulation prudente, qui ne dit pas « tous les Arabes ». **Le site a retenu « les groupes arabes » le 28 décembre 2026.** Le texte n'impose pas le mot français : c'est le choix du site.
 
 **Autres éléments rapportés, hors démonstration.** Selon le *Tāj al-ʿArūs* (extrait seulement), *al-aʿrābī* se glose par *al-badawī*. *Dictionnaire de l'Académie française*, 9ᵉ édition, article « bédouin » : « Nomade des déserts d'Afrique du Nord et du Proche-Orient. » La 7ᵉ disait : nom donné aux Arabes qui vivent dans le désert. Le mot français associe nomadisme et désert ; c'est un apport du français, non du Coran.
 
@@ -211,17 +211,17 @@ Trois lectures restent compatibles avec la phrase :
 
 | Mot coranique | Rendu français | Statut |
 |---|---|---|
-| *al-aʿrāb* (10 emplois) | **les Arabes** | décision de traduction : le groupe nommé dans le contexte, pas tous les Arabes de tous les temps |
-| *bādūn* (S33:20) | **bédouins** | décision de traduction : « au dehors » + nomadisme du mot français |
+| *al-aʿrāb* (10 emplois) | **les groupes arabes** | décision de traduction : les groupes nommés dans le contexte, pas tous les Arabes de tous les temps |
+| *bādūn* (S33:20) | **bédouins** ([nomades](https://www.dictionnaire-academie.fr/article/A9N0541)) | décision de traduction : « au dehors » + nomadisme du mot français ; « nomade » renvoie à l'Académie |
 | *ʿarabī* (11 emplois) | **arabe** (langage, Coran, jugement) | adjectif du langage |
 | *al-badw* (S12:100) | **le désert** | lieu hors d'Égypte |
 | *ʿurub* (S56:37) | translittéré | sens non éclairci par un autre verset |
 
-**Portée de « les Arabes ».** Dans S9:97, la phrase « les Arabes sont plus intenses en kufr et en nifāq » doit se lire avec ce que le texte précise ailleurs : S9:99 dit que *parmi* eux « certains » croient ; S9:101 et S9:120 situent le groupe « autour » des gens de Médine ; S9:98 divise le groupe en « certains ». « Les Arabes » désigne donc **le groupe nommé en contexte** (les *aʿrāb* d'alentour), et non un jugement sur les Arabes de toutes les époques.
+**Portée de « les groupes arabes ».** Dans S9:97, la phrase « les groupes arabes sont plus intenses en kufr et en nifāq » doit se lire avec ce que le texte précise ailleurs : S9:99 dit que *parmi* eux « certains » croient ; S9:101 et S9:120 situent le groupe « autour » des gens de Médine ; S9:98 divise le groupe en « certains ». « Les groupes arabes » désigne donc **ce que le contexte nomme** (les *aʿrāb* d'alentour), et non un jugement sur les Arabes de toutes les époques.
 
 ## 9. Liens sur le site
 
-Chaque occurrence, sur le site, de **aʿrāb**, **bādūn**, **Arabes** (comme traduction de *aʿrāb*) et **bédouins** renvoie à cette page. Les mots « arabe » désignant le langage (*ʿarabī*) ou la langue arabe n'y sont pas concernés, hors cas où le texte les rapproche de *aʿrāb*.
+Chaque occurrence, sur le site, de **aʿrāb**, **bādūn**, **groupes arabes** (comme traduction de *aʿrāb*) et **bédouins** renvoie à cette page. Les mots « arabe » désignant le langage (*ʿarabī*) ou la langue arabe n'y sont pas concernés, hors cas où le texte les rapproche de *aʿrāb*.
 
 ## 10. Limites
 
