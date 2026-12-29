@@ -230,7 +230,7 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include callout.html type="dit" label="Tension textuelle" content="La réponse d'Allaah (2:126b) étend la provision même à ceux qui ne croient pas — provisoirement. La demande d'Ibrāhīm est conditionnée à la foi ; la réponse d'Allaah ne l'est pas. Cette tension est textuelle et non résolue par le texte lui-même." %}
 
-{% include verset.html ref="Sourate Ibrāhīm · 14:35 — Ibrāhīm" ar="رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ" trl="*Rabbi jaʿal hādhā l-balada āminan wa-jnubnī wa-baniyya an naʿbudu l-aṣnām*" trad="Seigneur, fais de cette cité un lieu sûr, et tiens-moi éloigné, ainsi que mes fils, d'adorer les idoles." %}
+{% include verset.html ref="Sourate Ibrāhīm · 14:35 — Ibrāhīm" ar="رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ" trl="*Rabbi jaʿal hādhā l-balada āminan wa-jnubnī wa-baniyya an naʿbudu l-aṣnām*" trad="Seigneur, fais de cette cité un lieu sûr, et tiens-moi éloigné, ainsi que mes fils, de servir les idoles." %}
 
 
 <div class="duaa-back-top"><a href="#top-nav" class="duaa-back-top__btn">↑ Retour au menu</a></div>

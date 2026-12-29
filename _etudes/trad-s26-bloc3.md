@@ -15,7 +15,7 @@ methode: "Dit / Non-dit / Inférence"
 
 
 {:.callout .callout--pivot}
-**Structure du Bloc III.** Quatre ensembles, qui ouvrent le récit d'Ibrāhīm au sein de cette sourate. D'abord la confrontation avec son père et son peuple sur l'adoration des idoles — questions posées, réponse de tradition reçue, et le constat final qui les désigne comme un ennemi, à l'exception du Rabb des ʿālamīn (S26:69–77). Puis la parole même d'Ibrāhīm sur ce qui le lie à son Rabb — une énumération de ce qu'Il fait pour lui, suivie d'une supplication qui va du ḥukm demandé jusqu'à l'annonce du jour où seul un cœur intact aura prix (S26:78–89). Puis la scène du Jour elle-même : le jardin rapproché pour les muttaqīn, la fournaise exposée à découvert pour les égarés, et la question qui leur est posée sur ce qu'ils adoraient (S26:90–95). Enfin la dispute de ceux qui sont jetés dans le Feu avec ce qu'ils adoraient — aveu de l'égarement, absence de shāfiʿ et d'ami, souhait d'un retour — close par le même refrain qui ponctue chacun des huit mouvements de cette sourate (S26:96–104).
+**Structure du Bloc III.** Quatre ensembles, qui ouvrent le récit d'Ibrāhīm au sein de cette sourate. D'abord la confrontation avec son père et son peuple sur le culte des idoles — questions posées, réponse de tradition reçue, et le constat final qui les désigne comme un ennemi, à l'exception du Rabb des ʿālamīn (S26:69–77). Puis la parole même d'Ibrāhīm sur ce qui le lie à son Rabb — une énumération de ce qu'Il fait pour lui, suivie d'une supplication qui va du ḥukm demandé jusqu'à l'annonce du jour où seul un cœur intact aura prix (S26:78–89). Puis la scène du Jour elle-même : le jardin rapproché pour les muttaqīn, la fournaise exposée à découvert pour les égarés, et la question qui leur est posée sur ce qu'ils servaient (S26:90–95). Enfin la dispute de ceux qui sont jetés dans le Feu avec ce qu'ils servaient — aveu de l'égarement, absence de shāfiʿ et d'ami, souhait d'un retour — close par le même refrain qui ponctue chacun des huit mouvements de cette sourate (S26:96–104).
 
 {:.callout .callout--pivot}
 **Rappel de méthode, première occurrence dans ce Bloc — « Ce qui » pour Allaah.** La séquence S26:78–82 attribue au Rabb d'Ibrāhīm une suite d'actions par la construction relative *alladī* (« celui qui… »). Conformément à la règle constante, cette relative est rendue par **« Ce qui »** plutôt que « Celui qui » lorsqu'elle attribue une action à Allaah : en français, le neutre absolu s'exprime par la locution « ce qui »/« ce que », non par « celui qui » — pronom masculin qui désignerait une personne. Le pronom ordinaire « Il »/« Lui » reste, lui, employé normalement là où le texte emploie *huwa* en reprise du sujet (ainsi à S26:78 : *fa-huwa yahdīn*, « c'est Lui qui me guide ») ou dans une construction conditionnelle sans relative substantive (S26:80 : *fa-huwa yashfīn*, « c'est Lui qui me guérit »).
@@ -25,8 +25,8 @@ methode: "Dit / Non-dit / Inférence"
 | Réf. | Titre thématique |
 |------|-------------------|
 | S.26:69 | « Et récite-leur le récit d'Ibrāhīm » |
-| S.26:70 | « Qu'adorez-vous ? » |
-| S.26:71 | « Nous adorons des idoles, et nous leur demeurons attachés » |
+| S.26:70 | « Que servez-vous ? » |
+| S.26:71 | « Nous servons des idoles, et nous leur demeurons attachés » |
 | S.26:72–73 | Vous entendent-elles ? Vous profitent-elles, ou vous nuisent-elles ? |
 | S.26:74 | « Nous avons trouvé nos pères agissant ainsi » |
 | S.26:75–77 | « Ils sont pour moi un ennemi — sauf le Rabb des ʿālamīn » |
@@ -39,7 +39,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.26:87 | « Ne m'humilie pas le jour où ils seront ressuscités » |
 | S.26:88–89 | Le jour où seul profite un cœur intact (*qalb salīm*) |
 | S.26:90–91 | Le jardin rapproché, la fournaise exposée à découvert |
-| S.26:92–93 | « Où est ce que vous adoriez ? » |
+| S.26:92–93 | « Où est ce que vous serviez ? » |
 | S.26:94–95 | Culbutés dans le Feu avec les égarés et les troupes d'Iblīs |
 | S.26:96–98 | « Par Allaah, nous étions dans un égarement manifeste » |
 | S.26:99–101 | « Nul shāfiʿ, nul ami chaleureux pour nous » |
@@ -71,24 +71,24 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.26:70 · « Qu'adorez-vous ? »
+### S.26:70 · « Que servez-vous ? »
 
 {% include verset.html
    ref="S.26:70"
    ar="إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِ مَا تَعْبُدُونَ"
    trl="Idh qāla li-abīhi wa-qawmihi mā taʿbudūn"
-   trad="Quand il dit à son père et à son peuple : « Qu'adorez-vous ? »"
+   trad="Quand il dit à son père et à son peuple : « Que servez-vous ? »"
 %}
 
 ---
 
-### S.26:71 · « Nous adorons des idoles, et nous leur demeurons attachés »
+### S.26:71 · « Nous servons des idoles, et nous leur demeurons attachés »
 
 {% include verset.html
    ref="S.26:71"
    ar="قَالُوا نَعْبُدُ أَصْنَامًا فَنَظَلُّ لَهَا عَاكِفِينَ"
    trl="Qālū naʿbudu aṣnāman fa-naẓallu lahā ʿākifīn"
-   trad="Ils dirent : « Nous adorons des idoles (aṣnām), et nous demeurons attachés à elles avec assiduité (ʿākifīn). »"
+   trad="Ils dirent : « Nous servons des idoles (aṣnām), et nous demeurons attachés à elles avec assiduité (ʿākifīn). »"
 %}
 
 <div class="notes-lexicales">
@@ -145,7 +145,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.26:75–77"
    ar="قَالَ أَفَرَأَيْتُمْ مَا كُنْتُمْ تَعْبُدُونَ أَنْتُمْ وَآبَاؤُكُمُ الْأَقْدَمُونَ فَإِنَّهُمْ عَدُوٌّ لِي إِلَّا رَبَّ الْعَالَمِينَ"
    trl="Qāla a-fa-raʾaytum mā kuntum taʿbudūn — antum wa-ābāʾukumu l-aqdamūn — fa-innahum ʿaduwwun lī illā rabba l-ʿālamīn"
-   trad="Il dit : « Avez-vous donc vu ce que vous adoriez, vous et vos ancêtres les plus reculés (al-aqdamūn) ? Ils sont pour moi un ennemi (ʿaduww) — sauf le Rabb des ʿālamīn, »"
+   trad="Il dit : « Avez-vous donc vu ce que vous serviez, vous et vos ancêtres les plus reculés (al-aqdamūn) ? Ils sont pour moi un ennemi (ʿaduww) — sauf le Rabb des ʿālamīn, »"
 %}
 
 <div class="notes-lexicales">
@@ -161,7 +161,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">illā rabba l-ʿālamīn</span></dt>
-<dd>**Point de grammaire notable :** la particule *illā* introduit ici une exception disjointe (*istiṫnāʾ munqaṫiʿ*) — le Rabb des *ʿālamīn* n'appartenait pas, avant cette particule, à l'ensemble des choses adorées qui viennent d'être qualifiées d'ennemi : la construction pose un contraste total (ennemi / non-ennemi), non une soustraction à l'intérieur d'un même ensemble. Même désignation *rabb al-ʿālamīn* déjà établie au Bloc I de cette sourate (S26:16/23–28) — *rabb* n'est jamais rendu par « Seigneur », mais conservé en translittération.</dd>
+<dd>**Point de grammaire notable :** la particule *illā* introduit ici une exception disjointe (*istiṫnāʾ munqaṫiʿ*) — le Rabb des *ʿālamīn* n'appartenait pas, avant cette particule, à l'ensemble des choses servies qui viennent d'être qualifiées d'ennemi : la construction pose un contraste total (ennemi / non-ennemi), non une soustraction à l'intérieur d'un même ensemble. Même désignation *rabb al-ʿālamīn* déjà établie au Bloc I de cette sourate (S26:16/23–28) — *rabb* n'est jamais rendu par « Seigneur », mais conservé en translittération.</dd>
 </div>
 </dl>
 </div>
@@ -397,13 +397,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.26:92–93 · « Où est ce que vous adoriez ? »
+### S.26:92–93 · « Où est ce que vous serviez ? »
 
 {% include verset.html
    ref="S.26:92–93"
    ar="وَقِيلَ لَهُمْ أَيْنَ مَا كُنْتُمْ تَعْبُدُونَ مِنْ دُونِ اللَّهِ هَلْ يَنْصُرُونَكُمْ أَوْ يَنْتَصِرُونَ"
    trl="Wa-qīla lahum ayna mā kuntum taʿbudūn — min dūni llāhi hal yanṣurūnakum aw yantaṣirūn"
-   trad="Et il leur sera dit : « Où est ce que vous adoriez en dehors d'Allaah ? Vous secourent-ils, ou se secourent-ils eux-mêmes ? »"
+   trad="Et il leur sera dit : « Où est ce que vous serviez en dehors d'Allaah ? Vous secourent-ils, ou se secourent-ils eux-mêmes ? »"
 %}
 
 <div class="notes-lexicales">
@@ -428,7 +428,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.26:94–95"
    ar="فَكُبْكِبُوا فِيهَا هُمْ وَالْغَاوُونَ وَجُنُودُ إِبْلِيسَ أَجْمَعُونَ"
    trl="Fa-kubkibū fīhā hum wa-l-ghāwūn — wa-junūdu iblīsa ajmaʿūn"
-   trad="Ils y seront alors culbutés (kubkibū) — eux [ce qu'ils adoraient], et les égarés, et les troupes (junūd) d'Iblīs, tous ensemble."
+   trad="Ils y seront alors culbutés (kubkibū) — eux [ce qu'ils servaient], et les égarés, et les troupes (junūd) d'Iblīs, tous ensemble."
 %}
 
 <div class="notes-lexicales">
@@ -440,7 +440,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">hum … wa-l-ghāwūn … wa-junūdu iblīsa</span></dt>
-<dd>**Point de référence grammaticale.** Ce verset distingue trois catégories jetées ensemble dans le Feu : *hum* (« eux »), dont l'antécédent est ce qui fut adoré en dehors d'Allaah (*mā kuntum taʿbudūn*, S26:92–93, ce Bloc) ; *al-ghāwūn*, leurs adorateurs égarés ; et *junūd Iblīs*, les troupes d'Iblīs — une troisième catégorie distincte des deux premières. **Non-dit :** ce seul verset ne précise pas la composition exacte de ces *junūd* (troupes) d'Iblīs — ce Bloc n'importe aucune identification extérieure.</dd>
+<dd>**Point de référence grammaticale.** Ce verset distingue trois catégories jetées ensemble dans le Feu : *hum* (« eux »), dont l'antécédent est ce qui fut servi en dehors d'Allaah (*mā kuntum taʿbudūn*, S26:92–93, ce Bloc) ; *al-ghāwūn*, leurs serviteurs égarés ; et *junūd Iblīs*, les troupes d'Iblīs — une troisième catégorie distincte des deux premières. **Non-dit :** ce seul verset ne précise pas la composition exacte de ces *junūd* (troupes) d'Iblīs — ce Bloc n'importe aucune identification extérieure.</dd>
 </div>
 </dl>
 </div>
@@ -463,11 +463,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yakhtaṣimūn</span></dt>
-<dd>racine *kh-ṣ-m* : être en litige, se disputer — ceux qui furent adorés et ceux qui les adoraient se rejettent désormais mutuellement la faute.</dd>
+<dd>racine *kh-ṣ-m* : être en litige, se disputer — ceux qui furent servis et ceux qui les servaient se rejettent désormais mutuellement la faute.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">nusawwīkum</span></dt>
-<dd>racine *s-w-y* (égaler, mettre sur un même rang) : les adorateurs confessent avoir placé ce qu'ils adoraient sur le même rang que le Rabb des *ʿālamīn* — reconnaissance, dans le Feu, de ce que le texte nomme ailleurs *shirk*, sans que ce mot ne soit ici employé.</dd>
+<dd>racine *s-w-y* (égaler, mettre sur un même rang) : les serviteurs confessent avoir placé ce qu'ils servaient sur le même rang que le Rabb des *ʿālamīn* — reconnaissance, dans le Feu, de ce que le texte nomme ailleurs *shirk*, sans que ce mot ne soit ici employé.</dd>
 </div>
 </dl>
 </div>

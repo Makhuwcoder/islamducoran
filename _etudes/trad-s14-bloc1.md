@@ -299,7 +299,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.14:10"
    ar="۞ قَالَتْ رُسُلُهُمْ أَفِي اللَّهِ شَكٌّ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ ۖ يَدْعُوكُمْ لِيَغْفِرَ لَكُمْ مِنْ ذُنُوبِكُمْ وَيُؤَخِّرَكُمْ إِلَىٰ أَجَلٍ مُسَمًّى ۚ قَالُوا إِنْ أَنْتُمْ إِلَّا بَشَرٌ مِثْلُنَا تُرِيدُونَ أَنْ تَصُدُّونَا عَمَّا كَانَ يَعْبُدُ آبَاؤُنَا فَأْتُونَا بِسُلْطَانٍ مُبِينٍ"
    trl="Qālat rusuluhum a-fi llāhi shakkun fāṭiri s-samāwāti wa-l-arḍi yadʿūkum li-yaghfira lakum min dhunūbikum wa-yuʾakhkhirakum ilā ajalin musamman qālū in antum illā basharun mithlunā turīdūna an taṣuddūnā ʿammā kāna yaʿbudu ābāʾunā fa-ʾtūnā bi-sulṭānin mubīn"
-   trad="Leurs rusul dirent : « Y aurait-il un doute au sujet d'Allaah, Ce qui a fait éclore (Fāṭir) les cieux et la terre ? Il vous appelle pour vous pardonner une part de vos fautes (li-yaghfira lakum min dhunūbikum), et vous accorder un délai jusqu'à un terme fixé (ajalin musamman). » Ils dirent : « Vous n'êtes que des humains comme nous ; vous voulez nous détourner de ce que nos pères adoraient. Apportez-nous donc une preuve manifeste (sulṭānin mubīn). »"
+   trad="Leurs rusul dirent : « Y aurait-il un doute au sujet d'Allaah, Ce qui a fait éclore (Fāṭir) les cieux et la terre ? Il vous appelle pour vous pardonner une part de vos fautes (li-yaghfira lakum min dhunūbikum), et vous accorder un délai jusqu'à un terme fixé (ajalin musamman). » Ils dirent : « Vous n'êtes que des humains comme nous ; vous voulez nous détourner de ce que nos pères servaient. Apportez-nous donc une preuve manifeste (sulṭānin mubīn). »"
 %}
 
 <div class="notes-lexicales">

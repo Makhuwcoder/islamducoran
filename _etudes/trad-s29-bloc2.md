@@ -134,7 +134,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.29:17"
    ar="إِنَّمَا تَعْبُدُونَ مِنْ دُونِ اللَّهِ أَوْثَانًا وَتَخْلُقُونَ إِفْكًا ۚ إِنَّ الَّذِينَ تَعْبُدُونَ مِنْ دُونِ اللَّهِ لَا يَمْلِكُونَ لَكُمْ رِزْقًا فَابْتَغُوا عِنْدَ اللَّهِ الرِّزْقَ وَاعْبُدُوهُ وَاشْكُرُوا لَهُ ۖ إِلَيْهِ تُرْجَعُونَ"
    trl="Innamā taʿbudūna min dūni llāhi awthānan wa-takhluqūna ifkan — inna lladhīna taʿbudūna min dūni llāhi lā yamlikūna lakum rizqan fa-btaghū ʿinda llāhi r-rizqa wa-ʿbudūhu wa-shkurū lahu — ilayhi turjaʿūn"
-   trad="Vous n'adorez, en dehors d'Allaah, que des idoles (awthān), et vous fabriquez (takhluqūna) un ifk (un mensonge forgé par inversion du vrai). Ceux que vous adorez en dehors d'Allaah ne possèdent (lā yamlikūna) pour vous aucun rizq — recherchez donc (fa-btaghū) le rizq auprès d'Allaah, servez-Le, et soyez-Lui reconnaissants (wa-shkurū) : c'est vers Lui que vous serez ramenés (turjaʿūn)."
+   trad="Vous ne servez, en dehors d'Allaah, que des idoles (awthān), et vous fabriquez (takhluqūna) un ifk (un mensonge forgé par inversion du vrai). Ceux que vous servez en dehors d'Allaah ne possèdent (lā yamlikūna) pour vous aucun rizq — recherchez donc (fa-btaghū) le rizq auprès d'Allaah, servez-Le, et soyez-Lui reconnaissants (wa-shkurū) : c'est vers Lui que vous serez ramenés (turjaʿūn)."
 %}
 
 <div class="notes-lexicales">
@@ -331,7 +331,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mawaddata baynikum</span></dt>
-<dd>racine *w-d-d*, précédent établi (S5:82, étude déjà publiée) : l'affection, l'attachement bienveillant. <strong>Dit</strong> : Ibrāhīm ne nie pas que les idoles procurent un lien social réel entre ceux qui les adorent ensemble — il affirme seulement que ce lien ne porte que sur la vie d'ici-bas, et qu'il se retournera au Jour de la Résurrection.</dd>
+<dd>racine *w-d-d*, précédent établi (S5:82, étude déjà publiée) : l'affection, l'attachement bienveillant. <strong>Dit</strong> : Ibrāhīm ne nie pas que les idoles procurent un lien social réel entre ceux qui les servent ensemble — il affirme seulement que ce lien ne porte que sur la vie d'ici-bas, et qu'il se retournera au Jour de la Résurrection.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yakfuru baʿḑukum bi-baʿḑin</span></dt>

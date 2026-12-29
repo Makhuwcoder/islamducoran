@@ -23,7 +23,7 @@ methode: "Dit / Non-dit / Inférence"
 
 {% include verset.html ref="Sourate Al-Ḥajj · 22:77 — Rukūʿ et sujūd" ar="يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ وَافْعَلُوا الْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ" trl="*Yā ayyuhā lladhīna āmanū **rkaʿū wa-sjudū** wa-ʿbudū rabbakum wa-fʿalū l-khayr laʿallakum tufliḥūn*" trad="Ô vous qui avez cru ! **Inclinez-vous et prosternez-vous** — servez votre Seigneur, faites le bien — peut-être réussirez-vous." %}
 
-{% include verset.html ref="Sourate Ṭā-Hā · 20:14 — La finalité explicite" ar="إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ الصَّلَاةَ لِذِكْرِي" trl="*Innanī anā llāhu lā ilāha illā anā · fa-ʿbudnī **wa-aqimi ṣ-ṣalāta li-dhikrī***" trad="Je suis Allaah — il n'y a pas d'*ilāh* sinon Moi. Adore-Moi, **et établis la ṣalāt pour Mon dhikr**." %}
+{% include verset.html ref="Sourate Ṭā-Hā · 20:14 — La finalité explicite" ar="إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ الصَّلَاةَ لِذِكْرِي" trl="*Innanī anā llāhu lā ilāha illā anā · fa-ʿbudnī **wa-aqimi ṣ-ṣalāta li-dhikrī***" trad="Je suis Allaah — il n'y a pas d'*ilāh* sinon Moi. Sers-Moi, **et établis la ṣalāt pour Mon dhikr**." %}
 
 ---
 

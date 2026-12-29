@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — Sourate 43 (Az-Zukhruf), S43:1–35.** D'abord l'exorde : *Ḥā-Mīm*, le Kitāb manifeste fait Qurʾān arabe, son rang dans Umm al-Kitāb, et la question rhétorique sur le rappel qui ne sera pas écarté malgré l'excès du peuple (S43:1–5). Puis le rappel des nabiyyūn envoyés et raillés avant eux, les puissants détruits, et l'aveu même des dénégateurs que l'ʿAzīz al-ʿAlīm a créé les cieux et la terre (S43:6–9). Puis un long mouvement hymnique sur la création — la terre comme berceau, les chemins, l'eau mesurée qui ranime une terre morte, les couples créés, les montures — vaisseaux et bêtes —, la formule du *subḥāna* prononcée une fois qu'on y est installé, et le retour annoncé vers le Rabb (S43:10–14). Puis la contradiction majeure : ils attribuent à Allaah une part prise parmi Ses serviteurs, Lui assignent des filles alors qu'ils favorisent eux-mêmes leurs fils, s'assombrissent à l'annonce d'une fille, et font des *malāʾika* des filles sans en avoir été témoins (S43:15–19). Puis leurs justifications — le qadar invoqué sans savoir, l'absence de tout Kitāb antérieur sur lequel s'appuyer, et l'argument des pères déjà trouvés sur une voie, répété à l'identique par les *mutrafūn* de chaque cité face à chaque *nadhīr* (S43:20–25). Puis le désaveu d'Ibrāhīm envers ce qu'adorent son père et son peuple, et la parole qu'il laisse en héritage durable (S43:26–28). Puis le répit accordé jusqu'à la venue du ḥaqq, rejeté comme sorcellerie, et l'objection sur le rang social de celui qui porte le Qurʾān (S43:29–31). Enfin, la répartition du *rizq* et des rangs d'ici-bas — jamais laissée aux hommes —, et la richesse matérielle, fût-elle d'argent et d'or (*zukhruf*, le mot qui donne son nom à la sourate), ramenée à une simple jouissance passagère face à l'Ākhira réservée aux *muttaqīn* (S43:32–35).
+**Structure du Bloc I — Sourate 43 (Az-Zukhruf), S43:1–35.** D'abord l'exorde : *Ḥā-Mīm*, le Kitāb manifeste fait Qurʾān arabe, son rang dans Umm al-Kitāb, et la question rhétorique sur le rappel qui ne sera pas écarté malgré l'excès du peuple (S43:1–5). Puis le rappel des nabiyyūn envoyés et raillés avant eux, les puissants détruits, et l'aveu même des dénégateurs que l'ʿAzīz al-ʿAlīm a créé les cieux et la terre (S43:6–9). Puis un long mouvement hymnique sur la création — la terre comme berceau, les chemins, l'eau mesurée qui ranime une terre morte, les couples créés, les montures — vaisseaux et bêtes —, la formule du *subḥāna* prononcée une fois qu'on y est installé, et le retour annoncé vers le Rabb (S43:10–14). Puis la contradiction majeure : ils attribuent à Allaah une part prise parmi Ses serviteurs, Lui assignent des filles alors qu'ils favorisent eux-mêmes leurs fils, s'assombrissent à l'annonce d'une fille, et font des *malāʾika* des filles sans en avoir été témoins (S43:15–19). Puis leurs justifications — le qadar invoqué sans savoir, l'absence de tout Kitāb antérieur sur lequel s'appuyer, et l'argument des pères déjà trouvés sur une voie, répété à l'identique par les *mutrafūn* de chaque cité face à chaque *nadhīr* (S43:20–25). Puis le désaveu d'Ibrāhīm envers ce que servent son père et son peuple, et la parole qu'il laisse en héritage durable (S43:26–28). Puis le répit accordé jusqu'à la venue du ḥaqq, rejeté comme sorcellerie, et l'objection sur le rang social de celui qui porte le Qurʾān (S43:29–31). Enfin, la répartition du *rizq* et des rangs d'ici-bas — jamais laissée aux hommes —, et la richesse matérielle, fût-elle d'argent et d'or (*zukhruf*, le mot qui donne son nom à la sourate), ramenée à une simple jouissance passagère face à l'Ākhira réservée aux *muttaqīn* (S43:32–35).
 
 ### Sommaire du bloc
 
@@ -37,7 +37,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.43:23 | Même argument repris par les *mutrafūn* de chaque cité |
 | S.43:24 | Défi du *nadhīr* — rejet persistant |
 | S.43:25 | Rétribution — le sort des dénégateurs |
-| S.43:26–27 | Ibrāhīm — désaveu de ce qu'adorent les siens |
+| S.43:26–27 | Ibrāhīm — désaveu de ce que servent les siens |
 | S.43:28 | Parole laissée en héritage durable |
 | S.43:29–30 | Répit accordé — rejet du ḥaqq comme sorcellerie |
 | S.43:31 | « Pourquoi pas sur un grand homme des deux cités ? » |
@@ -160,7 +160,7 @@ methode: "Dit / Non-dit / Inférence"
 ---
 
 {:.callout .callout--pivot}
-**Point de cohérence intra-coranique — S43:9, l'aveu de la création malgré le *shirk*.** **Dit** : ce verset affirme que si on leur demande qui a créé les cieux et la terre, les dénégateurs eux-mêmes répondront : « *al-ʿAzīz al-ʿAlīm* les a créés. » Ce constat d'un aveu de la création reconnu tout en persistant dans l'association d'autres objets d'adoration est une structure déjà rencontrée par nature sous des formulations proches (reconnaissance du *Khāliq* couplée à la persistance du *shirk*) ; ce Bloc ne cite pas de précédent exact non relu directement au cours de cette exécution, mais signale la cohérence de structure avec l'ensemble des versets interrogeant ainsi les dénégateurs sur l'identité du créateur.
+**Point de cohérence intra-coranique — S43:9, l'aveu de la création malgré le *shirk*.** **Dit** : ce verset affirme que si on leur demande qui a créé les cieux et la terre, les dénégateurs eux-mêmes répondront : « *al-ʿAzīz al-ʿAlīm* les a créés. » Ce constat d'un aveu de la création reconnu tout en persistant dans l'association d'autres objets de culte est une structure déjà rencontrée par nature sous des formulations proches (reconnaissance du *Khāliq* couplée à la persistance du *shirk*) ; ce Bloc ne cite pas de précédent exact non relu directement au cours de cette exécution, mais signale la cohérence de structure avec l'ensemble des versets interrogeant ainsi les dénégateurs sur l'identité du créateur.
 
 {% include verset.html
    ref="S.43:9"
@@ -352,13 +352,13 @@ methode: "Dit / Non-dit / Inférence"
 ## « Si ar-Raḥmān avait voulu » — pure conjecture · S43:20
 
 {:.callout .callout--pivot}
-**Point de prudence — qadar, renvoi sans réouverture.** Ce verset rapporte un argument fataliste des dénégateurs (« si ar-Raḥmān avait voulu, nous ne les aurions pas adorés ») déjà rencontré, par structure, sous d'autres formulations (S32:13 ; S42:8/44) — prudence déjà posée et non rouverte ici. **Point de méthode important** : ce que ce verset réfute explicitement n'est pas la prémisse elle-même sur la volonté d'Allaah, mais la prétention au **savoir** (*ʿilm*) qu'elle suppose — le texte qualifie leur position de pure conjecture (*yakhruṣūn*), sans trancher par lui-même, à cet endroit, la question théologique plus large du rapport entre la volonté d'Allaah et l'agir humain.
+**Point de prudence — qadar, renvoi sans réouverture.** Ce verset rapporte un argument fataliste des dénégateurs (« si ar-Raḥmān avait voulu, nous ne les aurions pas servis ») déjà rencontré, par structure, sous d'autres formulations (S32:13 ; S42:8/44) — prudence déjà posée et non rouverte ici. **Point de méthode important** : ce que ce verset réfute explicitement n'est pas la prémisse elle-même sur la volonté d'Allaah, mais la prétention au **savoir** (*ʿilm*) qu'elle suppose — le texte qualifie leur position de pure conjecture (*yakhruṣūn*), sans trancher par lui-même, à cet endroit, la question théologique plus large du rapport entre la volonté d'Allaah et l'agir humain.
 
 {% include verset.html
    ref="S.43:20"
    ar="وَقَالُوا لَوْ شَاءَ الرَّحْمَٰنُ مَا عَبَدْنَاهُمْ ۗ مَا لَهُمْ بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَخْرُصُونَ"
    trl="Wa qālū law shāʾa r-raḥmānu mā ʿabadnāhum. Mā lahum bidhālika min ʿilmin in hum illā yakhruṣūn."
-   trad="Et ils ont dit : « Si ar-Raḥmān avait voulu, nous ne les aurions pas adorés. » Ils n'ont, de cela, aucune assise (*ʿilm*) : ils ne font que conjecturer sans fondement (yakhruṣūn)."
+   trad="Et ils ont dit : « Si ar-Raḥmān avait voulu, nous ne les aurions pas servis. » Ils n'ont, de cela, aucune assise (*ʿilm*) : ils ne font que conjecturer sans fondement (yakhruṣūn)."
 %}
 
 <div class="notes-lexicales">
@@ -493,13 +493,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Ibrāhīm — désaveu de ce qu'adorent les siens · S43:26–27
+## Ibrāhīm — désaveu de ce que servent les siens · S43:26–27
 
 {% include verset.html
    ref="S.43:26-27"
    ar="وَإِذْ قَالَ إِبْرَاهِيمُ لِأَبِيهِ وَقَوْمِهِ إِنَّنِي بَرَاءٌ مِمَّا تَعْبُدُونَ ۝ إِلَّا الَّذِي فَطَرَنِي فَإِنَّهُ سَيَهْدِينِ"
    trl="Wa idh qāla ibrāhīmu li-abīhi wa qawmihi innanī barāʾun mimmā taʿbudūn. Illā l-ladhī faṭaranī fa-innahu sa-yahdīn."
-   trad="Et quand Ibrāhīm dit à son père et à son peuple : « Je suis innocent (barāʾun) de ce que vous adorez, sauf Ce qui m'a façonné (faṭaranī) — car Il me guidera. »"
+   trad="Et quand Ibrāhīm dit à son père et à son peuple : « Je suis innocent (barāʾun) de ce que vous servez, sauf Ce qui m'a façonné (faṭaranī) — car Il me guidera. »"
 %}
 
 <div class="notes-lexicales">

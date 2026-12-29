@@ -165,7 +165,7 @@ La racine و-ض-أ désigne la beauté, l'éclat, la clarté lumineuse. Le terme
 
 Le Coran ne se contente pas de prescrire la Ṣalāt — il en déclare explicitement les finalités.
 
-**A · Dhikr — 20:14** : *« C'est Moi Allaah — il n'y a d'ilāh que Moi. Adore-Moi et établis la Ṣalāt pour Mon dhikr (Mon rappel). »* Finalité primaire et explicitement déclarée — la seule énoncée avec *lām al-taʿlīl* (lam de but).
+**A · Dhikr — 20:14** : *« C'est Moi Allaah — il n'y a d'ilāh que Moi. Sers-Moi et établis la Ṣalāt pour Mon dhikr (Mon rappel). »* Finalité primaire et explicitement déclarée — la seule énoncée avec *lām al-taʿlīl* (lam de but).
 
 **B · Protection morale — 29:45** : *« Certes la Ṣalāt préserve de al-faḥshāʾ et de al-munkar. Et le dhikr d'Allaah est plus grand. »* Effet secondaire décrit — la Ṣalāt préserve de *al-faḥshāʾ* et *al-munkar*.
 

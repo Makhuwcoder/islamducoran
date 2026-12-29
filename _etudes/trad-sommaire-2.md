@@ -52,7 +52,7 @@ Ce sommaire couvre les **Blocs II, III et IV** de la Sourate 2 · Al-Ijāba (S2:
 | S.2:48 | L'impossibilité de la substitution au Jour du *dīn* |
 | S.2:49–50 | La libération de l'entourage de Firʿawn |
 | S.2:51–53 | Le veau d'or — le Livre et le *furqān* |
-| S.2:54 | Le repentir après l'adoration du veau |
+| S.2:54 | Le repentir après le culte du veau |
 | S.2:55–56 | La demande de voir Allaah — la résurrection |
 | S.2:57 | Le *mann* et la *salwā* |
 | S.2:58–59 | L'entrée dans la ville — la transgression |

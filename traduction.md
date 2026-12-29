@@ -514,7 +514,7 @@ permalink: /traduction/
       <option value="/etudes/trad-s15-bloc1/">↓ Bloc I · S15:1–25 — Lettres séparées · Kitāb et Dhikr préservés · moquerie des rusul · ciel gardé des shayāṭīn · terre mesurée</option>
       <option value="/etudes/trad-s15-bloc2/">↓ Bloc II · S15:26–48 — Création d'Ādam et du jānn · refus d'Iblīs · délai accordé · sept portes de Jahannam · la Janna des muttaqīn</option>
       <option value="/etudes/trad-s15-bloc3/">↓ Bloc III · S15:49–77 — Ghafūr et le châtiment douloureux · l'annonce à Ibrāhīm · les hôtes de Lūṭ · le Cri et sijjīl</option>
-      <option value="/etudes/trad-s15-bloc4/">↓ Bloc IV · S15:78–99 — aṣḥāb al-Aykah · aṣḥāb al-Ḥijr · sabʿ al-mathānī · muqtasimīn · adoration jusqu'à la certitude</option>
+      <option value="/etudes/trad-s15-bloc4/">↓ Bloc IV · S15:78–99 — aṣḥāb al-Aykah · aṣḥāb al-Ḥijr · sabʿ al-mathānī · muqtasimīn · culte jusqu'à la certitude</option>
     </optgroup>
     <optgroup label="Sourate 16 · An-Naḥl — S16:1–128 (complète)">
       <option value="/etudes/trad-s16-bloc1/">↓ Bloc I · S16:1–29 — amr d'Allaah et création · anʿām et bienfaits · le chemin et les entités invoquées hors d'Allaah · l'orgueil</option>
@@ -628,7 +628,7 @@ permalink: /traduction/
     </optgroup>
     <optgroup label="Sourate 34 · Sabaʾ — S34:1–54 (complète)">
       <option value="/etudes/trad-s34-bloc1/">↓ Bloc I · S34:1–27 — al-Ḥamd et le ghayb · Dāwūd et Sulaymān · Sabaʾ et le sayl al-ʿarim · nul associé</option>
-      <option value="/etudes/trad-s34-bloc2/">↓ Bloc II · S34:28–54 — Mission universelle · le dialogue en Enfer · rizq mesuré · le jinn adoré · la saisie finale</option>
+      <option value="/etudes/trad-s34-bloc2/">↓ Bloc II · S34:28–54 — Mission universelle · le dialogue en Enfer · rizq mesuré · le jinn servi · la saisie finale</option>
     </optgroup>
     <optgroup label="Sourate 35 · Fāṭir — S35:1–45 (complète)">
       <option value="/etudes/trad-s35-bloc1/">↓ Bloc I · S35:1–23 — Fāṭir des cieux · malāʾika ailés · nul fardeau d'autrui · dichotomies</option>

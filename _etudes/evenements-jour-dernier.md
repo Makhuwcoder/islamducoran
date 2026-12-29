@@ -238,7 +238,7 @@ Le rassemblement n'est pas limité aux humains. Le texte nomme, comme rassemblé
 - les **humains** (*ḥashr*, 18:47 · 18:99 · 6:94) — « tous », « isolés » ;
 - les **jinn** (6:128–130) — interpellés au même rassemblement ; 55:39 (*ins* et *jānn*) ;
 - les **shayāṭīn** (19:68) ;
-- **ce qu'ils adoraient en dehors d'Allaah** (25:17 · 37:22) ;
+- **ce qu'ils servaient en dehors d'Allaah** (25:17 · 37:22) ;
 - les **bêtes** (6:38 : « c'est vers leur Rabb qu'ils seront rassemblés » ; 81:5 : les bêtes sauvages seront rassemblées, *ḥushirat*) ;
 - les **malāʾika** et ar-Rūḥ, **debout en rangs** (78:38 · 89:22 · 39:75 · 25:25).
 
@@ -450,7 +450,7 @@ Le texte ne place **que deux états de visages** : *blanchis, rayonnants, radieu
 
 - les muttaqūn sont rassemblés « en délégation honorée » (*wafdan*, 19:85) ; les mujrimūn sont « poussés comme un troupeau à l'abreuvoir » (*wirdan*, 19:86) ;
 - les deux convois avancent *zumaran* (« en groupes successifs », 39:71 · 39:73) jusqu'à des portes qui s'ouvrent ;
-- 37:22–23 : l'ordre de **rassembler** les injustes, **leurs semblables** (*azwājahum*) et ce qu'ils adoraient, puis de les **guider vers le chemin (*ṣirāṭ*) du Jaḥīm** ;
+- 37:22–23 : l'ordre de **rassembler** les injustes, **leurs semblables** (*azwājahum*) et ce qu'ils servaient, puis de les **guider vers le chemin (*ṣirāṭ*) du Jaḥīm** ;
 - 14:49 : les mujrimūn sont « liés ensemble » (*muqarranīn*) ; 43:36 : à chaque aveugle au Rappel est attaché un *qarīn*.
 
 ### V.6 · Distinctions à l'intérieur des deux ensembles
@@ -482,7 +482,7 @@ Le texte donne aussi des scènes où la **séparation passe au milieu d'un ensem
 3. Le déclenchement est dit par un **Cri** (36:49, 50:41–42) et par le **souffle dans le Ṣūr**, au passif, sans agent nommé (39:68, 69:13, 36:51 …).
 4. 39:68 décrit **deux** souffles : foudroiement (*ṣaʿiqa*) — sauf qui Allaah veut — puis « dressés, ils regardent ».
 5. Le déroulement contient : bouleversement de la terre, des montagnes, du ciel et des astres ; sortie des tombes ; rassemblement ; station ; présentation du Livre ; témoins ; balances ; arrêt rendu ; dissolution des liens.
-6. Le rassemblement inclut les humains, les jinn, les shayāṭīn, ce qui était adoré en dehors d'Allaah, les bêtes ; les malāʾika et ar-Rūḥ se tiennent en rangs (6:38, 6:128, 19:68, 25:17, 78:38, 81:5).
+6. Le rassemblement inclut les humains, les jinn, les shayāṭīn, ce qui était servi en dehors d'Allaah, les bêtes ; les malāʾika et ar-Rūḥ se tiennent en rangs (6:38, 6:128, 19:68, 25:17, 78:38, 81:5).
 7. La terre et les cieux sont **changés** (14:48) ; les cieux sont enroulés et la première création est **refaite** (21:104).
 8. Chaque âme reçoit pleinement ce qu'elle a fait ; nul ne subit de tort (39:69–70, 36:54, 40:17).
 9. Les créatures sont séparées en **deux ensembles terminaux** (42:7) ; S.56 les distribue en trois *azwāj*, dont deux sont dans la Janna.

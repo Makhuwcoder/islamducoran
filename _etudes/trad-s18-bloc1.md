@@ -350,7 +350,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.18:16"
    ar="وَإِذِ اعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا اللَّهَ فَأْوُوا إِلَى الْكَهْفِ يَنْشُرْ لَكُمْ رَبُّكُمْ مِنْ رَحْمَتِهِ وَيُهَيِّئْ لَكُمْ مِنْ أَمْرِكُمْ مِرْفَقًا"
    trl="Wa-idhi ʿtazaltumūhum wa-mā yaʿbudūna illā llāha fa-ʾwū ila l-kahfi yanshur lakum rabbukum min raḥmatihi wa-yuhayyiʾ lakum min amrikum mirfaqā"
-   trad="« Et puisque vous vous êtes séparés (iʿtazaltum) d'eux et de ce qu'ils adorent en dehors d'Allaah, réfugiez-vous donc dans la Caverne : votre Rabb déploiera (yanshur) pour vous, de Sa raḥma, et arrangera pour vous, dans votre affaire (amr), un soutien favorable (mirfaq). »"
+   trad="« Et puisque vous vous êtes séparés (iʿtazaltum) d'eux et de ce qu'ils servent en dehors d'Allaah, réfugiez-vous donc dans la Caverne : votre Rabb déploiera (yanshur) pour vous, de Sa raḥma, et arrangera pour vous, dans votre affaire (amr), un soutien favorable (mirfaq). »"
 %}
 
 <div class="notes-lexicales">

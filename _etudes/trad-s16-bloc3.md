@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc III.** Huit ensembles. D'abord le Kitāb envoyé pour clarifier le désaccord, l'eau qui fait revivre la terre, le lait pur tiré des *anʿām*, et les fruits du palmier et de la vigne dont on tire un *sakar* et une bonne subsistance (S16:64–67). Puis l'abeille inspirée par son Rabb, le miel aux couleurs variées porteur de guérison, la création humaine suivie de la mort et du grand âge qui efface le savoir (S16:68–70). Puis la disparité voulue du *rizq* entre les humains, les épouses et la descendance, l'impuissance totale de ce qui est adoré en dehors d'Allaah, et l'interdiction de dresser des comparaisons pour Lui (S16:71–74). Puis deux paraboles en miroir — l'esclave sans aucun pouvoir face à celui qui dépense librement, l'homme muet à charge de son tuteur face à celui qui commande le *ʿadl* (S16:75–76). Puis le *ghayb* des cieux et de la terre, la naissance sans savoir, les oiseaux assujettis dans l'espace du ciel, les maisons, les tentes et les vêtements comme bienfaits d'installation et de protection (S16:77–81). Puis le bienfait reconnu puis renié, le témoin suscité de chaque *umma*, le châtiment qui redouble pour ceux qui ont fait obstacle et répandu le *fasād*, et la clôture sur le Kitāb, clarification pour toute chose (S16:82–89). Puis le commandement du *ʿadl* et de l'*iḥsān*, l'interdiction du *faḥshāʾ*, du *munkar* et du *baghy*, la fidélité au pacte et aux serments affermis illustrée par la parabole du fil détissé, et l'*umma* unique que la *mashīʾa* d'Allaah n'a pas voulu imposer (S16:90–93). Enfin la mise en garde répétée contre le serment comme moyen de tromperie, le pacte qu'on ne doit pas vendre à bas prix, ce qui s'épuise face à ce qui demeure auprès d'Allaah, et la vie bonne promise à qui agit avec droiture, homme ou femme (S16:94–97).
+**Structure du Bloc III.** Huit ensembles. D'abord le Kitāb envoyé pour clarifier le désaccord, l'eau qui fait revivre la terre, le lait pur tiré des *anʿām*, et les fruits du palmier et de la vigne dont on tire un *sakar* et une bonne subsistance (S16:64–67). Puis l'abeille inspirée par son Rabb, le miel aux couleurs variées porteur de guérison, la création humaine suivie de la mort et du grand âge qui efface le savoir (S16:68–70). Puis la disparité voulue du *rizq* entre les humains, les épouses et la descendance, l'impuissance totale de ce qui est servi en dehors d'Allaah, et l'interdiction de dresser des comparaisons pour Lui (S16:71–74). Puis deux paraboles en miroir — l'esclave sans aucun pouvoir face à celui qui dépense librement, l'homme muet à charge de son tuteur face à celui qui commande le *ʿadl* (S16:75–76). Puis le *ghayb* des cieux et de la terre, la naissance sans savoir, les oiseaux assujettis dans l'espace du ciel, les maisons, les tentes et les vêtements comme bienfaits d'installation et de protection (S16:77–81). Puis le bienfait reconnu puis renié, le témoin suscité de chaque *umma*, le châtiment qui redouble pour ceux qui ont fait obstacle et répandu le *fasād*, et la clôture sur le Kitāb, clarification pour toute chose (S16:82–89). Puis le commandement du *ʿadl* et de l'*iḥsān*, l'interdiction du *faḥshāʾ*, du *munkar* et du *baghy*, la fidélité au pacte et aux serments affermis illustrée par la parabole du fil détissé, et l'*umma* unique que la *mashīʾa* d'Allaah n'a pas voulu imposer (S16:90–93). Enfin la mise en garde répétée contre le serment comme moyen de tromperie, le pacte qu'on ne doit pas vendre à bas prix, ce qui s'épuise face à ce qui demeure auprès d'Allaah, et la vie bonne promise à qui agit avec droiture, homme ou femme (S16:94–97).
 
 {:.callout .callout--pivot}
 **Note de méthode — renvois.** *Fa-aḥyā bihi l-arḍa baʿda mawtihā* (S16:65) : voir S2:164. *Mā malakat aymānuhum* (S16:71) : translittération conservée. *Al-balāgh al-mubīn* (S16:82) : voir S3:20 et S16:35. *Wa-ḍalla ʿanhum mā kānū yaftarūn* (S16:87) : voir S6:24 et S16:33. *Al-faḥshāʾ*, *al-munkar* et *al-baghy* (S16:90) : voir respectivement S2:169/268, S3:104 et S2:90. *Thamanan qalīlan* (S16:95) : voir S3:77 et S3:187. *Min dhakarin aw unthā* (S16:97) : « homme ou femme », voir S3:195 et S4:124. *Law shāʾa llāhu la-jaʿalakum ummatan wāḥidatan* (S16:93) relève de la famille *mashīʾa*/*qadar*, laissée ouverte. **Point de vigilance sur le registre du terme *waḥy*** — S16:68, *awḥā rabbuka ilā n-naḥl* : voir l'avertissement de méthode dédié à cet endroit. *ʿAbdan mamlūkan* (S16:75) : voir l'étude [L'esclavage dans le Coran](/etudes/esclavage/), qui traite nommément ce verset.
@@ -32,7 +32,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.16:70 | La création, la mort, le grand âge qui efface le savoir |
 | S.16:71 | La disparité du *rizq* — le refus de la partager avec « leurs mains droites » |
 | S.16:72 | Les épouses, les fils et les *ḥafada* — le faux et le bienfait renié |
-| S.16:73 | L'impuissance totale de ce qui est adoré hors d'Allaah |
+| S.16:73 | L'impuissance totale de ce qui est servi hors d'Allaah |
 | S.16:74 | Ne dressez pas de comparaisons pour Allaah |
 | S.16:75 | Parabole — l'esclave sans pouvoir face à celui qui dépense librement |
 | S.16:76 | Parabole — l'homme muet à charge face à celui qui commande le *ʿadl* |
@@ -234,7 +234,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## La disparité du rizq, les épouses et la descendance, l'impuissance des entités adorées hors d'Allaah · S16:71–74
+## La disparité du rizq, les épouses et la descendance, l'impuissance des entités servies hors d'Allaah · S16:71–74
 
 ### S.16:71 · La disparité du rizq — le refus de la partager avec « leurs mains droites »
 
@@ -286,13 +286,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:73 · L'impuissance totale de ce qui est adoré hors d'Allaah
+### S.16:73 · L'impuissance totale de ce qui est servi hors d'Allaah
 
 {% include verset.html
    ref="S.16:73"
    ar="وَيَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَا يَمْلِكُ لَهُمْ رِزْقًا مِنَ السَّمَاوَاتِ وَالْأَرْضِ شَيْئًا وَلَا يَسْتَطِيعُونَ"
    trl="Wa-yaʿbudūna min dūni llāhi mā lā yamliku lahum rizqan mina s-samāwāti wa-l-arḍi shayʾan wa-lā yastaṭīʿūn"
-   trad="Et ils adorent, en dehors d'Allaah, ce qui ne détient pour eux aucun rizq venant des cieux ou de la terre, et qui n'en a même pas la capacité (lā yastaṭīʿūn)."
+   trad="Et ils servent, en dehors d'Allaah, ce qui ne détient pour eux aucun rizq venant des cieux ou de la terre, et qui n'en a même pas la capacité (lā yastaṭīʿūn)."
 %}
 
 <div class="notes-lexicales">
@@ -300,7 +300,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yamliku... wa-lā yastaṭīʿūn</span></dt>
-<dd><strong>Dit</strong> : double négation cumulative — ni la possession du *rizq*, ni même la capacité d'en détenir — affirmant une impuissance totale, non relative, de ce qui est adoré hors d'Allaah.</dd>
+<dd><strong>Dit</strong> : double négation cumulative — ni la possession du *rizq*, ni même la capacité d'en détenir — affirmant une impuissance totale, non relative, de ce qui est servi hors d'Allaah.</dd>
 </div>
 </dl>
 </div>
@@ -623,7 +623,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fa-alqaw ilayhimu l-qawla</span></dt>
-<dd><strong>Non-dit</strong> : le sujet grammatical de ce verbe reste implicite ; l'antécédent le plus proche dans la phrase est « leurs associés » eux-mêmes (ou ce qu'ils représentent), qui adressent en retour ce démenti à leurs adorateurs — scène de désaveu réciproque, sans qu'un tiers ne soit nommé.</dd>
+<dd><strong>Non-dit</strong> : le sujet grammatical de ce verbe reste implicite ; l'antécédent le plus proche dans la phrase est « leurs associés » eux-mêmes (ou ce qu'ils représentent), qui adressent en retour ce démenti à leurs serviteurs — scène de désaveu réciproque, sans qu'un tiers ne soit nommé.</dd>
 </div>
 </dl>
 </div>

@@ -562,7 +562,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yukallimuhum</span></dt>
-<dd>même racine *k-l-m* que *kallamahu rabbuhu* et *bi-kalāmī* (S7:143–144, ce Bloc). <strong>Contraste voulu par le texte lui-même</strong> : la question rhétorique souligne précisément ce que ce corps sans vie ne peut pas faire — parler — à l'endroit même où le Bloc vient d'établir, quelques versets plus haut, la réalité de la communication directement adressée à Mūsā. Le texte oppose ainsi, par la construction même de son récit, la vraie parole reçue et le silence de l'objet adoré.</dd>
+<dd>même racine *k-l-m* que *kallamahu rabbuhu* et *bi-kalāmī* (S7:143–144, ce Bloc). <strong>Contraste voulu par le texte lui-même</strong> : la question rhétorique souligne précisément ce que ce corps sans vie ne peut pas faire — parler — à l'endroit même où le Bloc vient d'établir, quelques versets plus haut, la réalité de la communication directement adressée à Mūsā. Le texte oppose ainsi, par la construction même de son récit, la vraie parole reçue et le silence de l'objet servi.</dd>
 </div>
 </dl>
 </div>

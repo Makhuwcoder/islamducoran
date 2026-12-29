@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II — Sourate 43 (Az-Zukhruf), S43:36–65.** D'abord qui se détourne du Rappel se voit assigner un shayṭān compagnon inséparable (qarīn), qui barre la voie tout en laissant croire à une bonne guidance — jusqu'au regret exprimé le Jour venu ; nul profit, ce Jour-là, au partage du châtiment (S43:36–39). Puis le rasūl n'est en rien responsable de faire entendre les sourds ou de guider les aveugles ; son retrait ou la vision du châtiment promis laissent également certaine la rétribution (S43:40–42). Puis l'ordre de tenir fermement ce qui lui est révélé, Rappel pour lui et son peuple, et l'appel à interroger tout rasūl envoyé avant lui : aucun n'a jamais fait adorer d'autre ilāh que ar-Raḥmān (S43:43–45). Puis le récit de Mūsā envoyé à Firʿawn et son conseil — āyāt raillées puis toujours plus grandes, promesse de conversion rompue dès le châtiment levé, revendication de royauté par Firʿawn, jugement méprisant porté sur Mūsā, critère matériel réclamé (bracelets d'or, malāʾika en renfort), peuple abusé suivant son chef, puis noyade et exemple laissé aux suivants (S43:46–56). Enfin, ibn Maryam cité en parabole dans une dispute stérile sur les dieux — réponse nette : il n'est qu'un ʿabd favorisé, exemple pour Banī Isrāʾīl ; **crux signalé sur le référent du savoir de l'Heure** (S43:61) ; mise en garde contre le shayṭān ; parole d'ʿĪsā lui-même affirmant Allaah comme son Rabb et celui de son peuple ; clôture sur la division des factions à son sujet (S43:57–65).
+**Structure du Bloc II — Sourate 43 (Az-Zukhruf), S43:36–65.** D'abord qui se détourne du Rappel se voit assigner un shayṭān compagnon inséparable (qarīn), qui barre la voie tout en laissant croire à une bonne guidance — jusqu'au regret exprimé le Jour venu ; nul profit, ce Jour-là, au partage du châtiment (S43:36–39). Puis le rasūl n'est en rien responsable de faire entendre les sourds ou de guider les aveugles ; son retrait ou la vision du châtiment promis laissent également certaine la rétribution (S43:40–42). Puis l'ordre de tenir fermement ce qui lui est révélé, Rappel pour lui et son peuple, et l'appel à interroger tout rasūl envoyé avant lui : aucun n'a jamais fait servir d'autre ilāh que ar-Raḥmān (S43:43–45). Puis le récit de Mūsā envoyé à Firʿawn et son conseil — āyāt raillées puis toujours plus grandes, promesse de conversion rompue dès le châtiment levé, revendication de royauté par Firʿawn, jugement méprisant porté sur Mūsā, critère matériel réclamé (bracelets d'or, malāʾika en renfort), peuple abusé suivant son chef, puis noyade et exemple laissé aux suivants (S43:46–56). Enfin, ibn Maryam cité en parabole dans une dispute stérile sur les dieux — réponse nette : il n'est qu'un ʿabd favorisé, exemple pour Banī Isrāʾīl ; **crux signalé sur le référent du savoir de l'Heure** (S43:61) ; mise en garde contre le shayṭān ; parole d'ʿĪsā lui-même affirmant Allaah comme son Rabb et celui de son peuple ; clôture sur la division des factions à son sujet (S43:57–65).
 
 ### Sommaire du bloc
 
@@ -25,7 +25,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.43:40 | Le rasūl ne force ni l'ouïe ni la guidance |
 | S.43:41–42 | Retrait du rasūl ou vision du châtiment promis — rétribution également certaine |
 | S.43:43–44 | Tenir fermement ce qui est révélé — Rappel pour toi et ton peuple |
-| S.43:45 | Nul *ilāh* adoré hors ar-Raḥmān chez aucun rasūl envoyé avant |
+| S.43:45 | Nul *ilāh* servi hors ar-Raḥmān chez aucun rasūl envoyé avant |
 | S.43:46–48 | Mūsā envoyé à Firʿawn — āyāt raillées, toujours plus grandes |
 | S.43:49–50 | « Invoque pour nous ton Rabb » — promesse rompue |
 | S.43:51–52 | « N'ai-je pas la royauté d'Égypte ? » — Mūsā jugé méprisable |
@@ -168,13 +168,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Nul *ilāh* adoré hors ar-Raḥmān chez aucun rasūl envoyé avant · S43:45
+## Nul *ilāh* servi hors ar-Raḥmān chez aucun rasūl envoyé avant · S43:45
 
 {% include verset.html
    ref="S.43:45"
    ar="وَاسْأَلْ مَنْ أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رُسُلِنَا أَجَعَلْنَا مِنْ دُونِ الرَّحْمَٰنِ آلِهَةً يُعْبَدُونَ"
    trl="Wa sʾal man arsalnā min qablika min rusulinā a-jaʿalnā min dūni r-raḥmāni ālihatan yuʿbadūn."
-   trad="Et interroge ceux que Nous avons envoyés avant toi, parmi Nos rusul : avons-Nous jamais fait, en dehors d'ar-Raḥmān, des *ālihah* [objets de culte] destinés à être adorés ?"
+   trad="Et interroge ceux que Nous avons envoyés avant toi, parmi Nos rusul : avons-Nous jamais fait, en dehors d'ar-Raḥmān, des *ālihah* [objets de culte] destinés à être servis ?"
 %}
 
 <div class="notes-lexicales">
@@ -182,7 +182,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="asal-rusulina-s43-45">
 <dt><span class="lex-trl">wa sʾal man arsalnā min qablika min rusulinā</span></dt>
-<dd>**Dit** : question rhétorique impliquant une réponse négative — le message porté par chaque rasūl envoyé avant a toujours exclu l'adoration d'autre chose qu'ar-Raḥmān. **Non-dit** : ce seul verset ne précise pas la modalité concrète de cette interrogation (consultation des récits déjà rapportés, ou autre).</dd>
+<dd>**Dit** : question rhétorique impliquant une réponse négative — le message porté par chaque rasūl envoyé avant a toujours exclu le culte d'autre chose qu'ar-Raḥmān. **Non-dit** : ce seul verset ne précise pas la modalité concrète de cette interrogation (consultation des récits déjà rapportés, ou autre).</dd>
 </div>
 </dl>
 </div>

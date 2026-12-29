@@ -169,7 +169,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="aliha-ilah-s38-5">
 <dt><span class="lex-trl">al-āliha / ilāhan wāḥidan</span></dt>
-<dd>racine <em>ʾ-l-h</em>. <strong>Point de méthode — une distinction nécessaire entre les deux occurrences de ce même verset.</strong> Cette traduction ne rend jamais <em>ilāh</em> par « dieu » ou « divinité » lorsqu'il désigne Allaah, ces mots étant réservés aux divinités hypothétiques des mythologies anciennes — <em>ilāh</em> est alors conservé en translittération (précédent établi, S2:255, S9:129, S27:26, S29:46). Ici, en revanche, <em>al-āliha</em> au pluriel désigne précisément ces divinités-là, celles que ce peuple adore en dehors d'Allaah — l'emploi du mot « divinités » est donc, à cet endroit précis, conforme à l'usage réservé à ce terme, et non une exception à la règle. Le second terme du verset, <em>ilāhan wāḥidan</em> (« un seul <em>ilāh</em> »), désigne quant à lui l'<em>ilāh</em> unique vers lequel l'avertisseur appelle — c'est-à-dire Allaah — et reste donc conservé en translittération. La moquerie du verset repose entièrement sur ce contraste lexical : plusieurs divinités réduites à un seul <em>ilāh</em>.</dd>
+<dd>racine <em>ʾ-l-h</em>. <strong>Point de méthode — une distinction nécessaire entre les deux occurrences de ce même verset.</strong> Cette traduction ne rend jamais <em>ilāh</em> par « dieu » ou « divinité » lorsqu'il désigne Allaah, ces mots étant réservés aux divinités hypothétiques des mythologies anciennes — <em>ilāh</em> est alors conservé en translittération (précédent établi, S2:255, S9:129, S27:26, S29:46). Ici, en revanche, <em>al-āliha</em> au pluriel désigne précisément ces divinités-là, celles que ce peuple sert en dehors d'Allaah — l'emploi du mot « divinités » est donc, à cet endroit précis, conforme à l'usage réservé à ce terme, et non une exception à la règle. Le second terme du verset, <em>ilāhan wāḥidan</em> (« un seul <em>ilāh</em> »), désigne quant à lui l'<em>ilāh</em> unique vers lequel l'avertisseur appelle — c'est-à-dire Allaah — et reste donc conservé en translittération. La moquerie du verset repose entièrement sur ce contraste lexical : plusieurs divinités réduites à un seul <em>ilāh</em>.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿujāb</span></dt>
@@ -198,7 +198,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ālihatikum</span></dt>
-<dd>« vos divinités » — voir la note posée au verset précédent (S38:5, ce Bloc) : ce pluriel désigne ici les divinités adorées en dehors d'Allaah, non Allaah Lui-même, d'où l'emploi de « divinités », conforme à l'usage réservé à ce mot.</dd>
+<dd>« vos divinités » — voir la note posée au verset précédent (S38:5, ce Bloc) : ce pluriel désigne ici les divinités servies en dehors d'Allaah, non Allaah Lui-même, d'où l'emploi de « divinités », conforme à l'usage réservé à ce mot.</dd>
 </div>
 <div class="lex-entree" id="shayun-yuradu-s38-6">
 <dt><span class="lex-trl">la-shayʾun yurād</span></dt>

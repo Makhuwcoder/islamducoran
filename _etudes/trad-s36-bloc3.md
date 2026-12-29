@@ -27,7 +27,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.36:56 | Eux et leurs épouses, à l'ombre, accoudés sur les divans |
 | S.36:57–58 | Fruit et tout ce qu'ils appellent — une parole de paix, d'un Rabb Raḥīm |
 | S.36:59 | « Séparez-vous aujourd'hui, ô mujrimūn ! » |
-| S.36:60–61 | Le pacte fait aux fils d'Ādam — ne pas adorer le shayṭān, Me servir, Moi |
+| S.36:60–61 | Le pacte fait aux fils d'Ādam — ne pas servir le shayṭān, Me servir, Moi |
 | S.36:62 | Une grande multitude déjà égarée — ne raisonniez-vous donc pas ? |
 | S.36:63–64 | « Voici Jahannam » — « Entrez-y aujourd'hui, pour votre kufr » |
 | S.36:65 | Le scellement des bouches — mains et pieds témoins |
@@ -143,16 +143,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.36:60–61 · Le pacte fait aux fils d'Ādam — ne pas adorer le shayṭān, Me servir, Moi
+### S.36:60–61 · Le pacte fait aux fils d'Ādam — ne pas servir le shayṭān, Me servir, Moi
 
 {:.callout .callout--pivot}
-**Point de syntaxe — une seule période sur deux *āyāt*.** La particule *an* (« que ») introduit, à l'identique, les deux objets d'un seul et même verbe, « *a-lam aʿhad* » (« ne vous ai-Je pas engagés par un pacte ») : *an lā taʿbudū sh-shayṭāna* (« à ne pas adorer le shayṭān », S36:60) et *wa-ani ʿbudūnī* (« et à Me servir », S36:61). Ce Bloc regroupe ces deux versets en un seul verset affiché pour ne pas briser cette construction continue.
+**Point de syntaxe — une seule période sur deux *āyāt*.** La particule *an* (« que ») introduit, à l'identique, les deux objets d'un seul et même verbe, « *a-lam aʿhad* » (« ne vous ai-Je pas engagés par un pacte ») : *an lā taʿbudū sh-shayṭāna* (« à ne pas servir le shayṭān », S36:60) et *wa-ani ʿbudūnī* (« et à Me servir », S36:61). Ce Bloc regroupe ces deux versets en un seul verset affiché pour ne pas briser cette construction continue.
 
 {% include verset.html
    ref="S.36:60-61"
    ar="۞ أَلَمْ أَعْهَدْ إِلَيْكُمْ يَا بَنِي آدَمَ أَنْ لَا تَعْبُدُوا الشَّيْطَانَ ۖ إِنَّهُ لَكُمْ عَدُوٌّ مُبِينٌ ۝ وَأَنِ اعْبُدُونِي ۚ هَٰذَا صِرَاطٌ مُسْتَقِيمٌ"
    trl="A-lam aʿhad ilaykum yā banī ādama an lā taʿbudu sh-shayṭāna innahu lakum ʿaduwwun mubīn — wa-ani ʿbudūnī hādhā ṣirāṭun mustaqīm"
-   trad="Ne vous ai-Je pas engagés par un pacte (a-lam aʿhad), ô fils d'Ādam, à ne pas adorer le shayṭān — il est pour vous un ennemi manifeste —, et à Me servir, Moi ? Voici un chemin droit (ṣirāṭ mustaqīm)."
+   trad="Ne vous ai-Je pas engagés par un pacte (a-lam aʿhad), ô fils d'Ādam, à ne pas servir le shayṭān — il est pour vous un ennemi manifeste —, et à Me servir, Moi ? Voici un chemin droit (ṣirāṭ mustaqīm)."
 %}
 
 <div class="notes-lexicales">
@@ -450,7 +450,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.36:74–75 · Les ālihah prises pour un secours — crux : qui est le « jund présenté » ?
 
 {:.callout .callout--pivot}
-**Crux grammatical, deux lectures possibles, aucune tranchée.** Le pronom de <em>jundun muḥḑarūn</em> (« un jund/une troupe présentée ») peut renvoyer à deux antécédents distincts, le texte ne le précisant pas davantage : **(1)** les <em>ālihah</em> elles-mêmes — incapables de secourir leurs adorateurs, elles seraient pourtant, comme eux, « présentées » ensemble devant Allaah au Jour du jugement, l'une des deux parties n'ayant alors plus aucun avantage sur l'autre. **(2)** les adorateurs eux-mêmes — ce sont eux qui, à l'inverse de ce qu'ils espéraient, se retrouveraient comme une troupe mobilisée *pour* leurs <em>ālihah</em> (à leur défense ou à leur service), sans que la réciproque ne soit vraie. Les deux lectures s'accordent sur le constat central du verset (l'incapacité des <em>ālihah</em> à secourir), mais diffèrent sur le sens précis de cette dernière clause. Ce Bloc ne tranche pas entre elles.
+**Crux grammatical, deux lectures possibles, aucune tranchée.** Le pronom de <em>jundun muḥḑarūn</em> (« un jund/une troupe présentée ») peut renvoyer à deux antécédents distincts, le texte ne le précisant pas davantage : **(1)** les <em>ālihah</em> elles-mêmes — incapables de secourir leurs serviteurs, elles seraient pourtant, comme eux, « présentées » ensemble devant Allaah au Jour du jugement, l'une des deux parties n'ayant alors plus aucun avantage sur l'autre. **(2)** les serviteurs eux-mêmes — ce sont eux qui, à l'inverse de ce qu'ils espéraient, se retrouveraient comme une troupe mobilisée *pour* leurs <em>ālihah</em> (à leur défense ou à leur service), sans que la réciproque ne soit vraie. Les deux lectures s'accordent sur le constat central du verset (l'incapacité des <em>ālihah</em> à secourir), mais diffèrent sur le sens précis de cette dernière clause. Ce Bloc ne tranche pas entre elles.
 
 {% include verset.html
    ref="S.36:74"

@@ -297,7 +297,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:62"
    ar="قَالُوا يَا صَالِحُ قَدْ كُنْتَ فِينَا مَرْجُوًّا قَبْلَ هَٰذَا ۖ أَتَنْهَانَا أَنْ نَعْبُدَ مَا يَعْبُدُ آبَاؤُنَا وَإِنَّنَا لَفِي شَكٍّ مِمَّا تَدْعُونَا إِلَيْهِ مُرِيبٍ"
    trl="Qālū yā ṣāliḥu qad kunta fīnā marjuwwan qabla hādhā a-tanhānā an naʿbuda mā yaʿbudu ābāʾunā wa-innanā la-fī shakkin mimmā tadʿūnā ilayhi murīb"
-   trad="Ils dirent : « Ô Ṣāliḥ, tu étais certes, parmi nous, un espoir (marjuwwan) avant ceci — nous interdirais-tu (a-tanhānā) d'adorer ce qu'adoraient nos pères ? Et nous voici certes dans un doute troublant (shakkin murīb) au sujet de ce vers quoi tu nous appelles. »"
+   trad="Ils dirent : « Ô Ṣāliḥ, tu étais certes, parmi nous, un espoir (marjuwwan) avant ceci — nous interdirais-tu (a-tanhānā) de servir ce que servaient nos pères ? Et nous voici certes dans un doute troublant (shakkin murīb) au sujet de ce vers quoi tu nous appelles. »"
 %}
 
 <div class="notes-lexicales">
@@ -500,7 +500,7 @@ methode: "Dit / Non-dit / Inférence"
 <span class="notes-lexicales__titre">Notes lexicales</span>
 <dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">yā waylatā</span></dt><dd>interjection de saisissement, de registre humain ordinaire.</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">baʿlī</span></dt><dd>racine *b-ʿ-l*, ici en son sens ordinaire d'« époux, maître de la maison » — la même racine désigne ailleurs dans le Coran un dieu adoré sous ce nom ; aucune confusion à faire ici, l'emploi étant purement domestique.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">baʿlī</span></dt><dd>racine *b-ʿ-l*, ici en son sens ordinaire d'« époux, maître de la maison » — la même racine désigne ailleurs dans le Coran un dieu servi sous ce nom ; aucune confusion à faire ici, l'emploi étant purement domestique.</dd></div>
 </dl>
 </div>
 

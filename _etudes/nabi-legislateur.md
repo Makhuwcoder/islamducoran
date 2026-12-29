@@ -289,7 +289,7 @@ Le *nabī* est prescrit l'*istighfār* pour son propre *ḏanb*. La tradition qu
 <div class="callout callout--dit">
   <span class="callout__label">Notes lexicales — S42:21</span>
   <div class="callout__body">
-    <p><strong>shurakāʾu</strong> — Associés, de racine sh-r-k : partager, associer. <strong>Le <em>shirk</em> n'est pas seulement l'adoration d'idoles : il est ici explicitement défini comme l'acte d'associer à Allaah des entités qui légifèrent dans le <em>dīn</em>.</strong></p>
+    <p><strong>shurakāʾu</strong> — Associés, de racine sh-r-k : partager, associer. <strong>Le <em>shirk</em> n'est pas seulement le culte d'idoles : il est ici explicitement défini comme l'acte d'associer à Allaah des entités qui légifèrent dans le <em>dīn</em>.</strong></p>
     <p><strong>sharaʿū</strong> — Ils ont légiféré, de racine sh-r-ʿ : tracer une voie, un chemin d'eau praticable. Ibn Fāris : l'acte d'ouvrir une voie que d'autres suivront.</p>
     <p><strong>mā lam yaʾdhan bihi llāh</strong> — ce qu'Allaah n'a pas autorisé. La formule définit le critère : si Allaah ne l'a pas autorisé dans le texte, le légiférer est du <em>shirk</em>.</p>
   </div>

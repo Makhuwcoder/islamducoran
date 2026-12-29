@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.40:61 | La nuit pour le repos, le jour pour voir — la plupart ne sont pas reconnaissants |
 | S.40:62–63 | « Voilà Allaah, votre Rabb » — comment êtes-vous détournés ? |
 | S.40:64–65 | La terre stable, le ciel édifié, la belle formation — *tabāraka* — *al-Ḥayy* |
-| S.40:66 | « Il m'a été interdit d'adorer ce que vous invoquez » |
+| S.40:66 | « Il m'a été interdit de servir ce que vous invoquez » |
 | S.40:67–68 | Les étapes de la création — « Sois », et elle est |
 | S.40:69–70 | Ceux qui disputent sans autorité — ceux qui ont démenti le Kitāb |
 | S.40:71–72 | Carcans, chaînes, eau bouillante, le Feu |
@@ -145,13 +145,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## « Il m'a été interdit d'adorer ce que vous invoquez » · S40:66
+## « Il m'a été interdit de servir ce que vous invoquez » · S40:66
 
 {% include verset.html
    ref="S.40:66"
    ar="۞ قُلْ إِنِّي نُهِيتُ أَنْ أَعْبُدَ الَّذِينَ تَدْعُونَ مِنْ دُونِ اللَّهِ لَمَّا جَاءَنِيَ الْبَيِّنَاتُ مِنْ رَبِّي وَأُمِرْتُ أَنْ أُسْلِمَ لِرَبِّ الْعَالَمِينَ"
    trl="Qul innī nuhītu an aʿbuda lladhīna tadʿūna min dūni llāhi lammā jāʾaniya l-bayyinātu min rabbī wa-umirtu an uslima li-rabbi l-ʿālamīn"
-   trad="Dis : « Il m'a été interdit (nuhītu) d'adorer ceux que vous invoquez en dehors d'Allaah, dès lors que me sont venues les preuves manifestes (al-bayyināt) de mon Rabb — et il m'a été ordonné (umirtu) de m'en remettre entièrement (uslima) au Rabb des mondes. »"
+   trad="Dis : « Il m'a été interdit (nuhītu) de servir ceux que vous invoquez en dehors d'Allaah, dès lors que me sont venues les preuves manifestes (al-bayyināt) de mon Rabb — et il m'a été ordonné (umirtu) de m'en remettre entièrement (uslima) au Rabb des mondes. »"
 %}
 
 <div class="notes-lexicales">

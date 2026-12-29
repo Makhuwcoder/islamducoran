@@ -265,14 +265,14 @@ Le Coran désigne explicitement Ibrāhīm comme un **modèle** pour la formulati
    ref="Sourate 60:4–5"
    ar="قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِي إِبْرَاهِيمَ وَالَّذِينَ مَعَهُ إِذْ قَالُوا لِقَوْمِهِمْ إِنَّا بُرَآءُ مِنْكُمْ وَمِمَّا تَعْبُدُونَ مِنْ دُونِ اللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ الْعَدَاوَةُ وَالْبَغْضَاءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا بِاللَّهِ وَحْدَهُ إِلَّا قَوْلَ إِبْرَاهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَا أَمْلِكُ لَكَ مِنَ اللَّهِ مِنْ شَيْءٍ ۖ رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ ۝ رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِلَّذِينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَا ۖ إِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ"
    trl="Qad kānat lakum uswatun ḥasanatun fī ibrāhīma wa-lladhīna maʿahu idh qālū li-qawmihim innā buraʾāʾu minkum wa-mimmā taʿbudūna min dūni llāhi kafarnā bikum wa-badā baynanā wa-baynakumu l-ʿadāwatu wa-l-baghḑāʾu abadan ḥattā tuʾminū bi-llāhi waḥdahu illā qawla ibrāhīma li-abīhi la-astaghfiranna laka wa-mā amliku laka mina llāhi min shayʾin rabbanā ʿalayka tawakkalnā wa-ilayka anabnā wa-ilayka l-maṣīr. Rabbanā lā tajʿalnā fitnatan lilladhīna kafarū wa-ghfir lanā rabbanā innaka anta l-ʿazīzu l-ḥakīm."
-   trad="Vous avez eu, en Ibrāhīm et ceux qui étaient avec lui, un modèle accompli (*uswatun ḥasanatun*) — quand ils dirent à leur peuple : « Nous sommes dégagés (*buraʾāʾu*) de vous et de ce que vous adorez hors d'Allaah ; nous vous rejetons (*kafarnā bikum*), et l'hostilité et la haine (*al-ʿadāwatu wa-l-baghḑāʾu*) sont apparues entre nous et vous, à jamais, jusqu'à ce que vous croyiez en Allaah seul » — excepté la parole d'Ibrāhīm à son père : « Je demanderai assurément pardon (*la-astaghfiranna*) pour toi, bien que je ne détienne pour toi, contre Allaah, aucune chose. » « Notre Rabb, c'est sur Toi que nous nous reposons (*tawakkalnā*), c'est vers Toi que nous revenons (*anabnā*), et c'est vers Toi la destination finale (*al-maṣīr*). Notre Rabb, ne fais pas de nous une *fitna* pour ceux qui ont rejeté, et pardonne-nous, notre Rabb — Tu es, Toi, al-ʿAzīz, al-Ḥakīm. »"
+   trad="Vous avez eu, en Ibrāhīm et ceux qui étaient avec lui, un modèle accompli (*uswatun ḥasanatun*) — quand ils dirent à leur peuple : « Nous sommes dégagés (*buraʾāʾu*) de vous et de ce que vous servez hors d'Allaah ; nous vous rejetons (*kafarnā bikum*), et l'hostilité et la haine (*al-ʿadāwatu wa-l-baghḑāʾu*) sont apparues entre nous et vous, à jamais, jusqu'à ce que vous croyiez en Allaah seul » — excepté la parole d'Ibrāhīm à son père : « Je demanderai assurément pardon (*la-astaghfiranna*) pour toi, bien que je ne détienne pour toi, contre Allaah, aucune chose. » « Notre Rabb, c'est sur Toi que nous nous reposons (*tawakkalnā*), c'est vers Toi que nous revenons (*anabnā*), et c'est vers Toi la destination finale (*al-maṣīr*). Notre Rabb, ne fais pas de nous une *fitna* pour ceux qui ont rejeté, et pardonne-nous, notre Rabb — Tu es, Toi, al-ʿAzīz, al-Ḥakīm. »"
 %}
 
 {% include verset.html
    ref="Sourate 43:26–27"
    ar="وَإِذْ قَالَ إِبْرَاهِيمُ لِأَبِيهِ وَقَوْمِهِ إِنَّنِي بَرَاءٌ مِمَّا تَعْبُدُونَ ۝ إِلَّا الَّذِي فَطَرَنِي فَإِنَّهُ سَيَهْدِينِ"
    trl="Wa idh qāla ibrāhīmu li-abīhi wa qawmihi innanī barāʾun mimmā taʿbudūn. Illā l-ladhī faṭaranī fa-innahu sa-yahdīn."
-   trad="Et quand Ibrāhīm dit à son père et à son peuple : « Je suis innocent (barāʾun) de ce que vous adorez, sauf Ce qui m'a façonné (faṭaranī) — car Il me guidera. »"
+   trad="Et quand Ibrāhīm dit à son père et à son peuple : « Je suis innocent (barāʾun) de ce que vous servez, sauf Ce qui m'a façonné (faṭaranī) — car Il me guidera. »"
 %}
 
 {% include verset.html
@@ -315,7 +315,7 @@ Le Coran désigne explicitement Ibrāhīm comme un **modèle** pour la formulati
 <div class="callout callout--nondit">
   <span class="callout__label">Non-dit</span>
   <div class="callout__body">
-    <p>Le texte ne dit pas que le dégagement d'Ibrāhīm est une haine du peuple en tant que personnes : il le formule envers « ce que vous adorez » et « ce que vous associez ». Il ne précise pas à quel moment la demande de pardon pour son père cesse — cette question appartient à d'autres versets et n'est pas tranchée ici.</p>
+    <p>Le texte ne dit pas que le dégagement d'Ibrāhīm est une haine du peuple en tant que personnes : il le formule envers « ce que vous servez » et « ce que vous associez ». Il ne précise pas à quel moment la demande de pardon pour son père cesse — cette question appartient à d'autres versets et n'est pas tranchée ici.</p>
   </div>
 </div>
 
@@ -854,7 +854,7 @@ Les déclarations des envoyés au Jour dernier sont **rares** dans le texte, et 
    ref="Sourate 25:17"
    ar="وَيَوْمَ يَحْشُرُهُمْ وَمَا يَعْبُدُونَ مِنْ دُونِ اللَّهِ فَيَقُولُ أَأَنْتُمْ أَضْلَلْتُمْ عِبَادِي هَٰؤُلَاءِ أَمْ هُمْ ضَلُّوا السَّبِيلَ"
    trl="Wa-yawma yaḥshuruhum wa-mā yaʿbudūna min dūni llāhi fa-yaqūlu a-antum aḍlaltum ʿibādī hāʾulāʾi am hum ḍallū s-sabīla"
-   trad="Et le jour où Il les rassemblera, eux et ce qu'ils adorent en dehors d'Allaah, Il dira : « Est-ce vous qui avez égaré Mes ʿibād que voici, ou se sont-ils égarés eux-mêmes du chemin ? »"
+   trad="Et le jour où Il les rassemblera, eux et ce qu'ils servent en dehors d'Allaah, Il dira : « Est-ce vous qui avez égaré Mes ʿibād que voici, ou se sont-ils égarés eux-mêmes du chemin ? »"
 %}
 
 {% include verset.html
@@ -914,7 +914,7 @@ Les deux paroles sont rapportées dans la même sourate et concernent la même s
 
 ### Le dégagement contre l'amour pour les siens
 
-Ibrāhīm se dégage de son peuple *et* demande pardon pour son père (S60:4) ; Nūḥ demande la fin des dénégateurs (S71:26) *et* le pardon pour ses parents et les croyants (S71:28). Ces deux gestes coexistent chez le même envoyé. Le texte ne les ramène pas à une contradiction : il distingue **la position à l'égard de ce qui est adoré** (dégagement) et **la demande à Allaah** (supplication).
+Ibrāhīm se dégage de son peuple *et* demande pardon pour son père (S60:4) ; Nūḥ demande la fin des dénégateurs (S71:26) *et* le pardon pour ses parents et les croyants (S71:28). Ces deux gestes coexistent chez le même envoyé. Le texte ne les ramène pas à une contradiction : il distingue **la position à l'égard de ce qui est servi** (dégagement) et **la demande à Allaah** (supplication).
 
 ## XII · Synthèse
 

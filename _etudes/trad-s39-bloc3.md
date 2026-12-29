@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc III — Sourate 39 (Az-Zumar), S39:53–75, clôture de la sourate.** Huit mouvements. D'abord l'appel à ne pas désespérer de la raḥma d'Allaah, le pardon de tous les péchés, puis l'ordre de se tourner vers le Rabb et de suivre le meilleur de ce qui est descendu, avant que le châtiment ne vienne soudainement (S39:53–55). Puis trois regrets successifs d'une âme au Jour de la Résurrection, et la réponse qui lui est faite (S39:56–59). Puis les visages noircis de ceux qui ont mystifié Allaah, et le salut des *muttaqīn* par leur réussite (S39:60–61). Puis Allaah *Khāliq* de toute chose, *Wakīl* sur toute chose, détenteur des clés des cieux et de la terre (S39:62–63). Puis le refus de toute injonction d'adorer un autre qu'Allaah, l'avertissement contre le *shirk*, et l'ordre d'servir Allaah seul (S39:64–66). Puis le verset majeur sur la juste mesure d'Allaah, la terre entière et les cieux pliés — traité avec la prudence maximale déjà établie pour tout ce qui touche à un vocabulaire pouvant suggérer une forme (S39:67). Puis la scène du Jour de la Résurrection : le soufflement dans le *Ṣūr*, la terre illuminée, le Kitāb posé, le jugement par le vrai (S39:68–70). Enfin la conduite en *zumar* (groupes) des *kāfirūn* vers Jahannam et des *muttaqīn* vers le Jardin, et la clôture de toute la sourate sur les *malāʾika* entourant le *ʿArsh* et la parole finale *al-ḥamdu lillāhi rabbi l-ʿālamīn* (S39:71–75).
+**Structure du Bloc III — Sourate 39 (Az-Zumar), S39:53–75, clôture de la sourate.** Huit mouvements. D'abord l'appel à ne pas désespérer de la raḥma d'Allaah, le pardon de tous les péchés, puis l'ordre de se tourner vers le Rabb et de suivre le meilleur de ce qui est descendu, avant que le châtiment ne vienne soudainement (S39:53–55). Puis trois regrets successifs d'une âme au Jour de la Résurrection, et la réponse qui lui est faite (S39:56–59). Puis les visages noircis de ceux qui ont mystifié Allaah, et le salut des *muttaqīn* par leur réussite (S39:60–61). Puis Allaah *Khāliq* de toute chose, *Wakīl* sur toute chose, détenteur des clés des cieux et de la terre (S39:62–63). Puis le refus de toute injonction de servir un autre qu'Allaah, l'avertissement contre le *shirk*, et l'ordre d'servir Allaah seul (S39:64–66). Puis le verset majeur sur la juste mesure d'Allaah, la terre entière et les cieux pliés — traité avec la prudence maximale déjà établie pour tout ce qui touche à un vocabulaire pouvant suggérer une forme (S39:67). Puis la scène du Jour de la Résurrection : le soufflement dans le *Ṣūr*, la terre illuminée, le Kitāb posé, le jugement par le vrai (S39:68–70). Enfin la conduite en *zumar* (groupes) des *kāfirūn* vers Jahannam et des *muttaqīn* vers le Jardin, et la clôture de toute la sourate sur les *malāʾika* entourant le *ʿArsh* et la parole finale *al-ḥamdu lillāhi rabbi l-ʿālamīn* (S39:71–75).
 
 {:.callout .callout--avertissement}
 **Point de méthode, valable pour tout ce Bloc — prudence maximale sur S39:67.** Ce verset associe à Allaah deux termes qui, pris dans leur sens le plus concret, désignent une partie du corps ou un geste de la main : *qabḑa* (la poignée, ce qui est saisi et tenu serré dans la main) et *yamīn* (la main droite). Ce Bloc applique ici, sans en atténuer la rigueur, la méthode déjà établie pour *Yad Allaah* (S5:64 : un idiome de disposition et de mesure, non une anatomie — *Yad* conservé en translittération), pour *aydīnā* (S36:71) et pour *bi-yadayya* (S38:75, duel) : aucune *kayfiyya* n'est importée, aucune forme, aucune image corporelle n'est ajoutée à ce que le texte affirme. *Qabḑa* et *Yamīn* sont conservés en translittération, précisément parce qu'aucun mot français ne porte le même registre (mesure, pleine disposition, maîtrise totale) sans réintroduire une image concrète que le principe constant écarte pour Allaah.
@@ -30,7 +30,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.39:60 | Visages noircis de ceux qui ont mystifié Allaah — séjour pour les *mutakabbirīn* |
 | S.39:61 | Allaah sauve les *muttaqīn* par leur réussite — nul mal ne les touche |
 | S.39:62–63 | *Khāliq* de toute chose, *Wakīl* sur toute chose — les clés des cieux et de la terre — les *khāsirūn* |
-| S.39:64 | « M'ordonnez-vous d'adorer un autre qu'Allaah, ô vous qui manquez de discernement ? » |
+| S.39:64 | « M'ordonnez-vous de servir un autre qu'Allaah, ô vous qui manquez de discernement ? » |
 | S.39:65–66 | Révélé à toi et à ceux d'avant toi : si tu associais, ton œuvre s'effondrerait |
 | S.39:67 | Crux majeur, prudence maximale — la juste mesure d'Allaah, la terre et les cieux, *qabḑa* et *Yamīn* |
 | S.39:68 | Le soufflement dans le *Ṣūr* — tous foudroyés sauf qui Allaah veut — second soufflement |
@@ -287,15 +287,15 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Refus de toute injonction d'adorer un autre qu'Allaah — avertissement contre le *shirk* · S39:64–66
+## Refus de toute injonction de servir un autre qu'Allaah — avertissement contre le *shirk* · S39:64–66
 
-### S.39:64 · « M'ordonnez-vous d'adorer un autre qu'Allaah, ô vous qui manquez de discernement ? »
+### S.39:64 · « M'ordonnez-vous de servir un autre qu'Allaah, ô vous qui manquez de discernement ? »
 
 {% include verset.html
    ref="S.39:64"
    ar="قُلْ أَفَغَيْرَ اللَّهِ تَأْمُرُونِّي أَعْبُدُ أَيُّهَا الْجَاهِلُونَ"
    trl="Qul a-fa-ghayra llāhi taʾmurūnnī aʿbudu ayyuhā l-jāhilūn"
-   trad="Dis : « M'ordonnez-vous donc d'adorer un autre qu'Allaah (ghayra llāh), ô vous qui manquez de discernement (al-jāhilūn) ? »"
+   trad="Dis : « M'ordonnez-vous donc de servir un autre qu'Allaah (ghayra llāh), ô vous qui manquez de discernement (al-jāhilūn) ? »"
 %}
 
 <div class="notes-lexicales">

@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc III — Sourate 37 (Aṣ-Ṣāffāt), S37:75–113.** Deux récits, construits en miroir l'un de l'autre par un même refrain de clôture. D'abord Nūḥ : secouru de la détresse immense après son appel, sauvé du peuple qui démentait, et le premier refrain — mémoire laissée parmi les suivants, paix sur son nom, rétribution des *muḥsinūn*, appartenance aux serviteurs croyants (S37:75–82). Puis Ibrāhīm, nommé « de la *shīʿa* » de Nūḥ — c'est-à-dire du même parti, de la même ligne de mission : son interpellation de son père et de son peuple sur ce qu'ils adorent, la destruction de leurs idoles, le stratagème retourné contre ceux qui le fomentaient (S37:83–98). Puis le départ d'Ibrāhīm vers son Rabb, sa demande d'une descendance juste, l'annonce d'un *ghulām ḥalīm* — et le songe où il voit qu'il doit le sacrifier, la soumission des deux, l'appel qui arrête le geste, le rachat par un sacrifice immense (S37:99–107). Le second refrain, identique au premier à deux mots près, referme le récit d'Ibrāhīm (S37:108–111) ; puis vient, *après* ce refrain, l'annonce distincte d'Isḥāq, et la bénédiction étendue à sa descendance, dont une partie fait le bien et une autre se fait tort à elle-même (S37:112–113). Ce Bloc signale, à l'endroit voulu, le point le plus délicat de toute cette section : l'identité du fils du songe n'est, à aucun moment, nommée par le texte lui-même.
+**Structure du Bloc III — Sourate 37 (Aṣ-Ṣāffāt), S37:75–113.** Deux récits, construits en miroir l'un de l'autre par un même refrain de clôture. D'abord Nūḥ : secouru de la détresse immense après son appel, sauvé du peuple qui démentait, et le premier refrain — mémoire laissée parmi les suivants, paix sur son nom, rétribution des *muḥsinūn*, appartenance aux serviteurs croyants (S37:75–82). Puis Ibrāhīm, nommé « de la *shīʿa* » de Nūḥ — c'est-à-dire du même parti, de la même ligne de mission : son interpellation de son père et de son peuple sur ce qu'ils servent, la destruction de leurs idoles, le stratagème retourné contre ceux qui le fomentaient (S37:83–98). Puis le départ d'Ibrāhīm vers son Rabb, sa demande d'une descendance juste, l'annonce d'un *ghulām ḥalīm* — et le songe où il voit qu'il doit le sacrifier, la soumission des deux, l'appel qui arrête le geste, le rachat par un sacrifice immense (S37:99–107). Le second refrain, identique au premier à deux mots près, referme le récit d'Ibrāhīm (S37:108–111) ; puis vient, *après* ce refrain, l'annonce distincte d'Isḥāq, et la bénédiction étendue à sa descendance, dont une partie fait le bien et une autre se fait tort à elle-même (S37:112–113). Ce Bloc signale, à l'endroit voulu, le point le plus délicat de toute cette section : l'identité du fils du songe n'est, à aucun moment, nommée par le texte lui-même.
 
 ### Sommaire du bloc
 
@@ -25,13 +25,13 @@ methode: "Dit / Non-dit / Inférence"
 | S.37:78–81 | Premier refrain : mémoire laissée, paix, rétribution, serviteur croyant |
 | S.37:82 | Les autres, noyés |
 | S.37:83–84 | Ibrāhīm, de la *shīʿa* de Nūḥ — venu à son Rabb avec un cœur intact |
-| S.37:85–87 | « Que adorez-vous ? » — l'*ifk*, la conjecture sur le Rabb des mondes |
+| S.37:85–87 | « Que servez-vous ? » — l'*ifk*, la conjecture sur le Rabb des mondes |
 | S.37:88–89 | Un regard vers les étoiles — « je suis malade » |
 | S.37:90 | Ils se détournent de lui |
 | S.37:91–92 | « Ne mangez-vous donc pas ? Pourquoi ne parlez-vous pas ? » |
 | S.37:93 | Il les frappe avec force |
 | S.37:94 | Ils viennent à lui, précipités |
-| S.37:95–96 | « Adorez-vous ce que vous taillez, quand Allaah vous a créés, vous et ce que vous faites ? » |
+| S.37:95–96 | « Servez-vous ce que vous taillez, quand Allaah vous a créés, vous et ce que vous faites ? » |
 | S.37:97–98 | « Jetez-le dans la fournaise » — le stratagème retourné, les plus bas |
 | S.37:99 | « Je vais vers mon Rabb — Il me guidera » |
 | S.37:100–101 | La demande d'une descendance juste — l'annonce d'un *ghulām ḥalīm* |
@@ -163,13 +163,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.37:85–87 · « Que adorez-vous ? » — l'*ifk*, la conjecture sur le Rabb des mondes
+### S.37:85–87 · « Que servez-vous ? » — l'*ifk*, la conjecture sur le Rabb des mondes
 
 {% include verset.html
    ref="S.37:85-87"
    ar="إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِ مَاذَا تَعْبُدُونَ ۝ أَئِفْكًا آلِهَةً دُونَ اللَّهِ تُرِيدُونَ ۝ فَمَا ظَنُّكُمْ بِرَبِّ الْعَالَمِينَ"
    trl="Idh qāla li-abīhi wa-qawmihi mādhā taʿbudūn — a-ifkan ālihatan dūna llāhi turīdūn — fa-mā ẕannukum bi-rabbi l-ʿālamīn"
-   trad="Quand il dit à son père et à son peuple : « Qu'adorez-vous (taʿbudūn) ? Est-ce un ifk [un mensonge qui inverse le vrai] — des ilāh en dehors d'Allaah — que vous voulez ? Quelle est donc votre conjecture (ẕann) au sujet du Rabb des mondes ? »"
+   trad="Quand il dit à son père et à son peuple : « Que servez-vous (taʿbudūn) ? Est-ce un ifk [un mensonge qui inverse le vrai] — des ilāh en dehors d'Allaah — que vous voulez ? Quelle est donc votre conjecture (ẕann) au sujet du Rabb des mondes ? »"
 %}
 
 <div class="notes-lexicales">
@@ -177,7 +177,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ifk-s37-86">
 <dt><span class="lex-trl">a-ifkan … turīdūn</span></dt>
-<dd>*ifk*, racine *a-f-k*, précédent exact établi (S29:17, S24:11, S25:4) : Al-Khalīl (*Kitāb al-ʿAyn*) et Ibn Fāris (*Maqāyīs al-Lugha*) convergent sur le sens d'*inqilāb* — retourner, inverser le vrai en faux. **Dit** : le texte qualifie d'*ifk* l'objet même de ce vouloir (adorer des *ilāh* autres qu'Allaah), non un simple mensonge accessoire.</dd>
+<dd>*ifk*, racine *a-f-k*, précédent exact établi (S29:17, S24:11, S25:4) : Al-Khalīl (*Kitāb al-ʿAyn*) et Ibn Fāris (*Maqāyīs al-Lugha*) convergent sur le sens d'*inqilāb* — retourner, inverser le vrai en faux. **Dit** : le texte qualifie d'*ifk* l'objet même de ce vouloir (servir des *ilāh* autres qu'Allaah), non un simple mensonge accessoire.</dd>
 </div>
 <div class="lex-entree" id="zannukum-s37-87">
 <dt><span class="lex-trl">fa-mā ẕannukum bi-rabbi l-ʿālamīn</span></dt>
@@ -297,13 +297,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.37:95–96 · « Adorez-vous ce que vous taillez, quand Allaah vous a créés, vous et ce que vous faites ? »
+### S.37:95–96 · « Servez-vous ce que vous taillez, quand Allaah vous a créés, vous et ce que vous faites ? »
 
 {% include verset.html
    ref="S.37:95-96"
    ar="قَالَ أَتَعْبُدُونَ مَا تَنْحِتُونَ ۝ وَاللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ"
    trl="Qāla a-taʿbudūna mā tanḥitūn — wa-llāhu khalaqakum wa-mā taʿmalūn"
-   trad="Il dit : « Adorez-vous ce que vous taillez (tanḥitūn) — alors qu'Allaah vous a créés, vous, et ce que vous faites (taʿmalūn) ? »"
+   trad="Il dit : « Servez-vous ce que vous taillez (tanḥitūn) — alors qu'Allaah vous a créés, vous, et ce que vous faites (taʿmalūn) ? »"
 %}
 
 <div class="notes-lexicales">
@@ -315,7 +315,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="ma-tamalun-s37-96">
 <dt><span class="lex-trl">khalaqakum wa-mā taʿmalūn</span></dt>
-<dd>**Point de grammaire signalé, deux lectures possibles, aucune tranchée.** *Mā taʿmalūn* (« ce que vous faites ») peut, en arabe, désigner soit l'acte lui-même accompli (une lecture verbale : « et [Il a créé] votre façon d'agir, vos actes ») soit, par un emploi de *mā* au sens d'un objet concret issu de l'action (lecture substantivée, attestée dans l'usage classique pour ce type de relative), la matière même que cette action façonne (« et ce que vous fabriquez », c'est-à-dire les idoles elles-mêmes considérées comme objets issus du travail humain). Dans la première lecture, le verset affirme qu'Allaah a créé les hommes et leurs actes en général ; dans la seconde, plus resserrée sur le contexte immédiat, il affirme que la matière même dont sont faites les idoles — bois, pierre — relève elle aussi de la création d'Allaah, rendant d'autant plus incohérente l'adoration qui leur est portée. Ce Bloc rapporte les deux lectures sans trancher, le contexte immédiat (la fabrication des idoles, nommée au verset précédent) inclinant vers la seconde sans l'imposer.</dd>
+<dd>**Point de grammaire signalé, deux lectures possibles, aucune tranchée.** *Mā taʿmalūn* (« ce que vous faites ») peut, en arabe, désigner soit l'acte lui-même accompli (une lecture verbale : « et [Il a créé] votre façon d'agir, vos actes ») soit, par un emploi de *mā* au sens d'un objet concret issu de l'action (lecture substantivée, attestée dans l'usage classique pour ce type de relative), la matière même que cette action façonne (« et ce que vous fabriquez », c'est-à-dire les idoles elles-mêmes considérées comme objets issus du travail humain). Dans la première lecture, le verset affirme qu'Allaah a créé les hommes et leurs actes en général ; dans la seconde, plus resserrée sur le contexte immédiat, il affirme que la matière même dont sont faites les idoles — bois, pierre — relève elle aussi de la création d'Allaah, rendant d'autant plus incohérente le culte qui leur est portée. Ce Bloc rapporte les deux lectures sans trancher, le contexte immédiat (la fabrication des idoles, nommée au verset précédent) inclinant vers la seconde sans l'imposer.</dd>
 </div>
 </dl>
 </div>

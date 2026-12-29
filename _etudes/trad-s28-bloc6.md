@@ -150,7 +150,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">shurakāʾiya</span></dt>
-<dd>racine *sh-r-k*, extensivement établie : ce qu'on associe à Allaah dans l'adoration. **Précision de méthode** : le pronom possessif (« Mes ») reprend ici la prétention même de ceux qui associaient — le texte ne pose pas qu'Allaah aurait, en réalité, des associés, mais cite leur propre vocabulaire pour le retourner contre eux.</dd>
+<dd>racine *sh-r-k*, extensivement établie : ce qu'on associe à Allaah dans le culte. **Précision de méthode** : le pronom possessif (« Mes ») reprend ici la prétention même de ceux qui associaient — le texte ne pose pas qu'Allaah aurait, en réalité, des associés, mais cite leur propre vocabulaire pour le retourner contre eux.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">tazʿumūn</span></dt>
@@ -167,7 +167,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.28:63"
    ar="قَالَ الَّذِينَ حَقَّ عَلَيْهِمُ الْقَوْلُ رَبَّنَا هَٰؤُلَاءِ الَّذِينَ أَغْوَيْنَا أَغْوَيْنَاهُمْ كَمَا غَوَيْنَا ۖ تَبَرَّأْنَا إِلَيْكَ ۖ مَا كَانُوا إِيَّانَا يَعْبُدُونَ"
    trl="Qāla lladhīna ḥaqqa ʿalayhimu l-qawlu rabbanā hāʾulāʾi lladhīna aghwaynā aghwaynāhum ka-mā ghawaynā tabarraʾnā ilayka mā kānū iyyānā yaʿbudūn"
-   trad="Ceux sur qui la Parole s'est avérée [vraie] (ḥaqqa ʿalayhimu l-qawl) diront : « Notre Rabb, ceux-ci sont ceux que nous avons égarés (aghwaynā) — nous les avons égarés comme nous-mêmes nous avons été égarés (ghawaynā). Nous nous dégageons [de toute responsabilité], devant Toi (tabarraʾnā ilayka) — ce n'est pas nous qu'ils adoraient. »"
+   trad="Ceux sur qui la Parole s'est avérée [vraie] (ḥaqqa ʿalayhimu l-qawl) diront : « Notre Rabb, ceux-ci sont ceux que nous avons égarés (aghwaynā) — nous les avons égarés comme nous-mêmes nous avons été égarés (ghawaynā). Nous nous dégageons [de toute responsabilité], devant Toi (tabarraʾnā ilayka) — ce n'est pas nous qu'ils servaient. »"
 %}
 
 <div class="notes-lexicales">

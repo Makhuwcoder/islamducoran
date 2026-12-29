@@ -658,7 +658,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:127"
    ar="وَقَالَ الْمَلَأُ مِنْ قَوْمِ فِرْعَوْنَ أَتَذَرُ مُوسَىٰ وَقَوْمَهُ لِيُفْسِدُوا فِي الْأَرْضِ وَيَذَرَكَ وَآلِهَتَكَ ۚ قَالَ سَنُقَتِّلُ أَبْنَاءَهُمْ وَنَسْتَحْيِي نِسَاءَهُمْ وَإِنَّا فَوْقَهُمْ قَاهِرُونَ"
    trl="Wa-qāla l-malaʾu min qawmi firʿawna a-tadharu mūsā wa-qawmahu li-yufsidū fi l-arḍi wa-yadharaka wa-ālihataka qāla sa-nuqattilu abnāʾahum wa-nastaḥyī nisāʾahum wa-innā fawqahum qāhirūn"
-   trad="Et l'assemblée du peuple de Firʿawn dit : « Laisseras-tu Mūsā et son peuple répandre le *fasād* sur la terre, et te délaisser (*yadharaka*), toi et tes objets d'adoration (*ālihataka*) ? » Il dit : « Nous tuerons (*sanuqattilu*) leurs fils et laisserons vivre (*nastaḥyī*) leurs femmes — nous sommes, au-dessus d'eux, des dominateurs (*fawqahum qāhirūn*). »"
+   trad="Et l'assemblée du peuple de Firʿawn dit : « Laisseras-tu Mūsā et son peuple répandre le *fasād* sur la terre, et te délaisser (*yadharaka*), toi et tes objets de culte (*ālihataka*) ? » Il dit : « Nous tuerons (*sanuqattilu*) leurs fils et laisserons vivre (*nastaḥyī*) leurs femmes — nous sommes, au-dessus d'eux, des dominateurs (*fawqahum qāhirūn*). »"
 %}
 
 <div class="notes-lexicales">
@@ -666,7 +666,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ālihataka</span></dt>
-<dd><strong>Dit</strong> : ce pluriel (de *ilāh*) révèle que le culte organisé par Firʿawn comportait plusieurs objets d'adoration distincts de sa propre personne — ce seul verset ne précise pas davantage la nature de ce culte, ni le rapport exact que Firʿawn entretenait lui-même avec eux.</dd>
+<dd><strong>Dit</strong> : ce pluriel (de *ilāh*) révèle que le culte organisé par Firʿawn comportait plusieurs objets de culte distincts de sa propre personne — ce seul verset ne précise pas davantage la nature de ce culte, ni le rapport exact que Firʿawn entretenait lui-même avec eux.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">sanuqattilu abnāʾahum wa-nastaḥyī nisāʾahum</span></dt>

@@ -54,13 +54,13 @@ Il existe dans le Coran un verset d'une singularité saisissante : un verset où
 
 ## Un écho remarquable au sein de la même sourate — S25:17–18
 
-Dans la même sourate, treize versets avant la plainte du rasūl, se trouve une scène du même cadre eschatologique. Allaah interroge les entités adorées en dehors de Lui :
+Dans la même sourate, treize versets avant la plainte du rasūl, se trouve une scène du même cadre eschatologique. Allaah interroge les entités servies en dehors de Lui :
 
 {% include verset.html
    ref="Sourate Al-Furqān · 25:17"
    ar="وَيَوْمَ يَحْشُرُهُمْ وَمَا يَعْبُدُونَ مِن دُونِ اللَّهِ فَيَقُولُ أَأَنتُمْ أَضْلَلْتُمْ عِبَادِي هَؤُلَاءِ أَمْ هُمْ ضَلُّوا السَّبِيلَ"
    trl="*Wa-yawma yaḥshuruhum wa-mā yaʿbudūna min dūni llāhi fa-yaqūlu a-antum aḍlaltum ʿibādī hāʾulāʾi am hum ḍallū s-sabīl*"
-   trad="Et le jour où Il les rassemblera, eux et ce qu'ils adoraient en dehors d'Allaah, Il dira : « Est-ce vous qui avez égaré Mes serviteurs que voici, ou ont-ils eux-mêmes perdu le chemin ? »"
+   trad="Et le jour où Il les rassemblera, eux et ce qu'ils servaient en dehors d'Allaah, Il dira : « Est-ce vous qui avez égaré Mes serviteurs que voici, ou ont-ils eux-mêmes perdu le chemin ? »"
 %}
 
 {% include verset.html
@@ -78,7 +78,7 @@ Dans la même sourate, treize versets avant la plainte du rasūl, se trouve une 
   </div>
 </div>
 
-La réponse des entités adorées comporte deux temps distincts :
+La réponse des entités servies comporte deux temps distincts :
 
 - **Premier temps — le dédouanement :** *mā kāna yanbaghī lanā an nattakhidha min dūnika min awliyāʾa* — Il ne nous convenait pas de prendre des protecteurs en dehors de Toi. **Ils nient toute responsabilité dans l'égarement.**
 - **Deuxième temps — l'explication :** *wa-lākin mattaʿtahum wa-ābāʾahum ḥattā nasū dh-dhikra* — Mais Tu les as comblés de jouissance, eux et leurs ancêtres, jusqu'à ce qu'ils oublient le dhikr. **Ils désignent le mécanisme sans s'en attribuer la cause.**

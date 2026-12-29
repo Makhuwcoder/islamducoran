@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II.** Quatre ensembles. D'abord la clôture directe du récit d'ʿĪsā qui vient de s'achever : son identité rappelée comme « la parole du ḥaqq », le rejet explicite d'un enfant attribué à Allaah, l'appel à Le servir Lui seul, le désaccord des factions entre elles, et l'annonce du jour où tout deviendra clair (S19:34–40). Puis le grand récit d'Ibrāhīm et de son père : quatre adresses filiales (*yā abati*) qui exposent posément les raisons d'abandonner l'adoration de ce qui n'entend ni ne voit, la réponse du père qui menace de lapidation, la réplique d'Ibrāhīm qui répond à la menace par la paix et une promesse d'istighfār, puis son retrait et le don qui s'ensuit — Isḥāq, Yaʿqūb, et une renommée de vérité durable (S19:41–50). Puis quatre autres rappels, sur le même modèle formulaire (« Et rappelle, dans le Kitāb… ») : Mūsā appelé et rapproché en confidence, Hārūn donné par raḥma, Ismāʿīl fidèle à sa promesse et attentif à sa famille, Idrīs élevé en un lieu haut (S19:51–57). Enfin la clôture de ce mouvement : ceux qu'Allaah a comblés parmi les *nabiyyīn*, qui tombent en pleurs devant les *āyāt* ; la postérité qui leur succède et délaisse la ṣalāt ; l'exception de qui revient ; la Janna d'ʿAdn promise dans le *ghayb* ; et la clôture sur l'unicité du Nom d'Allaah, qui referme le Bloc sur le même terme (*samiyy*) que celui posé à l'ouverture de la sourate pour le nom de Yaḥyā (S19:58–65).
+**Structure du Bloc II.** Quatre ensembles. D'abord la clôture directe du récit d'ʿĪsā qui vient de s'achever : son identité rappelée comme « la parole du ḥaqq », le rejet explicite d'un enfant attribué à Allaah, l'appel à Le servir Lui seul, le désaccord des factions entre elles, et l'annonce du jour où tout deviendra clair (S19:34–40). Puis le grand récit d'Ibrāhīm et de son père : quatre adresses filiales (*yā abati*) qui exposent posément les raisons d'abandonner le culte de ce qui n'entend ni ne voit, la réponse du père qui menace de lapidation, la réplique d'Ibrāhīm qui répond à la menace par la paix et une promesse d'istighfār, puis son retrait et le don qui s'ensuit — Isḥāq, Yaʿqūb, et une renommée de vérité durable (S19:41–50). Puis quatre autres rappels, sur le même modèle formulaire (« Et rappelle, dans le Kitāb… ») : Mūsā appelé et rapproché en confidence, Hārūn donné par raḥma, Ismāʿīl fidèle à sa promesse et attentif à sa famille, Idrīs élevé en un lieu haut (S19:51–57). Enfin la clôture de ce mouvement : ceux qu'Allaah a comblés parmi les *nabiyyīn*, qui tombent en pleurs devant les *āyāt* ; la postérité qui leur succède et délaisse la ṣalāt ; l'exception de qui revient ; la Janna d'ʿAdn promise dans le *ghayb* ; et la clôture sur l'unicité du Nom d'Allaah, qui referme le Bloc sur le même terme (*samiyy*) que celui posé à l'ouverture de la sourate pour le nom de Yaḥyā (S19:58–65).
 
 {:.callout .callout--pivot}
 **Point de méthode — le refrain structurel « Et rappelle, dans le Kitāb… ».** Cinq figures sont introduites dans cette sourate par la même formule exacte (*wa-dhkur fi l-kitābi… innahu kāna…*) : Maryam (S19:16, Bloc I), Ibrāhīm (S19:41, ce Bloc), Mūsā (S19:51), Ismāʿīl (S19:54), Idrīs (S19:56). Ce Bloc signale ce refrain comme une architecture délibérée du texte, sans en tirer de conclusion au-delà de cette observation. Un second fil traverse l'ensemble du Bloc : la racine *w-r-th* (hériter), qui apparaissait pour l'héritier humain demandé par Zakariyyā (S19:6, Bloc I), reparaît ici deux fois — Allaah héritant de la terre et de qui s'y trouve (S19:40) et Allaah faisant hériter la Janna à qui fut *taqiyy* (S19:63) — un même terme appliqué à trois registres distincts (succession humaine, possession finale de toute chose, accès à la Janna), que ce Bloc ne fusionne pas.
@@ -31,7 +31,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.19:39 | L'avertissement du jour du regret |
 | S.19:40 | Nous hériterons de la terre — le retour vers Nous |
 | S.19:41 | Ibrāhīm rappelé — ṣiddīq, nabī |
-| S.19:42–45 | Les quatre adresses au père — pourquoi adorer ce qui n'entend ni ne voit |
+| S.19:42–45 | Les quatre adresses au père — pourquoi servir ce qui n'entend ni ne voit |
 | S.19:46 | La menace du père — « je te lapiderai » |
 | S.19:47 | La réponse d'Ibrāhīm — paix, istighfār promis, ḥafiyy |
 | S.19:48 | Le retrait d'Ibrāhīm — l'invocation de son Rabb seul |
@@ -250,13 +250,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.19:42–45 · Les quatre adresses au père — pourquoi adorer ce qui n'entend ni ne voit
+### S.19:42–45 · Les quatre adresses au père — pourquoi servir ce qui n'entend ni ne voit
 
 {% include verset.html
    ref="S.19:42–45"
    ar="إِذْ قَالَ لِأَبِيهِ يَا أَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِي عَنْكَ شَيْئًا يَا أَبَتِ إِنِّي قَدْ جَاءَنِي مِنَ الْعِلْمِ مَا لَمْ يَأْتِكَ فَاتَّبِعْنِي أَهْدِكَ صِرَاطًا سَوِيًّا يَا أَبَتِ لَا تَعْبُدِ الشَّيْطَانَ ۖ إِنَّ الشَّيْطَانَ كَانَ لِلرَّحْمَٰنِ عَصِيًّا يَا أَبَتِ إِنِّي أَخَافُ أَنْ يَمَسَّكَ عَذَابٌ مِنَ الرَّحْمَٰنِ فَتَكُونَ لِلشَّيْطَانِ وَلِيًّا"
    trl="Idh qāla li-abīhi yā abati lima taʿbudu mā lā yasmaʿu wa-lā yubṣiru wa-lā yughnī ʿanka shayʾā — yā abati innī qad jāʾanī mina l-ʿilmi mā lam yaʾtika fa-ttabiʿnī ahdika ṣirāṭan sawiyyā — yā abati lā taʿbudi sh-shayṭāna inna sh-shayṭāna kāna li-r-raḥmāni ʿaṣiyyā — yā abati innī akhāfu an yamassaka ʿadhābun mina r-raḥmāni fa-takūna li-sh-shayṭāni waliyyā"
-   trad="Quand il dit à son père : « Ô mon père, pourquoi adores-tu ce qui n'entend pas, ne voit pas, et ne te profite en rien (lā yughnī ʿanka shayʾā) ? Ô mon père, il m'est venu, du *ʿilm*, ce qui ne t'est pas venu — suis-moi donc, je te guiderai vers un chemin droit et sûr (ṣirāṭan sawiyyā). Ô mon père, n'adore pas ash-shayṭān — ash-shayṭān a toujours été rebelle (ʿaṣiyy) envers ar-Raḥmān. Ô mon père, je crains qu'un châtiment venant d'ar-Raḥmān ne te touche, et que tu ne deviennes alors un allié (walī) pour ash-shayṭān. »"
+   trad="Quand il dit à son père : « Ô mon père, pourquoi sers-tu ce qui n'entend pas, ne voit pas, et ne te profite en rien (lā yughnī ʿanka shayʾā) ? Ô mon père, il m'est venu, du *ʿilm*, ce qui ne t'est pas venu — suis-moi donc, je te guiderai vers un chemin droit et sûr (ṣirāṭan sawiyyā). Ô mon père, ne sers pas ash-shayṭān — ash-shayṭān a toujours été rebelle (ʿaṣiyy) envers ar-Raḥmān. Ô mon père, je crains qu'un châtiment venant d'ar-Raḥmān ne te touche, et que tu ne deviennes alors un allié (walī) pour ash-shayṭān. »"
 %}
 
 <div class="notes-lexicales">
@@ -379,7 +379,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.19:49–50"
    ar="فَلَمَّا اعْتَزَلَهُمْ وَمَا يَعْبُدُونَ مِنْ دُونِ اللَّهِ وَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ ۖ وَكُلًّا جَعَلْنَا نَبِيًّا وَوَهَبْنَا لَهُمْ مِنْ رَحْمَتِنَا وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا"
    trl="Fa-lammā ʿtazalahum wa-mā yaʿbudūna min dūni llāhi wahabnā lahu isḥāqa wa-yaʿqūba wa-kullan jaʿalnā nabiyyā — wa-wahabnā lahum min raḥmatinā wa-jaʿalnā lahum lisāna ṣidqin ʿaliyyā"
-   trad="Quand il se fut écarté d'eux et de ce qu'ils adoraient en dehors d'Allaah, Nous lui fîmes don (wahabnā) d'Isḥāq et de Yaʿqūb, et de chacun Nous fîmes un nabī — et Nous leur fîmes don de Notre raḥma, et Nous leur donnâmes une renommée de vérité élevée (lisāna ṣidqin ʿaliyyā)."
+   trad="Quand il se fut écarté d'eux et de ce qu'ils servaient en dehors d'Allaah, Nous lui fîmes don (wahabnā) d'Isḥāq et de Yaʿqūb, et de chacun Nous fîmes un nabī — et Nous leur fîmes don de Notre raḥma, et Nous leur donnâmes une renommée de vérité élevée (lisāna ṣidqin ʿaliyyā)."
 %}
 
 <div class="notes-lexicales">

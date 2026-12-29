@@ -33,7 +33,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.6:53 | L'épreuve des uns par les autres — « Allaah aurait-il favorisé ceux-là parmi nous ? » |
 | S.6:54 | La *raḥma* inscrite par votre *Rabb* sur Lui-même — le pardon après le repentir |
 | S.6:55 | Les *āyāt* détaillées — que le chemin des *mujrimūn* devienne manifeste |
-| S.6:56 | Il m'a été interdit d'adorer ce que vous invoquez hors d'Allaah |
+| S.6:56 | Il m'a été interdit de servir ce que vous invoquez hors d'Allaah |
 | S.6:57 | Sur une preuve claire de mon *Rabb* — le *ḥukm* n'appartient qu'à Allaah |
 | S.6:58 | Si j'avais ce que vous hâtez, l'affaire serait déjà tranchée entre nous |
 | S.6:59 | Les clefs du *ghayb* — pas une feuille ne tombe sans qu'Il le sache |
@@ -322,13 +322,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.6:56 · Il m'a été interdit d'adorer ce que vous invoquez hors d'Allaah
+### S.6:56 · Il m'a été interdit de servir ce que vous invoquez hors d'Allaah
 
 {% include verset.html
    ref="S.6:56"
    ar="قُلْ إِنِّي نُهِيتُ أَنْ أَعْبُدَ الَّذِينَ تَدْعُونَ مِنْ دُونِ اللَّهِ ۚ قُلْ لَا أَتَّبِعُ أَهْوَاءَكُمْ ۙ قَدْ ضَلَلْتُ إِذًا وَمَا أَنَا مِنَ الْمُهْتَدِينَ"
    trl="Qul innī nuhītu an aʿbuda lladhīna tadʿūna min dūni llāhi qul lā attabiʿu ahwāʾakum qad ḍalaltu idhan wa-mā anā mina l-muhtadīn"
-   trad="Dis : « Il m'a été interdit (*nuhītu*) d'adorer ceux que vous invoquez en dehors d'Allaah. » Dis : « Je ne suis pas vos *ahwāʾ* (désirs propres) — je me serais alors égaré, et je ne serais pas du nombre des bien-guidés (*al-muhtadīn*). »"
+   trad="Dis : « Il m'a été interdit (*nuhītu*) de servir ceux que vous invoquez en dehors d'Allaah. » Dis : « Je ne suis pas vos *ahwāʾ* (désirs propres) — je me serais alors égaré, et je ne serais pas du nombre des bien-guidés (*al-muhtadīn*). »"
 %}
 
 <div class="notes-lexicales">

@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — ouverture de la Sourate 25 (Al-Furqān), S25:1–20.** Cinq ensembles. D'abord l'ouverture doctrinale : *Tabāraka*, le *Furqān* descendu sur le *ʿabd* d'Allaah, Ce à qui appartient seul le *mulk* des cieux et de la terre, qui n'a pris nul *walad* ni nul *sharīk*, et qui a établi la mesure de toute chose créée — contre quoi est posée l'impuissance totale des *ālihah* prises en dehors de Lui (S25:1–3). Puis l'accusation portée par les *kāfirūn* — un *ifk* inventé, des « légendes des anciens » dictées —, et la réponse : c'est Ce qui connaît le secret des cieux et de la terre qui l'a fait descendre (S25:4–6). Puis la série des reproches adressés au *rasūl* — il mange, il marche dans les marchés, nul malak ni trésor ni jardin ne lui est donné, on le dit « homme ensorcelé » —, la réplique sur l'égarement de leurs comparaisons, la promesse d'un bien plus grand, et la description du *Saʿīr* préparé pour qui dément la *Sāʿa* (S25:7–14). Puis la *Janna* du *khuld* mise en regard, comme promesse réclamée (S25:15–16), et le Jour du rassemblement où Allaah interroge ce qui fut adoré en dehors de Lui, qui se désavoue entièrement, laissant sans recours ceux qui l'adoraient (S25:17–19). Enfin la clôture : aucun *mursal* avant le *nabī* Muḥammad n'a échappé à la condition commune de manger et de marcher dans les marchés — les humains sont, les uns pour les autres, une *fitna* — et ton Rabb est *Baṣīr* (S25:20).
+**Structure du Bloc I — ouverture de la Sourate 25 (Al-Furqān), S25:1–20.** Cinq ensembles. D'abord l'ouverture doctrinale : *Tabāraka*, le *Furqān* descendu sur le *ʿabd* d'Allaah, Ce à qui appartient seul le *mulk* des cieux et de la terre, qui n'a pris nul *walad* ni nul *sharīk*, et qui a établi la mesure de toute chose créée — contre quoi est posée l'impuissance totale des *ālihah* prises en dehors de Lui (S25:1–3). Puis l'accusation portée par les *kāfirūn* — un *ifk* inventé, des « légendes des anciens » dictées —, et la réponse : c'est Ce qui connaît le secret des cieux et de la terre qui l'a fait descendre (S25:4–6). Puis la série des reproches adressés au *rasūl* — il mange, il marche dans les marchés, nul malak ni trésor ni jardin ne lui est donné, on le dit « homme ensorcelé » —, la réplique sur l'égarement de leurs comparaisons, la promesse d'un bien plus grand, et la description du *Saʿīr* préparé pour qui dément la *Sāʿa* (S25:7–14). Puis la *Janna* du *khuld* mise en regard, comme promesse réclamée (S25:15–16), et le Jour du rassemblement où Allaah interroge ce qui fut servi en dehors de Lui, qui se désavoue entièrement, laissant sans recours ceux qui le servaient (S25:17–19). Enfin la clôture : aucun *mursal* avant le *nabī* Muḥammad n'a échappé à la condition commune de manger et de marcher dans les marchés — les humains sont, les uns pour les autres, une *fitna* — et ton Rabb est *Baṣīr* (S25:20).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode, valable pour ce Bloc comme pour tous les précédents.** Cette traduction procède par analyse linguistique pure — racines arabes, grammaire, dictionnaires classiques (*Kitāb al-ʿAyn*, *Maqāyīs al-Lugha*, *Lisān al-ʿArab*) — sans recours aux tafsīrs classiques ou modernes ni aux habits culturels déjà posés sur le texte. Le décalage habituel de la *basmala* d'ouverture de sourate est retiré du champ `ar=` de S25:1, conformément à la convention déjà appliquée (S10, S20, S21, S22, S23, S24).
@@ -37,8 +37,8 @@ methode: "Dit / Non-dit / Inférence"
 | S.25:12 | Le *Saʿīr* les voit de loin — fureur et halètement |
 | S.25:13–14 | Jetés, enchaînés — l'appel impuissant à la ruine |
 | S.25:15–16 | La *Janna* du *khuld*, en comparaison — une promesse réclamée |
-| S.25:17 | Le Jour du rassemblement — Allaah interroge ce qui fut adoré |
-| S.25:18 | *Subḥānaka* — le désaveu de ce qui fut adoré |
+| S.25:17 | Le Jour du rassemblement — Allaah interroge ce qui fut servi |
+| S.25:18 | *Subḥānaka* — le désaveu de ce qui fut servi |
 | S.25:19 | « Vous ne pouvez plus ni détourner ni vous secourir » |
 | S.25:20 | Tous les *mursalūn* mangeaient et marchaient dans les marchés — la *fitna* réciproque |
 
@@ -126,11 +126,11 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree" id="la-yamlikuna-s25">
 <dt><span class="lex-trl">lā yamlikūna li-anfusihim ḍarran wa-lā nafʿan</span></dt>
-<dd>précédent exact déjà établi (S5:76 : « *mā lā yamliku lakum ḍarran wa-lā nafʿan* » ; S13:16 : « *lā yamlikūna li-anfusihim nafʿan wa-lā ḍarran* »). **Cohérence intra-coranique** : même critère d'impuissance déjà posé à plusieurs reprises pour ce qui est adoré en dehors d'Allaah.</dd>
+<dd>précédent exact déjà établi (S5:76 : « *mā lā yamliku lakum ḍarran wa-lā nafʿan* » ; S13:16 : « *lā yamlikūna li-anfusihim nafʿan wa-lā ḍarran* »). **Cohérence intra-coranique** : même critère d'impuissance déjà posé à plusieurs reprises pour ce qui est servi en dehors d'Allaah.</dd>
 </div>
 <div class="lex-entree" id="nushur-s25">
 <dt><span class="lex-trl">nushūr</span></dt>
-<dd>racine *n-sh-r* — al-Khalīl (*Kitāb al-ʿAyn*) et Ibn Fāris (*Maqāyīs al-Lugha*) : déployer, étendre ce qui était plié ou serré (d'où *nashara th-thawba*, déployer un vêtement). Appliqué à la résurrection, le terme porte l'image d'un déploiement hors d'un état de repliement — la vie reprenant son étendue après la mort. Première occurrence développée de cette racine. **Dit** : le texte nie ici toute maîtrise, par ce qui est adoré hors d'Allaah, sur les trois bornes majeures de l'existence — la mort, la vie, et le retour à la vie.</dd>
+<dd>racine *n-sh-r* — al-Khalīl (*Kitāb al-ʿAyn*) et Ibn Fāris (*Maqāyīs al-Lugha*) : déployer, étendre ce qui était plié ou serré (d'où *nashara th-thawba*, déployer un vêtement). Appliqué à la résurrection, le terme porte l'image d'un déploiement hors d'un état de repliement — la vie reprenant son étendue après la mort. Première occurrence développée de cette racine. **Dit** : le texte nie ici toute maîtrise, par ce qui est servi hors d'Allaah, sur les trois bornes majeures de l'existence — la mort, la vie, et le retour à la vie.</dd>
 </div>
 </dl>
 </div>
@@ -414,15 +414,15 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Le Jour du rassemblement — le désaveu de ce qui fut adoré · S25:17–19
+## Le Jour du rassemblement — le désaveu de ce qui fut servi · S25:17–19
 
-### S.25:17 · Le Jour du rassemblement — Allaah interroge ce qui fut adoré
+### S.25:17 · Le Jour du rassemblement — Allaah interroge ce qui fut servi
 
 {% include verset.html
    ref="S.25:17"
    ar="وَيَوْمَ يَحْشُرُهُمْ وَمَا يَعْبُدُونَ مِنْ دُونِ اللَّهِ فَيَقُولُ أَأَنْتُمْ أَضْلَلْتُمْ عِبَادِي هَٰؤُلَاءِ أَمْ هُمْ ضَلُّوا السَّبِيلَ"
    trl="Wa-yawma yaḥshuruhum wa-mā yaʿbudūna min dūni llāhi fa-yaqūlu a-antum aḍlaltum ʿibādī hāʾulāʾi am hum ḍallū s-sabīla"
-   trad="Et le jour où Il les rassemblera, eux et ce qu'ils adorent en dehors d'Allaah, Il dira : « Est-ce vous qui avez égaré Mes ʿibād que voici, ou se sont-ils égarés eux-mêmes du chemin ? »"
+   trad="Et le jour où Il les rassemblera, eux et ce qu'ils servent en dehors d'Allaah, Il dira : « Est-ce vous qui avez égaré Mes ʿibād que voici, ou se sont-ils égarés eux-mêmes du chemin ? »"
 %}
 
 <div class="notes-lexicales">
@@ -430,14 +430,14 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="yahshuruhum-s25">
 <dt><span class="lex-trl">yawma yaḥshuruhum … fa-yaqūlu</span></dt>
-<dd>précédent déjà établi pour la structure de ce dialogue eschatologique (S6:22–23 : « *wa-yawma naḥshuruhum jamīʿan thumma naqūlu li-lladhīna ashrakū ayna shurakāʾukum* » ; S10:28–29). **Non-dit** : l'emploi du neutre *mā yaʿbudūn* (« ce qu'ils adorent »), plutôt qu'un pluriel personnel, ne précise pas si ce qui est interrogé recouvre des êtres doués de parole (malāʾika, ʿĪsā) ou des idoles inertes — ce seul verset laisse la question ouverte, le dialogue qui suit (S25:18, ce Bloc) étant mis dans la bouche de ce qui est capable de répondre.</dd>
+<dd>précédent déjà établi pour la structure de ce dialogue eschatologique (S6:22–23 : « *wa-yawma naḥshuruhum jamīʿan thumma naqūlu li-lladhīna ashrakū ayna shurakāʾukum* » ; S10:28–29). **Non-dit** : l'emploi du neutre *mā yaʿbudūn* (« ce qu'ils servent »), plutôt qu'un pluriel personnel, ne précise pas si ce qui est interrogé recouvre des êtres doués de parole (malāʾika, ʿĪsā) ou des idoles inertes — ce seul verset laisse la question ouverte, le dialogue qui suit (S25:18, ce Bloc) étant mis dans la bouche de ce qui est capable de répondre.</dd>
 </div>
 </dl>
 </div>
 
 ---
 
-### S.25:18 · *Subḥānaka* — le désaveu de ce qui fut adoré
+### S.25:18 · *Subḥānaka* — le désaveu de ce qui fut servi
 
 {% include verset.html
    ref="S.25:18"
@@ -451,11 +451,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="subhanaka-s25">
 <dt><span class="lex-trl">subḥānaka</span></dt>
-<dd>racine *s-b-ḥ*, précédent établi (S24:16 — voir la note qui y est posée) : ce que l'on peut dire d'Allaah — entièrement dégagé de toute limitation, de toute imperfection. **Dit** : cette formule est ici mise dans la bouche de ce qui fut adoré, comme premier mot de son désaveu total.</dd>
+<dd>racine *s-b-ḥ*, précédent établi (S24:16 — voir la note qui y est posée) : ce que l'on peut dire d'Allaah — entièrement dégagé de toute limitation, de toute imperfection. **Dit** : cette formule est ici mise dans la bouche de ce qui fut servi, comme premier mot de son désaveu total.</dd>
 </div>
 <div class="lex-entree" id="yanbaghi-s25">
 <dt><span class="lex-trl">mā kāna yanbaghī lanā</span></dt>
-<dd>racine *b-gh-y* (au sens de convenir, être approprié — distincte du sens de *baghy*, l'excès injuste, déjà établi ailleurs). Première occurrence développée de ce sens précis. **Dit** : le désaveu porte sur l'impropriété même de la relation — jamais il n'aurait convenu que ce qui est adoré prenne, lui-même, d'autres *walī* en dehors d'Allaah.</dd>
+<dd>racine *b-gh-y* (au sens de convenir, être approprié — distincte du sens de *baghy*, l'excès injuste, déjà établi ailleurs). Première occurrence développée de ce sens précis. **Dit** : le désaveu porte sur l'impropriété même de la relation — jamais il n'aurait convenu que ce qui est servi prenne, lui-même, d'autres *walī* en dehors d'Allaah.</dd>
 </div>
 <div class="lex-entree" id="mattatahum-s25">
 <dt><span class="lex-trl">mattaʿtahum … ḥattā nasū dh-dhikra</span></dt>
@@ -484,7 +484,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="sarf-s25">
 <dt><span class="lex-trl">mā tastaṭīʿūna ṣarfan wa-lā naṣran</span></dt>
-<dd>*ṣarf*, racine *ṣ-r-f* : détourner, faire dévier une chose de son cours. Première occurrence développée de cette racine. **Dit** : le verset s'adresse directement, par le changement de destinataire (« vous »), à ceux qui adoraient — non plus à ce qui était adoré, qui vient de parler au verset précédent — pour leur signifier l'absence de tout recours désormais.</dd>
+<dd>*ṣarf*, racine *ṣ-r-f* : détourner, faire dévier une chose de son cours. Première occurrence développée de cette racine. **Dit** : le verset s'adresse directement, par le changement de destinataire (« vous »), à ceux qui servaient — non plus à ce qui était servi, qui vient de parler au verset précédent — pour leur signifier l'absence de tout recours désormais.</dd>
 </div>
 </dl>
 </div>

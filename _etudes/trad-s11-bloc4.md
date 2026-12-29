@@ -136,7 +136,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:87"
    ar="قَالُوا يَا شُعَيْبُ أَصَلَاتُكَ تَأْمُرُكَ أَنْ نَتْرُكَ مَا يَعْبُدُ آبَاؤُنَا أَوْ أَنْ نَفْعَلَ فِي أَمْوَالِنَا مَا نَشَاءُ ۖ إِنَّكَ لَأَنْتَ الْحَلِيمُ الرَّشِيدُ"
    trl="Qālū yā shuʿaybu a-ṣalātuka taʾmuruka an natruka mā yaʿbudu ābāʾunā aw an nafʿala fī amwālinā mā nashāʾu innaka la-anta l-ḥalīmu r-rashīd"
-   trad="Ils dirent : « Ô Shuʿayb, est-ce ta *ṣalāt* qui t'ordonne que nous quittions ce qu'adoraient nos pères, ou que nous cessions de faire, de nos biens, ce que nous voulons ? Tu es certes, toi, le *ḥalīm*, le *rashīd* ! »"
+   trad="Ils dirent : « Ô Shuʿayb, est-ce ta *ṣalāt* qui t'ordonne que nous quittions ce que servaient nos pères, ou que nous cessions de faire, de nos biens, ce que nous voulons ? Tu es certes, toi, le *ḥalīm*, le *rashīd* ! »"
 %}
 
 <div class="notes-lexicales">
@@ -498,7 +498,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ālihatuhum</span></dt>
-<dd>pluriel de *ilāh* : ce que l'on prend pour objet d'adoration. Le terme *ilāh* est conservé en translittération, sans équivalent français.</dd>
+<dd>pluriel de *ilāh* : ce que l'on prend pour objet de culte. Le terme *ilāh* est conservé en translittération, sans équivalent français.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ẕalamū anfusahum</span></dt>
@@ -683,7 +683,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:109"
    ar="فَلَا تَكُ فِي مِرْيَةٍ مِمَّا يَعْبُدُ هَٰؤُلَاءِ ۚ مَا يَعْبُدُونَ إِلَّا كَمَا يَعْبُدُ آبَاؤُهُمْ مِنْ قَبْلُ ۚ وَإِنَّا لَمُوَفُّوهُمْ نَصِيبَهُمْ غَيْرَ مَنْقُوصٍ"
    trl="Fa-lā taku fī miryatin mimmā yaʿbudu hāʾulāʾi mā yaʿbudūna illā kamā yaʿbudu ābāʾuhum min qablu wa-innā la-muwaffūhum naṣībahum ghayra manqūṣ"
-   trad="Ne sois donc pas dans le doute (*mirya*) au sujet de ce que ceux-là adorent — ils n'adorent que comme adoraient leurs pères auparavant — et Nous leur donnerons certes intégralement (*la-muwaffūhum*) leur part (*naṣīb*), sans qu'elle soit diminuée (*ghayra manqūṣ*)."
+   trad="Ne sois donc pas dans le doute (*mirya*) au sujet de ce que ceux-là servent — ils ne servent que comme servaient leurs pères auparavant — et Nous leur donnerons certes intégralement (*la-muwaffūhum*) leur part (*naṣīb*), sans qu'elle soit diminuée (*ghayra manqūṣ*)."
 %}
 
 <div class="notes-lexicales">

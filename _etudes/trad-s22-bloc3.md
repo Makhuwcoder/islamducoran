@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc III, dernier Bloc de la Sourate 22.** Treize ensembles. D'abord le doute persistant des *kāfirūn* jusqu'à la survenue soudaine de l'Heure ou le châtiment d'un jour stérile (S22:55). Puis la royauté qui, ce Jour-là, appartient à Allaah seul, qui juge entre les gens — jardins du délice pour les croyants, châtiment humiliant pour ceux qui ont démenti (S22:56–57). Puis la promesse faite à ceux qui ont émigré dans le *sabīl* d'Allaah, puis ont été tués ou sont morts : un *rizq* généreux, une entrée qu'ils agréeront (S22:58–59). Puis la rétribution à la mesure exacte de ce qui fut subi, et le secours promis à qui, ayant été lésé, a ensuite répondu (S22:60). Puis la nuit insérée dans le jour et le jour dans la nuit, le *Ḥaqq* opposé au *bāṭil*, *al-ʿAliyy*, *al-Kabīr* (S22:61–62). Puis l'eau qui fait verdir la terre, *Laṭīf*, *Khabīr* ; ce qui est dans les cieux et sur la terre, *al-Ghaniyy*, *al-Ḥamīd* ; ce qui est assujetti sur terre et en mer, le ciel retenu de s'abattre, *Raʾūf*, *Raḥīm* envers les gens ; Ce qui a fait vivre, fait mourir, et fera revivre (S22:63–66). Puis un *mansak* propre à chaque *umma*, l'ordre de ne pas se laisser disputer l'affaire, et le jugement réservé au Jour de la Résurrection (S22:67–70). Puis ce qu'ils adorent en dehors d'Allaah sans preuve ni science (S22:71). Puis l'hostilité qui se lit sur le visage des *kāfirūn* à l'écoute des *āyāt* évidentes (S22:72). Puis la parabole de la mouche, et l'affirmation que ces gens n'ont pas estimé Allaah à Sa juste mesure (S22:73–74). Puis l'élection de messagers, pris parmi les *malāʾika* et parmi les humains (S22:75–76). Puis l'appel au *rukūʿ*, au *sujūd*, au service et au bien — verset de prosternation (S22:77). Enfin la clôture de la sourate : le *jihād* véritable, l'élection de cette *umma*, nulle gêne dans le *dīn*, la *milla* d'Ibrāhīm, le nom de *muslimūn*, le *rasūl* témoin sur vous et vous témoins sur les gens, la *ṣalāt*, la *zakāt*, et Allaah comme *mawlā* (S22:78).
+**Structure du Bloc III, dernier Bloc de la Sourate 22.** Treize ensembles. D'abord le doute persistant des *kāfirūn* jusqu'à la survenue soudaine de l'Heure ou le châtiment d'un jour stérile (S22:55). Puis la royauté qui, ce Jour-là, appartient à Allaah seul, qui juge entre les gens — jardins du délice pour les croyants, châtiment humiliant pour ceux qui ont démenti (S22:56–57). Puis la promesse faite à ceux qui ont émigré dans le *sabīl* d'Allaah, puis ont été tués ou sont morts : un *rizq* généreux, une entrée qu'ils agréeront (S22:58–59). Puis la rétribution à la mesure exacte de ce qui fut subi, et le secours promis à qui, ayant été lésé, a ensuite répondu (S22:60). Puis la nuit insérée dans le jour et le jour dans la nuit, le *Ḥaqq* opposé au *bāṭil*, *al-ʿAliyy*, *al-Kabīr* (S22:61–62). Puis l'eau qui fait verdir la terre, *Laṭīf*, *Khabīr* ; ce qui est dans les cieux et sur la terre, *al-Ghaniyy*, *al-Ḥamīd* ; ce qui est assujetti sur terre et en mer, le ciel retenu de s'abattre, *Raʾūf*, *Raḥīm* envers les gens ; Ce qui a fait vivre, fait mourir, et fera revivre (S22:63–66). Puis un *mansak* propre à chaque *umma*, l'ordre de ne pas se laisser disputer l'affaire, et le jugement réservé au Jour de la Résurrection (S22:67–70). Puis ce qu'ils servent en dehors d'Allaah sans preuve ni science (S22:71). Puis l'hostilité qui se lit sur le visage des *kāfirūn* à l'écoute des *āyāt* évidentes (S22:72). Puis la parabole de la mouche, et l'affirmation que ces gens n'ont pas estimé Allaah à Sa juste mesure (S22:73–74). Puis l'élection de messagers, pris parmi les *malāʾika* et parmi les humains (S22:75–76). Puis l'appel au *rukūʿ*, au *sujūd*, au service et au bien — verset de prosternation (S22:77). Enfin la clôture de la sourate : le *jihād* véritable, l'élection de cette *umma*, nulle gêne dans le *dīn*, la *milla* d'Ibrāhīm, le nom de *muslimūn*, le *rasūl* témoin sur vous et vous témoins sur les gens, la *ṣalāt*, la *zakāt*, et Allaah comme *mawlā* (S22:78).
 
 ### Sommaire du bloc
 
@@ -36,7 +36,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.22:68 | S'ils te contestent — « Allaah sait mieux ce que vous faites » |
 | S.22:69 | Allaah jugera entre vous au Jour de la Résurrection |
 | S.22:70 | Tout cela dans un *Kitāb* — chose aisée pour Allaah |
-| S.22:71 | Ce qu'ils adorent sans preuve ni science — nul secours pour les *ẓālimūn* |
+| S.22:71 | Ce qu'ils servent sans preuve ni science — nul secours pour les *ẓālimūn* |
 | S.22:72 | L'hostilité visible sur les visages des *kāfirūn* à l'écoute des *āyāt* |
 | S.22:73 | La parabole de la mouche — l'impuissance de ce qu'ils invoquent |
 | S.22:74 | Ils n'ont pas estimé Allaah à Sa juste mesure |
@@ -443,15 +443,15 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Ce qu'ils adorent sans preuve ni science · S22:71
+## Ce qu'ils servent sans preuve ni science · S22:71
 
-### S.22:71 · Ce qu'ils adorent sans preuve ni science — nul secours pour les ẓālimūn
+### S.22:71 · Ce qu'ils servent sans preuve ni science — nul secours pour les ẓālimūn
 
 {% include verset.html
    ref="S.22:71"
    ar="وَيَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا وَمَا لَيْسَ لَهُمْ بِهِ عِلْمٌ ۗ وَمَا لِلظَّالِمِينَ مِنْ نَصِيرٍ"
    trl="Wa-yaʿbudūna min dūni llāhi mā lam yunazzil bihi sulṭānan wa-mā laysa lahum bihi ʿilmun wa-mā li-ẓ-ẓālimīna min naṣīr"
-   trad="Et ils adorent, en dehors d'Allaah, ce pour quoi Il n'a fait descendre aucune autorité (*sulṭān*), et ce sur quoi ils n'ont aucune assise (*ʿilm*) — et il n'y a, pour les *ẓālimūn*, nul secours (*naṣīr*)."
+   trad="Et ils servent, en dehors d'Allaah, ce pour quoi Il n'a fait descendre aucune autorité (*sulṭān*), et ce sur quoi ils n'ont aucune assise (*ʿilm*) — et il n'y a, pour les *ẓālimūn*, nul secours (*naṣīr*)."
 %}
 
 <div class="notes-lexicales">
@@ -505,7 +505,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.22:73 · La parabole de la mouche — l'impuissance de ce qu'ils invoquent
 
 {:.callout .callout--pivot}
-**Crux lexical — *ḍaʿufa ṭ-ṭālibu wa-l-maṭlūbu*, deux lectures classiques nommées, sans trancher.** La clôture du verset, « faible est celui qui cherche (*aṭ-ṭālib*) et celui qui est cherché (*al-maṭlūb*) », admet, chez les lexicographes classiques, deux identifications distinctes de ces deux rôles grammaticaux. **Première lecture** : *aṭ-ṭālib* désigne ceux qui invoquent ces idoles (*al-mushrikūn*), qui attendent de leurs idoles qu'elles créent même une mouche (ou qu'elles récupèrent ce qu'une mouche leur aurait pris) ; *al-maṭlūb* désigne alors l'idole elle-même, ou la mouche, objet de cette quête — l'un comme l'autre étant déclarés faibles. **Seconde lecture**, également rapportée par Ibn Manẓūr (*Lisān al-ʿArab*, racine *ṭ-l-b*) : *aṭ-ṭālib* désigne la mouche elle-même, qui cherche (en quête de nourriture ou pour reprendre ce qu'elle a dérobé) ; *al-maṭlūb* désigne alors l'idole ou son adorateur, dont la mouche cherche à tirer quelque chose. Ce Bloc nomme les deux lectures, rapportées l'une et l'autre par les lexicographes classiques, sans trancher entre elles à partir de ce seul verset — l'affirmation centrale du verset (l'incapacité totale de ce qui est adoré en dehors d'Allaah, fût-ce face à la plus insignifiante des créatures) demeure inchangée quelle que soit la lecture retenue.
+**Crux lexical — *ḍaʿufa ṭ-ṭālibu wa-l-maṭlūbu*, deux lectures classiques nommées, sans trancher.** La clôture du verset, « faible est celui qui cherche (*aṭ-ṭālib*) et celui qui est cherché (*al-maṭlūb*) », admet, chez les lexicographes classiques, deux identifications distinctes de ces deux rôles grammaticaux. **Première lecture** : *aṭ-ṭālib* désigne ceux qui invoquent ces idoles (*al-mushrikūn*), qui attendent de leurs idoles qu'elles créent même une mouche (ou qu'elles récupèrent ce qu'une mouche leur aurait pris) ; *al-maṭlūb* désigne alors l'idole elle-même, ou la mouche, objet de cette quête — l'un comme l'autre étant déclarés faibles. **Seconde lecture**, également rapportée par Ibn Manẓūr (*Lisān al-ʿArab*, racine *ṭ-l-b*) : *aṭ-ṭālib* désigne la mouche elle-même, qui cherche (en quête de nourriture ou pour reprendre ce qu'elle a dérobé) ; *al-maṭlūb* désigne alors l'idole ou son serviteur, dont la mouche cherche à tirer quelque chose. Ce Bloc nomme les deux lectures, rapportées l'une et l'autre par les lexicographes classiques, sans trancher entre elles à partir de ce seul verset — l'affirmation centrale du verset (l'incapacité totale de ce qui est servi en dehors d'Allaah, fût-ce face à la plus insignifiante des créatures) demeure inchangée quelle que soit la lecture retenue.
 
 {% include verset.html
    ref="S.22:73"

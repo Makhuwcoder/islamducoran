@@ -182,7 +182,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.16:35"
    ar="وَقَالَ الَّذِينَ أَشْرَكُوا لَوْ شَاءَ اللَّهُ مَا عَبَدْنَا مِنْ دُونِهِ مِنْ شَيْءٍ نَحْنُ وَلَا آبَاؤُنَا وَلَا حَرَّمْنَا مِنْ دُونِهِ مِنْ شَيْءٍ ۚ كَذَٰلِكَ فَعَلَ الَّذِينَ مِنْ قَبْلِهِمْ ۚ فَهَلْ عَلَى الرُّسُلِ إِلَّا الْبَلَاغُ الْمُبِينُ"
    trl="Wa-qāla lladhīna ashrakū law shāʾa llāhu mā ʿabadnā min dūnihi min shayʾin naḥnu wa-lā ābāʾunā wa-lā ḥarramnā min dūnihi min shayʾin — kadhālika faʿala lladhīna min qablihim — fa-hal ʿalā r-rusuli illā l-balāghu l-mubīn"
-   trad="Et ceux qui ont commis le shirk ont dit : « Si Allaah avait voulu, nous n'aurions rien adoré en dehors de Lui — ni nous, ni nos pères — et nous n'aurions rien interdit en dehors de Lui. » C'est ainsi qu'ont agi ceux d'avant eux — or, qu'incombe-t-il aux rusul sinon la transmission manifeste (al-balāgh al-mubīn) ?"
+   trad="Et ceux qui ont commis le shirk ont dit : « Si Allaah avait voulu, nous n'aurions rien servi en dehors de Lui — ni nous, ni nos pères — et nous n'aurions rien interdit en dehors de Lui. » C'est ainsi qu'ont agi ceux d'avant eux — or, qu'incombe-t-il aux rusul sinon la transmission manifeste (al-balāgh al-mubīn) ?"
 %}
 
 <div class="notes-lexicales">

@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout.callout--pivot}
-**Structure du Bloc VIII.** Cinq ensembles. D'abord le rejet de deux prétentions rapportées sur Allaah — « Allaah, c'est Lui, al-Masīḥ fils de Maryam », suivie de la parole d'al-Masīḥ lui-même appelant au service exclusif d'Allaah, et « Allaah est le troisième de trois » — chacune qualifiée de *kufr*, avec la menace d'un châtiment pour qui persiste (S5:72–73). Puis un appel à la *tawba*, l'humanité d'al-Masīḥ et de sa mère — tous deux mangeaient de la nourriture — et la question retournée sur l'impuissance de ce qui est adoré en dehors d'Allaah (S5:74–76). Puis, en un seul verset, l'ordre de ne pas excéder dans le *dīn* et de ne pas suivre les *ahwāʾ* d'un peuple déjà égaré (S5:77). Puis la malédiction des *kāfirūn* parmi les Banū Isrāʾīl par la langue de Dāwūd et de ʿĪsā, et le constat d'un manquement collectif face au *munkar* (S5:78–79). Enfin l'alliance avec les *kāfirūn* prise par beaucoup d'entre eux, le *sakhaṭ* d'Allaah qui s'ensuit, et le constat que la plupart d'entre eux sont des *fāsiqūn* (S5:80–81).
+**Structure du Bloc VIII.** Cinq ensembles. D'abord le rejet de deux prétentions rapportées sur Allaah — « Allaah, c'est Lui, al-Masīḥ fils de Maryam », suivie de la parole d'al-Masīḥ lui-même appelant au service exclusif d'Allaah, et « Allaah est le troisième de trois » — chacune qualifiée de *kufr*, avec la menace d'un châtiment pour qui persiste (S5:72–73). Puis un appel à la *tawba*, l'humanité d'al-Masīḥ et de sa mère — tous deux mangeaient de la nourriture — et la question retournée sur l'impuissance de ce qui est servi en dehors d'Allaah (S5:74–76). Puis, en un seul verset, l'ordre de ne pas excéder dans le *dīn* et de ne pas suivre les *ahwāʾ* d'un peuple déjà égaré (S5:77). Puis la malédiction des *kāfirūn* parmi les Banū Isrāʾīl par la langue de Dāwūd et de ʿĪsā, et le constat d'un manquement collectif face au *munkar* (S5:78–79). Enfin l'alliance avec les *kāfirūn* prise par beaucoup d'entre eux, le *sakhaṭ* d'Allaah qui s'ensuit, et le constat que la plupart d'entre eux sont des *fāsiqūn* (S5:80–81).
 
 {:.callout.callout--pivot}
 **Avertissement de méthode — S5:72–73 et S5:75, passages exigeant la même rigueur que S4:171–172 et S5:17.** Ce Bloc reprend, de deux façons distinctes, des prétentions déjà traitées ailleurs avec la plus grande prudence méthodologique : l'identification d'Allaah à al-Masīḥ (déjà rejetée en S5:17, Bloc III) et la formule du « trois » (déjà rejetée en S4:171–172, Sourate 4, Bloc X). La même règle s'applique ici : dire précisément ce que le texte affirme et rejette, sans importer ni la doctrine trinitaire chrétienne telle qu'elle s'est formulée historiquement, ni aucune reconstruction théologique venant combler ce que le texte ne détaille pas. Le texte lui-même est, dans ce Bloc, la seule source de ce qui est rapporté et de ce qui est réfuté.
@@ -27,7 +27,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.5:73 | Le rejet de « Allaah est le troisième de trois » |
 | S.5:74 | L'appel à la *tawba* |
 | S.5:75 | Al-Masīḥ n'est qu'un *rasūl* — l'humanité de la mère et du fils |
-| S.5:76 | L'impuissance de ce qui est adoré en dehors d'Allaah |
+| S.5:76 | L'impuissance de ce qui est servi en dehors d'Allaah |
 | S.5:77 | Ne pas excéder dans le *dīn*, ne pas suivre les *ahwāʾ* d'un peuple égaré |
 | S.5:78 | La malédiction des *kāfirūn* parmi les Banū Isrāʾīl, par la langue de Dāwūd et de ʿĪsā |
 | S.5:79 | Le manquement collectif face au *munkar* |
@@ -95,7 +95,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ilāhun wāḥidun</span></dt>
-<dd>même couple qu'en S4:171 : *ilāh* (ce qui est pris comme objet d'adoration, racine *ʾ-l-h*), *wāḥid* (unique, racine *w-ḥ-d*). Le texte pose ici l'unicité comme affirmation directe, immédiatement après le rejet de la parole citée.</dd>
+<dd>même couple qu'en S4:171 : *ilāh* (ce qui est pris comme objet de culte, racine *ʾ-l-h*), *wāḥid* (unique, racine *w-ḥ-d*). Le texte pose ici l'unicité comme affirmation directe, immédiatement après le rejet de la parole citée.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">in lam yantahū ʿammā yaqūlūna … minhum</span></dt>
@@ -106,7 +106,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## L'appel à la tawba, l'humanité du Masīḥ et de sa mère, l'impuissance de ce qui est adoré hors d'Allaah · S5:74–76
+## L'appel à la tawba, l'humanité du Masīḥ et de sa mère, l'impuissance de ce qui est servi hors d'Allaah · S5:74–76
 
 ### S.5:74 · L'appel à la tawba
 
@@ -173,13 +173,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.5:76 · L'impuissance de ce qui est adoré en dehors d'Allaah
+### S.5:76 · L'impuissance de ce qui est servi en dehors d'Allaah
 
 {% include verset.html
  ref="S.5:76"
  ar="قُلْ أَتَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا ۚ وَاللَّهُ هُوَ السَّمِيعُ الْعَلِيمُ"
  trl="Qul a-taʿbudūna min dūni llāhi mā lā yamliku lakum ḍarran wa-lā nafʿan — wa-llāhu huwa s-samīʿu l-ʿalīm"
- trad="Dis : « Adorez-vous, en dehors d'Allaah, ce qui ne détient pour vous ni le pouvoir de nuire (*ḍarr*) ni celui d'être utile (*nafʿ*) ? » Allaah est, Lui, *as-Samīʿ*, *al-ʿAlīm*."
+ trad="Dis : « Servez-vous, en dehors d'Allaah, ce qui ne détient pour vous ni le pouvoir de nuire (*ḍarr*) ni celui d'être utile (*nafʿ*) ? » Allaah est, Lui, *as-Samīʿ*, *al-ʿAlīm*."
 %}
 
 <div class="notes-lexicales">
@@ -187,11 +187,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">mā lā yamliku lakum ḍarran wa-lā nafʿan</span></dt>
-<dd>même racine *m-l-k* qu'en S5:17 (Bloc III : « *fa-man yamliku mina llāhi shayʾan* ») : détenir un pouvoir de disposition. **Dit** : le texte pose ici un critère général — l'incapacité à nuire ou à être utile — appliqué à « ce qui » est adoré en dehors d'Allaah, sans nommer explicitement al-Masīḥ à cet endroit précis du verset.</dd>
+<dd>même racine *m-l-k* qu'en S5:17 (Bloc III : « *fa-man yamliku mina llāhi shayʾan* ») : détenir un pouvoir de disposition. **Dit** : le texte pose ici un critère général — l'incapacité à nuire ou à être utile — appliqué à « ce qui » est servi en dehors d'Allaah, sans nommer explicitement al-Masīḥ à cet endroit précis du verset.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">as-samīʿu l-ʿalīm</span></dt>
-<dd>couple de noms (S2:127, S3:34–35) : ce que l'on peut dire lorsqu'on parle d'Allaah — conservé en translittération, en contraste direct avec l'impuissance qui vient d'être posée pour ce qui est adoré hors d'Allaah.</dd>
+<dd>couple de noms (S2:127, S3:34–35) : ce que l'on peut dire lorsqu'on parle d'Allaah — conservé en translittération, en contraste direct avec l'impuissance qui vient d'être posée pour ce qui est servi hors d'Allaah.</dd>
 </div>
 </dl>
 </div>

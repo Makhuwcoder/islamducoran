@@ -322,7 +322,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">buʿūlatihinna</span></dt>
-<dd>pluriel de *baʿl*, racine *b-ʿ-l* : rendu ici par « époux », sens direct et sans équivoque — à distinguer toutefois, par la racine elle-même, de *zawj* (le couple, l'appariement), déjà rencontré ailleurs pour le même rapport conjugal sous un autre angle lexical : *baʿl* porte, chez les lexicographes classiques, une connotation de maîtrise domestique (le même mot désigne aussi, par ailleurs, une idole adorée comme « maître »), tandis que *zawj* porte celle de la paire assortie. Les deux racines désignent ici, sans ambiguïté, l'époux au sens ordinaire.</dd>
+<dd>pluriel de *baʿl*, racine *b-ʿ-l* : rendu ici par « époux », sens direct et sans équivoque — à distinguer toutefois, par la racine elle-même, de *zawj* (le couple, l'appariement), déjà rencontré ailleurs pour le même rapport conjugal sous un autre angle lexical : *baʿl* porte, chez les lexicographes classiques, une connotation de maîtrise domestique (le même mot désigne aussi, par ailleurs, une idole servie comme « maître »), tandis que *zawj* porte celle de la paire assortie. Les deux racines désignent ici, sans ambiguïté, l'époux au sens ordinaire.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ābāʾihinna … abnāʾihinna … ikhwānihinna … banī ikhwānihinna … banī akhawātihinna</span></dt>

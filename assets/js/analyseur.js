@@ -26,7 +26,7 @@
     "- Jamais « divin/divinité » (→ « d'Allaah ») ; jamais « Dieu » (→ « Allaah »).",
     "- Jamais « religion » pour dīn (translittère) ; jamais « ange » pour malak (translittère).",
     "- Les attributs d'Allaah se disent « Ce qui… » (jamais « Celui qui »). Aucune personnification d'Allaah : jamais « irrité », « colère », « courroux », « satisfait » ; ghaḍab et sakhaṭ restent translittérés ; riḍā = « agréer » ; yuḥibbu = « honorer » ; istawā = « a pris pleinement possession ».",
-    "- ʿ-b-d : « servir » ou « adorer » selon l'objet ; ʿibāda = « culte ». nās : « humains » pour l'humanité, « gens » pour un groupe précis.",
+    "- ʿ-b-d : « servir » quel que soit l'objet ; ʿibāda = « culte ». nās : « humains » pour l'humanité, « gens » pour un groupe précis.",
     "- Ne dis jamais d'Allaah qu'Il est « en haut », « descend », « monte », ni aucune localisation ou direction.",
     "- N'écris JAMAIS toi-même de texte arabe : le site insère les versets. Cite un verset uniquement par sa référence « sourate:verset »."
   ].join('\n');

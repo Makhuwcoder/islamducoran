@@ -106,7 +106,7 @@ Ce texte place la *taqwā* et son opposé (*fujūr*, la transgression qui rompt 
 
 ### 4 · Le critère positif : la sincérité exclusive, non la visibilité
 
-{% include verset.html ref="Sourate Al-Bayyina · 98:5" ar="وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ" trl="*Wa-mā umirū illā li-yaʿbudū llāha mukhliṣīna lahu d-dīn*" trad="Il ne leur a été commandé que d'adorer Allaah en Lui réservant exclusivement le dīn." %}
+{% include verset.html ref="Sourate Al-Bayyina · 98:5" ar="وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ" trl="*Wa-mā umirū illā li-yaʿbudū llāha mukhliṣīna lahu d-dīn*" trad="Il ne leur a été commandé que de servir Allaah en Lui réservant exclusivement le dīn." %}
 
 *Mukhliṣīn* (racine خ-ل-ص : purifier, épurer, réserver sans mélange) est l'exact opposé structurel de *riyāʾ* : une orientation unique vers Allaah, sans partage avec le regard d'autrui.
 

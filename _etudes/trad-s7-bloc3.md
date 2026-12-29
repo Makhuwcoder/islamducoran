@@ -34,7 +34,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.7:67 | La réponse de Hūd — nulle folie, un rasūl |
 | S.7:68 | Transmettre, conseiller avec confiance |
 | S.7:69 | Les bienfaits rappelés — khulafāʾ après Nūḥ, la stature accrue |
-| S.7:70 | « Nous laisserions ce qu'adoraient nos pères ? » |
+| S.7:70 | « Nous laisserions ce que servaient nos pères ? » |
 | S.7:71 | Rijs et ghaḍab déjà abattus — des noms sans sulṭān |
 | S.7:72 | Le sauvetage par raḥma, la racine coupée |
 | S.7:73 | Ṣāliḥ envoyé à Thamūd — la chamelle d'Allaah, signe |
@@ -294,13 +294,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.7:70 · « Nous laisserions ce qu'adoraient nos pères ? »
+### S.7:70 · « Nous laisserions ce que servaient nos pères ? »
 
 {% include verset.html
    ref="S.7:70"
    ar="قَالُوا أَجِئْتَنَا لِنَعْبُدَ اللَّهَ وَحْدَهُ وَنَذَرَ مَا كَانَ يَعْبُدُ آبَاؤُنَا ۖ فَأْتِنَا بِمَا تَعِدُنَا إِنْ كُنْتَ مِنَ الصَّادِقِينَ"
    trl="Qālū a-jiʾtanā li-naʿbuda llāha waḥdahu wa-nadhara mā kāna yaʿbudu ābāʾunā fa-tinā bi-mā taʿidunā in kunta mina ṣ-ṣādiqīn"
-   trad="Ils dirent : « Es-tu venu à nous pour que nous servions Allaah seul (*waḥdahu*), et que nous délaissions (*nadhara*) ce qu'adoraient nos pères ? Apporte-nous donc ce que tu nous promets, si tu es du nombre des véridiques. »"
+   trad="Ils dirent : « Es-tu venu à nous pour que nous servions Allaah seul (*waḥdahu*), et que nous délaissions (*nadhara*) ce que servaient nos pères ? Apporte-nous donc ce que tu nous promets, si tu es du nombre des véridiques. »"
 %}
 
 <div class="notes-lexicales">
@@ -332,7 +332,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">asmāʾin sammaytumūhā … mā nazzala llāhu bihā min sulṭānin</span></dt>
-<dd><strong>Dit</strong> : ces noms (probablement ceux des idoles adorées par ʿĀd) sont explicitement qualifiés de simples désignations humaines, sans fondement (*sulṭān*) descendu par Allaah — voir S3:151, S4:91/144/153, S7:33.</dd>
+<dd><strong>Dit</strong> : ces noms (probablement ceux des idoles servies par ʿĀd) sont explicitement qualifiés de simples désignations humaines, sans fondement (*sulṭān*) descendu par Allaah — voir S3:151, S4:91/144/153, S7:33.</dd>
 </div>
 </dl>
 </div>

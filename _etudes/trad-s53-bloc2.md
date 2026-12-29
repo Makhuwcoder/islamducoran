@@ -342,7 +342,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbu sh-shiʿrā</span></dt>
-<dd>*ash-Shiʿrā*, nom propre, hapax coranique. **Dit, par les dictionnaires anciens** (*Lisān al-ʿArab*) : ce nom désigne un astre précis — *ash-Shiʿrā al-ʿAbūr*, identifiée à l'étoile la plus brillante du ciel nocturne, objet d'une adoration attestée chez une partie des Arabes avant l'avènement de ce Coran. Cette identification relève de la lexicographie classique, non d'un tafsīr religieux ultérieur ; ce Bloc la retient à ce titre. Le verset affirme qu'Allaah en est le Rabb — reprenant, pour cet astre précisément invoqué par certains, le même principe déjà posé contre al-Lāt, al-ʿUzzā et Manāt (S53:19–23, Bloc I).</dd>
+<dd>*ash-Shiʿrā*, nom propre, hapax coranique. **Dit, par les dictionnaires anciens** (*Lisān al-ʿArab*) : ce nom désigne un astre précis — *ash-Shiʿrā al-ʿAbūr*, identifiée à l'étoile la plus brillante du ciel nocturne, objet d'un culte attesté chez une partie des Arabes avant l'avènement de ce Coran. Cette identification relève de la lexicographie classique, non d'un tafsīr religieux ultérieur ; ce Bloc la retient à ce titre. Le verset affirme qu'Allaah en est le Rabb — reprenant, pour cet astre précisément invoqué par certains, le même principe déjà posé contre al-Lāt, al-ʿUzzā et Manāt (S53:19–23, Bloc I).</dd>
 </div>
 </dl>
 </div>

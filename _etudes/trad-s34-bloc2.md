@@ -1,7 +1,7 @@
 ---
 layout: etude
 title: "Sourate 34 · Sabaʾ · Bloc II — S34:28–54"
-subtitle: "Mission universelle · le dialogue en Enfer · rizq mesuré · le jinn adoré · la saisie finale"
+subtitle: "Mission universelle · le dialogue en Enfer · rizq mesuré · le jinn servi · la saisie finale"
 categorie: "Traduction Linguistique"
 categorie_slug: "traduction"
 categorie_url: "/traduction/"
@@ -17,7 +17,7 @@ methode: "Dit / Non-dit / Inférence"
 **Structure du Bloc II — clôture de la Sourate 34.** Sept mouvements. D'abord la mission du *rasūl*, posée comme adressée à l'ensemble des gens, et le rendez-vous de l'Heure, fixé sans retard ni avance possible (S34:28–30). Puis la scène des *ẕālimūn* maintenus devant leur Rabb : le dialogue entre ceux qui furent traités comme faibles et ceux qui s'étaient enflés d'orgueil, chacun renvoyant la faute à l'autre, et les carcans placés aux cous de ceux qui ont commis le *kufr* (S34:31–33). Puis le refus constant des *mutrafūn* à travers les cités, l'argument de la richesse et des enfants, et le rappel que le *rizq* est mesuré par Allaah seul, sans lien avec la proximité véritable, qui se gagne par la foi et l'œuvre droite (S34:34–39). Puis la scène du rassemblement : la question posée aux *malāʾika*, leur réponse, et le jour où nul ne possède, pour un autre, ni profit ni dommage (S34:40–42). Puis l'accusation réitérée contre le *rasūl* — homme qui détourne, *ifk* fabriqué, sorcellerie manifeste — et le rappel que les devanciers, pourtant mieux pourvus, démentirent déjà (S34:43–45). Puis l'exhortation unique à la réflexion, l'absence de salaire demandé, et la clôture sur le *ḥaqq* qui vient et l'impuissance totale d'*al-bāṭil* (S34:46–50). Enfin la scène de la saisie : l'effroi sans échappée, la tentative tardive de croire, et le doute qui aura été, jusqu'au bout, le lot de ces gens (S34:51–54).
 
 {:.callout .callout--pivot}
-**Avertissement de méthode, valable pour tout ce Bloc.** Plusieurs passages demandent une prudence particulière, signalée à chaque endroit : la scène où les *malāʾika* rapportent que ce qui était adoré, en réalité, était le *jinn* (S34:41) ; l'ambiguïté de pronom dans le rappel du « dixième » non atteint (S34:45) ; le nom *Qarīb* appliqué à Allaah, conservé en translittération pour ne jamais y introduire une connotation de lieu (S34:50) ; et le terme rare *at-tanāwush*, dont deux lectures lexicales distinctes sont rapportées sans trancher (S34:52). Conformément à la méthode constante, aucun récit ni aucune doctrine extérieurs au texte ne sont importés pour combler ces points.
+**Avertissement de méthode, valable pour tout ce Bloc.** Plusieurs passages demandent une prudence particulière, signalée à chaque endroit : la scène où les *malāʾika* rapportent que ce qui était servi, en réalité, était le *jinn* (S34:41) ; l'ambiguïté de pronom dans le rappel du « dixième » non atteint (S34:45) ; le nom *Qarīb* appliqué à Allaah, conservé en translittération pour ne jamais y introduire une connotation de lieu (S34:50) ; et le terme rare *at-tanāwush*, dont deux lectures lexicales distinctes sont rapportées sans trancher (S34:52). Conformément à la méthode constante, aucun récit ni aucune doctrine extérieurs au texte ne sont importés pour combler ces points.
 
 ### Sommaire du bloc
 
@@ -35,8 +35,8 @@ methode: "Dit / Non-dit / Inférence"
 | S.34:37 | Ni biens ni enfants ne rapprochent — la rétribution du double, les demeures élevées |
 | S.34:38 | Ceux qui s'évertuent contre Nos *āyāt* seront présentés au châtiment |
 | S.34:39 | Mon Rabb pourvoit — tout don remplacé — le meilleur des pourvoyeurs |
-| S.34:40 | Le jour du rassemblement — « Est-ce vous qu'ils adoraient ? » |
-| S.34:41 | La réponse des *malāʾika* — « Ils adoraient le *jinn* » |
+| S.34:40 | Le jour du rassemblement — « Est-ce vous qu'ils servaient ? » |
+| S.34:41 | La réponse des *malāʾika* — « Ils servaient le *jinn* » |
 | S.34:42 | Nul profit ni dommage mutuel — « Goûtez le châtiment » |
 | S.34:43 | L'accusation réitérée — « un homme qui veut vous détourner » — *ifk* — sorcellerie manifeste |
 | S.34:44 | Nul Kitāb donné, nul *nadhīr* envoyé avant toi |
@@ -367,15 +367,15 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Le jour du rassemblement — les malāʾika, le jinn adoré · S34:40–42
+## Le jour du rassemblement — les malāʾika, le jinn servi · S34:40–42
 
-### S.34:40 · Le jour du rassemblement — « Est-ce vous qu'ils adoraient ? »
+### S.34:40 · Le jour du rassemblement — « Est-ce vous qu'ils servaient ? »
 
 {% include verset.html
    ref="S.34:40"
    ar="وَيَوْمَ يَحْشُرُهُمْ جَمِيعًا ثُمَّ يَقُولُ لِلْمَلَائِكَةِ أَهَٰؤُلَاءِ إِيَّاكُمْ كَانُوا يَعْبُدُونَ"
    trl="Wa-yawma yaḥshuruhum jamīʿan thumma yaqūlu li-l-malāʾikati a-hāʾulāʾi iyyākum kānū yaʿbudūn"
-   trad="Et [rappelle] le jour où Il les réunira tous (jamīʿan), puis dira aux malāʾika : « Est-ce vous que ceux-là adoraient ? »"
+   trad="Et [rappelle] le jour où Il les réunira tous (jamīʿan), puis dira aux malāʾika : « Est-ce vous que ceux-là servaient ? »"
 %}
 
 <div class="notes-lexicales">
@@ -383,23 +383,23 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">li-l-malāʾikati a-hāʾulāʾi iyyākum kānū yaʿbudūn</span></dt>
-<dd>**Dit** : cette question est posée aux *malāʾika* eux-mêmes, en leur présence, au sujet de ceux qui les auraient adorés — une formulation qui, par sa structure même, appelle la réponse de dénégation donnée au verset suivant.</dd>
+<dd>**Dit** : cette question est posée aux *malāʾika* eux-mêmes, en leur présence, au sujet de ceux qui les auraient servis — une formulation qui, par sa structure même, appelle la réponse de dénégation donnée au verset suivant.</dd>
 </div>
 </dl>
 </div>
 
 ---
 
-### S.34:41 · La réponse des malāʾika — « Ils adoraient le jinn »
+### S.34:41 · La réponse des malāʾika — « Ils servaient le jinn »
 
 {:.callout .callout--pivot}
-**Point de prudence théologique — S34:41.** **Dit** : les *malāʾika* répondent en se déclarant Son *walī* (allié, protecteur), à l'exclusion de ces adorateurs — puis affirment : « *bal kānū yaʿbudūna l-jinn* », « non, ils adoraient le *jinn* », et que la plupart d'entre eux leur faisaient confiance (*muʾminūn*, au sens de se fier, non au sens technique de la foi). **Non-dit** : ce seul verset ne précise ni le mécanisme exact de cette adoration (une invocation directe du *jinn*, ou une médiation — le *jinn* se faisant passer pour ce qu'on croyait adorer, ou inspirant les pratiques d'adoration des associés), ni l'identité des adorateurs visés au-delà du pronom « ceux-là » du verset précédent. Ce Bloc rapporte l'affirmation du texte sans y ajouter aucun mécanisme narratif qui ne soit donné par ce seul verset.
+**Point de prudence théologique — S34:41.** **Dit** : les *malāʾika* répondent en se déclarant Son *walī* (allié, protecteur), à l'exclusion de ces serviteurs — puis affirment : « *bal kānū yaʿbudūna l-jinn* », « non, ils servaient le *jinn* », et que la plupart d'entre eux leur faisaient confiance (*muʾminūn*, au sens de se fier, non au sens technique de la foi). **Non-dit** : ce seul verset ne précise ni le mécanisme exact de ce culte (une invocation directe du *jinn*, ou une médiation — le *jinn* se faisant passer pour ce qu'on croyait servir, ou inspirant les pratiques de culte des associés), ni l'identité des serviteurs visés au-delà du pronom « ceux-là » du verset précédent. Ce Bloc rapporte l'affirmation du texte sans y ajouter aucun mécanisme narratif qui ne soit donné par ce seul verset.
 
 {% include verset.html
    ref="S.34:41"
    ar="قَالُوا سُبْحَانَكَ أَنْتَ وَلِيُّنَا مِنْ دُونِهِمْ ۖ بَلْ كَانُوا يَعْبُدُونَ الْجِنَّ ۖ أَكْثَرُهُمْ بِهِمْ مُؤْمِنُونَ"
    trl="Qālū subḥānaka anta waliyyunā min dūnihim bal kānū yaʿbudūna l-jinna aktharuhum bihim muʾminūn"
-   trad="Ils dirent : « Toute transcendance T'appartient (subḥānaka) — Tu es notre walī, en dehors d'eux. Non — ils adoraient le jinn ; la plupart d'entre eux leur faisaient confiance (muʾminūn). »"
+   trad="Ils dirent : « Toute transcendance T'appartient (subḥānaka) — Tu es notre walī, en dehors d'eux. Non — ils servaient le jinn ; la plupart d'entre eux leur faisaient confiance (muʾminūn). »"
 %}
 
 <div class="notes-lexicales">
@@ -411,7 +411,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">waliyyunā min dūnihim</span></dt>
-<dd>racine *w-l-y*, déjà établie : l'allié, le protecteur. **Dit** : les *malāʾika* se déclarent ici exclusivement liés à Allaah, « en dehors d'eux » (les adorateurs), rejetant tout lien d'allégeance avec ceux qui les auraient pris pour objet de culte.</dd>
+<dd>racine *w-l-y*, déjà établie : l'allié, le protecteur. **Dit** : les *malāʾika* se déclarent ici exclusivement liés à Allaah, « en dehors d'eux » (les serviteurs), rejetant tout lien d'allégeance avec ceux qui les auraient pris pour objet de culte.</dd>
 </div>
 <div class="lex-entree" id="muminun-bihim-s34">
 <dt><span class="lex-trl">aktharuhum bihim muʾminūn</span></dt>
@@ -436,7 +436,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yamliku baʿḑukum li-baʿḑin nafʿan wa-lā ḑarran</span></dt>
-<dd>**Dit, clôture de la scène** : ce verset referme le dialogue adorateurs/*jinn*/*malāʾika* (S34:40–41, ce Bloc) sur la même absence de pouvoir mutuel déjà posée pour les associés en général (S34:22, Bloc I : « *lā yamlikūna mithqāla dharratin* »).</dd>
+<dd>**Dit, clôture de la scène** : ce verset referme le dialogue serviteurs/*jinn*/*malāʾika* (S34:40–41, ce Bloc) sur la même absence de pouvoir mutuel déjà posée pour les associés en général (S34:22, Bloc I : « *lā yamlikūna mithqāla dharratin* »).</dd>
 </div>
 </dl>
 </div>
@@ -451,7 +451,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.34:43"
    ar="وَإِذَا تُتْلَىٰ عَلَيْهِمْ آيَاتُنَا بَيِّنَاتٍ قَالُوا مَا هَٰذَا إِلَّا رَجُلٌ يُرِيدُ أَنْ يَصُدَّكُمْ عَمَّا كَانَ يَعْبُدُ آبَاؤُكُمْ وَقَالُوا مَا هَٰذَا إِلَّا إِفْكٌ مُفْتَرًى ۚ وَقَالَ الَّذِينَ كَفَرُوا لِلْحَقِّ لَمَّا جَاءَهُمْ إِنْ هَٰذَا إِلَّا سِحْرٌ مُبِينٌ"
    trl="Wa-idhā tutlā ʿalayhim āyātunā bayyinātin qālū mā hādhā illā rajulun yurīdu an yaṣuddakum ʿammā kāna yaʿbudu ābāʾukum wa-qālū mā hādhā illā ifkun muftaran wa-qāla lladhīna kafarū li-l-ḥaqqi lammā jāʾahum in hādhā illā siḥrun mubīn"
-   trad="Et quand Nos āyāt leur sont récitées, manifestes (bayyināt), ils disent : « Ce n'est qu'un homme qui veut vous détourner (yaṣuddakum) de ce que vos pères adoraient. » Et ils disent : « Ce n'est qu'un ifk fabriqué (muftaran). » Et ceux qui ont commis le kufr dirent, à propos du ḥaqq, lorsqu'il leur vint : « Ce n'est qu'une sorcellerie manifeste (siḥrun mubīn). »"
+   trad="Et quand Nos āyāt leur sont récitées, manifestes (bayyināt), ils disent : « Ce n'est qu'un homme qui veut vous détourner (yaṣuddakum) de ce que vos pères servaient. » Et ils disent : « Ce n'est qu'un ifk fabriqué (muftaran). » Et ceux qui ont commis le kufr dirent, à propos du ḥaqq, lorsqu'il leur vint : « Ce n'est qu'une sorcellerie manifeste (siḥrun mubīn). »"
 %}
 
 <div class="notes-lexicales">

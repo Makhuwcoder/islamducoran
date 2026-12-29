@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc V — clôture de la Sourate 37 (Aṣ-Ṣāffāt), S37:149–182.** Trois mouvements. D'abord la polémique sur les filles attribuées à Allaah : la question posée en avis tranché (*istiftāʾ*) — pour ton Rabb les filles, pour eux les fils ? —, la question sur la création des *malāʾika* femelles, l'accusation d'*ifk* portée contre le dire « Allaah a enfanté », le défi d'une autorité manifeste ou d'un livre, et le *nasab* prétendu entre Lui et le jinn — le jinn lui-même sachant que les auteurs de cette prétention seront amenés (S37:149–158). Puis la double proclamation de transcendance qui encadre toute la suite : *subḥāna llāhi ʿammā yaṣifūn*, l'exception des serviteurs rendus purs — ici pour la quatrième et dernière fois dans cette sourate —, l'affirmation que ce qui est adoré en dehors d'Allaah ne peut égarer que celui déjà voué à la Fournaise, et la déclaration à la première personne — « nul de nous sans station connue », « nous sommes les rangés », « nous sommes ceux qui font le *tasbīḥ* » — qui referme, par un echo direct, le serment resté sans identité nommée à l'ouverture de toute la sourate (S37:159–166). Enfin la clôture : le souhait resté vain d'un rappel reçu des premiers peuples, la Parole déjà devancée en faveur des envoyés, l'ordre de se détourner pour un temps et d'observer, le châtiment qui finit par descendre, et la double formule de clôture — *subḥāna rabbika rabbi l-ʿizzati ʿammā yaṣifūn*, *salāmun ʿalā l-mursalīn*, *wa-l-ḥamdu lillāhi rabbi l-ʿālamīn* — qui ferme non seulement ce Bloc, mais la sourate entière (S37:167–182).
+**Structure du Bloc V — clôture de la Sourate 37 (Aṣ-Ṣāffāt), S37:149–182.** Trois mouvements. D'abord la polémique sur les filles attribuées à Allaah : la question posée en avis tranché (*istiftāʾ*) — pour ton Rabb les filles, pour eux les fils ? —, la question sur la création des *malāʾika* femelles, l'accusation d'*ifk* portée contre le dire « Allaah a enfanté », le défi d'une autorité manifeste ou d'un livre, et le *nasab* prétendu entre Lui et le jinn — le jinn lui-même sachant que les auteurs de cette prétention seront amenés (S37:149–158). Puis la double proclamation de transcendance qui encadre toute la suite : *subḥāna llāhi ʿammā yaṣifūn*, l'exception des serviteurs rendus purs — ici pour la quatrième et dernière fois dans cette sourate —, l'affirmation que ce qui est servi en dehors d'Allaah ne peut égarer que celui déjà voué à la Fournaise, et la déclaration à la première personne — « nul de nous sans station connue », « nous sommes les rangés », « nous sommes ceux qui font le *tasbīḥ* » — qui referme, par un echo direct, le serment resté sans identité nommée à l'ouverture de toute la sourate (S37:159–166). Enfin la clôture : le souhait resté vain d'un rappel reçu des premiers peuples, la Parole déjà devancée en faveur des envoyés, l'ordre de se détourner pour un temps et d'observer, le châtiment qui finit par descendre, et la double formule de clôture — *subḥāna rabbika rabbi l-ʿizzati ʿammā yaṣifūn*, *salāmun ʿalā l-mursalīn*, *wa-l-ḥamdu lillāhi rabbi l-ʿālamīn* — qui ferme non seulement ce Bloc, mais la sourate entière (S37:167–182).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode, valable pour tout ce Bloc.** Ce Bloc rapporte, en S37:164–166, la plus forte cohérence intra-coranique rencontrée dans cette sourate avec son propre serment d'ouverture (S37:1–3, Bloc I) — sans pour autant que le mot *malāʾika* n'apparaisse à cet endroit précis : voir l'encadré dédié posé à cette place. Aucun récit extérieur au texte n'est importé pour trancher ce point ni aucun autre point de prudence signalé ci-après.
@@ -32,7 +32,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.37:158 | Un *nasab* prétendu entre Lui et le jinn — le jinn sait : eux seront amenés |
 | S.37:159 | Il est dégagé de toute imperfection, au-delà de ce qu'ils décrivent |
 | S.37:160 | Exception — les serviteurs d'Allaah rendus purs (4ᵉ et dernière occurrence) |
-| S.37:161–163 | Vous et ce que vous adorez ne pouvez égarer, sauf qui doit brûler |
+| S.37:161–163 | Vous et ce que vous servez ne pouvez égarer, sauf qui doit brûler |
 | S.37:164–166 | « Nul de nous sans station connue » — « nous sommes les rangés, ceux qui font le *tasbīḥ* » |
 | S.37:167–170 | Ce qu'ils disaient : « si nous avions un rappel... » — ils ont démenti |
 | S.37:171–173 | La Parole déjà devancée pour Nos envoyés — secourus, et vainqueurs |
@@ -258,22 +258,22 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mukhlasin-s37-160">
 <dt><span class="lex-trl">al-mukhlaṣīn</span></dt>
-<dd>**Quatrième et dernière occurrence, mot pour mot, de cette formule dans cette seule sourate** (S37:40 et S37:74, Bloc II ; S37:127–128, Bloc IV). Même rendu repris ici à l'identique, par souci de constance : une pureté conférée de l'extérieur, distincte de la forme active *mukhliṣ* (hors du périmètre de ce Bloc). **Non-dit** : ce seul verset ne précise pas davantage ce dont les *mukhlaṣīn* sont exceptés à cet endroit précis — le contexte immédiat (S37:161–163, ce Bloc, sur l'incapacité de ce qui est adoré en dehors d'Allaah à égarer quiconque) l'oriente vers une exception au pouvoir d'égarement, non vers la scène de reddition de comptes nommée en S37:127, bien que le même mot (*muḥḑarūn*) vienne d'être employé juste avant (S37:158, ce Bloc) pour un autre sujet.</dd>
+<dd>**Quatrième et dernière occurrence, mot pour mot, de cette formule dans cette seule sourate** (S37:40 et S37:74, Bloc II ; S37:127–128, Bloc IV). Même rendu repris ici à l'identique, par souci de constance : une pureté conférée de l'extérieur, distincte de la forme active *mukhliṣ* (hors du périmètre de ce Bloc). **Non-dit** : ce seul verset ne précise pas davantage ce dont les *mukhlaṣīn* sont exceptés à cet endroit précis — le contexte immédiat (S37:161–163, ce Bloc, sur l'incapacité de ce qui est servi en dehors d'Allaah à égarer quiconque) l'oriente vers une exception au pouvoir d'égarement, non vers la scène de reddition de comptes nommée en S37:127, bien que le même mot (*muḥḑarūn*) vienne d'être employé juste avant (S37:158, ce Bloc) pour un autre sujet.</dd>
 </div>
 </dl>
 </div>
 
 ---
 
-## Ce qui est adoré ne peut égarer — la déclaration des rangés · S37:161–166
+## Ce qui est servi ne peut égarer — la déclaration des rangés · S37:161–166
 
-### S.37:161–163 · Vous et ce que vous adorez ne pouvez égarer, sauf qui doit brûler
+### S.37:161–163 · Vous et ce que vous servez ne pouvez égarer, sauf qui doit brûler
 
 {% include verset.html
    ref="S.37:161-163"
    ar="فَإِنَّكُمْ وَمَا تَعْبُدُونَ ۝ مَا أَنْتُمْ عَلَيْهِ بِفَاتِنِينَ ۝ إِلَّا مَنْ هُوَ صَالِ الْجَحِيمِ"
    trl="Fa-innakum wa-mā taʿbudūn — mā antum ʿalayhi bi-fātinīn — illā man huwa ṣāli l-jaḥīm"
-   trad="Vous, donc, et ce que vous adorez (mā taʿbudūn) — vous n'avez pas le pouvoir d'égarer (bi-fātinīn) qui que ce soit contre Lui — sauf celui qui doit brûler dans la Fournaise (ṣāli l-jaḥīm)."
+   trad="Vous, donc, et ce que vous servez (mā taʿbudūn) — vous n'avez pas le pouvoir d'égarer (bi-fātinīn) qui que ce soit contre Lui — sauf celui qui doit brûler dans la Fournaise (ṣāli l-jaḥīm)."
 %}
 
 <div class="notes-lexicales">
@@ -281,7 +281,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="fatinin-s37-162">
 <dt><span class="lex-trl">bi-fātinīn</span></dt>
-<dd>racine *f-t-n* (*fitna*), extensivement établie comme l'épreuve qui expose au jour ce qui était caché (voir S37:63, Bloc II). Ici, participe actif : « ceux qui mettent à l'épreuve, qui font dévier ». **Dit** : le texte affirme que ni les destinataires de la polémique ni ce qu'ils adorent n'ont, par eux-mêmes, le pouvoir de faire dévier qui que ce soit « contre Lui » (*ʿalayhi* — le pronom renvoyant à Allaah, nommé juste avant en S37:159, ce Bloc). **Cohérence intra-coranique signalée, sans fusion** : ce principe — nulle autorité réelle pour égarer, hors de ceux déjà disposés à l'être — rejoint celui déjà posé pour Iblīs lui-même (« nulle autorité, *sulṭān*, sur eux », S34:20–21), par deux formulations distinctes d'une même limite.</dd>
+<dd>racine *f-t-n* (*fitna*), extensivement établie comme l'épreuve qui expose au jour ce qui était caché (voir S37:63, Bloc II). Ici, participe actif : « ceux qui mettent à l'épreuve, qui font dévier ». **Dit** : le texte affirme que ni les destinataires de la polémique ni ce qu'ils servent n'ont, par eux-mêmes, le pouvoir de faire dévier qui que ce soit « contre Lui » (*ʿalayhi* — le pronom renvoyant à Allaah, nommé juste avant en S37:159, ce Bloc). **Cohérence intra-coranique signalée, sans fusion** : ce principe — nulle autorité réelle pour égarer, hors de ceux déjà disposés à l'être — rejoint celui déjà posé pour Iblīs lui-même (« nulle autorité, *sulṭān*, sur eux », S34:20–21), par deux formulations distinctes d'une même limite.</dd>
 </div>
 <div class="lex-entree" id="sali-jahim-s37-163">
 <dt><span class="lex-trl">ṣāli l-jaḥīm</span></dt>
@@ -295,7 +295,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.37:164–166 · « Nul de nous sans station connue » — « nous sommes les rangés, ceux qui font le *tasbīḥ* »
 
 {:.callout .callout--pivot}
-**Point majeur de cohérence intra-coranique — l'écho avec le serment d'ouverture de toute la sourate (S37:1–3).** Ce Bloc signale ici l'indice le plus fort rencontré dans toute cette sourate quant à l'identité de ce par quoi elle ouvrait un serment resté, à cet endroit, sans aucun nom (« *wa-ṣ-ṣāffāti ṣaffā* », S37:1, Bloc I : « **non-dit, point majeur** : ni ce verset ni les deux suivants ne nomment ce qui s'aligne ainsi »). Ici, à la première personne du pluriel, une voix déclare d'elle-même : « nous sommes, nous, les rangés (*aṣ-ṣāffūn*) » (S37:165) — reprenant mot pour mot la même racine (*ṣ-f-f*) que celle du serment d'ouverture — et « nous sommes, nous, ceux qui font le *tasbīḥ* (*al-musabbiḥūn*) » (S37:166). Le changement de personne grammaticale est net : les versets S37:161–163 (ce Bloc) s'adressent à « vous » (les destinataires de la polémique), tandis que S37:164–166 parlent à la première personne (« parmi nous », « nous sommes, nous ») — un locuteur distinct, non nommé par le mot *malāʾika* à cet endroit précis, mais dont le contenu de la déclaration (une station fixée, un rang, le *tasbīḥ*) correspond à ce qui est dit ailleurs des *malāʾika* en termes voisins (S34:40–41, où les *malāʾika* se déclarent elles-mêmes, à la première personne, dégagées de tout lien avec ceux qui les auraient adorées). Ce Bloc rapporte cet indice comme la cohérence la plus forte disponible dans le texte lui-même pour résoudre, au moins partiellement, le silence posé en S37:1 — sans affirmer que le mot « *malāʾika* » y soit employé, et donc sans trancher la question de façon absolument certaine.
+**Point majeur de cohérence intra-coranique — l'écho avec le serment d'ouverture de toute la sourate (S37:1–3).** Ce Bloc signale ici l'indice le plus fort rencontré dans toute cette sourate quant à l'identité de ce par quoi elle ouvrait un serment resté, à cet endroit, sans aucun nom (« *wa-ṣ-ṣāffāti ṣaffā* », S37:1, Bloc I : « **non-dit, point majeur** : ni ce verset ni les deux suivants ne nomment ce qui s'aligne ainsi »). Ici, à la première personne du pluriel, une voix déclare d'elle-même : « nous sommes, nous, les rangés (*aṣ-ṣāffūn*) » (S37:165) — reprenant mot pour mot la même racine (*ṣ-f-f*) que celle du serment d'ouverture — et « nous sommes, nous, ceux qui font le *tasbīḥ* (*al-musabbiḥūn*) » (S37:166). Le changement de personne grammaticale est net : les versets S37:161–163 (ce Bloc) s'adressent à « vous » (les destinataires de la polémique), tandis que S37:164–166 parlent à la première personne (« parmi nous », « nous sommes, nous ») — un locuteur distinct, non nommé par le mot *malāʾika* à cet endroit précis, mais dont le contenu de la déclaration (une station fixée, un rang, le *tasbīḥ*) correspond à ce qui est dit ailleurs des *malāʾika* en termes voisins (S34:40–41, où les *malāʾika* se déclarent elles-mêmes, à la première personne, dégagées de tout lien avec ceux qui les auraient servies). Ce Bloc rapporte cet indice comme la cohérence la plus forte disponible dans le texte lui-même pour résoudre, au moins partiellement, le silence posé en S37:1 — sans affirmer que le mot « *malāʾika* » y soit employé, et donc sans trancher la question de façon absolument certaine.
 
 {% include verset.html
    ref="S.37:164-166"

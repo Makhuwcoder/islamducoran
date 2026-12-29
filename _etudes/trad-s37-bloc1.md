@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — ouverture de la Sourate 37 (Aṣ-Ṣāffāt), S37:1–34.** Cinq mouvements. D'abord un serment (*qasam*) par trois réalités que le texte lui-même ne nomme pas — ce qui s'aligne en rangs, ce qui repousse avec force, ce qui récite sans relâche un rappel —, suivi de sa réponse : votre *ilāh* est certes unique, Rabb des cieux, de la terre, de leur entre-deux, et des orients (S37:1–5). Puis le ciel paré de la parure des étoiles et préservé de tout *shayṭān* rebelle, sauf celui qui, dérobant l'écoute, est aussitôt poursuivi par un projectile perçant (S37:6–10). Puis l'appel à interroger les dénégateurs sur leur propre création — une argile cohésive —, leur étonnement moqueur devant le rappel, et leur déni de la résurrection, « nous et nos tout premiers pères ? » (S37:11–19). Puis la scène du Jour qui s'ouvre sur leur propre aveu — « voici le Jour du *dīn* », « voici le Jour du *faṣl* » — et l'ordre de rassembler les injustes, leurs semblables, et ce qu'ils adoraient, vers le chemin de la Fournaise (S37:20–27). Enfin le dialogue des deux groupes rassemblés — les accusations croisées, l'absence de toute autorité imposée par l'un sur l'autre, la parole du Rabb désormais réalisée, et le partage d'un même châtiment (S37:28–34).
+**Structure du Bloc I — ouverture de la Sourate 37 (Aṣ-Ṣāffāt), S37:1–34.** Cinq mouvements. D'abord un serment (*qasam*) par trois réalités que le texte lui-même ne nomme pas — ce qui s'aligne en rangs, ce qui repousse avec force, ce qui récite sans relâche un rappel —, suivi de sa réponse : votre *ilāh* est certes unique, Rabb des cieux, de la terre, de leur entre-deux, et des orients (S37:1–5). Puis le ciel paré de la parure des étoiles et préservé de tout *shayṭān* rebelle, sauf celui qui, dérobant l'écoute, est aussitôt poursuivi par un projectile perçant (S37:6–10). Puis l'appel à interroger les dénégateurs sur leur propre création — une argile cohésive —, leur étonnement moqueur devant le rappel, et leur déni de la résurrection, « nous et nos tout premiers pères ? » (S37:11–19). Puis la scène du Jour qui s'ouvre sur leur propre aveu — « voici le Jour du *dīn* », « voici le Jour du *faṣl* » — et l'ordre de rassembler les injustes, leurs semblables, et ce qu'ils servaient, vers le chemin de la Fournaise (S37:20–27). Enfin le dialogue des deux groupes rassemblés — les accusations croisées, l'absence de toute autorité imposée par l'un sur l'autre, la parole du Rabb désormais réalisée, et le partage d'un même châtiment (S37:28–34).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode.** Cette traduction procède par analyse linguistique pure — racines arabes, grammaire, dictionnaires classiques (*Kitāb al-ʿAyn*, *Maqāyīs al-Lugha*, *Lisān al-ʿArab*) — sans recours aux tafsīrs classiques ou modernes ni aux habits culturels déjà posés sur le texte. **Point signalé d'emblée, valable pour tout ce Bloc** : les trois participes féminins pluriels de S37:1–3 (*aṣ-ṣāffāt*, *az-zājirāt*, *at-tāliyāt*) ne reçoivent, dans le texte lui-même, aucune identité précisée — ni « malāʾika », ni aucune autre désignation. La tradition exégétique y voit le plus souvent des rangs de malāʾika. Conformément à la méthode constante, ce Bloc ne l'importe à aucun moment : il traduit les trois participes pour ce qu'ils disent d'eux-mêmes — une action (s'aligner, repousser, réciter), non une identité révélée par ce seul passage. Le texte arabe de S37:1 est donné ici sans la *basmala* qui le précède dans le support consulté (API *quran-api*, édition *ara-quransimple*) — convention déjà appliquée pour l'ensemble des sourates traduites.
@@ -439,7 +439,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.37:22-23"
    ar="۞ احْشُرُوا الَّذِينَ ظَلَمُوا وَأَزْوَاجَهُمْ وَمَا كَانُوا يَعْبُدُونَ ۝ مِنْ دُونِ اللَّهِ فَاهْدُوهُمْ إِلَىٰ صِرَاطِ الْجَحِيمِ"
    trl="Uḥshuru lladhīna ẓalamū wa-azwājahum wa-mā kānū yaʿbudūna min dūni llāhi fa-hdūhum ilā ṣirāṭi l-jaḥīm"
-   trad="« Rassemblez (uḥshurū) ceux qui ont commis l'injustice (ẓalamū), leurs semblables (azwājahum), et ce qu'ils adoraient en dehors d'Allaah — et guidez-les (fa-hdūhum) vers le chemin (ṣirāṭ) de la Fournaise (al-jaḥīm). »"
+   trad="« Rassemblez (uḥshurū) ceux qui ont commis l'injustice (ẓalamū), leurs semblables (azwājahum), et ce qu'ils servaient en dehors d'Allaah — et guidez-les (fa-hdūhum) vers le chemin (ṣirāṭ) de la Fournaise (al-jaḥīm). »"
 %}
 
 <div class="notes-lexicales">
@@ -501,7 +501,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">lā tanāṣarūn</span></dt>
-<dd>racine *n-ṣ-r* (secourir), forme VI (réciproque) : s'entraider mutuellement — question rhétorique rappelant, en creux, l'incapacité désormais totale de ce qu'ils adoraient (S37:22, ce Bloc) à leur venir en aide.</dd>
+<dd>racine *n-ṣ-r* (secourir), forme VI (réciproque) : s'entraider mutuellement — question rhétorique rappelant, en creux, l'incapacité désormais totale de ce qu'ils servaient (S37:22, ce Bloc) à leur venir en aide.</dd>
 </div>
 <div class="lex-entree" id="mustaslimun-s37-26">
 <dt><span class="lex-trl">mustaslimūn</span></dt>
@@ -627,7 +627,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="mushtarikun-s37-33">
 <dt><span class="lex-trl">fi l-ʿadhābi mushtarikūn</span></dt>
-<dd>racine *sh-r-k*, forme VIII (*ishtaraka*, partager, être associé à) — **point de vigilance lexicale, jeu de racine déjà signalé** (S34:22 : « jeu de la racine *shirk*, littéral/théologique ») : cette même racine donne par ailleurs le terme technique *shirk* (associer des partenaires à Allaah dans l'adoration), extensivement établi. Ici, le sens retenu est le sens le plus simple et littéral de la racine — « partager, être associés ensemble » dans un même châtiment — non le sens théologique spécifique du *shirk*. Ce Bloc ne fusionne pas les deux emplois.</dd>
+<dd>racine *sh-r-k*, forme VIII (*ishtaraka*, partager, être associé à) — **point de vigilance lexicale, jeu de racine déjà signalé** (S34:22 : « jeu de la racine *shirk*, littéral/théologique ») : cette même racine donne par ailleurs le terme technique *shirk* (associer des partenaires à Allaah dans le culte), extensivement établi. Ici, le sens retenu est le sens le plus simple et littéral de la racine — « partager, être associés ensemble » dans un même châtiment — non le sens théologique spécifique du *shirk*. Ce Bloc ne fusionne pas les deux emplois.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kadhālika nafʿalu bi-l-mujrimīn</span></dt>

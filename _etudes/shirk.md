@@ -104,7 +104,7 @@ Cette conclusion n'est pas une interprétation — elle résulte de la lecture c
 ## Partie VII · Synthèse
 
 {% include callout.html type="dit" label="Ce que le Coran dit du shirk — trois dimensions inséparables" content="
-**Dimension I — Dévotionnelle** : associer quelque chose à Allaah dans l'adoration, l'invocation, la soumission absolue (S.4:48, S.2:22, S.16:86).
+**Dimension I — Dévotionnelle** : associer quelque chose à Allaah dans le culte, l'invocation, la soumission absolue (S.4:48, S.2:22, S.16:86).
 
 **Dimension II — Législative** : légiférer sur le *ḥalāl* et le *ḥarām* sans autorisation coranique, ou obéir à ceux qui le font (S.42:21, S.9:31, S.16:116, S.6:121).
 

@@ -1021,7 +1021,7 @@ permalink: /methode/
    ref="Sourate 39:17–18"
    ar="وَالَّذِينَ اجْتَنَبُوا الطَّاغُوتَ أَنْ يَعْبُدُوهَا وَأَنَابُوا إِلَى اللَّهِ لَهُمُ الْبُشْرَىٰ ۚ فَبَشِّرْ عِبَادِ ۝ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ ۖ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ"
    trl="Wa-lladhīna jtanabū ṭ-ṭāghūta an yaʿbudūhā wa-anābū ila llāhi lahumu l-bushrā fa-bashshir ʿibādi lladhīna yastamiʿūna l-qawla fa-yattabiʿūna aḥsanahu ulāʾika lladhīna hadāhumu llāhu wa-ulāʾika humu ulū l-albāb"
-   trad="Et ceux qui ont évité (jtanabū) le Ṭāghūt, se gardant de l'adorer, et se sont tournés en retour (anābū) vers Allaah — pour eux la bonne annonce (al-bushrā). Annonce-la donc à Mes ʿibād, ceux qui écoutent la parole (al-qawl) et en suivent le meilleur (aḥsanahu) — voilà ceux qu'Allaah a guidés, et voilà les ulū al-albāb."
+   trad="Et ceux qui ont évité (jtanabū) le Ṭāghūt, se gardant de le servir, et se sont tournés en retour (anābū) vers Allaah — pour eux la bonne annonce (al-bushrā). Annonce-la donc à Mes ʿibād, ceux qui écoutent la parole (al-qawl) et en suivent le meilleur (aḥsanahu) — voilà ceux qu'Allaah a guidés, et voilà les ulū al-albāb."
 %}
 
 

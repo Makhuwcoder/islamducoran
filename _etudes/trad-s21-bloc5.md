@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc V, dernier Bloc de la Sourate 21.** Neuf ensembles. D'abord la clôture du développement sur les *nabī* : nul déni pour l'effort du *muʾmin*, et l'exclusion, pour une cité détruite, de tout retour (S21:94–95). Puis l'ouverture de Yaʾjūj et Maʾjūj depuis chaque hauteur, et l'approche de la promesse vraie qui fige de frayeur les regards de ceux qui ont mécru (S21:96–97). Puis les *mushrikūn* et ce qu'ils adorent en dehors d'Allaah, déclarés combustible de Jahannam (S21:98–99). Puis, en contraste direct, ceux pour qui *al-ḥusnā* a déjà précédé, tenus à l'écart, n'entendant pas même le bruissement du Feu, accueillis par les *malāʾika* (S21:100–103). Puis le Jour où le ciel sera enroulé comme un *sijill*, et la création recommencée comme une promesse qui engage Allaah Lui-même (S21:104). Puis ce qui fut consigné dans le *Zabūr* : la terre héritée par les *ʿibād ṣāliḥūn* (S21:105–106). Puis la déclaration centrale : le *nabī* envoyé seulement comme *raḥma* pour les mondes (S21:107). Puis la révélation de l'unicité, le détachement du *nabī* quant au moment de l'Heure, et la science exhaustive d'Allaah sur ce qui est dit ouvertement et ce qui est dissimulé (S21:108–111). Enfin la clôture de la sourate : l'invocation du *nabī*, « Mon Rabb, juge en toute vérité », et la dernière désignation d'Allaah dans cette sourate, *al-Mustaʿān* (S21:112).
+**Structure du Bloc V, dernier Bloc de la Sourate 21.** Neuf ensembles. D'abord la clôture du développement sur les *nabī* : nul déni pour l'effort du *muʾmin*, et l'exclusion, pour une cité détruite, de tout retour (S21:94–95). Puis l'ouverture de Yaʾjūj et Maʾjūj depuis chaque hauteur, et l'approche de la promesse vraie qui fige de frayeur les regards de ceux qui ont mécru (S21:96–97). Puis les *mushrikūn* et ce qu'ils servent en dehors d'Allaah, déclarés combustible de Jahannam (S21:98–99). Puis, en contraste direct, ceux pour qui *al-ḥusnā* a déjà précédé, tenus à l'écart, n'entendant pas même le bruissement du Feu, accueillis par les *malāʾika* (S21:100–103). Puis le Jour où le ciel sera enroulé comme un *sijill*, et la création recommencée comme une promesse qui engage Allaah Lui-même (S21:104). Puis ce qui fut consigné dans le *Zabūr* : la terre héritée par les *ʿibād ṣāliḥūn* (S21:105–106). Puis la déclaration centrale : le *nabī* envoyé seulement comme *raḥma* pour les mondes (S21:107). Puis la révélation de l'unicité, le détachement du *nabī* quant au moment de l'Heure, et la science exhaustive d'Allaah sur ce qui est dit ouvertement et ce qui est dissimulé (S21:108–111). Enfin la clôture de la sourate : l'invocation du *nabī*, « Mon Rabb, juge en toute vérité », et la dernière désignation d'Allaah dans cette sourate, *al-Mustaʿān* (S21:112).
 
 {:.callout .callout--pivot}
 **Avertissement de méthode.** Cette traduction procède par analyse linguistique pure — racines arabes, grammaire, dictionnaires classiques (*Kitāb al-ʿAyn*, *Maqāyīs al-Lugha*, *Lisān al-ʿArab*) — sans recours aux tafsīrs classiques ou modernes ni aux habits culturels déjà posés sur le texte. Deux cruxes lexicographiques et grammaticaux sont isolés dans ce Bloc (S21:95, la double négation *ḥarām ... lā yarjiʿūn* ; S21:104, *as-sijill*) et nommés sans trancher. Avec ce Bloc, la Sourate 21 (Al-Anbiyāʾ, 112 versets) est intégralement traduite.
@@ -27,7 +27,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.21:95 | L'exclusion de tout retour pour une cité détruite |
 | S.21:96 | Yaʾjūj et Maʾjūj ouverts, se précipitant depuis chaque hauteur |
 | S.21:97 | La promesse vraie approchée — les regards figés de frayeur |
-| S.21:98 | Vous et ce que vous adorez, combustible de Jahannam |
+| S.21:98 | Vous et ce que vous servez, combustible de Jahannam |
 | S.21:99 | Si elles avaient été des *ālihah*, elles n'y seraient pas parvenues |
 | S.21:100 | Un gémissement rauque, et rien d'autre entendu |
 | S.21:101 | Ceux pour qui *al-ḥusnā* a déjà précédé, tenus à l'écart |
@@ -163,12 +163,12 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Les *mushrikūn* et ce qu'ils adorent, combustible de Jahannam · S21:98–99
+## Les *mushrikūn* et ce qu'ils servent, combustible de Jahannam · S21:98–99
 
-### S.21:98 · Vous et ce que vous adorez, combustible de Jahannam
+### S.21:98 · Vous et ce que vous servez, combustible de Jahannam
 
 {:.callout .callout--pivot}
-**Point de méthode — S21:98, le référent de « ce à quoi vous rendez un culte ».** **Dit** : le texte déclare, de façon générale, que les *mushrikūn* et ce qu'ils adorent en dehors d'Allaah seront le combustible de Jahannam. **Non-dit** : ce seul verset ne restreint ni n'étend nommément ce « ce que vous adorez » à une catégorie précise (idoles de pierre, ou tout être qui aurait reçu un culte, y compris malgré lui). Ce Bloc ne tranche pas cette portée de façon autonome — mais relève, par pure cohérence interne au texte, que le développement qui suit immédiatement (S21:101–103) introduit, sans transition brusque, un groupe distinct — ceux pour qui *al-ḥusnā* a déjà précédé — explicitement tenu à l'écart de ce même Feu : la portée exacte de S21:98 se trouve ainsi elle-même bornée par la suite immédiate du texte, sans qu'aucune identité (humaine, angélique) n'ait à être importée pour établir cette limite.
+**Point de méthode — S21:98, le référent de « ce à quoi vous rendez un culte ».** **Dit** : le texte déclare, de façon générale, que les *mushrikūn* et ce qu'ils servent en dehors d'Allaah seront le combustible de Jahannam. **Non-dit** : ce seul verset ne restreint ni n'étend nommément ce « ce que vous servez » à une catégorie précise (idoles de pierre, ou tout être qui aurait reçu un culte, y compris malgré lui). Ce Bloc ne tranche pas cette portée de façon autonome — mais relève, par pure cohérence interne au texte, que le développement qui suit immédiatement (S21:101–103) introduit, sans transition brusque, un groupe distinct — ceux pour qui *al-ḥusnā* a déjà précédé — explicitement tenu à l'écart de ce même Feu : la portée exacte de S21:98 se trouve ainsi elle-même bornée par la suite immédiate du texte, sans qu'aucune identité (humaine, angélique) n'ait à être importée pour établir cette limite.
 
 {% include verset.html
    ref="S.21:98"
@@ -184,7 +184,7 @@ methode: "Dit / Non-dit / Inférence"
 <dd>racine *ḥ-ṣ-b* — Ibn Manẓūr : ce qui sert à alimenter un feu, le combustible qu'on y jette.</dd>
 </div>
 <div class="lex-entree"><dt><span class="lex-trl">wāridūn</span></dt>
-<dd>même racine *w-r-d* que *wāriduhā* (S19:71–72), où un crux complet est posé entre une lecture A (parvenir au bord, sans entrer) et une lecture B (entrer effectivement) ; voir l'étude <a href="/etudes/sortir-du-feu/">Sortir du feu : garantie ou invention ?</a>. **Précision propre à ce verset** : ici, le sujet de *wāridūn* (« vous », les *mushrikūn* eux-mêmes et ce qu'ils adorent, qualifiés l'instant d'avant de *ḥaṣab*, combustible littéralement jeté dans le feu) rend la lecture B (l'entrée effective) plus directement portée par le contexte immédiat que dans le cas général de S19:71 — sans que ce Bloc ne fonde pour autant, à partir de ce seul rapprochement, une réponse au crux plus large posé pour l'autre occurrence.</dd>
+<dd>même racine *w-r-d* que *wāriduhā* (S19:71–72), où un crux complet est posé entre une lecture A (parvenir au bord, sans entrer) et une lecture B (entrer effectivement) ; voir l'étude <a href="/etudes/sortir-du-feu/">Sortir du feu : garantie ou invention ?</a>. **Précision propre à ce verset** : ici, le sujet de *wāridūn* (« vous », les *mushrikūn* eux-mêmes et ce qu'ils servent, qualifiés l'instant d'avant de *ḥaṣab*, combustible littéralement jeté dans le feu) rend la lecture B (l'entrée effective) plus directement portée par le contexte immédiat que dans le cas général de S19:71 — sans que ce Bloc ne fonde pour autant, à partir de ce seul rapprochement, une réponse au crux plus large posé pour l'autre occurrence.</dd>
 </div>
 </dl>
 </div>

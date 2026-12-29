@@ -85,7 +85,7 @@ Ce sommaire couvre la **Sourate 1 · Al-Ṭalab** dans son intégralité (7 vers
 
 | Réf. | Titre thématique |
 |------|-----------------|
-| S.2:21 | Appel à l'adoration du Créateur |
+| S.2:21 | Appel au culte du Créateur |
 | S.2:22 | La terre, le ciel et la subsistance |
 | S.2:23 | Le défi du Coran — *fa-ʾtū bi-sūratin* |
 | S.2:24 | Le défi du feu |

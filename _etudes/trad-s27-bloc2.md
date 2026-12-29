@@ -36,7 +36,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.27:40 | Celui qui avait une science du Kitāb — le trône apporté en un instant |
 | S.27:41 | « Rendez-lui son trône méconnaissable » |
 | S.27:42 | « Est-ce là ton trône ? » |
-| S.27:43 | Ce qu'elle adorait l'avait détournée |
+| S.27:43 | Ce qu'elle servait l'avait détournée |
 | S.27:44 | Le palais de verre — sa reconnaissance finale |
 
 ---
@@ -422,13 +422,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.27:43 · Ce qu'elle adorait l'avait détournée
+### S.27:43 · Ce qu'elle servait l'avait détournée
 
 {% include verset.html
    ref="S.27:43"
    ar="وَصَدَّهَا مَا كَانَتْ تَعْبُدُ مِنْ دُونِ اللَّهِ ۖ إِنَّهَا كَانَتْ مِنْ قَوْمٍ كَافِرِينَ"
    trl="Wa-ṣaddahā mā kānat taʿbudu min dūni llāhi innahā kānat min qawmin kāfirīn"
-   trad="Et ce qu'elle adorait en dehors d'Allaah l'avait détournée (ṣaddahā) : elle était certes d'un peuple qui commettait le kufr (kāfirīn)."
+   trad="Et ce qu'elle servait en dehors d'Allaah l'avait détournée (ṣaddahā) : elle était certes d'un peuple qui commettait le kufr (kāfirīn)."
 %}
 
 <div class="notes-lexicales">
@@ -436,7 +436,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-ṣaddahā</span></dt>
-<dd>même racine *ṣ-d-d* que *fa-ṣaddahum ʿani s-sabīl* (S27:24, Bloc I — où le *shayṭān* détournait la reine et son peuple de la prosternation devant Allaah, au profit du soleil). **Cohérence intra-Bloc** : ce verset reprend le même diagnostic en des termes presque identiques — le culte rendu au soleil, déjà nommé en S27:24, est ici désigné sans plus de détail par « ce qu'elle adorait en dehors d'Allaah ».</dd>
+<dd>même racine *ṣ-d-d* que *fa-ṣaddahum ʿani s-sabīl* (S27:24, Bloc I — où le *shayṭān* détournait la reine et son peuple de la prosternation devant Allaah, au profit du soleil). **Cohérence intra-Bloc** : ce verset reprend le même diagnostic en des termes presque identiques — le culte rendu au soleil, déjà nommé en S27:24, est ici désigné sans plus de détail par « ce qu'elle servait en dehors d'Allaah ».</dd>
 </div>
 </dl>
 </div>

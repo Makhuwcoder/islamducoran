@@ -96,7 +96,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:3"
    ar="أَلَا لِلَّهِ الدِّينُ الْخَالِصُ ۚ وَالَّذِينَ اتَّخَذُوا مِنْ دُونِهِ أَوْلِيَاءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَا إِلَى اللَّهِ زُلْفَىٰ إِنَّ اللَّهَ يَحْكُمُ بَيْنَهُمْ فِي مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ اللَّهَ لَا يَهْدِي مَنْ هُوَ كَاذِبٌ كَفَّارٌ"
    trl="Alā lillāhi d-dīnu l-khāliṣu wa-lladhīna ttakhadhū min dūnihi awliyāʾa mā naʿbuduhum illā li-yuqarribūnā ilā llāhi zulfā inna llāha yaḥkumu baynahum fī mā hum fīhi yakhtalifūna inna llāha lā yahdī man huwa kādhibun kaffār"
-   trad="N'est-ce pas : à Allaah seul le dīn pur (al-khāliṣ) ? Et ceux qui ont pris, en dehors de Lui, des alliés (awliyāʾ), [disent] : « Nous ne les adorons que pour qu'ils nous rapprochent (li-yuqarribūnā) d'Allaah, d'une proximité (zulfā) [plus grande] » — Allaah tranchera entre eux sur ce en quoi ils divergent. Allaah ne guide certes pas qui est menteur, et ingrat (kaffār) de manière insistante."
+   trad="N'est-ce pas : à Allaah seul le dīn pur (al-khāliṣ) ? Et ceux qui ont pris, en dehors de Lui, des alliés (awliyāʾ), [disent] : « Nous ne les servons que pour qu'ils nous rapprochent (li-yuqarribūnā) d'Allaah, d'une proximité (zulfā) [plus grande] » — Allaah tranchera entre eux sur ce en quoi ils divergent. Allaah ne guide certes pas qui est menteur, et ingrat (kaffār) de manière insistante."
 %}
 
 <div class="notes-lexicales">
@@ -392,10 +392,10 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.39:14–15 · « Allaah, je sers, en Lui rendant exclusif mon dīn » — « adorez ce que vous voulez » — la perte véritable
+### S.39:14–15 · « Allaah, je sers, en Lui rendant exclusif mon dīn » — « servez ce que vous voulez » — la perte véritable
 
 {:.callout .callout--pivot}
-**Point de grammaire — un ordre au mode de la mise en garde, non une permission.** *Fa-ʿbudū mā shiʾtum min dūnihi* (« adorez donc ce que vous voulez, en dehors de Lui ») est un impératif grammatical qui ne vaut pas, dans son contexte, comme une autorisation réelle : la phrase qui suit immédiatement (le défi de nommer les véritables perdants) en fait un ordre de mise en garde (*amr at-tahdīd*), un procédé rhétorique déjà rencontré sous une forme proche dans ce Coran — comparer, par la structure, à S18:29 (*fa-man shāʾa fa-l-yuʾmin wa-man shāʾa fa-l-yakfur*, « quiconque veut, qu'il croie ; quiconque veut, qu'il mécroie ») : même procédé rhétorique de choix apparemment laissé libre, immédiatement suivi d'une clôture qui en révèle la portée de mise en garde — ici le défi de nommer les véritables perdants ; là, l'annonce immédiate du Feu préparé pour les ẕālimūn.
+**Point de grammaire — un ordre au mode de la mise en garde, non une permission.** *Fa-ʿbudū mā shiʾtum min dūnihi* (« servez donc ce que vous voulez, en dehors de Lui ») est un impératif grammatical qui ne vaut pas, dans son contexte, comme une autorisation réelle : la phrase qui suit immédiatement (le défi de nommer les véritables perdants) en fait un ordre de mise en garde (*amr at-tahdīd*), un procédé rhétorique déjà rencontré sous une forme proche dans ce Coran — comparer, par la structure, à S18:29 (*fa-man shāʾa fa-l-yuʾmin wa-man shāʾa fa-l-yakfur*, « quiconque veut, qu'il croie ; quiconque veut, qu'il mécroie ») : même procédé rhétorique de choix apparemment laissé libre, immédiatement suivi d'une clôture qui en révèle la portée de mise en garde — ici le défi de nommer les véritables perdants ; là, l'annonce immédiate du Feu préparé pour les ẕālimūn.
 
 {% include verset.html
    ref="S.39:14"
@@ -420,7 +420,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.39:15"
    ar="فَاعْبُدُوا مَا شِئْتُمْ مِنْ دُونِهِ ۗ قُلْ إِنَّ الْخَاسِرِينَ الَّذِينَ خَسِرُوا أَنْفُسَهُمْ وَأَهْلِيهِمْ يَوْمَ الْقِيَامَةِ ۗ أَلَا ذَٰلِكَ هُوَ الْخُسْرَانُ الْمُبِينُ"
    trl="Fa-ʿbudū mā shiʾtum min dūnihi qul inna l-khāsirīna lladhīna khasirū anfusahum wa-ahlīhim yawma l-qiyāmati alā dhālika huwa l-khusrānu l-mubīn"
-   trad="Adorez donc ce que vous voulez, en dehors de Lui. Dis : « Les perdants (al-khāsirīn) sont certes ceux qui auront perdu (khasirū) eux-mêmes et les leurs (ahlīhim), au Jour de la Résurrection. » N'est-ce pas : voilà la perte manifeste (al-khusrān al-mubīn)."
+   trad="Servez donc ce que vous voulez, en dehors de Lui. Dis : « Les perdants (al-khāsirīn) sont certes ceux qui auront perdu (khasirū) eux-mêmes et les leurs (ahlīhim), au Jour de la Résurrection. » N'est-ce pas : voilà la perte manifeste (al-khusrān al-mubīn)."
 %}
 
 <div class="notes-lexicales">
@@ -461,13 +461,13 @@ methode: "Dit / Non-dit / Inférence"
 ### S.39:17–18 · Ceux qui évitent le *Ṭāghūt*, se tournent vers Allaah — qui écoutent et suivent le meilleur — *ulū l-albāb*
 
 {:.callout .callout--pivot}
-**Point de grammaire signalé.** Le pronom suffixe de *yaʿbudūhā* (« qu'ils l'adorent ») est au féminin — accord grammatical ordinaire pour un nom collectif comme *aṭ-Ṭāghūt*, sans portée doctrinale particulière au-delà de cette seule concordance de genre.
+**Point de grammaire signalé.** Le pronom suffixe de *yaʿbudūhā* (« qu'ils le servent ») est au féminin — accord grammatical ordinaire pour un nom collectif comme *aṭ-Ṭāghūt*, sans portée doctrinale particulière au-delà de cette seule concordance de genre.
 
 {% include verset.html
    ref="S.39:17-18"
    ar="وَالَّذِينَ اجْتَنَبُوا الطَّاغُوتَ أَنْ يَعْبُدُوهَا وَأَنَابُوا إِلَى اللَّهِ لَهُمُ الْبُشْرَىٰ ۚ فَبَشِّرْ عِبَادِ ۝ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ ۖ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ"
    trl="Wa-lladhīna jtanabū ṭ-ṭāghūta an yaʿbudūhā wa-anābū ila llāhi lahumu l-bushrā fa-bashshir ʿibādi lladhīna yastamiʿūna l-qawla fa-yattabiʿūna aḥsanahu ulāʾika lladhīna hadāhumu llāhu wa-ulāʾika humu ulū l-albāb"
-   trad="Et ceux qui ont évité (jtanabū) le Ṭāghūt, se gardant de l'adorer, et se sont tournés en retour (anābū) vers Allaah — pour eux la bonne annonce (al-bushrā). Annonce-la donc à Mes ʿibād, ceux qui écoutent la parole (al-qawl) et en suivent le meilleur (aḥsanahu) — voilà ceux qu'Allaah a guidés, et voilà les ulū al-albāb."
+   trad="Et ceux qui ont évité (jtanabū) le Ṭāghūt, se gardant de le servir, et se sont tournés en retour (anābū) vers Allaah — pour eux la bonne annonce (al-bushrā). Annonce-la donc à Mes ʿibād, ceux qui écoutent la parole (al-qawl) et en suivent le meilleur (aḥsanahu) — voilà ceux qu'Allaah a guidés, et voilà les ulū al-albāb."
 %}
 
 <div class="notes-lexicales">
@@ -475,7 +475,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="taghut-s39-17">
 <dt><span class="lex-trl">aṭ-Ṭāghūt</span></dt>
-<dd>racine <em>ṭ-gh-y</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : un seul principe, le débordement hors de la juste mesure, l'excès qui outrepasse toute limite. <em>Ṭāghūt</em> en est une forme nominale désignant ce qui, dans cet excès, en vient à être pris comme objet d'adoration ou d'allégeance — toute puissance ou idole érigée au-delà de sa juste place. Conservé en translittération, faute d'équivalent français d'un seul mot qui porte ce sens précis sans le réduire à une seule figure.</dd>
+<dd>racine <em>ṭ-gh-y</em> — Ibn Fāris (<em>Maqāyīs al-Lugha</em>) : un seul principe, le débordement hors de la juste mesure, l'excès qui outrepasse toute limite. <em>Ṭāghūt</em> en est une forme nominale désignant ce qui, dans cet excès, en vient à être pris comme objet de culte ou d'allégeance — toute puissance ou idole érigée au-delà de sa juste place. Conservé en translittération, faute d'équivalent français d'un seul mot qui porte ce sens précis sans le réduire à une seule figure.</dd>
 </div>
 <div class="lex-entree" id="anabu-s39-17">
 <dt><span class="lex-trl">anābū ila llāh</span></dt>

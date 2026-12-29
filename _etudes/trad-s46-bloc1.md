@@ -419,7 +419,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">li-taʾfikanā ʿan ālihatinā</span></dt>
-<dd>racine *ʾ-f-k* — même racine que *ifk* (v.11, ce Bloc) : retourner quelqu'un de son orientation véritable, ici au sens actif, détourner quelqu'un d'autre de son objet d'adoration.</dd>
+<dd>racine *ʾ-f-k* — même racine que *ifk* (v.11, ce Bloc) : retourner quelqu'un de son orientation véritable, ici au sens actif, détourner quelqu'un d'autre de son objet de culte.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">innamā l-ʿilmu ʿinda llāhi</span></dt>

@@ -409,7 +409,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ilāhun wāḥid</span></dt>
-<dd>*ilāh* (ce qui est pris comme objet de culte ou d'adoration, racine <em>ʾ-l-h</em>) et *wāḥid* (unique, un seul — racine <em>w-ḥ-d</em>). Le texte pose ici l'unicité comme affirmation directe, en contrepoint immédiat de l'interdiction qui précède.</dd>
+<dd>*ilāh* (ce qui est pris comme objet de culte, racine <em>ʾ-l-h</em>) et *wāḥid* (unique, un seul — racine <em>w-ḥ-d</em>). Le texte pose ici l'unicité comme affirmation directe, en contrepoint immédiat de l'interdiction qui précède.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">walad</span></dt>

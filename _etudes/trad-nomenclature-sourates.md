@@ -110,7 +110,7 @@ Rappel : les titres ci-dessous sont **provisoires**, établis sur une base de co
 | S48 | *Al-Fatḥ* — « la victoire/l'ouverture » | annoncée dès l'ouverture (48:1, au sujet du traité de Ḥudaybiyya) et domine toute la sourate | Conservé — cohérent | **Al-Fatḥ** |
 | S49 | *Al-Ḥujurāt* — « les chambres » | éthique sociale entre croyants — ne pas devancer, vérifier l'information, réconciliation, ne pas se moquer, éviter la suspicion — les chambres du *nabī* ne sont qu'un verset (49:4) | **À revoir** — non structurant | **Adab al-Muʾminīn — L'éthique des croyants entre eux** |
 | S50 | *Qāf* — « lettre séparée » | résurrection, proximité d'Allaah (50:16), la mort — la lettre d'ouverture ne porte aucun contenu descriptif | **À revoir** — non structurant | **Al-Baʿth wa-l-Qurb — La résurrection et la proximité** |
-| S51 | *Adh-Dhāriyāt* — « les vents qui dispersent » | eschatologie, création pour l'adoration exclusive (51:56) — serment d'ouverture (51:1) structurant | Conservé — cohérent | **Adh-Dhāriyāt** |
+| S51 | *Adh-Dhāriyāt* — « les vents qui dispersent » | eschatologie, création pour le culte exclusif (51:56) — serment d'ouverture (51:1) structurant | Conservé — cohérent | **Adh-Dhāriyāt** |
 | S52 | *Aṭ-Ṭūr* — « le Mont [Sinaï] » | eschatologie, réfutation des *mushrikūn* — serment d'ouverture (52:1) structurant | Conservé — cohérent | **Aṭ-Ṭūr** |
 | S53 | *An-Najm* — « l'étoile » | véracité de la révélation, l'ascension, réfutation des idoles féminines — serment d'ouverture (53:1) structurant | Conservé — cohérent | **An-Najm** |
 | S54 | *Al-Qamar* — « la lune » | cycle de peuples anéantis (Nūḥ, ʿĀd, Thamūd, Lūṭ, Firʿawn) avec un refrain répété — signe d'ouverture (54:1, fente de la lune) structurant | Conservé — cohérent | **Al-Qamar** |
@@ -131,7 +131,7 @@ Rappel : les titres ci-dessous sont **provisoires**, établis sur une base de co
 | S69 | *Al-Ḥāqqa* — « la [Réalité] inéluctable » | peuples anéantis, jugement, authenticité de la révélation — terme d'ouverture (69:1–3) structurant | Conservé — cohérent | **Al-Ḥāqqa** |
 | S70 | *Al-Maʿārij* — « les degrés d'ascension » | eschatologie, nature impatiente de l'humain, prière — terme d'ouverture (70:3) rattaché à Allaah | Conservé — cohérent | **Al-Maʿārij** |
 | S71 | *Nūḥ* — « Noé » | récit de Nūḥ dominant exclusivement toute la sourate — son appel, le rejet de son peuple, son invocation finale | Conservé — cohérent | **Nūḥ** |
-| S72 | *Al-Jinn* — « les jinns » | récit de jinns ayant entendu le Coran (72:1), *ghayb*, adoration exclusive | Conservé — cohérent | **Al-Jinn** |
+| S72 | *Al-Jinn* — « les jinns » | récit de jinns ayant entendu le Coran (72:1), *ghayb*, culte exclusif | Conservé — cohérent | **Al-Jinn** |
 | S73 | *Al-Muzzammil* — « l'enveloppé [dans son manteau] » | adresse d'ouverture au *nabī* (73:1) sur la prière nocturne, thème dominant de toute la sourate | Conservé — cohérent | **Al-Muzzammil** |
 | S74 | *Al-Muddaththir* — « le revêtu du manteau » | adresse d'ouverture (74:1), appel à avertir — ancrage historique du début de la révélation publique | Conservé — cohérent | **Al-Muddaththir** |
 | S75 | *Al-Qiyāma* — « la résurrection » | sujet central et explicite dès l'ouverture (75:1, serment) et tout du long | Conservé — cohérent | **Al-Qiyāma** |
@@ -165,7 +165,7 @@ Rappel : les titres ci-dessous sont **provisoires**, établis sur une base de co
 | S103 | *Al-ʿAṣr* — « le temps qui s'écoule » | sourate très brève, contenu directement lié au serment d'ouverture | Conservé — cohérent | **Al-ʿAṣr** |
 | S104 | *Al-Humaza* — « le calomniateur médisant » | sujet exclusif de toute la sourate | Conservé — cohérent | **Al-Humaza** |
 | S105 | *Al-Fīl* — « l'éléphant » | événement historique exclusif et central de toute la sourate | Conservé — cohérent | **Al-Fīl** |
-| S106 | *Quraysh* — « Quraysh [la tribu] » | appel à l'adoration en retour des bienfaits reçus (caravanes protégées, nourriture) — sujet exclusif | Conservé — cohérent | **Quraysh** |
+| S106 | *Quraysh* — « Quraysh [la tribu] » | appel au culte en retour des bienfaits reçus (caravanes protégées, nourriture) — sujet exclusif | Conservé — cohérent | **Quraysh** |
 | S107 | *Al-Māʿūn* — « l'assistance/les ustensiles utiles » | dénonciation de qui repousse l'orphelin, néglige la *ṣalāt*, néglige l'indigent — terme de clôture (107:7) qui résume le refus central | Conservé — cohérent | **Al-Māʿūn** |
 | S108 | *Al-Kawthar* — « l'abondance donnée » | sourate la plus courte, sujet exclusif dès l'ouverture | Conservé — cohérent | **Al-Kawthar** |
 | S109 | *Al-Kāfirūn* — « les *kāfirūn* » | sujet exclusif de toute la sourate — dissociation des cultes | Conservé — cohérent | **Al-Kāfirūn** |

@@ -175,7 +175,7 @@ Pour chaque groupe, trois axes sont testés **indépendamment** : (I) le context
 | G3 (S7:138, S11:29, S27:55, S46:23) | peu probable en S7:138 (ils viennent de voir le passage de la mer) et en S27:55 (voir §5) | indiqué | indiqué en S27:55 (« désir ») |
 | G4 (S12:33, S12:89) | **exclu** — Yūsuf a reçu *ḥukm* et *ʿilm* (S12:22) ; les frères savent ce qu'ils ont fait | possible | **indiqué** en S12:33 (« je pencherai vers elles ») |
 | G5 (S2:67, S6:35, S11:46) | **exclu** — dits à Mūsā, au nabī et à Nūḥ | possible | indiqué (moquerie, S2:67 ; impatience, S6:35) |
-| G6 (S7:199, S25:63, S28:55, S39:64) | sans objet | possible | **indiqué** pour S25:63 et S28:55 (gens qui interpellent, qui versent dans le *laghw* ; la réponse est le calme, *salām*) et pour S7:199 (retrait, *aʿriḍ*) ; **non déterminé** pour S39:64 (interpellation du nabī : « m'ordonnez-vous d'adorer autre qu'Allaah ? ») |
+| G6 (S7:199, S25:63, S28:55, S39:64) | sans objet | possible | **indiqué** pour S25:63 et S28:55 (gens qui interpellent, qui versent dans le *laghw* ; la réponse est le calme, *salām*) et pour S7:199 (retrait, *aʿriḍ*) ; **non déterminé** pour S39:64 (interpellation du nabī : « m'ordonnez-vous de servir autre qu'Allaah ? ») |
 | G7 (S2:273) | **indiqué** — il juge d'après l'apparence, sans rien savoir de leur situation réelle | possible (jugement hâtif) | non déterminé |
 | G8 (jāhiliyya, jahūl) | non déterminé | possible | **indiqué** en S48:26 (*ḥamiyya* = emportement), S33:33 (*tabarruj*) |
 
