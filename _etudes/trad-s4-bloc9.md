@@ -88,7 +88,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:136"
    ar="يَا أَيُّهَا الَّذِينَ آمَنُوا آمِنُوا بِاللَّهِ وَرَسُولِهِ وَالْكِتَابِ الَّذِي نَزَّلَ عَلَىٰ رَسُولِهِ وَالْكِتَابِ الَّذِي أَنزَلَ مِن قَبْلُ ۚ وَمَن يَكْفُرْ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا"
    trl="Yā ayyuhā lladhīna āmanū āminū bi-llāhi wa-rasūlihi wa-l-kitābi lladhī nazzala ʿalā rasūlihi wa-l-kitābi lladhī anzala min qablu — wa-man yakfur bi-llāhi wa-malāʾikatihi wa-kutubihi wa-rusulihi wa-l-yawmi l-ākhiri fa-qad ḍalla ḍalālan baʿīdā"
-   trad="Ô vous qui croyez, croyez en Allaah, en Son *rasūl*, au Livre qu'Il a fait descendre sur Son *rasūl*, et au Livre qu'Il a fait descendre auparavant. Et quiconque rejette (*yakfur*) Allaah, Ses anges, Ses Livres, Ses *rusul* et le Jour dernier s'est égaré d'un égarement lointain."
+   trad="Ô vous qui croyez, croyez en Allaah, en Son *rasūl*, au Livre qu'Il a fait descendre sur Son *rasūl*, et au Livre qu'Il a fait descendre auparavant. Et quiconque rejette (*yakfur*) Allaah, Ses malāʾika, Ses Livres, Ses *rusul* et le Jour dernier s'est égaré d'un égarement lointain."
 %}
 
 <div class="notes-lexicales">

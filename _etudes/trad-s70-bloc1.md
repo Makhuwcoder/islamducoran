@@ -1,7 +1,7 @@
 ---
 layout: etude
 title: "Sourate 70 · Al-Maʿārij · Bloc I — S70:1–18"
-subtitle: "dhī l-Maʿārij · ascension des anges et du Rūḥ · cinquante mille années · Laẕā · le criminel prêt à tout racheter"
+subtitle: "dhī l-Maʿārij · ascension des malāʾika et du Rūḥ · cinquante mille années · Laẕā · le criminel prêt à tout racheter"
 categorie: "Traduction Linguistique"
 categorie_slug: "traduction"
 categorie_url: "/traduction/"
@@ -14,10 +14,10 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — Sourate 70 (Al-Maʿārij), S70:1–18.** Trois mouvements. D'abord l'exorde : un questionneur non identifié interroge sur un châtiment voué à survenir pour les dénégateurs, sans que nul ne puisse le repousser — châtiment venant « d'Allaah, *dhī l-Maʿārij* » (possesseur des degrés d'ascension, qui donne son nom à la sourate), vers Qui montent les anges et le Rūḥ en un jour dont la mesure est cinquante mille années ; ordre d'endurance, loin pour eux mais proche pour Nous (S70:1–7). Puis la scène du Jour lui-même : ciel pareil au métal en fusion, montagnes pareilles à la laine, nul intime n'interrogeant plus un intime, le criminel prêt à racheter son sort par ses propres enfants, son épouse, son frère, son clan tout entier et quiconque est sur la terre — refus net : c'est Laẕā, qui arrache les extrémités et appelle celui qui a tourné le dos (S70:8–17). Clôture du mouvement sur celui qui a amassé puis thésaurisé (S70:18) — charnière avec le portrait de l'humain qui ouvrira le Bloc II (S70:19 et suiv.), marqué dans le texte même par le repère de récitation ۞.
+**Structure du Bloc I — Sourate 70 (Al-Maʿārij), S70:1–18.** Trois mouvements. D'abord l'exorde : un questionneur non identifié interroge sur un châtiment voué à survenir pour les dénégateurs, sans que nul ne puisse le repousser — châtiment venant « d'Allaah, *dhī l-Maʿārij* » (possesseur des degrés d'ascension, qui donne son nom à la sourate), vers Qui montent les malāʾika et le Rūḥ en un jour dont la mesure est cinquante mille années ; ordre d'endurance, loin pour eux mais proche pour Nous (S70:1–7). Puis la scène du Jour lui-même : ciel pareil au métal en fusion, montagnes pareilles à la laine, nul intime n'interrogeant plus un intime, le criminel prêt à racheter son sort par ses propres enfants, son épouse, son frère, son clan tout entier et quiconque est sur la terre — refus net : c'est Laẕā, qui arrache les extrémités et appelle celui qui a tourné le dos (S70:8–17). Clôture du mouvement sur celui qui a amassé puis thésaurisé (S70:18) — charnière avec le portrait de l'humain qui ouvrira le Bloc II (S70:19 et suiv.), marqué dans le texte même par le repère de récitation ۞.
 
 {:.callout .callout--avertissement}
-**Avertissement de méthode.** Ce Bloc ne porte sur aucune *ṣifa* d'Allaah qui appellerait une prudence de tanẕīh inédite ; le seul point qui s'en approche — le mouvement d'ascension « vers Lui » (S70:4) — est traité selon le principe de non-spatialité déjà posé pour une construction très proche (S32:5). Les autres points signalés sont lexicographiques ou des non-dits circonscrits : l'identité du « questionneur » (S70:1, non précisée) ; l'identité exacte d'*ar-Rūḥ* aux côtés des anges (S70:4, polysémie déjà signalée ailleurs, non fusionnée) ; et la portée exacte de la mesure « cinquante mille années » (S70:4, deux lectures non tranchées).
+**Avertissement de méthode.** Ce Bloc ne porte sur aucune *ṣifa* d'Allaah qui appellerait une prudence de tanẕīh inédite ; le seul point qui s'en approche — le mouvement d'ascension « vers Lui » (S70:4) — est traité selon le principe de non-spatialité déjà posé pour une construction très proche (S32:5). Les autres points signalés sont lexicographiques ou des non-dits circonscrits : l'identité du « questionneur » (S70:1, non précisée) ; l'identité exacte d'*ar-Rūḥ* aux côtés des malāʾika (S70:4, polysémie déjà signalée ailleurs, non fusionnée) ; et la portée exacte de la mesure « cinquante mille années » (S70:4, deux lectures non tranchées).
 
 ### Sommaire du bloc
 
@@ -25,7 +25,7 @@ methode: "Dit / Non-dit / Inférence"
 |------|-------------------|
 | S.70:1–2 | Un questionneur interroge sur un châtiment voué à survenir |
 | S.70:3 | « D'Allaah, *dhī l-Maʿārij* » — nom de la sourate |
-| S.70:4 | Ascension des anges et du Rūḥ — jour de cinquante mille années |
+| S.70:4 | Ascension des malāʾika et du Rūḥ — jour de cinquante mille années |
 | S.70:5 | « Endure d'une belle endurance » |
 | S.70:6–7 | Loin, pour eux — proche, pour Nous |
 | S.70:8–9 | Le ciel pareil au *muhl*, les montagnes pareilles à la laine |
@@ -92,16 +92,16 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Ascension des anges et du Rūḥ — jour de cinquante mille années · S70:4
+## Ascension des malāʾika et du Rūḥ — jour de cinquante mille années · S70:4
 
 {:.callout .callout--pivot}
-**Point de méthode — mouvement « vers Lui », non spatial, même principe déjà posé en S32:5.** **Dit** : « les anges et le Rūḥ montent (*taʿruju*, même racine qu'au v.3) vers Lui (*ilayhi*), en un jour dont la mesure fut de cinquante mille années ». Ce Bloc applique ici le même principe de tanẕīh déjà établi pour une construction très proche (S32:5, *yaʿruju ilayhi* : mouvement de destination/retour vers Allaah, non trajet spatial réel vers un lieu où Allaah résiderait). **Distinction confirmée, non fusionnée** : S32:5 attribuait ce mouvement d'ascension à *al-amr* (« l'affaire », sujet grammatical signalé à l'époque par un point de grammaire distinct de la question du lieu), en un jour dont la mesure était de mille années ; ce Bloc nomme ici explicitement deux sujets différents — « les anges et le Rūḥ » — pour un jour dont la mesure est cinquante fois plus longue. La distinction de prudence déjà annoncée dans la progression de ce corpus à propos de S32:5 (« durée de cinquante mille années appliquée ailleurs à un autre Jour, non fusionnée ») trouve ici sa confirmation : il s'agit bien de ce verset-ci, et les deux jours — mille années (S32:5) et cinquante mille années (S70:4) — restent distincts, sans qu'aucun calcul ou rapport arithmétique entre eux ne soit importé par ce Bloc. **Non-dit, signalé avec prudence** : la portée exacte de cette mesure n'est pas précisée par le seul texte — deux lectures classiquement attestées, non tranchées ici : (1) une mesure de l'immensité propre à ce Jour eschatologique, indépendante de tout calendrier humain ; (2) une mesure de l'ampleur ou de la distance parcourue par cette ascension elle-même. Ce Bloc ne tranche pas entre les deux, et n'importe aucune donnée cosmologique au-delà de cette seule affirmation. **Non-dit, maintenu** : l'identité exacte d'*ar-Rūḥ*, nommé ici aux côtés des anges mais distinct d'eux dans la construction même du verset (*wa*, « et »), n'est précisée par ce seul mot — polysémie de ce terme déjà signalée ailleurs dans ce corpus (S42:52, S58:22) et distinguée, sans fusion, du *rūḥ* insufflé en Ādam ; ce Bloc n'importe aucune identification (angélique nommée ou autre) au-delà de cette seule mention conjointe.
+**Point de méthode — mouvement « vers Lui », non spatial, même principe déjà posé en S32:5.** **Dit** : « les malāʾika et le Rūḥ montent (*taʿruju*, même racine qu'au v.3) vers Lui (*ilayhi*), en un jour dont la mesure fut de cinquante mille années ». Ce Bloc applique ici le même principe de tanẕīh déjà établi pour une construction très proche (S32:5, *yaʿruju ilayhi* : mouvement de destination/retour vers Allaah, non trajet spatial réel vers un lieu où Allaah résiderait). **Distinction confirmée, non fusionnée** : S32:5 attribuait ce mouvement d'ascension à *al-amr* (« l'affaire », sujet grammatical signalé à l'époque par un point de grammaire distinct de la question du lieu), en un jour dont la mesure était de mille années ; ce Bloc nomme ici explicitement deux sujets différents — « les malāʾika et le Rūḥ » — pour un jour dont la mesure est cinquante fois plus longue. La distinction de prudence déjà annoncée dans la progression de ce corpus à propos de S32:5 (« durée de cinquante mille années appliquée ailleurs à un autre Jour, non fusionnée ») trouve ici sa confirmation : il s'agit bien de ce verset-ci, et les deux jours — mille années (S32:5) et cinquante mille années (S70:4) — restent distincts, sans qu'aucun calcul ou rapport arithmétique entre eux ne soit importé par ce Bloc. **Non-dit, signalé avec prudence** : la portée exacte de cette mesure n'est pas précisée par le seul texte — deux lectures classiquement attestées, non tranchées ici : (1) une mesure de l'immensité propre à ce Jour eschatologique, indépendante de tout calendrier humain ; (2) une mesure de l'ampleur ou de la distance parcourue par cette ascension elle-même. Ce Bloc ne tranche pas entre les deux, et n'importe aucune donnée cosmologique au-delà de cette seule affirmation. **Non-dit, maintenu** : l'identité exacte d'*ar-Rūḥ*, nommé ici aux côtés des malāʾika mais distinct d'eux dans la construction même du verset (*wa*, « et »), n'est précisée par ce seul mot — polysémie de ce terme déjà signalée ailleurs dans ce corpus (S42:52, S58:22) et distinguée, sans fusion, du *rūḥ* insufflé en Ādam ; ce Bloc n'importe aucune identification (angélique nommée ou autre) au-delà de cette seule mention conjointe.
 
 {% include verset.html
    ref="S.70:4"
    ar="تَعْرُجُ الْمَلَائِكَةُ وَالرُّوحُ إِلَيْهِ فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ"
    trl="Taʿruju l-malāʾikatu wa-r-rūḥu ilayhi fī yawmin kāna miqdāruhu khamsīna alfa sanah."
-   trad="Les anges et le Rūḥ montent vers Lui, en un jour dont la mesure (miqdār) fut de cinquante mille années."
+   trad="Les malāʾika et le Rūḥ montent vers Lui, en un jour dont la mesure (miqdār) fut de cinquante mille années."
 %}
 
 <div class="notes-lexicales">

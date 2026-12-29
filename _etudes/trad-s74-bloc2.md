@@ -127,7 +127,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Au sujet des criminels — « Qu'est-ce qui vous a fait entrer dans Saqar ? » · S74:41–42
 
 {:.callout .callout--pivot}
-**Point lexical — *al-mujrimīn*, racine *j-r-m*, extensivement établie ; *salakakum*, écho de racine avec S69:32.** *Al-mujrimīn* : « les criminels », racine *j-r-m* (commettre une faute qui engage), terme conservé avec sa translittération entre parenthèses conformément à la méthode déjà établie dans ce corpus. *Salakakum*, racine *s-l-k* : faire entrer, insérer — même racine déjà rencontrée dans ce corpus pour l'ordre donné aux anges au sujet du dénégateur de S69 (« *fa-slukūhu* », « insérez-le [dans la chaîne] », S69:32) ; ce Bloc relève l'écho sans l'imposer comme une identité de construction au-delà du partage de racine.
+**Point lexical — *al-mujrimīn*, racine *j-r-m*, extensivement établie ; *salakakum*, écho de racine avec S69:32.** *Al-mujrimīn* : « les criminels », racine *j-r-m* (commettre une faute qui engage), terme conservé avec sa translittération entre parenthèses conformément à la méthode déjà établie dans ce corpus. *Salakakum*, racine *s-l-k* : faire entrer, insérer — même racine déjà rencontrée dans ce corpus pour l'ordre donné aux malāʾika au sujet du dénégateur de S69 (« *fa-slukūhu* », « insérez-le [dans la chaîne] », S69:32) ; ce Bloc relève l'écho sans l'imposer comme une identité de construction au-delà du partage de racine.
 
 {% include verset.html
    ref="S.74:41-42"

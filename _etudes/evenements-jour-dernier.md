@@ -497,7 +497,7 @@ Le texte donne aussi des scènes où la **séparation passe au milieu d'un ensem
 - Aucune demeure intermédiaire entre la Janna et le Feu ; les Aʿrāf (7:46–49) ne sont pas présentés comme telle.
 - Aucune explication de l'articulation entre « ils seront interrogés » et « nul ne sera questionné sur sa faute » (55:39)." %}
 
-{% include callout.html type="inf" label="Inférences reçues, identifiées comme telles" content="- « Le Ṣūr est une trompe tenue par un ange désigné » — le texte donne un passif et un objet, sans agent ni instrument décrit.
+{% include callout.html type="inf" label="Inférences reçues, identifiées comme telles" content="- « Le Ṣūr est une trompe tenue par un malak désigné » — le texte donne un passif et un objet, sans agent ni instrument décrit.
 - « Il y a un nombre fixe de souffles (deux) pour tous les versets sur le Ṣūr » — 39:68 en nomme deux ; les autres versets n'indiquent pas le rang.
 - « Le Jour dure cinquante mille ans » — 70:4 mesure un jour à cinquante mille ans ; le texte ne rapporte pas explicitement cette durée au Jour de la Résurrection.
 - « Une demeure intermédiaire pour les Aʿrāf » — 7:46 dit qu'ils n'y sont pas *encore* entrés et qu'ils espèrent.

@@ -240,7 +240,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-mā kānū idhan munẓarīn</span></dt>
-<dd>**Dit** : ce verset répond directement à la demande de S15:7 (ce Bloc) — faire descendre les malāʾika signifierait la fin du délai accordé (*munẓarīn*), non une simple preuve supplémentaire à leur disposition. Même racine que *fa-anẓirnī* (Iblīs demandant un délai, S15:36–38, Bloc II de cette sourate) — écho lexical sur un mode inversé : ici, le délai des kāfirūn cesserait avec la venue des anges ; là, un délai est au contraire accordé à Iblīs.</dd>
+<dd>**Dit** : ce verset répond directement à la demande de S15:7 (ce Bloc) — faire descendre les malāʾika signifierait la fin du délai accordé (*munẓarīn*), non une simple preuve supplémentaire à leur disposition. Même racine que *fa-anẓirnī* (Iblīs demandant un délai, S15:36–38, Bloc II de cette sourate) — écho lexical sur un mode inversé : ici, le délai des kāfirūn cesserait avec la venue des malāʾika ; là, un délai est au contraire accordé à Iblīs.</dd>
 </div>
 </dl>
 </div>

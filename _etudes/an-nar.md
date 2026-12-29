@@ -133,9 +133,9 @@ Pour la Janna, le texte déclare ses descriptions *mathal* et *ghayb*. Pour le F
 {% include verset-ref.html ref="S.67:8" %}
 {% include verset-ref.html ref="S.40:49-50" %}
 
-Le texte nomme : **des gardiens** (*khazana*, 40:49 ; *khazanatuhā*, 39:71 ; *khazana*, 67:8), **des *zabāniya*** (96:18), **un « Mālik »** à qui l'on s'adresse (43:77), **des malāʾika rudes et fermes** (66:6). 74:31 précise que « ceux qui sont avec le Feu » ne sont que des anges et que leur nombre (dix-neuf, 74:30) est **une épreuve** (*fitna*) pour ceux qui ont dénié.
+Le texte nomme : **des gardiens** (*khazana*, 40:49 ; *khazanatuhā*, 39:71 ; *khazana*, 67:8), **des *zabāniya*** (96:18), **un « Mālik »** à qui l'on s'adresse (43:77), **des malāʾika rudes et fermes** (66:6). 74:31 précise que « ceux qui sont avec le Feu » ne sont que des malāʾika et que leur nombre (dix-neuf, 74:30) est **une épreuve** (*fitna*) pour ceux qui ont dénié.
 
-{% include callout.html type="nondit" label="Ce que le texte ne dit pas sur les gardiens" content="74:30 dit « sur elle, dix-neuf » sans dire **dix-neuf quoi** ; 74:31 apporte une précision (les compagnons du Feu sont des anges) et déclare que le nombre est une épreuve. Aucun verset ne dit ce que sont les *zabāniya* au-delà de leur nom, ni que « Mālik » désigne le même être que les gardiens de 39:71. Ces identifications seraient des inférences. Le verset 74:31 est une des cruces de la traduction du site." %}
+{% include callout.html type="nondit" label="Ce que le texte ne dit pas sur les gardiens" content="74:30 dit « sur elle, dix-neuf » sans dire **dix-neuf quoi** ; 74:31 apporte une précision (les compagnons du Feu sont des malāʾika) et déclare que le nombre est une épreuve. Aucun verset ne dit ce que sont les *zabāniya* au-delà de leur nom, ni que « Mālik » désigne le même être que les gardiens de 39:71. Ces identifications seraient des inférences. Le verset 74:31 est une des cruces de la traduction du site." %}
 
 ### IV.3 · Le rassemblement et l'arrivée
 
@@ -406,7 +406,7 @@ Le texte ne dit pas que **toute faute** mène au Feu. Il dit **aussi** :
 
 {% include callout.html type="nondit" label="Ce que le texte ne dit pas sur la demeure" content="- Aucun **nombre** de niveaux, de vallées ou de fosses n'est donné au-delà des sept portes (15:44).
 - Le texte ne décrit **aucun instrument de tourment particulier** autre que ceux listés ci-dessus ; il ne dit pas de quoi sont faits les « colonnes », les « tentures » ou les « maillets » au-delà des mots employés.
-- Il ne décrit **aucune forme précise** des gardiens (74:31 donne : anges, nombre dix-neuf = épreuve).
+- Il ne décrit **aucune forme précise** des gardiens (74:31 donne : malāʾika, nombre dix-neuf = épreuve).
 - Le texte ne dit rien d'un **pont** à franchir (le corpus n'en contient pas).
 - Il ne dit pas **comment** les peaux sont « substituées » (4:56)." %}
 
@@ -557,7 +557,7 @@ L'étude [Sortir du feu](/etudes/sortir-du-feu/) traite la durée en détail. Ra
 
 {% include callout.html type="dit" label="Ce que le texte dit" content="1. *Nār* désigne trois réalités dans le corpus : le feu de ce monde (signe et jouissance), le feu comme matière de création (Iblīs, le jānn), le Feu de l'Ākhira (« le plus grand »).
 2. Le Feu a plusieurs noms parallèles : Jahannam, Saʿīr, Saqar, Jaḥīm, Ḥuṭama, Hāwiya, Laẓā. Deux sont définis par le texte (Saqar, Ḥuṭama).
-3. Jahannam a sept portes, ouvertes à l'arrivée ; elle a des gardiens (anges, dix-neuf = épreuve).
+3. Jahannam a sept portes, ouvertes à l'arrivée ; elle a des gardiens (malāʾika, dix-neuf = épreuve).
 4. Jahannam est « amenée », « à découvert », « voit » de loin (25:12), est « interrogée » (50:30).
 5. La sanction est **conditionnée** par l'envoi d'un avertissement (17:15 ; 28:59 ; 4:165) ; tous les dialogues rapportés confirment que l'avertisseur est venu.
 6. Les causes énoncées sont multiples : kufr, takdhīb, kibr, shirk, ṣadd, nifāq, ẓulm, refus de nourrir le pauvre, etc. ; le pardon est affirmé pour ce qui est en deçà du shirk (4:48 ; 39:53).

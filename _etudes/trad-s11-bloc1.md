@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I — ouverture de la Sourate 11.** Huit ensembles. D'abord l'exorde : le Kitāb dont les signes ont été rendus fermes (*uḥkimat*) puis détaillés (*fuṣṣilat*), l'appel à ne servir qu'Allaah, l'*istighfār* et le retour (*tawba*), le retour final vers Allaah (S11:1–4). Puis ce que les hommes dissimulent dans leur poitrine et qu'Allaah connaît, la subsistance (*rizq*) de toute créature qui Lui incombe et Sa science exhaustive, la création des cieux et de la terre en six jours et l'*ʿArsh* sur l'eau, l'accusation de magie (S11:5–8). Puis le portrait de l'humain : désespéré quand le bienfait se retire, jubilant et vantard quand il revient, sauf ceux qui patientent et agissent avec droiture (S11:9–11). Puis l'éventuelle détresse du *nabī* devant la demande d'un trésor ou d'un ange, le défi des dix *sūra* forgées, la clause de non-réponse (S11:12–14). Puis ceux qui ne veulent que la vie d'ici-bas et sa parure, opposés à celui qui se tient sur une *bayyina* de son Rabb, que suit un *shāhid*, et devant qui il y a déjà le Kitāb de Mūsā (S11:15–17). Puis le plus grand *ẓālim* — celui qui forge un mensonge contre Allaah —, les témoins au Jour, la malédiction sur ceux qui barrent la voie d'Allaah (S11:18–20). Puis ceux qui se sont perdus eux-mêmes, opposés à ceux qui croient, agissent avec droiture et s'abaissent avec humilité (*akhbatū*) devant leur Rabb (S11:21–23). Enfin la parabole des deux groupes : l'aveugle et le sourd, comparés au voyant et à l'entendant (S11:24).
+**Structure du Bloc I — ouverture de la Sourate 11.** Huit ensembles. D'abord l'exorde : le Kitāb dont les signes ont été rendus fermes (*uḥkimat*) puis détaillés (*fuṣṣilat*), l'appel à ne servir qu'Allaah, l'*istighfār* et le retour (*tawba*), le retour final vers Allaah (S11:1–4). Puis ce que les hommes dissimulent dans leur poitrine et qu'Allaah connaît, la subsistance (*rizq*) de toute créature qui Lui incombe et Sa science exhaustive, la création des cieux et de la terre en six jours et l'*ʿArsh* sur l'eau, l'accusation de magie (S11:5–8). Puis le portrait de l'humain : désespéré quand le bienfait se retire, jubilant et vantard quand il revient, sauf ceux qui patientent et agissent avec droiture (S11:9–11). Puis l'éventuelle détresse du *nabī* devant la demande d'un trésor ou d'un malak, le défi des dix *sūra* forgées, la clause de non-réponse (S11:12–14). Puis ceux qui ne veulent que la vie d'ici-bas et sa parure, opposés à celui qui se tient sur une *bayyina* de son Rabb, que suit un *shāhid*, et devant qui il y a déjà le Kitāb de Mūsā (S11:15–17). Puis le plus grand *ẓālim* — celui qui forge un mensonge contre Allaah —, les témoins au Jour, la malédiction sur ceux qui barrent la voie d'Allaah (S11:18–20). Puis ceux qui se sont perdus eux-mêmes, opposés à ceux qui croient, agissent avec droiture et s'abaissent avec humilité (*akhbatū*) devant leur Rabb (S11:21–23). Enfin la parabole des deux groupes : l'aveugle et le sourd, comparés au voyant et à l'entendant (S11:24).
 
 {:.callout .callout--pivot}
 **Point de méthode — S11:7, *wa-kāna ʿarshuhu ʿalā l-māʾ* (« et Son *ʿArsh* était sur l'eau »).** Cette construction est distincte de la formule *thumma stawā ʿalā l-ʿarsh* (voir S7:54 et S10:3) : ici le verbe est *kāna* (un état, non un mouvement d'accession à une pleine maîtrise), et le sujet grammatical de la préposition *ʿalā* est *ʿarshuhu* — Son *ʿArsh* —, non Allaah Lui-même. Le texte n'affirme donc pas qu'Allaah était sur l'eau, mais que l'*ʿArsh* — réalité conservée en translittération, sans que sa nature soit précisée au-delà de ce que le texte affirme — s'y trouvait, à un moment que ce même verset situe en lien avec la création des cieux et de la terre en six jours. Ce Bloc ne tranche ni la nature de cette antériorité (temporelle, ou de préséance), ni celle de « l'eau » elle-même (une réalité antérieure à la création achevée, ou une image) : ce que le texte n'explicite pas au-delà de cette seule affirmation reste un *non-dit*.
@@ -31,7 +31,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.11:8 | Le châtiment ajourné — « qu'est-ce qui le retient ? » |
 | S.11:9–10 | Le bienfait retiré, le bienfait rendu — désespoir et jubilation |
 | S.11:11 | Sauf ceux qui patientent et agissent avec droiture |
-| S.11:12 | La détresse possible du nabī devant la demande d'un trésor ou d'un ange |
+| S.11:12 | La détresse possible du nabī devant la demande d'un trésor ou d'un malak |
 | S.11:13 | « Il l'a forgé » — le défi de dix sūra semblables |
 | S.11:14 | La clause de non-réponse — « allez-vous vous soumettre ? » |
 | S.11:15–16 | Qui veut la vie d'ici-bas — le Feu seul dans l'ākhira |
@@ -300,7 +300,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.11:12"
    ar="فَلَعَلَّكَ تَارِكٌ بَعْضَ مَا يُوحَىٰ إِلَيْكَ وَضَائِقٌ بِهِ صَدْرُكَ أَنْ يَقُولُوا لَوْلَا أُنْزِلَ عَلَيْهِ كَنْزٌ أَوْ جَاءَ مَعَهُ مَلَكٌ ۚ إِنَّمَا أَنْتَ نَذِيرٌ ۚ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ وَكِيلٌ"
    trl="Fa-laʿallaka tārikun baʿḍa mā yūḥā ilayka wa-ḍāʾiqun bihi ṣadruka an yaqūlū lawlā unzila ʿalayhi kanzun aw jāʾa maʿahu malakun innamā anta nadhīrun wallāhu ʿalā kulli shayʾin wakīl"
-   trad="Se pourrait-il donc que tu délaisses une partie de ce qui t'est révélé, et que ta poitrine s'en resserre (ḍāʾiqun), parce qu'ils disent : « Que ne fait-on descendre sur lui un trésor (kanz), ou que ne vient-il avec lui un ange (malak) ! » ? Tu n'es, toi, qu'un nadhīr — et Allaah, sur toute chose, est wakīl."
+   trad="Se pourrait-il donc que tu délaisses une partie de ce qui t'est révélé, et que ta poitrine s'en resserre (ḍāʾiqun), parce qu'ils disent : « Que ne fait-on descendre sur lui un trésor (kanz), ou que ne vient-il avec lui un malak ! » ? Tu n'es, toi, qu'un nadhīr — et Allaah, sur toute chose, est wakīl."
 %}
 
 <div class="notes-lexicales">
@@ -312,7 +312,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kanzun ... malakun</span></dt>
-<dd>*kanz* (trésor, racine *k-n-z*) et *malak* (ange) : les deux conditions posées par les dénégateurs pour accorder crédit à l'annonce — le texte les nomme sans y répondre autrement qu'en rappelant la fonction unique du *nabī* (*nadhīr*).</dd>
+<dd>*kanz* (trésor, racine *k-n-z*) et *malak* : les deux conditions posées par les dénégateurs pour accorder crédit à l'annonce — le texte les nomme sans y répondre autrement qu'en rappelant la fonction unique du *nabī* (*nadhīr*).</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">wakīl</span></dt>
@@ -465,7 +465,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-ashhād</span></dt>
-<dd>pluriel de *shāhid*, désignant ici ceux qui témoignent au Jour contre les *ẓālimūn*. <strong>Non-dit</strong> : leur identité (anges, *rusul*, ou une catégorie plus large) n'est pas précisée par ce seul verset.</dd>
+<dd>pluriel de *shāhid*, désignant ici ceux qui témoignent au Jour contre les *ẓālimūn*. <strong>Non-dit</strong> : leur identité (malāʾika, *rusul*, ou une catégorie plus large) n'est pas précisée par ce seul verset.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">laʿnatu llāh</span></dt>

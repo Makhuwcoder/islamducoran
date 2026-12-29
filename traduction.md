@@ -765,7 +765,7 @@ permalink: /traduction/
       <option value="/etudes/trad-s69-bloc2/">↓ Bloc II · S69:38–52 — serment par le visible et l'invisible · parole d'un rasūl noble · l'aorte tranchée · tadhkira pour les muttaqīn · ḥaqqu l-yaqīn</option>
     </optgroup>
     <optgroup label="Sourate 70 · Al-Maʿārij — S70:1–44 (complète)">
-      <option value="/etudes/trad-s70-bloc1/">↓ Bloc I · S70:1–18 — dhī l-Maʿārij · ascension des anges et du Rūḥ · cinquante mille années · Laẕā · le criminel prêt à tout racheter</option>
+      <option value="/etudes/trad-s70-bloc1/">↓ Bloc I · S70:1–18 — dhī l-Maʿārij · ascension des malāʾika et du Rūḥ · cinquante mille années · Laẕā · le criminel prêt à tout racheter</option>
       <option value="/etudes/trad-s70-bloc2/">↓ Bloc II · S70:19–44 — halūʿ, jazūʿ, manūʿ · le portrait des muṣallīn · ḥaqqun maʿlūm · Rabb des mashāriq et des maghārib · clôture de la sourate</option>
     </optgroup>
     <optgroup label="Sourate 71 · Nūḥ — S71:1–28 (complète)">
@@ -851,7 +851,7 @@ permalink: /traduction/
       <option value="/etudes/trad-s96-bloc1/">↓ Bloc unique · S96:1–19 — iqraʾ · al-Akram · le calame · la saisie par le toupet · les zabāniya</option>
     </optgroup>
     <optgroup label="Sourate 97 · Al-Qadr — S97:1–5 (complète)">
-      <option value="/etudes/trad-s97-bloc1/">↓ Bloc unique · S97:1–5 — laylat al-qadr · mesure et valeur · descente des anges et d'ar-Rūḥ · paix jusqu'à l'aube</option>
+      <option value="/etudes/trad-s97-bloc1/">↓ Bloc unique · S97:1–5 — laylat al-qadr · mesure et valeur · descente des malāʾika et d'ar-Rūḥ · paix jusqu'à l'aube</option>
     </optgroup>
     <optgroup label="Sourate 98 · Al-Bayyina — S98:1–8 (complète)">
       <option value="/etudes/trad-s98-bloc1/">↓ Bloc I · S98:1–8 — al-bayyina · ahl al-kitāb et mushrikīn · ḥunafāʾ, ṣalāt, zakāt · khayr/shar al-bariyyah</option>

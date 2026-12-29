@@ -150,7 +150,7 @@ Ce verset contient une ambiguïté grammaticale réelle. La construction arabe p
 <div class="callout callout--inf">
   <span class="callout__label">Ce que la cohérence intra-coranique permet d'ajouter</span>
   <div class="callout__body">
-    <p>La section IV ci-dessus a établi que le <em>taʾwīl</em>, dans l'usage constant du Coran, désigne l'<strong>aboutissement effectif d'une chose</strong> — un événement qui « vient » un jour donné — et non l'acte de commenter un texte. Retenu dans le premier découpage, ce sens rend la phrase parfaitement cohérente : « nul ne connaît son aboutissement sauf Allaah » porte sur la réalisation future de ce qu'annoncent les mutashābihāt — cohérent avec le fait que plusieurs d'entre elles concernent des réalités eschatologiques ou cosmiques (l'Heure, les lettres disjointes, la nature des anges) dont l'aboutissement échappe par nature à toute connaissance humaine, savants compris.</p>
+    <p>La section IV ci-dessus a établi que le <em>taʾwīl</em>, dans l'usage constant du Coran, désigne l'<strong>aboutissement effectif d'une chose</strong> — un événement qui « vient » un jour donné — et non l'acte de commenter un texte. Retenu dans le premier découpage, ce sens rend la phrase parfaitement cohérente : « nul ne connaît son aboutissement sauf Allaah » porte sur la réalisation future de ce qu'annoncent les mutashābihāt — cohérent avec le fait que plusieurs d'entre elles concernent des réalités eschatologiques ou cosmiques (l'Heure, les lettres disjointes, la nature des malāʾika) dont l'aboutissement échappe par nature à toute connaissance humaine, savants compris.</p>
   </div>
 </div>
 

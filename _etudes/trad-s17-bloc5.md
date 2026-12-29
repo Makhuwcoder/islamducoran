@@ -14,14 +14,14 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc V, dernier Bloc de la Sourate 17.** Neuf ensembles. D'abord le seul obstacle à la foi que le texte nomme — l'étonnement devant un *rasūl* humain — et la réponse par l'hypothèse contrefactuelle d'anges marchant sur terre, close sur Allaah seul comme témoin suffisant (S17:94–96). Puis qui Allaah guide est bien guidé, qui Il égare n'a nul *walī*, et le rassemblement au Jour de la Résurrection sur les visages, aveugles, muets et sourds — leur rétribution pour avoir nié et repris la même moquerie de la résurrection entendue plus haut dans cette sourate, et la capacité de recréer leur semblable (S17:97–99). Puis les trésors de la *raḥma* du Rabb et l'avarice constitutionnelle de l'humain (S17:100). Puis les neuf *āyāt* données à Mūsā, l'accusation de sorcellerie par Firʿawn, sa réponse, et sa noyade après avoir voulu ébranler les Banū Isrāʾīl hors de leur terre (S17:101–103). Puis l'installation des Banū Isrāʾīl et la promesse de l'Ākhira (S17:104). Puis le Qurʾān descendu par le *ḥaqq*, fractionné pour une récitation progressive (S17:105–106). Puis ceux à qui la science fut donnée avant lui, qui tombent en pleurant, prosternés, dans une humilité accrue (S17:107–109). Puis l'invocation par n'importe lequel des Noms de la plus grande excellence, et l'unique verset coranique sur la voix dans la ṣalāt (S17:110). Enfin la clôture de la sourate : la *ḥamd* à Allaah, qui n'a pris nul *walad*, n'a nul *sharīk* dans le *mulk*, et n'a nul *walī* pour Le protéger d'un abaissement — et l'ordre de Le magnifier pleinement (S17:111).
+**Structure du Bloc V, dernier Bloc de la Sourate 17.** Neuf ensembles. D'abord le seul obstacle à la foi que le texte nomme — l'étonnement devant un *rasūl* humain — et la réponse par l'hypothèse contrefactuelle de malāʾika marchant sur terre, close sur Allaah seul comme témoin suffisant (S17:94–96). Puis qui Allaah guide est bien guidé, qui Il égare n'a nul *walī*, et le rassemblement au Jour de la Résurrection sur les visages, aveugles, muets et sourds — leur rétribution pour avoir nié et repris la même moquerie de la résurrection entendue plus haut dans cette sourate, et la capacité de recréer leur semblable (S17:97–99). Puis les trésors de la *raḥma* du Rabb et l'avarice constitutionnelle de l'humain (S17:100). Puis les neuf *āyāt* données à Mūsā, l'accusation de sorcellerie par Firʿawn, sa réponse, et sa noyade après avoir voulu ébranler les Banū Isrāʾīl hors de leur terre (S17:101–103). Puis l'installation des Banū Isrāʾīl et la promesse de l'Ākhira (S17:104). Puis le Qurʾān descendu par le *ḥaqq*, fractionné pour une récitation progressive (S17:105–106). Puis ceux à qui la science fut donnée avant lui, qui tombent en pleurant, prosternés, dans une humilité accrue (S17:107–109). Puis l'invocation par n'importe lequel des Noms de la plus grande excellence, et l'unique verset coranique sur la voix dans la ṣalāt (S17:110). Enfin la clôture de la sourate : la *ḥamd* à Allaah, qui n'a pris nul *walad*, n'a nul *sharīk* dans le *mulk*, et n'a nul *walī* pour Le protéger d'un abaissement — et l'ordre de Le magnifier pleinement (S17:111).
 
 ### Sommaire du bloc
 
 | Réf. | Titre thématique |
 |------|-----------------|
 | S.17:94 | Rien n'empêche de croire, sinon dire : « Un être humain, un rasūl ? » |
-| S.17:95 | Si des anges marchaient sur terre — Nous leur aurions envoyé un ange |
+| S.17:95 | Si des malāʾika marchaient sur terre — Nous leur aurions envoyé un malak |
 | S.17:96 | Allaah suffit comme témoin — Khabīr et Baṣīr envers Ses ʿibād |
 | S.17:97 | Qui Allaah guide est guidé, qui Il égare n'a nul walī — le rassemblement aveugle, muet, sourd |
 | S.17:98 | Leur rétribution pour avoir nié — la moquerie de la résurrection reprise |
@@ -41,7 +41,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Le refus de croire en un rasūl humain — la réponse par l'hypothèse des anges · S17:94–96
+## Le refus de croire en un rasūl humain — la réponse par l'hypothèse des malāʾika · S17:94–96
 
 ### S.17:94 · Rien n'empêche de croire, sinon dire : « Un être humain, un rasūl ? »
 
@@ -68,13 +68,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.17:95 · Si des anges marchaient sur terre — Nous leur aurions envoyé un ange
+### S.17:95 · Si des malāʾika marchaient sur terre — Nous leur aurions envoyé un malak
 
 {% include verset.html
    ref="S.17:95"
    ar="قُلْ لَوْ كَانَ فِي الْأَرْضِ مَلَائِكَةٌ يَمْشُونَ مُطْمَئِنِّينَ لَنَزَّلْنَا عَلَيْهِمْ مِنَ السَّمَاءِ مَلَكًا رَسُولًا"
    trl="Qul law kāna fi l-arḏi malāʾikatun yamshūna muṭmaʾinnīna la-nazzalnā ʿalayhim mina s-samāʾi malakan rasūlā"
-   trad="Dis : « S'il y avait sur terre des anges (malāʾika) marchant en toute tranquillité (muṭmaʾinnīn), Nous aurions fait descendre sur eux, du ciel, un ange (malak), un rasūl. »"
+   trad="Dis : « S'il y avait sur terre des malāʾika marchant en toute tranquillité (muṭmaʾinnīn), Nous aurions fait descendre sur eux, du ciel, un malak, un rasūl. »"
 %}
 
 <div class="notes-lexicales">
@@ -85,7 +85,7 @@ methode: "Dit / Non-dit / Inférence"
 <dd>racine *ṭ-m-ʾ-n* : l'assise stable, le calme profond, sans agitation. **Dit** : le texte pose un principe de correspondance — un *rasūl* doit partager la nature de ceux à qui il est envoyé — d'où la conditionnelle. **Non-dit** : ce seul verset n'affirme en rien l'existence effective d'habitants angéliques sur terre ; c'est une hypothèse purement contrefactuelle destinée à l'argument.</dd>
 </div>
 <div class="lex-entree"><dt><span class="lex-trl">malak</span></dt>
-<dd>racine *l-ʾ-k* (porter un message), distincte de *m-l-k* (la royauté). Ici même terme employé deux fois dans le même verset, pour les anges hypothétiquement installés sur terre et pour celui qui leur serait envoyé.</dd>
+<dd>racine *l-ʾ-k* (porter un message), distincte de *m-l-k* (la royauté). Ici même terme employé deux fois dans le même verset, pour les malāʾika hypothétiquement installés sur terre et pour celui qui leur serait envoyé.</dd>
 </div>
 </dl>
 </div>

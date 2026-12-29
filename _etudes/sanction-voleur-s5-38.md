@@ -99,7 +99,7 @@ Le noyau est : **séparer ce qui était joint**. La racine compte 36 emplois ([r
    ref="S.12:31"
    ar="فَلَمَّا سَمِعَتْ بِمَكْرِهِنَّ أَرْسَلَتْ إِلَيْهِنَّ وَأَعْتَدَتْ لَهُنَّ مُتَّكَأً وَآتَتْ كُلَّ وَاحِدَةٍ مِنْهُنَّ سِكِّينًا وَقَالَتِ اخْرُجْ عَلَيْهِنَّ ۖ فَلَمَّا رَأَيْنَهُ أَكْبَرْنَهُ وَقَطَّعْنَ أَيْدِيَهُنَّ وَقُلْنَ حَاشَ لِلَّهِ مَا هَٰذَا بَشَرًا إِنْ هَٰذَا إِلَّا مَلَكٌ كَرِيمٌ"
    trl="Fa-lammā samiʿat bi-makrihinna arsalat ilayhinna wa-aʿtadat lahunna muttakaʾan wa-ātat kulla wāḥidatin minhunna sikkīnan wa-qālati khruj ʿalayhinna fa-lammā raʾaynahu akbarnahu wa-qaṭṭaʿna aydiyahunna wa-qulna ḥāsha li-llāhi mā hādhā basharan in hādhā illā malakun karīm"
-   trad="Puis, quand elle entendit parler de leur manœuvre (*bi-makrihinna*), elle les invita, leur prépara un lieu où s'accouder (*muttakaʾan*) et donna à chacune d'elles un couteau (*sikkīnan*), et dit [à Yūsuf] : « Sors devant elles. » Puis, quand elles le virent, elles le trouvèrent si grand (*akbarnahu*) qu'elles se coupèrent les mains, et dirent : « Perfection à Allaah (*ḥāsha li-llāh*) ! Ce n'est pas là un être humain — ce n'est là qu'un ange noble (*malakun karīm*) ! »"
+   trad="Puis, quand elle entendit parler de leur manœuvre (*bi-makrihinna*), elle les invita, leur prépara un lieu où s'accouder (*muttakaʾan*) et donna à chacune d'elles un couteau (*sikkīnan*), et dit [à Yūsuf] : « Sors devant elles. » Puis, quand elles le virent, elles le trouvèrent si grand (*akbarnahu*) qu'elles se coupèrent les mains, et dirent : « Perfection à Allaah (*ḥāsha li-llāh*) ! Ce n'est pas là un être humain — ce n'est là qu'un malak noble (*malakun karīm*) ! »"
 %}
 
 {% include verset.html

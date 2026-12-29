@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II.** Six ensembles. D'abord la demeure promise à ceux qui ont pratiqué le *taqwā*, mise en miroir avec le sort de ceux qui se sont fait tort à eux-mêmes — deux scènes de mort opposées, l'une accueillie par la paix, l'autre par le déni (S16:30–34). Puis le *shirk* justifié par une invocation du *qadar*, l'envoi d'un *rasūl* dans chaque *umma*, le serment sur l'impossibilité de la résurrection démenti par *kun fa-yakūn* (S16:35–40). Puis l'*hijra* récompensée, le rappel que les *rusul* furent toujours des hommes et non des anges, le Dhikr confié au *nabī*, et la mise en garde contre un châtiment qui surprend (S16:41–47). Puis la prosternation universelle — ombres, êtres en mouvement, anges — et la crainte du *Rabb* (S16:48–50). Puis l'affirmation de l'*ilāh* unique, le bienfait qui ne vient que d'Allaah, et le *shirk* qui reparaît dès le soulagement obtenu (S16:51–55). Enfin les filles attribuées à Allaah tandis que Ses détracteurs les reçoivent eux-mêmes dans la honte, la comparaison sans égale qui Lui revient, et la clôture sur le rôle du *shayṭān* auprès des peuples anciens (S16:56–63).
+**Structure du Bloc II.** Six ensembles. D'abord la demeure promise à ceux qui ont pratiqué le *taqwā*, mise en miroir avec le sort de ceux qui se sont fait tort à eux-mêmes — deux scènes de mort opposées, l'une accueillie par la paix, l'autre par le déni (S16:30–34). Puis le *shirk* justifié par une invocation du *qadar*, l'envoi d'un *rasūl* dans chaque *umma*, le serment sur l'impossibilité de la résurrection démenti par *kun fa-yakūn* (S16:35–40). Puis l'*hijra* récompensée, le rappel que les *rusul* furent toujours des hommes et non des malāʾika, le Dhikr confié au *nabī*, et la mise en garde contre un châtiment qui surprend (S16:41–47). Puis la prosternation universelle — ombres, êtres en mouvement, malāʾika — et la crainte du *Rabb* (S16:48–50). Puis l'affirmation de l'*ilāh* unique, le bienfait qui ne vient que d'Allaah, et le *shirk* qui reparaît dès le soulagement obtenu (S16:51–55). Enfin les filles attribuées à Allaah tandis que Ses détracteurs les reçoivent eux-mêmes dans la honte, la comparaison sans égale qui Lui revient, et la clôture sur le rôle du *shayṭān* auprès des peuples anciens (S16:56–63).
 
 {:.callout .callout--pivot}
 **Note de méthode — renvois.** *Kun fa-yakūn* (S16:40) : voir S2:117. *Jannātu ʿadn* (S16:31) : voir S13:23. *Ṭāghūt* (S16:36) : voir S4:51, translittération conservée. *Al-ḥusnā* (S16:62) : rendu « le meilleur », voir S10:26. *Tatawaffāhumu l-malāʾikatu* (S16:32) fait écho, en miroir inversé, à la même construction en S16:28 (Bloc I) — *ẓālimī anfusihim* y devenait *ṭayyibīn* ici. *Ẓalamahumu llāhu … kānū anfusahum yaẓlimūn* (S16:33) : voir S3:117. *Min ḥaythu lā yashʿurūn* (S16:45) reprend à l'identique la formule de S16:26. **Point de vigilance spatiale** — S16:50, *min fawqihim* : voir l'encadré dédié à cet endroit (même risque de connotation de lieu que *fawqa ʿibādihi*, S6:18).
@@ -25,8 +25,8 @@ methode: "Dit / Non-dit / Inférence"
 |------|-----------------|
 | S.16:30 | La question posée aux *muttaqīn* — « un bien » — la demeure de l'Ākhira |
 | S.16:31 | Les *jannātu ʿadn* — ils y ont ce qu'ils désirent |
-| S.16:32 | Les anges accueillent les *ṭayyibīn* par la paix |
-| S.16:33 | N'attendent-ils que les anges, ou l'*amr* de ton *Rabb* ? |
+| S.16:32 | Les malāʾika accueillent les *ṭayyibīn* par la paix |
+| S.16:33 | N'attendent-ils que les malāʾika, ou l'*amr* de ton *Rabb* ? |
 | S.16:34 | Les méfaits les ont atteints — ce dont ils se moquaient s'est abattu sur eux |
 | S.16:35 | Le *shirk* justifié par la *mashīʾa* d'Allaah — rien n'incombe aux *rusul* que la transmission |
 | S.16:36 | Un *rasūl* envoyé dans chaque *umma* — parcourez la terre |
@@ -35,11 +35,11 @@ methode: "Dit / Non-dit / Inférence"
 | S.16:39 | Pour qu'Il clarifie le désaccord et que les *kāfirūn* sachent qu'ils mentaient |
 | S.16:40 | *Kun fa-yakūn* — Sa seule parole |
 | S.16:41–42 | Ceux qui ont émigré après avoir subi le tort — patients, confiants en leur *Rabb* |
-| S.16:43 | Toujours des hommes, jamais des anges — interrogez les gens du *Dhikr* |
+| S.16:43 | Toujours des hommes, jamais des malāʾika — interrogez les gens du *Dhikr* |
 | S.16:44 | Les preuves manifestes et les écrits — le *Dhikr* descendu pour clarifier |
 | S.16:45–47 | Le châtiment qui surprend — saisie sans échappatoire — *Raʾūf*, *Raḥīm* |
 | S.16:48 | Les ombres elles-mêmes, prosternées |
-| S.16:49 | Tout être en mouvement se prosterne, ainsi que les anges |
+| S.16:49 | Tout être en mouvement se prosterne, ainsi que les malāʾika |
 | S.16:50 | Ils craignent leur *Rabb* (*min fawqihim*) et font ce qui leur est ordonné |
 | S.16:51 | Ne prenez pas deux *ilāh* — un *ilāh* unique — Moi seul à redouter |
 | S.16:52 | Le *dīn* constant Lui appartient |
@@ -103,13 +103,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:32 · Les anges accueillent les ṭayyibīn par la paix
+### S.16:32 · Les malāʾika accueillent les ṭayyibīn par la paix
 
 {% include verset.html
    ref="S.16:32"
    ar="الَّذِينَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِينَ ۙ يَقُولُونَ سَلَامٌ عَلَيْكُمُ ادْخُلُوا الْجَنَّةَ بِمَا كُنْتُمْ تَعْمَلُونَ"
    trl="Alladhīna tatawaffāhumu l-malāʾikatu ṭayyibīna — yaqūlūna salāmun ʿalaykumu dkhulū l-jannata bimā kuntum taʿmalūn"
-   trad="Ceux que les anges font mourir (tatawaffāhumu) purs (ṭayyibīn) — ils leur disent : « Paix sur vous — entrez dans la Janna pour ce que vous faisiez. »"
+   trad="Ceux que les malāʾika font mourir (tatawaffāhumu) purs (ṭayyibīn) — ils leur disent : « Paix sur vous — entrez dans la Janna pour ce que vous faisiez. »"
 %}
 
 <div class="notes-lexicales">
@@ -128,13 +128,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:33 · N'attendent-ils que les anges, ou l'amr de ton Rabb ?
+### S.16:33 · N'attendent-ils que les malāʾika, ou l'amr de ton Rabb ?
 
 {% include verset.html
    ref="S.16:33"
    ar="هَلْ يَنْظُرُونَ إِلَّا أَنْ تَأْتِيَهُمُ الْمَلَائِكَةُ أَوْ يَأْتِيَ أَمْرُ رَبِّكَ ۚ كَذَٰلِكَ فَعَلَ الَّذِينَ مِنْ قَبْلِهِمْ ۚ وَمَا ظَلَمَهُمُ اللَّهُ وَلَٰكِنْ كَانُوا أَنْفُسَهُمْ يَظْلِمُونَ"
    trl="Hal yanẓurūna illā an taʾtiyahumu l-malāʾikatu aw yaʾtiya amru rabbika — kadhālika faʿala lladhīna min qablihim — wa-mā ẓalamahumu llāhu wa-lākin kānū anfusahum yaẓlimūn"
-   trad="N'attendent-ils sinon que les anges viennent à eux, ou que vienne l'amr (l'ordre) de ton Rabb ? C'est ainsi qu'ont agi ceux d'avant eux — Allaah ne leur a fait aucun tort, mais ils se faisaient tort à eux-mêmes."
+   trad="N'attendent-ils sinon que les malāʾika viennent à eux, ou que vienne l'amr (l'ordre) de ton Rabb ? C'est ainsi qu'ont agi ceux d'avant eux — Allaah ne leur a fait aucun tort, mais ils se faisaient tort à eux-mêmes."
 %}
 
 <div class="notes-lexicales">
@@ -357,7 +357,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:43 · Toujours des hommes, jamais des anges — interrogez les gens du Dhikr
+### S.16:43 · Toujours des hommes, jamais des malāʾika — interrogez les gens du Dhikr
 
 {% include verset.html
    ref="S.16:43"
@@ -371,11 +371,11 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rijālan nūḥī ilayhim</span></dt>
-<dd><strong>Cohérence intra-coranique</strong> : ce verset répond directement à l'objection de S6:8–9 (« pourquoi ne fait-on pas descendre sur lui un malak ? ») en rappelant que tous les rusul envoyés avant le nabī furent des hommes (rijāl), non des anges.</dd>
+<dd><strong>Cohérence intra-coranique</strong> : ce verset répond directement à l'objection de S6:8–9 (« pourquoi ne fait-on pas descendre sur lui un malak ? ») en rappelant que tous les rusul envoyés avant le nabī furent des hommes (rijāl), non des malāʾika.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ahl adh-dhikr</span></dt>
-<dd>*dhikr*, conservé en translittération (voir S15:9, entre autres). <strong>Non-dit</strong> : ce seul verset ne nomme pas précisément qui sont « les gens du dhikr » — ni s'il s'agit de dépositaires d'une révélation antérieure, ni d'une catégorie plus large de gens de savoir ; ce Bloc rapporte l'invitation à interroger une catégorie de personnes possédant une connaissance sur ce point (l'envoi d'hommes, non d'anges), sans importer d'identification extérieure à ce que le texte affirme.</dd>
+<dd>*dhikr*, conservé en translittération (voir S15:9, entre autres). <strong>Non-dit</strong> : ce seul verset ne nomme pas précisément qui sont « les gens du dhikr » — ni s'il s'agit de dépositaires d'une révélation antérieure, ni d'une catégorie plus large de gens de savoir ; ce Bloc rapporte l'invitation à interroger une catégorie de personnes possédant une connaissance sur ce point (l'envoi d'hommes, non de malāʾika), sans importer d'identification extérieure à ce que le texte affirme.</dd>
 </div>
 </dl>
 </div>
@@ -485,13 +485,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:49 · Tout être en mouvement se prosterne, ainsi que les anges
+### S.16:49 · Tout être en mouvement se prosterne, ainsi que les malāʾika
 
 {% include verset.html
    ref="S.16:49"
    ar="وَلِلَّهِ يَسْجُدُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مِنْ دَابَّةٍ وَالْمَلَائِكَةُ وَهُمْ لَا يَسْتَكْبِرُونَ"
    trl="Wa-lillāhi yasjudu mā fī s-samāwāti wa-mā fī l-arḍi min dābbatin wa-l-malāʾikatu wa-hum lā yastakbirūn"
-   trad="Et c'est devant Allaah que se prosterne (yasjudu) tout ce qui, dans les cieux et sur la terre, est un être en mouvement (dābba), ainsi que les anges — et ils ne sont pas empreints d'orgueil (lā yastakbirūn)."
+   trad="Et c'est devant Allaah que se prosterne (yasjudu) tout ce qui, dans les cieux et sur la terre, est un être en mouvement (dābba), ainsi que les malāʾika — et ils ne sont pas empreints d'orgueil (lā yastakbirūn)."
 %}
 
 <div class="notes-lexicales">
@@ -503,7 +503,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yastakbirūn</span></dt>
-<dd>même forme X (*istakbara*) qu'en S16:23 (*al-mustakbirīn*) — ici appliquée aux anges pour affirmer, à l'opposé, l'absence totale d'orgueil dans leur prosternation.</dd>
+<dd>même forme X (*istakbara*) qu'en S16:23 (*al-mustakbirīn*) — ici appliquée aux malāʾika pour affirmer, à l'opposé, l'absence totale d'orgueil dans leur prosternation.</dd>
 </div>
 </dl>
 </div>
@@ -513,7 +513,7 @@ methode: "Dit / Non-dit / Inférence"
 ### S.16:50 · Ils craignent leur Rabb (min fawqihim) — et font ce qui leur est ordonné
 
 {:.callout .callout--pivot}
-**Avertissement de méthode — « min fawqihim ».** *Yakhāfūna rabbahum min fawqihim* : le terme *fawq* (« au-dessus de ») appliqué à la relation entre les anges et leur Rabb pose un risque de lecture spatiale — une position d'Allaah « au-dessus » de Ses créatures, entendue littéralement (même risque que *al-qāhiru fawqa ʿibādihi*, S6:18). *Fawq* est donc conservé en arabe dans la traduction, sans glose de lieu. **Non-dit** : le texte n'impose aucune position dans l'espace ; la préposition exprime ici la pleine prévalence de ce qui est dit d'Allaah sur ceux qui Le craignent.
+**Avertissement de méthode — « min fawqihim ».** *Yakhāfūna rabbahum min fawqihim* : le terme *fawq* (« au-dessus de ») appliqué à la relation entre les malāʾika et leur Rabb pose un risque de lecture spatiale — une position d'Allaah « au-dessus » de Ses créatures, entendue littéralement (même risque que *al-qāhiru fawqa ʿibādihi*, S6:18). *Fawq* est donc conservé en arabe dans la traduction, sans glose de lieu. **Non-dit** : le texte n'impose aucune position dans l'espace ; la préposition exprime ici la pleine prévalence de ce qui est dit d'Allaah sur ceux qui Le craignent.
 
 {% include verset.html
    ref="S.16:50"

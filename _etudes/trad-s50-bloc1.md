@@ -306,7 +306,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Les deux qui reçoivent, assis à droite et à gauche — nulle parole sans surveillant · S50:17–18
 
 {:.callout .callout--pivot}
-**Non-dit maintenu — identité des « deux qui reçoivent » et du « surveillant ».** Ce seul passage ne nomme pas explicitement des *malāʾika* (anges) : il décrit une fonction (recevoir/consigner, surveiller) sans en préciser l'agent par un terme autre que les participes employés. Ce Bloc rapporte donc la fonction affirmée par le texte — une consignation exhaustive de toute parole prononcée — sans importer d'identification angélique au-delà de ce que le texte nomme lui-même, conformément à la prudence déjà pratiquée pour d'autres figures non nommées (par exemple *al-malaʾ al-aʿlā* en S38:69, les *quranāʾ* en S41:25).
+**Non-dit maintenu — identité des « deux qui reçoivent » et du « surveillant ».** Ce seul passage ne nomme pas explicitement des *malāʾika* : il décrit une fonction (recevoir/consigner, surveiller) sans en préciser l'agent par un terme autre que les participes employés. Ce Bloc rapporte donc la fonction affirmée par le texte — une consignation exhaustive de toute parole prononcée — sans importer d'identification angélique au-delà de ce que le texte nomme lui-même, conformément à la prudence déjà pratiquée pour d'autres figures non nommées (par exemple *al-malaʾ al-aʿlā* en S38:69, les *quranāʾ* en S41:25).
 
 {% include verset.html
    ref="S.50:17-18"

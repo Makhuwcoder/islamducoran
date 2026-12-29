@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc X — dernier bloc de la sourate.** Ce qu'ont demandé les gens du Livre, le veau, le rejet du *mīthāq* (S4:153–155) ; le *buhtān* immense contre Maryam, et le point le plus lourd du bloc — ce que le texte dit et ne dit pas sur la mort du Messie (S4:156–159) ; l'injustice de ceux qui pratiquent le judaïsme, le *ribā* interdit, ceux enracinés dans le savoir (S4:160–162) ; la *waḥy* accordée à une longue liste de *nabiyyīn*, et *rusul* non nommés (S4:163–165) ; le témoignage d'Allaah et des anges (S4:166) ; ceux qui se détournent, sans pardon ni guidance (S4:167–169) ; l'appel adressé à l'humanité entière (S4:170) ; le second point le plus lourd du bloc — l'interdiction de dire « trois », et le statut d'ʿĪsā comme *rasūl*, *kalima* et *rūḥ* venant de Lui (S4:171–172) ; la rétribution de ceux qui croient et de ceux qui se détournent avec orgueil (S4:173) ; le *burhān* et le *nūr* manifeste envoyés à l'humanité (S4:174–175) ; la clôture de la sourate sur la *kalāla*, en écho direct à S4:12 (S4:176).
+**Structure du Bloc X — dernier bloc de la sourate.** Ce qu'ont demandé les gens du Livre, le veau, le rejet du *mīthāq* (S4:153–155) ; le *buhtān* immense contre Maryam, et le point le plus lourd du bloc — ce que le texte dit et ne dit pas sur la mort du Messie (S4:156–159) ; l'injustice de ceux qui pratiquent le judaïsme, le *ribā* interdit, ceux enracinés dans le savoir (S4:160–162) ; la *waḥy* accordée à une longue liste de *nabiyyīn*, et *rusul* non nommés (S4:163–165) ; le témoignage d'Allaah et des malāʾika (S4:166) ; ceux qui se détournent, sans pardon ni guidance (S4:167–169) ; l'appel adressé à l'humanité entière (S4:170) ; le second point le plus lourd du bloc — l'interdiction de dire « trois », et le statut d'ʿĪsā comme *rasūl*, *kalima* et *rūḥ* venant de Lui (S4:171–172) ; la rétribution de ceux qui croient et de ceux qui se détournent avec orgueil (S4:173) ; le *burhān* et le *nūr* manifeste envoyés à l'humanité (S4:174–175) ; la clôture de la sourate sur la *kalāla*, en écho direct à S4:12 (S4:176).
 
 ### Sommaire du bloc
 
@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.4:159 | Le témoignage attendu au Jour de la Résurrection |
 | S.4:160–162 | L'injustice, le *ribā* interdit, ceux enracinés dans le savoir |
 | S.4:163–165 | La *waḥy* — une longue liste de *nabiyyīn*, et des *rusul* non nommés |
-| S.4:166 | Le témoignage d'Allaah et des anges |
+| S.4:166 | Le témoignage d'Allaah et des malāʾika |
 | S.4:167–169 | Ceux qui se détournent — sans pardon ni guidance |
 | S.4:170 | L'appel adressé à l'humanité entière |
 | S.4:171–172 | Ne pas dire « trois » — ʿĪsā, *rasūl*, *kalima*, *rūḥ* venant de Lui |
@@ -309,7 +309,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## Le témoignage d'Allaah et des anges · S4:166
+## Le témoignage d'Allaah et des malāʾika · S4:166
 
 ### S.4:166 · Allaah suffit comme témoin
 
@@ -317,7 +317,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:166"
    ar="لَٰكِنِ اللَّهُ يَشْهَدُ بِمَا أَنْزَلَ إِلَيْكَ ۖ أَنْزَلَهُ بِعِلْمِهِ ۖ وَالْمَلَائِكَةُ يَشْهَدُونَ ۚ وَكَفَىٰ بِاللَّهِ شَهِيدًا"
    trl="Lākini llāhu yashhadu bimā anzala ilayka — anzalahu bi-ʿilmihi — wa-l-malāʾikatu yashhadūna — wa-kafā bi-llāhi shahīdā"
-   trad="Mais Allaah *[témoigne](/etudes/trad-s4-bloc4/#shuhada)* (*yashhadu*) de ce qu'Il a fait descendre vers toi — Il l'a fait descendre avec Sa science (*bi-ʿilmihi*) — et les anges témoignent — Allaah suffit comme *Shahīd* (Ce qui témoigne)."
+   trad="Mais Allaah *[témoigne](/etudes/trad-s4-bloc4/#shuhada)* (*yashhadu*) de ce qu'Il a fait descendre vers toi — Il l'a fait descendre avec Sa science (*bi-ʿilmihi*) — et les malāʾika témoignent — Allaah suffit comme *Shahīd* (Ce qui témoigne)."
 %}
 
 <div class="notes-lexicales">
@@ -418,13 +418,13 @@ methode: "Dit / Non-dit / Inférence"
 </dl>
 </div>
 
-### S.4:172 · Ni le Messie ni les anges ne dédaignent d'être *ʿabd*
+### S.4:172 · Ni le Messie ni les malāʾika ne dédaignent d'être *ʿabd*
 
 {% include verset.html
    ref="S.4:172"
    ar="لَنْ يَسْتَنْكِفَ الْمَسِيحُ أَنْ يَكُونَ عَبْدًا لِلَّهِ وَلَا الْمَلَائِكَةُ الْمُقَرَّبُونَ ۚ وَمَنْ يَسْتَنْكِفْ عَنْ عِبَادَتِهِ وَيَسْتَكْبِرْ فَسَيَحْشُرُهُمْ إِلَيْهِ جَمِيعًا"
    trl="Lan yastankifa l-masīḥu an yakūna ʿabdan li-llāhi wa-lā l-malāʾikatu l-muqarrabūna — wa-man yastankif ʿan ʿibādatihi wa-yastakbir fa-sa-yaḥshuruhum ilayhi jamīʿā"
-   trad="Jamais le Messie ne dédaignera (*lan yastankifa*) d'être *[ʿabd](/etudes/trad-s2-bloc8/#abd)* d'Allaah, ni les anges *[muqarrabūn](/etudes/trad-s3-bloc2/#muqarrabin)* (rapprochés). Et quiconque dédaigne Son *[ʿibāda](/etudes/trad-s2-bloc8/#abd)* et *[s'enorgueillit](#yastakbir)* (*yastakbir*), Il les rassemblera tous vers Lui."
+   trad="Jamais le Messie ne dédaignera (*lan yastankifa*) d'être *[ʿabd](/etudes/trad-s2-bloc8/#abd)* d'Allaah, ni les malāʾika *[muqarrabūn](/etudes/trad-s3-bloc2/#muqarrabin)* (rapprochés). Et quiconque dédaigne Son *[ʿibāda](/etudes/trad-s2-bloc8/#abd)* et *[s'enorgueillit](#yastakbir)* (*yastakbir*), Il les rassemblera tous vers Lui."
 %}
 
 <div class="notes-lexicales">
@@ -432,7 +432,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">yastankifa</span></dt>
-<dd>forme X de <em>n-k-f</em> : refuser avec dédain, considérer indigne de soi. Le texte pose explicitement que le Messie lui-même, et les anges les plus proches, n'ont ni ce dédain ni cette prétention — le statut de *ʿabd* (serviteur, celui qui est soumis) est présenté comme non dégradant, y compris pour les figures les plus élevées nommées dans le verset.</dd>
+<dd>forme X de <em>n-k-f</em> : refuser avec dédain, considérer indigne de soi. Le texte pose explicitement que le Messie lui-même, et les malāʾika les plus proches, n'ont ni ce dédain ni cette prétention — le statut de *ʿabd* (serviteur, celui qui est soumis) est présenté comme non dégradant, y compris pour les figures les plus élevées nommées dans le verset.</dd>
 </div>
 <div class="lex-entree" id="yastakbir">
 <dt><span class="lex-trl">yastakbir</span></dt>

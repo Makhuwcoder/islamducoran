@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc VI.** Les dispositions pour l'homicide d'un croyant par erreur, et la sanction pour l'homicide intentionnel (S4:92–93) ; l'ordre de vérifier avant d'agir, et l'interdiction de rejeter celui qui offre la paix (S4:94) ; la distinction entre ceux qui restent et ceux qui s'efforcent, avec l'exemption explicite pour qui est empêché (S4:95–96) ; l'interrogation des anges et la distinction entre incapacité réelle et incapacité alléguée (S4:97–99) ; la clôture sur la récompense de l'émigration (S4:100).
+**Structure du Bloc VI.** Les dispositions pour l'homicide d'un croyant par erreur, et la sanction pour l'homicide intentionnel (S4:92–93) ; l'ordre de vérifier avant d'agir, et l'interdiction de rejeter celui qui offre la paix (S4:94) ; la distinction entre ceux qui restent et ceux qui s'efforcent, avec l'exemption explicite pour qui est empêché (S4:95–96) ; l'interrogation des malāʾika et la distinction entre incapacité réelle et incapacité alléguée (S4:97–99) ; la clôture sur la récompense de l'émigration (S4:100).
 
 ### Sommaire du bloc
 
@@ -24,7 +24,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.4:93 | L'homicide intentionnel |
 | S.4:94 | Vérifier avant d'agir — ne pas rejeter qui offre la paix |
 | S.4:95–96 | Ceux qui restent, ceux qui s'efforcent — l'exemption |
-| S.4:97 | L'interrogation des anges — le tort à soi-même |
+| S.4:97 | L'interrogation des malāʾika — le tort à soi-même |
 | S.4:98–99 | L'exception des *mustaḍʿafīn* réellement sans moyen |
 | S.4:100 | La récompense de l'émigration |
 
@@ -152,7 +152,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-## L'interrogation des anges — la capacité d'émigrer · S4:97–99
+## L'interrogation des malāʾika — la capacité d'émigrer · S4:97–99
 
 ### S.4:97 · Le tort à soi-même
 
@@ -160,7 +160,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.4:97"
    ar="إِنَّ الَّذِينَ تَوَفَّاهُمُ الْمَلَائِكَةُ ظَالِمِي أَنفُسِهِمْ قَالُوا فِيمَ كُنتُمْ ۖ قَالُوا كُنَّا مُسْتَضْعَفِينَ فِي الْأَرْضِ ۚ قَالُوا أَلَمْ تَكُنْ أَرْضُ اللَّهِ وَاسِعَةً فَتُهَاجِرُوا فِيهَا ۚ فَأُولَـٰئِكَ مَأْوَاهُمْ جَهَنَّمُ ۖ وَسَاءَتْ مَصِيرًا"
    trl="Inna lladhīna tawaffāhumu l-malāʾikatu ẓālimī anfusihim qālū fīma kuntum — qālū kunnā mustaḍʿafīna fī l-arḍ — qālū a-lam takun arḍu llāhi wāsiʿatan fa-tuhājirū fīhā — fa-ulāʾika maʾwāhum jahannam — wa-sāʾat maṣīrā"
-   trad="Ceux que les anges font mourir alors qu'ils se sont fait tort à eux-mêmes, [les anges] leur disent : « Dans quelle situation étiez-vous ? » Ils disent : « Nous étions rendus faibles (*mustaḍʿafīn*) sur la terre. » [Les anges] disent : « La terre d'Allaah n'était-elle pas assez vaste pour que vous y émigriez ? » Ceux-là, leur refuge est Jahannam — et quelle mauvaise destination !"
+   trad="Ceux que les malāʾika font mourir alors qu'ils se sont fait tort à eux-mêmes, [les malāʾika] leur disent : « Dans quelle situation étiez-vous ? » Ils disent : « Nous étions rendus faibles (*mustaḍʿafīn*) sur la terre. » [Les malāʾika] disent : « La terre d'Allaah n'était-elle pas assez vaste pour que vous y émigriez ? » Ceux-là, leur refuge est Jahannam — et quelle mauvaise destination !"
 %}
 
 <div class="notes-lexicales">
@@ -168,7 +168,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">ẓālimī anfusihim</span></dt>
-<dd><strong>Ce que le texte dit précisément</strong> : ce n'est pas la faiblesse elle-même qui est reprochée dans ce verset — c'est le fait de s'être fait tort à soi-même en restant dans une situation où l'émigration (*hijra*) demeurait, selon la réponse des anges, possible. Le verset suivant nomme explicitement une exception à ce reproche.</dd>
+<dd><strong>Ce que le texte dit précisément</strong> : ce n'est pas la faiblesse elle-même qui est reprochée dans ce verset — c'est le fait de s'être fait tort à soi-même en restant dans une situation où l'émigration (*hijra*) demeurait, selon la réponse des malāʾika, possible. Le verset suivant nomme explicitement une exception à ce reproche.</dd>
 </div>
 </dl>
 </div>

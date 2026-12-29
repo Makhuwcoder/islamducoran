@@ -470,7 +470,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">rabbi rjiʿūni</span></dt>
-<dd><strong>Non-dit</strong> : ce seul verset ne précise pas le destinataire exact de cet impératif au pluriel — un pluriel de respect adressé à Allaah, ou une adresse implicite aux anges chargés de cette reprise. L'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a> ne tranche pas davantage.</dd>
+<dd><strong>Non-dit</strong> : ce seul verset ne précise pas le destinataire exact de cet impératif au pluriel — un pluriel de respect adressé à Allaah, ou une adresse implicite aux malāʾika chargés de cette reprise. L'étude dédiée <a href="/etudes/amwat-ahyaa-barzakh/">Amwāt, Aḥyāʾ, Barzakh</a> ne tranche pas davantage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kallā … innahā kalimatun huwa qāʾiluhā</span></dt>

@@ -319,7 +319,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.48:15"
    ar="سَيَقُولُ الْمُخَلَّفُونَ إِذَا انْطَلَقْتُمْ إِلَىٰ مَغَانِمَ لِتَأْخُذُوهَا ذَرُونَا نَتَّبِعْكُمْ ۖ يُرِيدُونَ أَنْ يُبَدِّلُوا كَلَامَ اللَّهِ ۚ قُلْ لَنْ تَتَّبِعُونَا كَذَٰلِكُمْ قَالَ اللَّهُ مِنْ قَبْلُ ۖ فَسَيَقُولُونَ بَلْ تَحْسُدُونَنَا ۚ بَلْ كَانُوا لَا يَفْقَهُونَ إِلَّا قَلِيلًا"
    trl="Sa-yaqūlu l-mukhallafūna idhā nṭalaqtum ilā maghānima li-taʾkhudhūhā dharūnā nattabiʿkum yurīdūna an yubaddilū kalāma llāhi qul lan tattabiʿūnā kadhālikum qāla llāhu min qablu fa-sa-yaqūlūna bal taḥsudūnanā bal kānū lā yafqahūna illā qalīlan."
-   trad="Les mukhallafūn diront, quand vous vous mettrez en route vers des butins (maghānim) pour les prendre : « Laissez-nous vous suivre. » Ils veulent changer la Parole d'Allaah (kalāma llāh). Dis : « Jamais vous ne nous suivrez — ainsi Allaah l'a dit auparavant. » Ils diront alors : « Vous nous enviez plutôt (taḥsudūnanā). » Ils ne comprenaient (yafqahūna) que peu."
+   trad="Les mukhallafūn diront, quand vous vous mettrez en route vers des butins (maghānim) pour les prendre : « Laissez-nous vous suivre. » Ils veulent changer la communication d'Allaah (kalāma llāh). Dis : « Jamais vous ne nous suivrez — ainsi Allaah l'a dit auparavant. » Ils diront alors : « Vous nous enviez plutôt (taḥsudūnanā). » Ils ne comprenaient (yafqahūna) que peu."
 %}
 
 <div class="notes-lexicales">

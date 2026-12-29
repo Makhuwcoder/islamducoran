@@ -47,7 +47,7 @@ Sourate mecquoise. Elle tire son nom de la lettre isolée *Nūn* et du serment i
 <div class="notes-lexicales"><span class="notes-lexicales__titre">Notes lexicales</span><dl class="lexique">
 <div class="lex-entree"><dt><span class="lex-trl">Nūn</span></dt><dd>lettre isolée (<em>ḥarf muqaṭṭaʿ</em>), de même nature que <em>Qāf</em> (S50:1) ou <em>Ṣād</em> (S38:1) : non-dit maintenu sur sa signification exacte, conformément à la méthode constante de ce corpus pour toutes les lettres isolées — aucune valeur numérique, symbolique ou mystique importée.</dd></div>
 <div class="lex-entree"><dt><span class="lex-trl">al-qalam</span></dt><dd>racine <em>q-l-m</em>, le calame/roseau taillé pour écrire — mot qui donne son nom à la sourate.</dd></div>
-<div class="lex-entree"><dt><span class="lex-trl">mā yasṭurūn</span></dt><dd>racine <em>s-ṭ-r</em>, tracer des lignes/écrire — non-dit sur l'identité de ceux qui tracent (anges scribes, hommes, ou portée générale de toute écriture) ; le serment porte sur l'instrument et l'acte d'écrire eux-mêmes, non sur un contenu précisé par ce seul verset.</dd></div>
+<div class="lex-entree"><dt><span class="lex-trl">mā yasṭurūn</span></dt><dd>racine <em>s-ṭ-r</em>, tracer des lignes/écrire — non-dit sur l'identité de ceux qui tracent (malāʾika scribes, hommes, ou portée générale de toute écriture) ; le serment porte sur l'instrument et l'acte d'écrire eux-mêmes, non sur un contenu précisé par ce seul verset.</dd></div>
 </dl></div>
 
 ---

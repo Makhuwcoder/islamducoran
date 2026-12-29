@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc II — le récit de Nūḥ.** Six ensembles. D'abord Nūḥ envoyé à son peuple, le rejet de l'assemblée (*al-malaʾ*) qui n'y voit qu'un homme ordinaire suivi seulement par les plus vils, et la défense de Nūḥ — ni salaire demandé, ni prétention aux trésors d'Allaah, au *ghayb* ou au rang d'ange (S11:25–31). Puis le défi lancé par le peuple, la réponse de Nūḥ, l'accusation de forgerie et son rejet, la révélation qu'aucun de plus ne croira (S11:32–36). Puis l'ordre de construire l'arche et la moquerie de ceux qui passent (S11:37–39). Puis le déluge : l'embarquement, le fils resté à l'écart, la noyade, l'accalmie et le repos de l'arche sur le Jūdī (S11:40–44). Puis l'intercession de Nūḥ pour son fils, le refus et la leçon reçue (S11:45–47). Enfin le débarquement béni et la clôture du récit sur le *ghayb* (S11:48–49).
+**Structure du Bloc II — le récit de Nūḥ.** Six ensembles. D'abord Nūḥ envoyé à son peuple, le rejet de l'assemblée (*al-malaʾ*) qui n'y voit qu'un homme ordinaire suivi seulement par les plus vils, et la défense de Nūḥ — ni salaire demandé, ni prétention aux trésors d'Allaah, au *ghayb* ou au rang de malak (S11:25–31). Puis le défi lancé par le peuple, la réponse de Nūḥ, l'accusation de forgerie et son rejet, la révélation qu'aucun de plus ne croira (S11:32–36). Puis l'ordre de construire l'arche et la moquerie de ceux qui passent (S11:37–39). Puis le déluge : l'embarquement, le fils resté à l'écart, la noyade, l'accalmie et le repos de l'arche sur le Jūdī (S11:40–44). Puis l'intercession de Nūḥ pour son fils, le refus et la leçon reçue (S11:45–47). Enfin le débarquement béni et la clôture du récit sur le *ghayb* (S11:48–49).
 
 {:.callout .callout--pivot}
 **Point de méthode — S11:37, *bi-aʿyuninā*.** L'ordre donné à Nūḥ de construire l'arche est accompagné de cette expression, appliquée à Allaah, dont la racine (*ʿ-y-n*, l'œil) désigne en premier lieu un organe physique. Même méthode que pour *Yad* (voir S5:64) : la construction *bi-aʿyuninā* est un idiome arabe attesté indépendamment de toute anatomie — l'arabe classique dit d'une chose ou d'une personne qu'elle est « *bi-ʿaynī fulān* » (« sous l'œil d'un tel ») pour signifier qu'elle se trouve sous sa protection attentive, non qu'un organe la fixe littéralement. Mais le mot français « œil »/« yeux », une fois posé sur Allaah, réintroduirait une image corporelle qu'aucune glose ne peut entièrement neutraliser. Le terme *aʿyun* est donc conservé en translittération dans le corps même de la traduction, plutôt que rendu par « yeux ».
@@ -28,7 +28,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.11:28 | La réponse de Nūḥ — la bayyina, la raḥma restée obscure |
 | S.11:29 | Nul salaire demandé — ceux qui ont cru vont à la rencontre de leur Rabb |
 | S.11:30 | « Qui me secourrait contre Allaah si je les repoussais ? » |
-| S.11:31 | Ni trésors, ni ghayb, ni rang d'ange — Allaah connaît les nafs |
+| S.11:31 | Ni trésors, ni ghayb, ni rang de malak — Allaah connaît les nafs |
 | S.11:32 | « Tu as multiplié la dispute — apporte ce que tu promets » |
 | S.11:33 | « C'est Allaah seul qui vous l'apportera, s'Il veut » |
 | S.11:34 | Le conseil sans utilité si Allaah veut égarer |
@@ -91,7 +91,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bashar</span></dt>
-<dd>racine *b-sh-r* : l'humain dans sa condition ordinaire, extérieure (par contraste avec *malak*, l'ange, ou *rasūl* en tant que fonction). Le terme est ici appliqué en reproche : les notables refusent à Nūḥ tout autre statut que celui d'un homme quelconque.</dd>
+<dd>racine *b-sh-r* : l'humain dans sa condition ordinaire, extérieure (par contraste avec *malak*, le malak, ou *rasūl* en tant que fonction). Le terme est ici appliqué en reproche : les notables refusent à Nūḥ tout autre statut que celui d'un homme quelconque.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">arādhilunā</span></dt>
@@ -103,7 +103,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">faḑl</span></dt>
-<dd>voir S3:73–74, S9:58, S9:74, S11:2 : le surcroît, ce qui dépasse la stricte égalité. <strong>Cohérence intra-sourate</strong> : ce reproche fait écho, en négatif, à la détresse signalée pour le *nabī* Muḥammad en S11:12 devant une exigence semblable (un trésor, un ange) — un même motif de rejet du messager humain ordinaire, appliqué ici à Nūḥ.</dd>
+<dd>voir S3:73–74, S9:58, S9:74, S11:2 : le surcroît, ce qui dépasse la stricte égalité. <strong>Cohérence intra-sourate</strong> : ce reproche fait écho, en négatif, à la détresse signalée pour le *nabī* Muḥammad en S11:12 devant une exigence semblable (un trésor, un malak) — un même motif de rejet du messager humain ordinaire, appliqué ici à Nūḥ.</dd>
 </div>
 </dl>
 </div>
@@ -197,13 +197,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.11:31 · Ni trésors, ni ghayb, ni rang d'ange — Allaah connaît les nafs
+### S.11:31 · Ni trésors, ni ghayb, ni rang de malak — Allaah connaît les nafs
 
 {% include verset.html
    ref="S.11:31"
    ar="وَلَا أَقُولُ لَكُمْ عِنْدِي خَزَائِنُ اللَّهِ وَلَا أَعْلَمُ الْغَيْبَ وَلَا أَقُولُ إِنِّي مَلَكٌ وَلَا أَقُولُ لِلَّذِينَ تَزْدَرِي أَعْيُنُكُمْ لَنْ يُؤْتِيَهُمُ اللَّهُ خَيْرًا ۖ اللَّهُ أَعْلَمُ بِمَا فِي أَنْفُسِهِمْ ۖ إِنِّي إِذًا لَمِنَ الظَّالِمِينَ"
    trl="Wa-lā aqūlu lakum ʿindī khazāʾinu llāhi wa-lā aʿlamu l-ghayba wa-lā aqūlu innī malakun wa-lā aqūlu li-lladhīna tazdarī aʿyunukum lan yuʾtiyahumu llāhu khayran allāhu aʿlamu bimā fī anfusihim innī idhan la-mina ẕ-ẕālimīn"
-   trad="« Et je ne vous dis pas que j'ai auprès de moi les trésors (khazāʾin) d'Allaah, ni ne dis connaître le ghayb, ni ne dis être un ange (malak) ; et je ne dis pas, au sujet de ceux que vos yeux tiennent pour vils (tazdarī aʿyunukum), qu'Allaah ne leur donnera aucun bien — Allaah connaît mieux ce qui est dans leurs propres nafs. Je serais sinon (idhan), moi, du nombre des ẕālimūn. »"
+   trad="« Et je ne vous dis pas que j'ai auprès de moi les trésors (khazāʾin) d'Allaah, ni ne dis connaître le ghayb, ni ne dis être un malak ; et je ne dis pas, au sujet de ceux que vos yeux tiennent pour vils (tazdarī aʿyunukum), qu'Allaah ne leur donnera aucun bien — Allaah connaît mieux ce qui est dans leurs propres nafs. Je serais sinon (idhan), moi, du nombre des ẕālimūn. »"
 %}
 
 <div class="notes-lexicales">

@@ -698,7 +698,7 @@ Le nabī est nommé Muḥammad en S3:144, S47:2, S33:40 et S48:29. Les versets s
    ref="Sourate 11:12"
    ar="فَلَعَلَّكَ تَارِكٌ بَعْضَ مَا يُوحَىٰ إِلَيْكَ وَضَائِقٌ بِهِ صَدْرُكَ أَنْ يَقُولُوا لَوْلَا أُنْزِلَ عَلَيْهِ كَنْزٌ أَوْ جَاءَ مَعَهُ مَلَكٌ ۚ إِنَّمَا أَنْتَ نَذِيرٌ ۚ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ وَكِيلٌ"
    trl="Fa-laʿallaka tārikun baʿḍa mā yūḥā ilayka wa-ḍāʾiqun bihi ṣadruka an yaqūlū lawlā unzila ʿalayhi kanzun aw jāʾa maʿahu malakun innamā anta nadhīrun wallāhu ʿalā kulli shayʾin wakīl"
-   trad="Se pourrait-il donc que tu délaisses une partie de ce qui t'est révélé, et que ta poitrine s'en resserre (ḍāʾiqun), parce qu'ils disent : « Que ne fait-on descendre sur lui un trésor (kanz), ou que ne vient-il avec lui un ange (malak) ! » ? Tu n'es, toi, qu'un nadhīr — et Allaah, sur toute chose, est wakīl."
+   trad="Se pourrait-il donc que tu délaisses une partie de ce qui t'est révélé, et que ta poitrine s'en resserre (ḍāʾiqun), parce qu'ils disent : « Que ne fait-on descendre sur lui un trésor (kanz), ou que ne vient-il avec lui un malak ! » ? Tu n'es, toi, qu'un nadhīr — et Allaah, sur toute chose, est wakīl."
 %}
 
 {% include verset.html

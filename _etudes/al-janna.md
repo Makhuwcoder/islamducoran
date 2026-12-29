@@ -196,7 +196,7 @@ Ce que le texte situe :
 - les muttaqīn sont **conduits en groupes successifs** (*zumaran*) vers le Jardin ; les portes **s'ouvrent** à leur arrivée ; « ses gardiens » leur disent : « Paix sur vous — vous avez été bons — entrez-y » (39:73) ;
 - **« entrez-y en paix, en sécurité »** (15:46) ; **« entrez au Jardin, vous et vos épouses »** (43:70) ;
 - les malāʾika **descendent** vers ceux qui se sont tenus droits et leur annoncent le Jardin (41:30–32 : « nous sommes vos *awliyāʾ* dans la vie d'ici-bas et dans l'Ultime ») ; ils les **accueillent** au Jour (21:103) et **entrent** par chaque porte (13:23–24) ;
-- **au moment de la mort**, ceux que les anges font mourir « purs » reçoivent : « Paix sur vous — entrez dans la Janna pour ce que vous faisiez » (16:32) ; un homme dit « Entre au Jardin ! » en 36:26.
+- **au moment de la mort**, ceux que les malāʾika font mourir « purs » reçoivent : « Paix sur vous — entrez dans la Janna pour ce que vous faisiez » (16:32) ; un homme dit « Entre au Jardin ! » en 36:26.
 
 {% include verset-ref.html ref="S.16:32" %}
 {% include verset-ref.html ref="S.36:26-27" %}

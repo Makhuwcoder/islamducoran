@@ -797,7 +797,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">al-mulk</span></dt>
-<dd>racine *m-l-k* : la royauté, la pleine possession et disposition. <strong>Note de linguistique pure</strong> : à distinguer explicitement de *malak* (l'ange, S6:8–9/50), dont l'étymologie relève d'une racine distincte, *l-ʾ-k* (voir S6:9) — deux mots dont les lettres se ressemblent en écriture non vocalisée, mais qui procèdent de racines et de sens entièrement séparés.</dd>
+<dd>racine *m-l-k* : la royauté, la pleine possession et disposition. <strong>Note de linguistique pure</strong> : à distinguer explicitement de *malak* (le malak, S6:8–9/50), dont l'étymologie relève d'une racine distincte, *l-ʾ-k* (voir S6:9) — deux mots dont les lettres se ressemblent en écriture non vocalisée, mais qui procèdent de racines et de sens entièrement séparés.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">fī ṣ-ṣūr</span></dt>

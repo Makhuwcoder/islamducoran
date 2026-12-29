@@ -320,7 +320,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.12:31"
    ar="فَلَمَّا سَمِعَتْ بِمَكْرِهِنَّ أَرْسَلَتْ إِلَيْهِنَّ وَأَعْتَدَتْ لَهُنَّ مُتَّكَأً وَآتَتْ كُلَّ وَاحِدَةٍ مِنْهُنَّ سِكِّينًا وَقَالَتِ اخْرُجْ عَلَيْهِنَّ ۖ فَلَمَّا رَأَيْنَهُ أَكْبَرْنَهُ وَقَطَّعْنَ أَيْدِيَهُنَّ وَقُلْنَ حَاشَ لِلَّهِ مَا هَٰذَا بَشَرًا إِنْ هَٰذَا إِلَّا مَلَكٌ كَرِيمٌ"
    trl="Fa-lammā samiʿat bi-makrihinna arsalat ilayhinna wa-aʿtadat lahunna muttakaʾan wa-ātat kulla wāḥidatin minhunna sikkīnan wa-qālati khruj ʿalayhinna fa-lammā raʾaynahu akbarnahu wa-qaṭṭaʿna aydiyahunna wa-qulna ḥāsha li-llāhi mā hādhā basharan in hādhā illā malakun karīm"
-   trad="Puis, quand elle entendit parler de leur manœuvre (*bi-makrihinna*), elle les invita, leur prépara un lieu où s'accouder (*muttakaʾan*) et donna à chacune d'elles un couteau (*sikkīnan*), et dit [à Yūsuf] : « Sors devant elles. » Puis, quand elles le virent, elles le trouvèrent si grand (*akbarnahu*) qu'elles se coupèrent les mains, et dirent : « Perfection à Allaah (*ḥāsha li-llāh*) ! Ce n'est pas là un être humain — ce n'est là qu'un ange noble (*malakun karīm*) ! »"
+   trad="Puis, quand elle entendit parler de leur manœuvre (*bi-makrihinna*), elle les invita, leur prépara un lieu où s'accouder (*muttakaʾan*) et donna à chacune d'elles un couteau (*sikkīnan*), et dit [à Yūsuf] : « Sors devant elles. » Puis, quand elles le virent, elles le trouvèrent si grand (*akbarnahu*) qu'elles se coupèrent les mains, et dirent : « Perfection à Allaah (*ḥāsha li-llāh*) ! Ce n'est pas là un être humain — ce n'est là qu'un malak noble (*malakun karīm*) ! »"
 %}
 
 <div class="notes-lexicales">
@@ -344,7 +344,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">malakun karīm</span></dt>
-<dd>*malak* (l'ange), même racine que *malāʾika* (S2:34 et *passim*) ; *karīm* (noble, généreux), racine *k-r-m* — même racine que *akrimī* (S12:21, ce Bloc). **Dit** : ce sont les femmes elles-mêmes, non le texte, qui formulent cette comparaison — une hyperbole d'admiration, non une affirmation ontologique sur la nature de Yūsuf.</dd>
+<dd>*malak*, même racine que *malāʾika* (S2:34 et *passim*) ; *karīm* (noble, généreux), racine *k-r-m* — même racine que *akrimī* (S12:21, ce Bloc). **Dit** : ce sont les femmes elles-mêmes, non le texte, qui formulent cette comparaison — une hyperbole d'admiration, non une affirmation ontologique sur la nature de Yūsuf.</dd>
 </div>
 </dl>
 </div>

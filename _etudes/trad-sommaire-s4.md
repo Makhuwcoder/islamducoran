@@ -287,7 +287,7 @@ Ce sommaire couvre la **Sourate 4 · An-Nisāʾ** dans son intégralité (176 ve
 |------|-----------------|
 | S.4:95–96 | L'exemption pour qui est empêché |
 
-### L'interrogation des anges — la capacité d'émigrer — S4:97–99
+### L'interrogation des malāʾika — la capacité d'émigrer — S4:97–99
 
 | Réf. | Titre thématique |
 |------|-----------------|
@@ -590,7 +590,7 @@ Ce sommaire couvre la **Sourate 4 · An-Nisāʾ** dans son intégralité (176 ve
 | S.4:163 | La révélation à Nūḥ et aux *nabiyyīn* après lui |
 | S.4:164–165 | *Rusul* nommés et non nommés — Allaah a parlé à Mūsā |
 
-### Le témoignage d'Allaah et des anges — S4:166
+### Le témoignage d'Allaah et des malāʾika — S4:166
 
 | Réf. | Titre thématique |
 |------|-----------------|
@@ -613,7 +613,7 @@ Ce sommaire couvre la **Sourate 4 · An-Nisāʾ** dans son intégralité (176 ve
 | Réf. | Titre thématique |
 |------|-----------------|
 | S.4:171 | Ne pas excéder dans le *dīn* |
-| S.4:172 | Ni le Messie ni les anges ne dédaignent d'être *ʿabd* |
+| S.4:172 | Ni le Messie ni les malāʾika ne dédaignent d'être *ʿabd* |
 
 ### La rétribution de ceux qui croient et de ceux qui se détournent avec orgueil — S4:173
 

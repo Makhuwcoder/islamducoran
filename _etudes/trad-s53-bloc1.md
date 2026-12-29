@@ -545,13 +545,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ## L'intercession des malāʾika, subordonnée à une permission · S53:26
 
-### S.53:26 · Que d'anges, dont l'intercession ne sert à rien sans permission
+### S.53:26 · Que de malāʾika, dont l'intercession ne sert à rien sans permission
 
 {% include verset.html
    ref="S.53:26"
    ar="۞ وَكَمْ مِنْ مَلَكٍ فِي السَّمَاوَاتِ لَا تُغْنِي شَفَاعَتُهُمْ شَيْئًا إِلَّا مِنْ بَعْدِ أَنْ يَأْذَنَ اللَّهُ لِمَنْ يَشَاءُ وَيَرْضَىٰ"
    trl="Wa-kam min malakin fi s-samāwāti lā tughnī shafāʿatuhum shayʾan illā min baʿdi an yaʾdhana llāhu li-man yashāʾu wa-yarḑā"
-   trad="Et que de malak (ange) dans les cieux, dont l'intercession (shafāʿa) ne sert à rien, sauf après qu'Allaah ait donné permission à qui Il veut et agrée (yarḑā)."
+   trad="Et que de malak dans les cieux, dont l'intercession (shafāʿa) ne sert à rien, sauf après qu'Allaah ait donné permission à qui Il veut et agrée (yarḑā)."
 %}
 
 <div class="notes-lexicales">

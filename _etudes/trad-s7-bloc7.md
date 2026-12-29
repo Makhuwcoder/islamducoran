@@ -593,7 +593,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿinda rabbika</span></dt>
-<dd>même racine et même lecture non-spatiale que S7:187 : relation de disposition et de proximité relationnelle envers Allaah, non une localisation physique. <strong>Non-dit</strong> : ce verset ne nomme pas explicitement *al-malāʾika* (les anges) comme sujet de cette phrase — l'identification à des êtres angéliques est une <strong>inférence</strong> de cohérence intra-coranique (une formule très proche est employée ailleurs dans le Coran à propos explicitement des anges), non une donnée que ce seul verset affirme en ces termes.</dd>
+<dd>même racine et même lecture non-spatiale que S7:187 : relation de disposition et de proximité relationnelle envers Allaah, non une localisation physique. <strong>Non-dit</strong> : ce verset ne nomme pas explicitement *al-malāʾika* comme sujet de cette phrase — l'identification à des êtres angéliques est une <strong>inférence</strong> de cohérence intra-coranique (une formule très proche est employée ailleurs dans le Coran à propos explicitement des malāʾika), non une donnée que ce seul verset affirme en ces termes.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yasjudūn ۩</span></dt>

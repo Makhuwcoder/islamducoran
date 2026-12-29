@@ -117,7 +117,7 @@ La suite immédiate (v.47–52 : dispute dans le Feu entre les faibles et les ar
 
 **Contradiction 2 — La non-perception temporelle contre l'expérience durable :** Le texte atteste de façon répétée que des siècles y sont vécus comme *yawman aw baʿḍa yawm*. La tradition de la vie de la tombe décrit un état où le mort perçoit le passage du temps et subit une punition s'étendant sur toute la période. Ces deux descriptions sont **mutuellement exclusives**.
 
-**Contradiction 3 — Le barzakh comme séparation irréversible :** S.23:100 pose le barzakh comme barrière empêchant tout retour. La demande *rjiʿūn* reçoit *kallā* — Non. La tradition décrit des interactions entre morts et anges — ce qui implique une ouverture là où le texte pose une fermeture irréversible.
+**Contradiction 3 — Le barzakh comme séparation irréversible :** S.23:100 pose le barzakh comme barrière empêchant tout retour. La demande *rjiʿūn* reçoit *kallā* — Non. La tradition décrit des interactions entre morts et malāʾika — ce qui implique une ouverture là où le texte pose une fermeture irréversible.
 
 **Contradiction 4 — L'exception des *aḥyāʾ* contre la généralisation :** Le texte fait de l'état de *ḥayāh* post-mortem une **exception explicite** pour une catégorie précise. La tradition généralise une expérience consciente à tous les morts — ce qui annule précisément le caractère exceptionnel que le texte pose avec insistance." %}
 
@@ -132,7 +132,7 @@ Le terme *nakīr* dans le Coran est un **nom verbal avec suffixe possessif d'All
 {% include callout.html type="contra" label="Le mécanisme de transformation en trois étapes" content="
 1. **Extraction hors contexte** : *munkar* (adjectif qualificatif) et *nakīr* (nom verbal suivi du suffixe possessif d'Allaah) sont extraits de leurs contextes.
 
-2. **Substantivation et personnification** : les deux termes sont traités comme des noms propres désignant des anges. Ce passage n'est attesté dans **aucun verset coranique**. Il n'existe aucune occurrence où *Munkar* et *Nakīr* désignent des entités personnelles.
+2. **Substantivation et personnification** : les deux termes sont traités comme des noms propres désignant des malāʾika. Ce passage n'est attesté dans **aucun verset coranique**. Il n'existe aucune occurrence où *Munkar* et *Nakīr* désignent des entités personnelles.
 
 3. **Insertion narrative** : ces entités fictives sont insérées dans le récit de l'interrogatoire dans la tombe — récit lui-même sans fondement coranique. Les deux manipulations se renforcent mutuellement.
 " %}
@@ -154,10 +154,10 @@ Le terme *nakīr* dans le Coran est un **nom verbal avec suffixe possessif d'All
 
 {% include callout.html type="nondit" label="Ce que le Coran ne dit pas" content="
 - Ce que les morts ordinaires vivent ou perçoivent à l'intérieur de l'état de mawt.
-- Tout interrogatoire, toute visite d'anges, tout éveil entre décès et résurrection pour les morts ordinaires.
+- Tout interrogatoire, toute visite de malāʾika, tout éveil entre décès et résurrection pour les morts ordinaires.
 - La nature précise de la *ḥayāh* des tués dans la voie d'Allaah, au-delà de l'affirmation de la *ḥayāh* et de la *rizq*.
 - La localisation de l'état intermédiaire — ni la tombe ni aucun espace spécifique ne sont désignés.
-- L'existence d'anges nommés Munkar et Nakīr.
+- L'existence de malāʾika nommés Munkar et Nakīr.
 " %}
 
 <div class="declaration">

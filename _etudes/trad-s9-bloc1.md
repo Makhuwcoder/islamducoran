@@ -207,7 +207,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.9:6"
    ar="وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَعْلَمُونَ"
    trl="Wa-in aḥadun mina l-mushrikīna staʾjāraka fa-ajirhu ḥattā yasmaʿa kalāma llāhi thumma abligh-hu maʾmanahu — dhālika bi-annahum qawmun lā yaʿlamūn"
-   trad="Et si l'un des mushrikūn te demande protection, accorde-lui protection jusqu'à ce qu'il entende la Parole (kalām) d'Allaah, puis fais-le parvenir à son lieu de sécurité. Cela, parce que ce sont des gens qui ne discernent pas."
+   trad="Et si l'un des mushrikūn te demande protection, accorde-lui protection jusqu'à ce qu'il entende la communication (kalām) d'Allaah, puis fais-le parvenir à son lieu de sécurité. Cela, parce que ce sont des gens qui ne discernent pas."
 %}
 
 {:.callout .callout--pivot}

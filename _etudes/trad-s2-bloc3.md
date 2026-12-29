@@ -26,7 +26,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:75"
    ar="أَفَتَطْمَعُونَ أَن يُؤْمِنُوا لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَامَ اللَّهِ ثُمَّ يُحَرِّفُونَهُ مِن بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ"
    trl="*A-fa-taṭmaʿūna an yuʾminū lakum wa-qad kāna farīqun minhum yasmaʿūna kalāma llāhi thumma yuḥarrifūnahu min baʿdi mā ʿaqalūhu wa-hum yaʿlamūn*"
-   trad="Espérez-vous qu'ils vous croient alors qu'un groupe d'entre eux entendait la parole d'Allaah puis la déformait après l'avoir pleinement intégré par leur raison, alors qu'ils savent ?"
+   trad="Espérez-vous qu'ils vous croient alors qu'un groupe d'entre eux entendait la communication d'Allaah puis la déformait après l'avoir pleinement intégré par leur raison, alors qu'ils savent ?"
 %}
 
 <div class="notes-lexicales">

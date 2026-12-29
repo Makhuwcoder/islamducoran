@@ -357,7 +357,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ashab-yamin-s56-90-91">
 <dt><span class="lex-trl">aṣḥābu l-yamīn ... fa-salāmun laka</span></dt>
-<dd>reprise exacte de la désignation déjà établie en S56:27 (Bloc II). **Non-dit** : ce seul verset ne précise pas si cette parole de paix est adressée par Allaah, par les anges, ou par les autres compagnons de la droite entre eux — ce Bloc ne tranche pas, le texte employant une simple formule d'adresse sans sujet explicitement nommé.</dd>
+<dd>reprise exacte de la désignation déjà établie en S56:27 (Bloc II). **Non-dit** : ce seul verset ne précise pas si cette parole de paix est adressée par Allaah, par les malāʾika, ou par les autres compagnons de la droite entre eux — ce Bloc ne tranche pas, le texte employant une simple formule d'adresse sans sujet explicitement nommé.</dd>
 </div>
 </dl>
 </div>

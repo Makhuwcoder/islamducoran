@@ -64,7 +64,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">rusulanā yaktubūna</span></dt>
-<dd>racine *r-s-l*, au sens générique de « ce qui est mandaté, chargé d’une tâche » — distinct de l’emploi le plus fréquent de *rusul* (les *nabī*/*rasūl* humains porteurs d’un message). **Dit** : le texte affirme que des *rusul* consignent par écrit (*yaktubūna*) ce que les hommes manœuvrent. **Non-dit** : ce seul verset ne nomme pas explicitement ces *rusul* comme des *malāʾika* (anges) chargés de la consignation des actes — cette identification, cohérente avec la fonction décrite (l’écriture, non la transmission d’un message), relève d’un rapprochement intra-coranique avec d’autres passages du muṣḥaf, et ce Bloc la signale comme une inférence raisonnable plutôt que comme une affirmation de ce seul verset.</dd>
+<dd>racine *r-s-l*, au sens générique de « ce qui est mandaté, chargé d’une tâche » — distinct de l’emploi le plus fréquent de *rusul* (les *nabī*/*rasūl* humains porteurs d’un message). **Dit** : le texte affirme que des *rusul* consignent par écrit (*yaktubūna*) ce que les hommes manœuvrent. **Non-dit** : ce seul verset ne nomme pas explicitement ces *rusul* comme des *malāʾika* chargés de la consignation des actes — cette identification, cohérente avec la fonction décrite (l’écriture, non la transmission d’un message), relève d’un rapprochement intra-coranique avec d’autres passages du muṣḥaf, et ce Bloc la signale comme une inférence raisonnable plutôt que comme une affirmation de ce seul verset.</dd>
 </div>
 </dl>
 </div>

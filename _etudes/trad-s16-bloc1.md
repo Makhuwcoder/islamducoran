@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc I, ouverture de la Sourate 16.** Quatre ensembles. D'abord l'exorde : l'amr d'Allaah qui vient, la descente des anges porteurs du rūḥ, l'affirmation de l'unicité, et la création des cieux, de la terre et de l'humain (S16:1–4). Puis une longue série de bienfaits terrestres présentés comme āyāt (signes) : les anʿām (troupeaux) et leurs utilités, le chemin dont la rectitude incombe à Allaah, l'eau, les cultures, les astres assujettis, la mer, les montagnes — close par la question rhétorique opposant ce qui crée à ce qui ne crée pas (S16:5–17). Puis le bienfait incalculable d'Allaah, Son savoir du caché et du manifeste, et la description des entités invoquées hors d'Allaah comme mortes et non créatrices, avant l'affirmation de l'ilāh unique et la description des cœurs qui nient l'Ākhira (S16:18–23). Enfin le rejet moqueur de la révélation qualifiée de « légendes des anciens », le rappel du sort des peuples antérieurs qui usèrent de manœuvre, et la scène du Jour de la Résurrection pour les dénégateurs et pour ceux qui meurent en s'étant fait tort à eux-mêmes (S16:24–29).
+**Structure du Bloc I, ouverture de la Sourate 16.** Quatre ensembles. D'abord l'exorde : l'amr d'Allaah qui vient, la descente des malāʾika porteurs du rūḥ, l'affirmation de l'unicité, et la création des cieux, de la terre et de l'humain (S16:1–4). Puis une longue série de bienfaits terrestres présentés comme āyāt (signes) : les anʿām (troupeaux) et leurs utilités, le chemin dont la rectitude incombe à Allaah, l'eau, les cultures, les astres assujettis, la mer, les montagnes — close par la question rhétorique opposant ce qui crée à ce qui ne crée pas (S16:5–17). Puis le bienfait incalculable d'Allaah, Son savoir du caché et du manifeste, et la description des entités invoquées hors d'Allaah comme mortes et non créatrices, avant l'affirmation de l'ilāh unique et la description des cœurs qui nient l'Ākhira (S16:18–23). Enfin le rejet moqueur de la révélation qualifiée de « légendes des anciens », le rappel du sort des peuples antérieurs qui usèrent de manœuvre, et la scène du Jour de la Résurrection pour les dénégateurs et pour ceux qui meurent en s'étant fait tort à eux-mêmes (S16:24–29).
 
 {:.callout .callout--pivot}
 **Note de méthode — renvois.** *Raʾūf* (S16:7) : voir S2:143 et S3:30 (translittération conservée, sans projection d'affect humain). *Musakhkhar*/*sakhkhara* (S16:12/14) : voir S2:164 (assujetti, mis au service, non agent autonome). *Tatawaffāhumu l-malāʾikatu ẓālimī anfusihim* (S16:28) : voir S4:97. *Asāṭīru l-awwalīn* (S16:24) : voir l'étude [Ummī — l'illettrisme du nabī](/etudes/ummi-illettre/), qui traite S25:5. *Shurakāʾ* (S16:27) : voir l'étude [Le Shirk](/etudes/shirk/). *Rabb* est conservé en translittération plutôt que traduit par « Seigneur » (voir S3:7, S3:26). *Wa-law shāʾa … la-hadākum ajmaʿīn* (S16:9) relève de la famille *mashīʾa*/*qadar*, laissée ouverte (voir S6, S8 à S11, S13 à S15).
@@ -24,7 +24,7 @@ methode: "Dit / Non-dit / Inférence"
 | Réf. | Titre thématique |
 |------|-----------------|
 | S.16:1 | L'amr d'Allaah vient — ne pas le hâter |
-| S.16:2 | La descente des anges avec le rūḥ — nul ilāh que Moi |
+| S.16:2 | La descente des malāʾika avec le rūḥ — nul ilāh que Moi |
 | S.16:3 | La création des cieux et de la terre par le ḥaqq |
 | S.16:4 | L'humain créé d'une nuṭfa, puis disputeur manifeste |
 | S.16:5 | Les anʿām créés : chaleur et utilités |
@@ -43,7 +43,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.16:22–23 | Votre ilāh est un ilāh unique — les cœurs qui nient — Allaah n'honore pas les orgueilleux |
 | S.16:24–25 | « Des légendes des anciens » — porter des fardeaux entiers, et une part de ceux qu'ils égarent |
 | S.16:26–27 | La manœuvre déjouée — l'ignominie au Jour de la Résurrection |
-| S.16:28 | Ceux que les anges font mourir, injustes envers eux-mêmes |
+| S.16:28 | Ceux que les malāʾika font mourir, injustes envers eux-mêmes |
 | S.16:29 | Entrez par les portes de Jahannam — quel mauvais séjour pour les orgueilleux |
 
 ---
@@ -79,13 +79,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:2 · La descente des anges avec le rūḥ — nul ilāh que Moi
+### S.16:2 · La descente des malāʾika avec le rūḥ — nul ilāh que Moi
 
 {% include verset.html
    ref="S.16:2"
    ar="يُنَزِّلُ الْمَلَائِكَةَ بِالرُّوحِ مِنْ أَمْرِهِ عَلَىٰ مَنْ يَشَاءُ مِنْ عِبَادِهِ أَنْ أَنْذِرُوا أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاتَّقُونِ"
    trl="Yunazzilu l-malāʾikata bi-r-rūḥi min amrihi ʿalā man yashāʾu min ʿibādihi an andhirū annahu lā ilāha illā anā fa-ttaqūni"
-   trad="Il fait descendre les anges (al-malāʾika), avec le rūḥ, par Son amr, sur qui Il veut parmi Ses ʿibād (Ses serviteurs) : « Avertissez qu'il n'y a nul ilāh sinon Moi — craignez-Moi donc (fa-ttaqūni). »"
+   trad="Il fait descendre les malāʾika, avec le rūḥ, par Son amr, sur qui Il veut parmi Ses ʿibād (Ses serviteurs) : « Avertissez qu'il n'y a nul ilāh sinon Moi — craignez-Moi donc (fa-ttaqūni). »"
 %}
 
 <div class="notes-lexicales">
@@ -93,7 +93,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-r-rūḥi</span></dt>
-<dd>racine *r-w-ḥ* : voir S2:87 (*rūḥ al-qudus*), S4:171 (*rūḥun minhu*), S15:29 (*rūḥī*) — chaque fois, le texte ne précise pas la nature de ce *rūḥ*, et toute identification à une entité particulière excède ce que le texte dit. **Non-dit** : ce verset ne nomme aucune entité précise portée par ce *rūḥ* — il relie seulement sa descente à la fonction d'avertissement (*indhār*) confiée à certains *ʿibād* d'Allaah. **Inférence, non affirmation de ce seul verset** : une partie de la tradition identifie ce *rūḥ* à la révélation elle-même ou à l'ange qui la porte ; ce Bloc rapporte ce que le texte affirme — une descente liée à l'*amr* d'Allaah, sur qui Il veut — sans trancher davantage.</dd>
+<dd>racine *r-w-ḥ* : voir S2:87 (*rūḥ al-qudus*), S4:171 (*rūḥun minhu*), S15:29 (*rūḥī*) — chaque fois, le texte ne précise pas la nature de ce *rūḥ*, et toute identification à une entité particulière excède ce que le texte dit. **Non-dit** : ce verset ne nomme aucune entité précise portée par ce *rūḥ* — il relie seulement sa descente à la fonction d'avertissement (*indhār*) confiée à certains *ʿibād* d'Allaah. **Inférence, non affirmation de ce seul verset** : une partie de la tradition identifie ce *rūḥ* à la révélation elle-même ou au malak qui la porte ; ce Bloc rapporte ce que le texte affirme — une descente liée à l'*amr* d'Allaah, sur qui Il veut — sans trancher davantage.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ʿibādihi</span></dt>
@@ -589,13 +589,13 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.16:28 · Ceux que les anges font mourir, injustes envers eux-mêmes
+### S.16:28 · Ceux que les malāʾika font mourir, injustes envers eux-mêmes
 
 {% include verset.html
    ref="S.16:28"
    ar="الَّذِينَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ ظَالِمِي أَنْفُسِهِمْ ۖ فَأَلْقَوُا السَّلَمَ مَا كُنَّا نَعْمَلُ مِنْ سُوءٍ ۚ بَلَىٰ إِنَّ اللَّهَ عَلِيمٌ بِمَا كُنْتُمْ تَعْمَلُونَ"
    trl="Alladhīna tatawaffāhumu l-malāʾikatu ẓālimī anfusihim — fa-alqawi s-salama mā kunnā naʿmalu min sūʾin — balā inna llāha ʿalīmun bimā kuntum taʿmalūn"
-   trad="Ceux que les anges font mourir (tatawaffāhumu) alors qu'ils se sont fait tort à eux-mêmes (ẓālimī anfusihim) — ils offrent alors leur soumission (fa-alqawi s-salam) : « Nous ne faisions aucun mal ! » — Que si ! (balā) Allaah est certes connaissant (ʿalīm) de ce que vous faisiez."
+   trad="Ceux que les malāʾika font mourir (tatawaffāhumu) alors qu'ils se sont fait tort à eux-mêmes (ẓālimī anfusihim) — ils offrent alors leur soumission (fa-alqawi s-salam) : « Nous ne faisions aucun mal ! » — Que si ! (balā) Allaah est certes connaissant (ʿalīm) de ce que vous faisiez."
 %}
 
 <div class="notes-lexicales">

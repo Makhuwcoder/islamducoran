@@ -1,7 +1,7 @@
 ---
 layout: etude
 title: "Sourate 97 · Al-Qadr · Bloc unique — S97:1–5"
-subtitle: "laylat al-qadr · mesure et valeur · descente des anges et d'ar-Rūḥ · paix jusqu'à l'aube"
+subtitle: "laylat al-qadr · mesure et valeur · descente des malāʾika et d'ar-Rūḥ · paix jusqu'à l'aube"
 categorie: "Traduction Linguistique"
 categorie_slug: "traduction"
 categorie_url: "/traduction/"
@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *laylat al-qadr*, suivie d'une question redoublée sur sa portée (*mā adrāka*) et de l'affirmation de sa valeur supérieure à mille mois (1–3) ; descente des anges et d'*ar-Rūḥ* en elle, par la permission de leur Rabb, pour/au sujet de toute affaire (4) ; clôture sur cette nuit elle-même qualifiée de *salām*, jusqu'au point de levée de l'aube (5). Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate ; le point de prudence lexicale central porte sur le double sens de la racine *q-d-r* elle-même (mesure/détermination, valeur/rang), rapporté sans trancher, et sur le non-dit maintenu quant à l'identité d'*ar-Rūḥ*.
+Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *laylat al-qadr*, suivie d'une question redoublée sur sa portée (*mā adrāka*) et de l'affirmation de sa valeur supérieure à mille mois (1–3) ; descente des malāʾika et d'*ar-Rūḥ* en elle, par la permission de leur Rabb, pour/au sujet de toute affaire (4) ; clôture sur cette nuit elle-même qualifiée de *salām*, jusqu'au point de levée de l'aube (5). Aucun crux théologique majeur portant sur une *ṣifa* d'Allaah dans cette sourate ; le point de prudence lexicale central porte sur le double sens de la racine *q-d-r* elle-même (mesure/détermination, valeur/rang), rapporté sans trancher, et sur le non-dit maintenu quant à l'identité d'*ar-Rūḥ*.
 
 ### Sommaire du bloc
 
@@ -23,7 +23,7 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 | 1 | Descente en *laylat al-qadr* |
 | 2 | « Qu'est-ce qui t'a fait savoir ce qu'est *laylat al-qadr* ? » |
 | 3 | *Laylat al-qadr*, meilleure/de plus grande valeur que mille mois |
-| 4 | Descente des anges et d'*ar-Rūḥ*, par la permission de leur Rabb, pour toute affaire |
+| 4 | Descente des malāʾika et d'*ar-Rūḥ*, par la permission de leur Rabb, pour toute affaire |
 | 5 | Elle est *salām*, jusqu'au point de levée de l'aube |
 
 ---
@@ -106,16 +106,16 @@ Sourate mecquoise. Trois mouvements resserrés : affirmation d'une descente en *
 
 ---
 
-### S.97:4 · Descente des anges et d'ar-Rūḥ, pour toute affaire
+### S.97:4 · Descente des malāʾika et d'ar-Rūḥ, pour toute affaire
 
 {:.callout .callout--pivot}
-**Point de méthode — *ar-Rūḥ*, non-dit maintenu sur son identité, conformément au principe déjà posé dans ce corpus.** Ce verset nomme « les anges et *ar-Rūḥ* » comme deux sujets conjoints (*wa-*, « et ») d'un même verbe de descente ; la nature et l'identité exacte d'*ar-Rūḥ*, distinct des anges dans la construction même du verset mais nommé à leurs côtés, ne sont précisées par ce seul mot — même polysémie déjà signalée ailleurs dans ce corpus (S16:2 ; S40:15, S70:4, S78:38) et distinguée, sans fusion, du *rūḥ* insufflé en Ādam. Ce Bloc n'importe aucune identification (Jibrīl ou autre entité nommée) au-delà de cette seule mention conjointe. **Cohérence intra-coranique signalée, non fusionnée** : la construction de ce verset est de même racine et de structure proche de celle de S16:2 (« *yunazzilu l-malāʾikata bi-r-rūḥi min amrihi ʿalā man yashāʾu min ʿibādihi* »), mais distincte dans son détail — S16:2 nomme les anges comme porteurs du *rūḥ* (construction instrumentale, *bi-r-rūḥ*), tandis que ce verset nomme « les anges et *ar-Rūḥ* » comme deux sujets grammaticaux conjoints de la même descente (*tanazzalu*). Ce Bloc relève cette parenté lexicale sans affirmer que les deux versets décrivent un mécanisme identique. **Point lexical — *tanazzalu*, forme V, distincte de *anzala* (v.1).** Même racine *n-z-l*, mais forme verbale différente : *tanazzalu* marque une descente graduelle, par étapes successives, à distinguer de la descente unique et accomplie exprimée par *anzala* au v.1 — vigilance signalée sans sur-interprétation de ce seul changement de forme. **Point lexical — *bi-idhni rabbihim*.** Racine *ʾ-dh-n* (*idhn*, la permission, l'autorisation) — distincte, bien que de même racine, de l'organe de l'ouïe (*al-udhun*) ; champ sémantique de l'autorisation qui s'accorde après écoute. Précédent établi extensivement dans ce corpus pour cette subordination de tout événement, y compris l'intercession des anges eux-mêmes, à la permission d'Allaah (S2:255, S20:109, S34:23, S40:78, S53:26, S64:11). **Point de grammaire — *min kulli amr*, deux lectures rapportées sans trancher.** (1) Lecture causale/thématique : « au sujet de toute affaire » — la descente est liée à la détermination de chaque décret cette nuit-là, cohérence intra-coranique forte avec S44:4 (« en elle, tout ordre plein de sagesse est distingué ») ; (2) lecture d'accompagnement : « avec chaque ordre/chaque affaire » — chaque ange, et *ar-Rūḥ*, descendant chargé d'un ordre précis à transmettre. Les deux lectures convergent en substance, sans que ce Bloc n'en retienne une seule.
+**Point de méthode — *ar-Rūḥ*, non-dit maintenu sur son identité, conformément au principe déjà posé dans ce corpus.** Ce verset nomme « les malāʾika et *ar-Rūḥ* » comme deux sujets conjoints (*wa-*, « et ») d'un même verbe de descente ; la nature et l'identité exacte d'*ar-Rūḥ*, distinct des malāʾika dans la construction même du verset mais nommé à leurs côtés, ne sont précisées par ce seul mot — même polysémie déjà signalée ailleurs dans ce corpus (S16:2 ; S40:15, S70:4, S78:38) et distinguée, sans fusion, du *rūḥ* insufflé en Ādam. Ce Bloc n'importe aucune identification (Jibrīl ou autre entité nommée) au-delà de cette seule mention conjointe. **Cohérence intra-coranique signalée, non fusionnée** : la construction de ce verset est de même racine et de structure proche de celle de S16:2 (« *yunazzilu l-malāʾikata bi-r-rūḥi min amrihi ʿalā man yashāʾu min ʿibādihi* »), mais distincte dans son détail — S16:2 nomme les malāʾika comme porteurs du *rūḥ* (construction instrumentale, *bi-r-rūḥ*), tandis que ce verset nomme « les malāʾika et *ar-Rūḥ* » comme deux sujets grammaticaux conjoints de la même descente (*tanazzalu*). Ce Bloc relève cette parenté lexicale sans affirmer que les deux versets décrivent un mécanisme identique. **Point lexical — *tanazzalu*, forme V, distincte de *anzala* (v.1).** Même racine *n-z-l*, mais forme verbale différente : *tanazzalu* marque une descente graduelle, par étapes successives, à distinguer de la descente unique et accomplie exprimée par *anzala* au v.1 — vigilance signalée sans sur-interprétation de ce seul changement de forme. **Point lexical — *bi-idhni rabbihim*.** Racine *ʾ-dh-n* (*idhn*, la permission, l'autorisation) — distincte, bien que de même racine, de l'organe de l'ouïe (*al-udhun*) ; champ sémantique de l'autorisation qui s'accorde après écoute. Précédent établi extensivement dans ce corpus pour cette subordination de tout événement, y compris l'intercession des malāʾika eux-mêmes, à la permission d'Allaah (S2:255, S20:109, S34:23, S40:78, S53:26, S64:11). **Point de grammaire — *min kulli amr*, deux lectures rapportées sans trancher.** (1) Lecture causale/thématique : « au sujet de toute affaire » — la descente est liée à la détermination de chaque décret cette nuit-là, cohérence intra-coranique forte avec S44:4 (« en elle, tout ordre plein de sagesse est distingué ») ; (2) lecture d'accompagnement : « avec chaque ordre/chaque affaire » — chaque malak, et *ar-Rūḥ*, descendant chargé d'un ordre précis à transmettre. Les deux lectures convergent en substance, sans que ce Bloc n'en retienne une seule.
 
 {% include verset.html
    ref="S.97:4"
    ar="تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِمْ مِنْ كُلِّ أَمْرٍ"
    trl="Tanazzalu l-malāʾikatu wa-r-rūḥu fīhā bi-idhni rabbihim min kulli amr."
-   trad="Les anges et ar-Rūḥ descendent en elle, par la permission (idhn) de leur Rabb, pour/au sujet de toute affaire (amr)."
+   trad="Les malāʾika et ar-Rūḥ descendent en elle, par la permission (idhn) de leur Rabb, pour/au sujet de toute affaire (amr)."
 %}
 
 <div class="notes-lexicales">

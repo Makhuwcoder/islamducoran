@@ -50,9 +50,9 @@ Cette double structure a une conséquence directe : le mot **muʾmin** ne recouv
 
 ### 4 · La foi sans discrimination entre les messagers : S.2:285
 
-{% include verset.html ref="Sourate Al-Ijāba · 2:285" ar="ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِۦ" trl="*Āmana r-rasūlu bimā unzila ilayhi min rabbihi wa-l-muʾminūn — kullun āmana billāhi wa-malāʾikatihi wa-kutubihi wa-rusulih — lā nufarriqu bayna aḥadin min rusulih*" trad="Le messager a cru en ce qui lui a été révélé de la part de son Seigneur, ainsi que les muʾminūn : tous ont cru en Allaah, en Ses anges, en Ses écrits et en Ses messagers — nous ne faisons de différence entre aucun de Ses messagers." %}
+{% include verset.html ref="Sourate Al-Ijāba · 2:285" ar="ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِۦ" trl="*Āmana r-rasūlu bimā unzila ilayhi min rabbihi wa-l-muʾminūn — kullun āmana billāhi wa-malāʾikatihi wa-kutubihi wa-rusulih — lā nufarriqu bayna aḥadin min rusulih*" trad="Le messager a cru en ce qui lui a été révélé de la part de son Seigneur, ainsi que les muʾminūn : tous ont cru en Allaah, en Ses malāʾika, en Ses écrits et en Ses messagers — nous ne faisons de différence entre aucun de Ses messagers." %}
 
-La foi ici porte sur quatre objets nommés : Allaah, les anges, les écrits, les messagers — avec un refus explicite de hiérarchiser les messagers entre eux.
+La foi ici porte sur quatre objets nommés : Allaah, les malāʾika, les écrits, les messagers — avec un refus explicite de hiérarchiser les messagers entre eux.
 
 ### 5 · Le portrait étendu : S.23:1–11 et S.9:71
 

@@ -151,7 +151,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">ad-dāʿī</span></dt>
-<dd>participe actif de la racine <em>d-ʿ-w</em>, « appeler » : « l'Appelant ». <strong>Non-dit</strong> : ce seul verset, repris identiquement au v.8, ne précise aucune identité pour cette figure — ce Bloc n'y importe aucune identification (ange du Ṣūr ou autre) au-delà de ce que le texte nomme lui-même, un simple participe substantivé.</dd>
+<dd>participe actif de la racine <em>d-ʿ-w</em>, « appeler » : « l'Appelant ». <strong>Non-dit</strong> : ce seul verset, repris identiquement au v.8, ne précise aucune identité pour cette figure — ce Bloc n'y importe aucune identification (malak du Ṣūr ou autre) au-delà de ce que le texte nomme lui-même, un simple participe substantivé.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">khushshaʿan abṣāruhum</span></dt>

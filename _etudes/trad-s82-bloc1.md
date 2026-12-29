@@ -138,7 +138,7 @@ methode: "Dit / Non-dit / Inférence"
 ## Des gardiens sur vous — nobles, consignateurs, sachant ce que vous faites · S82:10–12
 
 {:.callout .callout--pivot}
-**Point de méthode — identité des *ḥāfiẕīn*/*kātibīn*, non-dit maintenu dans ce passage précis.** **Dit** : le texte affirme l'existence de gardiens (*ḥāfiẕīn*), nobles (*kirāman*), consignateurs (*kātibīn*), qui savent ce que fait chacun — sans employer ici le mot *malāʾika* (anges). **Inférence, non affirmation de ce seul passage** : la cohérence intra-coranique avec S50:17–18 (les deux « récepteurs », *raqīb*/*ʿatīd*, qui consignent toute parole) rend plausible qu'il s'agisse des mêmes entités que celles désignées ailleurs comme anges-scribes ; ce Bloc rapporte cette mise en relation sans l'imposer comme ce que ce seul verset affirmerait de lui-même.
+**Point de méthode — identité des *ḥāfiẕīn*/*kātibīn*, non-dit maintenu dans ce passage précis.** **Dit** : le texte affirme l'existence de gardiens (*ḥāfiẕīn*), nobles (*kirāman*), consignateurs (*kātibīn*), qui savent ce que fait chacun — sans employer ici le mot *malāʾika*. **Inférence, non affirmation de ce seul passage** : la cohérence intra-coranique avec S50:17–18 (les deux « récepteurs », *raqīb*/*ʿatīd*, qui consignent toute parole) rend plausible qu'il s'agisse des mêmes entités que celles désignées ailleurs comme malāʾika-scribes ; ce Bloc rapporte cette mise en relation sans l'imposer comme ce que ce seul verset affirmerait de lui-même.
 
 {% include verset.html
    ref="S.82:10-12"

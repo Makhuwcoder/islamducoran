@@ -284,7 +284,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree" id="ashhad-s40-51">
 <dt><span class="lex-trl">yawma yaqūmu l-ashhād</span></dt>
-<dd>pluriel de *shāhid* — précédent exact (S11:18 : *wa-yaqūlu l-ashhād*). **Non-dit** : l'identité de ces témoins (anges, rusul, ou catégorie plus large) n'est précisée par aucun des deux versets.</dd>
+<dd>pluriel de *shāhid* — précédent exact (S11:18 : *wa-yaqūlu l-ashhād*). **Non-dit** : l'identité de ces témoins (malāʾika, rusul, ou catégorie plus large) n'est précisée par aucun des deux versets.</dd>
 </div>
 <div class="lex-entree" id="lana-sudar-s40-52">
 <dt><span class="lex-trl">lahumu l-laʿnatu wa-lahum sūʾu d-dār</span></dt>
