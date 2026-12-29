@@ -489,7 +489,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.42:51"
    ar="۞ وَمَا كَانَ لِبَشَرٍ أَنْ يُكَلِّمَهُ اللَّهُ إِلَّا وَحْيًا أَوْ مِنْ وَرَاءِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا فَيُوحِيَ بِإِذْنِهِ مَا يَشَاءُ ۚ إِنَّهُ عَلِيٌّ حَكِيمٌ"
    trl="Wa mā kāna li-basharin an yukallimahu llāhu illā waḥyan aw min warāʾi ḥijābin aw yursila rasūlan fa-yūḥiya bi-idhnihi mā yashāʾ. Innahu ʿaliyyun ḥakīm."
-   trad="Et il n'a jamais été donné à un humain (bashar) qu'Allaah lui parle (yukallimahu), si ce n'est par waḥy, ou de derrière un ḥijāb, ou en envoyant un rasūl qui révèle alors, avec Sa permission (bi-idhnihi), ce qu'Il veut. Il est al-ʿAliyy, Ce qui est empreint de pleine sagesse (al-Ḥakīm)."
+   trad="Et il n'a jamais été donné à un humain (bashar) qu'Allaah communique avec lui (yukallimahu), si ce n'est par waḥy, ou de derrière un ḥijāb, ou en envoyant un rasūl qui révèle alors, avec Sa permission (bi-idhnihi), ce qu'Il veut. Il est al-ʿAliyy, Ce qui est empreint de pleine sagesse (al-Ḥakīm)."
 %}
 
 <div class="notes-lexicales">

@@ -279,7 +279,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:253"
    ar="تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَىٰ بَعْضٍ ۘ مِّنْهُم مَّن كَلَّمَ اللَّهُ ۖ وَرَفَعَ بَعْضَهُمْ دَرَجَاتٍ ۚ وَآتَيْنَا عِيسَى ابْنَ مَرْيَمَ الْبَيِّنَاتِ وَأَيَّدْنَاهُ بِرُوحِ الْقُدُسِ ۗ وَلَوْ شَاءَ اللَّهُ مَا اقْتَتَلَ الَّذِينَ مِن بَعْدِهِم مِّن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَاتُ وَلَٰكِنِ اخْتَلَفُوا فَمِنْهُم مَّنْ آمَنَ وَمِنْهُم مَّن كَفَرَ ۚ وَلَوْ شَاءَ اللَّهُ مَا اقْتَتَلُوا وَلَٰكِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ"
    trl="Tilka l-rusulu faḍḍalnā baʿḍahum ʿalā baʿḍ — minhum man kallama llāh — wa-rafaʿa baʿḍahum darajāt — wa-ātaynā ʿīsā bna maryama l-bayyināti wa-ayyadnāhu bi-rūḥi l-qudus — wa-law shāʾa llāhu mā qtatala lladhīna min baʿdihim min baʿdi mā jāʾathumu l-bayyinātu wa-lākini khtalafū fa-minhum man āmana wa-minhum man kafar — wa-law shāʾa llāhu mā qtatalū wa-lākinna llāha yafʿalu mā yurīd"
-   trad="Ces rusul, Nous en avons favorisé certains sur d'autres. Parmi eux, il en est à qui Allaah a adressé la parole ; et Il en a élevé d'autres en degrés. Nous avons donné à ʿĪsā fils de Maryam les bayyināt, et Nous l'avons appuyé par rūḥ al-qudus. Et si Allaah avait voulu, ceux venus après eux ne se seraient pas combattus entre eux après que les bayyināt leur furent venues — mais ils divergèrent : parmi eux, il en est qui crurent, et parmi eux, il en est qui furent kāfirūn. Et si Allaah avait voulu, ils ne se seraient pas combattus — mais Allaah fait ce qu'Il veut."
+   trad="Ces rusul, Nous en avons favorisé certains sur d'autres. Parmi eux, il en est avec qui Allaah a communiqué ; et Il en a élevé d'autres en degrés. Nous avons donné à ʿĪsā fils de Maryam les bayyināt, et Nous l'avons appuyé par rūḥ al-qudus. Et si Allaah avait voulu, ceux venus après eux ne se seraient pas combattus entre eux après que les bayyināt leur furent venues — mais ils divergèrent : parmi eux, il en est qui crurent, et parmi eux, il en est qui furent kāfirūn. Et si Allaah avait voulu, ils ne se seraient pas combattus — mais Allaah fait ce qu'Il veut."
 %}
 
 <div class="notes-lexicales">
@@ -324,7 +324,7 @@ methode: "Dit / Non-dit / Inférence"
 </dl>
 <div class="notes-lexicales__synthese">
 <p><strong>Ce que le texte dit :</strong> une hiérarchie de faḍl entre les rusul est explicitement posée par le texte lui-même, et la divergence entre les gens après les bayyināt est rattachée à la volonté d'Allaah, sans que cela annule la responsabilité de la divergence elle-même (« mais ils divergèrent »).</p>
-<p><strong>Ce que le texte ne dit pas :</strong> il ne nomme pas ici celui « à qui Allaah a adressé la parole » — l'identification à Mūsā, si elle est bien établie ailleurs dans le corpus, n'est pas le contenu de ce verset précis.</p>
+<p><strong>Ce que le texte ne dit pas :</strong> il ne nomme pas ici celui « avec qui Allaah a communiqué » — l'identification à Mūsā, si elle est bien établie ailleurs dans le corpus, n'est pas le contenu de ce verset précis.</p>
 </div>
 </div>
 

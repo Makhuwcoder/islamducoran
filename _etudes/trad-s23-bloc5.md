@@ -14,7 +14,7 @@ methode: "Dit / Non-dit / Inférence"
 <div id="top-fiche"></div>
 
 {:.callout .callout--pivot}
-**Structure du Bloc V, dernier Bloc de la Sourate 23.** Cinq ensembles. D'abord la scène qui s'ouvre sur le soufflement dans le *Ṣūr* : plus aucun lien de parenté (*ansāb*) entre les gens ce jour-là, et nulle question posée d'un groupe à l'autre — puis la pesée elle-même, aux balances lourdes ou légères, qui décide du *falāḥ* ou de la perte (S23:101–103). Puis la scène du Feu : les visages qu'il scorche, le reproche adressé à ceux qui traitaient les *āyāt* de mensonge, leur aveu — « notre *shiqwa* nous a dominés » —, leur demande de sortir, et la réponse qui la clôt : « demeurez-y, abaissés, et ne Me parlez plus » (S23:104–108). Puis le rappel d'un groupe des *ʿibād* d'Allaah, moqué par ceux-là mêmes jusqu'à leur faire oublier le *dhikr* — et la récompense donnée aujourd'hui pour leur patience (S23:109–111). Puis l'interrogation sur la durée du séjour terrestre, la réponse dérisoire qui s'ensuit, et la question retournée sur le sens même de la création — a-t-elle été faite en pure futilité (*ʿabathan*) ? (S23:112–115). Enfin la formule de clôture de toute la sourate : *taʿālā* Allaah, *al-Malik*, *al-Ḥaqq*, Rabb de l'*ʿArsh*, *al-Karīm* — le rejet de toute invocation d'un autre *ilāh* sans *burhān* — et l'invocation finale, reprise presque à l'identique de celle du groupe moqué (S23:116–118).
+**Structure du Bloc V, dernier Bloc de la Sourate 23.** Cinq ensembles. D'abord la scène qui s'ouvre sur le soufflement dans le *Ṣūr* : plus aucun lien de parenté (*ansāb*) entre les gens ce jour-là, et nulle question posée d'un groupe à l'autre — puis la pesée elle-même, aux balances lourdes ou légères, qui décide du *falāḥ* ou de la perte (S23:101–103). Puis la scène du Feu : les visages qu'il scorche, le reproche adressé à ceux qui traitaient les *āyāt* de mensonge, leur aveu — « notre *shiqwa* nous a dominés » —, leur demande de sortir, et la réponse qui la clôt : « demeurez-y, abaissés, et ne communiquez plus avec Moi » (S23:104–108). Puis le rappel d'un groupe des *ʿibād* d'Allaah, moqué par ceux-là mêmes jusqu'à leur faire oublier le *dhikr* — et la récompense donnée aujourd'hui pour leur patience (S23:109–111). Puis l'interrogation sur la durée du séjour terrestre, la réponse dérisoire qui s'ensuit, et la question retournée sur le sens même de la création — a-t-elle été faite en pure futilité (*ʿabathan*) ? (S23:112–115). Enfin la formule de clôture de toute la sourate : *taʿālā* Allaah, *al-Malik*, *al-Ḥaqq*, Rabb de l'*ʿArsh*, *al-Karīm* — le rejet de toute invocation d'un autre *ilāh* sans *burhān* — et l'invocation finale, reprise presque à l'identique de celle du groupe moqué (S23:116–118).
 
 ### Sommaire du bloc
 
@@ -24,7 +24,7 @@ methode: "Dit / Non-dit / Inférence"
 | S.23:102–103 | Les balances lourdes, le *falāḥ* — les balances légères, la perte, *khālidūn* dans Jahannam |
 | S.23:104–105 | Le Feu qui scorche les visages — le reproche : « Mes *āyāt* ne vous étaient-elles pas récitées ? » |
 | S.23:106–107 | L'aveu — « notre *shiqwa* nous a dominés » — la demande de sortir |
-| S.23:108 | La réponse qui clôt — « demeurez-y, abaissés, et ne Me parlez plus » |
+| S.23:108 | La réponse qui clôt — « demeurez-y, abaissés, et ne communiquez plus avec Moi » |
 | S.23:109–111 | Le groupe de Mes *ʿibād*, moqué jusqu'à l'oubli de Mon *dhikr* — la récompense de leur patience |
 | S.23:112–114 | « Combien de temps avez-vous demeuré ? » — « Un jour, ou une partie d'un jour » — « Bien peu » |
 | S.23:115 | Avez-vous pensé que Nous vous avions créés en pure futilité ? |
@@ -154,7 +154,7 @@ methode: "Dit / Non-dit / Inférence"
 
 ---
 
-### S.23:108 · La réponse qui clôt — « demeurez-y, abaissés, et ne Me parlez plus »
+### S.23:108 · La réponse qui clôt — « demeurez-y, abaissés, et ne communiquez plus avec Moi »
 
 {:.callout .callout--pivot}
 **Point de méthode — le locuteur non nommé de S23:108.** Comme en S23:40 (Bloc II, même sourate), le verbe *qāla* qui ouvre ce verset n'est précédé d'aucun sujet grammatical explicite. La lecture de cohérence contextuelle — non ce que ce seul verset affirme nommément — rattache cette parole à Allaah Lui-même : elle répond directement à la demande qui vient d'être formulée (S23:107, ce Bloc, « notre Rabb, fais-nous sortir »), et le verset suivant (S23:109, ce Bloc) poursuit sans rupture à la première personne (« parmi *Mes* ʿibād… Mon *dhikr* »). Cette lecture est retenue par cohérence immédiate du passage, sans qu'aucune règle absolue ne soit en jeu : l'impératif *ikhsaʾū* et l'interdiction de parole qui suit sont des actes de langage, non une description d'Allaah Lui-même.
@@ -163,7 +163,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.23:108"
    ar="قَالَ اخْسَئُوا فِيهَا وَلَا تُكَلِّمُونِ"
    trl="Qāla khsaʾū fīhā wa-lā tukallimūn"
-   trad="Il fut répondu : « Demeurez-y, abaissés (ikhsaʾū), et ne Me parlez plus (lā tukallimūni). »"
+   trad="Il fut répondu : « Demeurez-y, abaissés (ikhsaʾū), et ne communiquez plus avec Moi (lā tukallimūni). »"
 %}
 
 <div class="notes-lexicales">

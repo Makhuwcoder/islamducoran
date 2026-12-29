@@ -465,7 +465,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.20:94"
    ar="قَالَ يَا ابْنَ أُمَّ لَا تَأْخُذْ بِلِحْيَتِي وَلَا بِرَأْسِي ۖ إِنِّي خَشِيتُ أَنْ تَقُولَ فَرَّقْتَ بَيْنَ بَنِي إِسْرَائِيلَ وَلَمْ تَرْقُبْ قَوْلِي"
    trl="Qāla yā-bna umma lā taʾkhudh bi-liḥyatī wa-lā bi-raʾsī innī khashītu an taqūla farraqta bayna banī isrāʾīla wa-lam tarqub qawlī"
-   trad="Il dit : « Ô fils de ma mère (*yā-bna umma*), ne me saisis ni par ma barbe (*liḥyatī*) ni par ma tête — j'ai craint (*khashītu*) que tu ne dises : \"Tu as divisé (*farraqta*) les Banū Isrāʾīl\", et que tu n'aies pas surveillé ma parole (*wa-lam tarqub qawlī*). »"
+   trad="Il dit : « Ô fils de ma mère (*yā-bna umma*), ne me saisis ni par ma barbe (*liḥyatī*) ni par ma tête — j'ai craint (*khashītu*) que tu ne dises : “Tu as divisé (*farraqta*) les Banū Isrāʾīl”, et que tu n'aies pas surveillé ma parole (*wa-lam tarqub qawlī*). »"
 %}
 
 <div class="notes-lexicales">
@@ -561,7 +561,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.20:97"
    ar="قَالَ فَاذْهَبْ فَإِنَّ لَكَ فِي الْحَيَاةِ أَنْ تَقُولَ لَا مِسَاسَ ۖ وَإِنَّ لَكَ مَوْعِدًا لَنْ تُخْلَفَهُ ۖ وَانْظُرْ إِلَىٰ إِلَٰهِكَ الَّذِي ظَلْتَ عَلَيْهِ عَاكِفًا ۖ لَنُحَرِّقَنَّهُ ثُمَّ لَنَنْسِفَنَّهُ فِي الْيَمِّ نَسْفًا"
    trl="Qāla fa-dhhab fa-inna laka fi l-ḥayāti an taqūla lā misāsa wa-inna laka mawʿidan lan tukhlafahu wa-nẓur ilā ilāhika lladhī ẓalta ʿalayhi ʿākifan la-nuḥarriqannahu thumma la-nansifannahu fi l-yammi nasfā"
-   trad="Il dit : « Va-t'en donc ! Il t'appartient, dans la vie, de dire \"Nul contact\" (*lā misāsa*) — et il est pour toi un rendez-vous (*mawʿidan*) auquel il ne sera pas manqué — et regarde ton *ilāh* auquel tu es demeuré attaché (*ẓalta ʿalayhi ʿākifan*) : nous le brûlerons assurément (*la-nuḥarriqannahu*), puis nous le disperserons assurément dans la mer (*al-yamm*), d'une dispersion totale (*nasfan*). »"
+   trad="Il dit : « Va-t'en donc ! Il t'appartient, dans la vie, de dire “Nul contact” ([*lā misāsa*](/etudes/trad-s20-bloc4/#s2097--la-sentence-contre-as-sāmirī-et-la-destruction-du-veau)) — et il est pour toi un rendez-vous (*mawʿidan*) auquel il ne sera pas manqué — et regarde ton *ilāh* auquel tu es demeuré attaché (*ẓalta ʿalayhi ʿākifan*) : nous le brûlerons assurément (*la-nuḥarriqannahu*), puis nous le disperserons assurément dans la mer (*al-yamm*), d'une dispersion totale (*nasfan*). »"
 %}
 
 <div class="notes-lexicales">

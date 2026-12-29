@@ -349,7 +349,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.49:14"
    ar="۞ قَالَتِ الْأَعْرَابُ آمَنَّا ۖ قُلْ لَمْ تُؤْمِنُوا وَلَٰكِنْ قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ ۖ وَإِنْ تُطِيعُوا اللَّهَ وَرَسُولَهُ لَا يَلِتْكُمْ مِنْ أَعْمَالِكُمْ شَيْئًا ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"
    trl="Qālati l-aʿrābu āmannā qul lam tuʾminū wa-lākin qūlū aslamnā wa-lammā yadkhuli l-īmānu fī qulūbikum wa-in tuṭīʿū llāha wa-rasūlahu lā yalitkum min aʿmālikum shayʾan inna llāha ghafūrun raḥīm."
-   trad="Les [groupes arabes](/etudes/clarification-aarab/) ont dit : « Nous avons cru (āmannā). » Dis : « Vous n'avez pas cru — mais dites plutôt : \"Nous nous sommes soumis (aslamnā)\" — car l'īmān n'est pas encore entré (wa-lammā yadkhul) dans vos cœurs. » Et si vous obéissez à Allaah et à Son rasūl, Il ne retranchera (lā yalitkum) rien de vos œuvres. Allaah est, assurément, Ghafūr, Raḥīm."
+   trad="Les [groupes arabes](/etudes/clarification-aarab/) ont dit : « Nous avons cru (āmannā). » Dis : « Vous n'avez pas cru — mais dites plutôt : “Nous nous sommes soumis (aslamnā)” — car l'īmān n'est pas encore entré (wa-lammā yadkhul) dans vos cœurs. » Et si vous obéissez à Allaah et à Son rasūl, Il ne retranchera (lā yalitkum) rien de vos œuvres. Allaah est, assurément, Ghafūr, Raḥīm."
 %}
 
 <div class="notes-lexicales">

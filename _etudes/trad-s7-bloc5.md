@@ -250,7 +250,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">kalimatu rabbika l-ḥusnā</span></dt>
-<dd>racine *k-l-m* — ici au sens de « parole/décret » (un engagement tenu), à distinguer du verbe *kallama* (« adresser la parole directement », S7:143, ce Bloc) que ce même Bloc rencontre plus loin : deux emplois distincts d'une même racine, l'un désignant une promesse accomplie dans l'histoire, l'autre un acte de parole adressée en personne.</dd>
+<dd>racine *k-l-m* — ici au sens de « parole/décret » (un engagement tenu), à distinguer du verbe *kallama* (« communiquer directement », S7:143, ce Bloc) que ce même Bloc rencontre plus loin : deux emplois distincts d'une même racine, l'un désignant une promesse accomplie dans l'histoire, l'autre un acte de parole adressée en personne.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">yaʿrishūn</span></dt>
@@ -398,7 +398,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:143"
    ar="وَلَمَّا جَاءَ مُوسَىٰ لِمِيقَاتِنَا وَكَلَّمَهُ رَبُّهُ قَالَ رَبِّ أَرِنِي أَنْظُرْ إِلَيْكَ ۚ قَالَ لَنْ تَرَانِي وَلَٰكِنِ انْظُرْ إِلَى الْجَبَلِ فَإِنِ اسْتَقَرَّ مَكَانَهُ فَسَوْفَ تَرَانِي ۚ فَلَمَّا تَجَلَّىٰ رَبُّهُ لِلْجَبَلِ جَعَلَهُ دَكًّا وَخَرَّ مُوسَىٰ صَعِقًا ۚ فَلَمَّا أَفَاقَ قَالَ سُبْحَانَكَ تُبْتُ إِلَيْكَ وَأَنَا أَوَّلُ الْمُؤْمِنِينَ"
    trl="Wa-lammā jāʾa mūsā li-mīqātinā wa-kallamahu rabbuhu qāla rabbi arinī anẓur ilayka qāla lan tarānī wa-lākini nẓur ila l-jabali fa-ini staqarra makānahu fa-sawfa tarānī fa-lammā tajallā rabbuhu li-l-jabali jaʿalahu dakkan wa-kharra mūsā ṣaʿiqan fa-lammā afāqa qāla subḥānaka tubtu ilayka wa-anā awwalu l-muʾminīn"
-   trad="Et lorsque Mūsā vint à Notre rendez-vous, et que son Rabb lui adressa la parole (*kallamahu*), il dit : « Mon Rabb, montre-Toi à moi (*arinī*), que je Te contemple (*anẓur ilayka*). » Il dit : « Tu ne Me verras jamais (*lan tarānī*) — mais regarde vers la montagne : si elle demeure en sa place, alors tu Me verras. » Et quand son Rabb Se manifesta (*tajallā*) à la montagne, Il la rendit nivelée (*dakkan*), et Mūsā tomba foudroyé (*ṣaʿiqan*). Puis, lorsqu'il reprit connaissance (*afāqa*), il dit : « Gloire à Toi (*subḥānaka*) — je me repens vers Toi (*tubtu ilayka*), et je suis le premier des croyants. »"
+   trad="Et lorsque Mūsā vint à Notre rendez-vous, et que son Rabb communiqua avec lui (*kallamahu*), il dit : « Mon Rabb, montre-Toi à moi (*arinī*), que je Te contemple (*anẓur ilayka*). » Il dit : « Tu ne Me verras jamais (*lan tarānī*) — mais regarde vers la montagne : si elle demeure en sa place, alors tu Me verras. » Et quand son Rabb Se manifesta (*tajallā*) à la montagne, Il la rendit nivelée (*dakkan*), et Mūsā tomba foudroyé (*ṣaʿiqan*). Puis, lorsqu'il reprit connaissance (*afāqa*), il dit : « Gloire à Toi (*subḥānaka*) — je me repens vers Toi (*tubtu ilayka*), et je suis le premier des croyants. »"
 %}
 
 {:.callout .callout--pivot}
@@ -409,7 +409,7 @@ methode: "Dit / Non-dit / Inférence"
 <dl class="lexique">
 <div class="lex-entree">
 <dt><span class="lex-trl">wa-kallamahu rabbuhu</span></dt>
-<dd>même racine *k-l-m* qu'en S4:164 (Bloc X de la Sourate 4 : « *wa-kallama llāhu mūsā taklīmā* », « Allaah a parlé à Mūsā d'une parole directe ») et en S2:253 (Bloc X de la Sourate 2 : « *minhum man kallama llāh* »). Ce Bloc reprend le même traitement : le texte affirme la réalité de cette parole directe, sans en préciser ici la modalité.</dd>
+<dd>même racine *k-l-m* qu'en S4:164 (Bloc X de la Sourate 4 : « *wa-kallama llāhu mūsā taklīmā* », « Allaah a communiqué à Mūsā d'une communication directe ») et en S2:253 (Bloc X de la Sourate 2 : « *minhum man kallama llāh* »). Ce Bloc reprend le même traitement : le texte affirme la réalité de cette communication directe, sans en préciser ici la modalité.</dd>
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">arinī anẓur ilayka</span></dt>
@@ -458,7 +458,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">bi-kalāmī</span></dt>
-<dd>même racine *k-l-m* que *kallamahu* (S7:143, ce Bloc) : ce verset referme, par ce substantif, le thème ouvert au verset précédent — la parole directe adressée à Mūsā y est nommément rappelée comme fondement de son élection, aux côtés des *risālāt* (les messages confiés).</dd>
+<dd>même racine *k-l-m* que *kallamahu* (S7:143, ce Bloc) : ce verset referme, par ce substantif, le thème ouvert au verset précédent — la communication directe adressée à Mūsā y est nommément rappelée comme fondement de son élection, aux côtés des *risālāt* (les messages confiés).</dd>
 </div>
 </dl>
 </div>
@@ -550,7 +550,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.7:148"
    ar="وَاتَّخَذَ قَوْمُ مُوسَىٰ مِنْ بَعْدِهِ مِنْ حُلِيِّهِمْ عِجْلًا جَسَدًا لَهُ خُوَارٌ ۚ أَلَمْ يَرَوْا أَنَّهُ لَا يُكَلِّمُهُمْ وَلَا يَهْدِيهِمْ سَبِيلًا ۘ اتَّخَذُوهُ وَكَانُوا ظَالِمِينَ"
    trl="Wa-ttakhadha qawmu mūsā min baʿdihi min ḥuliyyihim ʿijlan jasadan lahu khuwārun a-lam yaraw annahu lā yukallimuhum wa-lā yahdīhim sabīlan ittakhadhūhu wa-kānū ẓālimīn"
-   trad="Et le peuple de Mūsā prit, après lui, à partir de leurs parures (*ḥulī*), un veau (*ʿijl*) — un corps [inerte] (*jasad*) ayant un meuglement (*khuwār*). N'ont-ils pas vu qu'il ne leur parlait pas (*lā yukallimuhum*), et ne les guidait vers aucun chemin ? Ils le prirent [comme objet de culte], et ils étaient injustes (*ẓālimīn*)."
+   trad="Et le peuple de Mūsā prit, après lui, à partir de leurs parures (*ḥulī*), un veau (*ʿijl*) — un corps [inerte] (*jasad*) ayant un meuglement (*khuwār*). N'ont-ils pas vu qu'il ne communiquait rien à leur intention (*lā yukallimuhum*), et ne les guidait vers aucun chemin ? Ils le prirent [comme objet de culte], et ils étaient injustes (*ẓālimīn*)."
 %}
 
 <div class="notes-lexicales">
@@ -562,7 +562,7 @@ methode: "Dit / Non-dit / Inférence"
 </div>
 <div class="lex-entree">
 <dt><span class="lex-trl">lā yukallimuhum</span></dt>
-<dd>même racine *k-l-m* que *kallamahu rabbuhu* et *bi-kalāmī* (S7:143–144, ce Bloc). <strong>Contraste voulu par le texte lui-même</strong> : la question rhétorique souligne précisément ce que ce corps sans vie ne peut pas faire — parler — à l'endroit même où le Bloc vient d'établir, quelques versets plus haut, la réalité de la parole directement adressée à Mūsā. Le texte oppose ainsi, par la construction même de son récit, la vraie parole reçue et le silence de l'objet adoré.</dd>
+<dd>même racine *k-l-m* que *kallamahu rabbuhu* et *bi-kalāmī* (S7:143–144, ce Bloc). <strong>Contraste voulu par le texte lui-même</strong> : la question rhétorique souligne précisément ce que ce corps sans vie ne peut pas faire — parler — à l'endroit même où le Bloc vient d'établir, quelques versets plus haut, la réalité de la communication directement adressée à Mūsā. Le texte oppose ainsi, par la construction même de son récit, la vraie parole reçue et le silence de l'objet adoré.</dd>
 </div>
 </dl>
 </div>

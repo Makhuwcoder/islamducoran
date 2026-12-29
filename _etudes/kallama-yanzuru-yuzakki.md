@@ -68,7 +68,7 @@ Le Coran expose lui-même les modalités du *taklīm* divin :
 |---|---|---|
 | 2:174 | *lā yukallimuhumu llāh* | Aucune communication d'Allaah ne leur parviendra |
 | 3:77 | *lā yukallimuhumu llāh* | Aucune communication d'Allaah ne leur parviendra |
-| 4:164 | *wa-kallama llāhu Mūsā taklīman* | Mūsā reçut effectivement une communication d'Allaah |
+| 4:164 | *wa-kallama llāhu Mūsā taklīman* | Allaah communiqua à Mūsā d'une communication directe |
 | 7:143 | *wa-kallamahu rabbuhu* | Il reçut une communication de son Seigneur |
 | 7:148 | *lā yukallimuhum* | Il ne communiquait rien à leur intention |
 | 19:26 | *lan ukallima l-yawma insiyyan* | Je ne parlerai aujourd'hui à aucun humain |

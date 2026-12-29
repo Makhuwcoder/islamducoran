@@ -279,7 +279,7 @@ methode: "Dit / Non-dit / Inférence"
    ref="S.2:118"
    ar="وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ ۗ كَذَٰلِكَ قَالَ الَّذِينَ مِنْ قَبْلِهِمْ مِثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ ۗ قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ"
    trl="*Wa-qāla lladhīna lā yaʿlamūna lawlā yukallimunā llāhu aw taʾtīnā āyatun ka-dhālika qāla lladhīna min qablihim mithla qawlihim tashābahat qulūbuhum qad bayyannā l-āyāti li-qawmin yūqinūn*"
-   trad="Et ceux qui ne discernent pas ont dit : « Que ne nous adresse la parole Allaah, ou qu'une *āya* nous vienne ! » De la même manière, ceux d'avant eux ont tenu des paroles semblables aux leurs : leurs cœurs se ressemblent. Nous avons rendu les *āyāt* claires pour un peuple qui a la certitude."
+   trad="Et ceux qui ne discernent pas ont dit : « Que ne communique avec nous Allaah, ou qu'une *āya* nous vienne ! » De la même manière, ceux d'avant eux ont tenu des paroles semblables aux leurs : leurs cœurs se ressemblent. Nous avons rendu les *āyāt* claires pour un peuple qui a la certitude."
 %}
 
 <div class="notes-lexicales">

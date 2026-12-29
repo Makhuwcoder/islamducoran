@@ -430,7 +430,7 @@ Le texte ne dit pas que **toute faute** mène au Feu. Il dit **aussi** :
 
 | Demande | Références | Réponse rapportée |
 |---|---|---|
-| **sortir** | 23:107 · 40:11 · 35:37 | « Demeurez-y, abaissés (*ikhsaʾū*), et ne Me parlez plus » (23:108) ; « chaque fois qu'ils voudront en sortir, ils y seront ramenés » (22:22 ; 32:20) |
+| **sortir** | 23:107 · 40:11 · 35:37 | « Demeurez-y, abaissés (*ikhsaʾū*), et ne communiquez plus avec Moi » (23:108) ; « chaque fois qu'ils voudront en sortir, ils y seront ramenés » (22:22 ; 32:20) |
 | **retourner (*karra*)** | 26:102 · 6:27 · 32:12 | « S'ils étaient renvoyés, ils retourneraient à cela même dont il leur avait été interdit » (6:28) |
 | **un allégement, ne fût-ce qu'un jour** | 40:49 | « Invoquez donc [vous-mêmes] » (40:50) ; 43:75 : « il ne leur est jamais allégé » |
 | **que Mālik mette fin à eux** | 43:77 | « Vous demeurez [tels que vous êtes] » (43:77) |
