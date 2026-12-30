@@ -3068,3 +3068,7 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 }
 @media (prefers-reduced-motion: reduce) { .ec-v, .ec-bar { transition: none; } }
 @media print { .ecoute .ec-dock, .ecoute .ec-modes, .ecoute .ec-pick, .ecoute .ec-chips, .ecoute .ec-status { display: none !important; } }
+/* Surveillance mot à mot (récitation) */
+.sm-w { border-radius: 3px; transition: background-color .18s, box-shadow .18s; }
+.sm-w.sm-on { background: rgba(192, 144, 48, .34); box-shadow: 0 0 0 2px rgba(192, 144, 48, .34); }
+@media (prefers-reduced-motion: reduce) { .sm-w { transition: none; } }
