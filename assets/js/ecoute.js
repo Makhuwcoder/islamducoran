@@ -19,11 +19,11 @@
   var $ = function (id) { return document.getElementById(id); };
   var el = { sel: $('ec-sel'), chips: $('ec-chips'), list: $('ec-list'), status: $('ec-status'), chain: $('ec-chain'),
     chainL: $('ec-chain-l'), resume: $('ec-resume'), seg: $('ec-seg').firstElementChild, now: $('ec-now'), pos: $('ec-pos'),
-    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), follow: $('ec-follow') };
+    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), follow: $('ec-follow'), dock: $('ec-dock'), dref: $('ec-defil-ref'), dtrain: $('ec-defil-train') };
 
   var S = 1, entries = [], blocks = [], idx = 0, sub = 0;   // position : sourate, entrée (a..z), verset dans l'entrée
   var mode = 'bloc', chain = false, playing = false, follow = true, rate = 1;
-  var cache = {}, ap = 0, programmatic = 0, timerId = 0, loadTok = 0;
+  var lastG = 0, cache = {}, ap = 0, timerId = 0, loadTok = 0, shown = '', tw = 0, tc = 0;
   var players = [new Audio(), new Audio()];
   players.forEach(function (p) { p.preload = 'auto'; });
 
@@ -75,12 +75,30 @@
     el.chips.innerHTML = blocks.length > 1 ? c : '';
     el.sel.value = String(S);
   }
+  /* ── bandeau défilant : traduction française, glissée au rythme de la voix ── */
+  function setDefil() {
+    var e = entries[idx]; if (!e) return;
+    var k = S + ':' + idx; if (shown === k) return; shown = k;
+    var ref = 'S' + S + ':' + e.a + (e.z > e.a ? '–' + e.z : '');
+    el.dref.textContent = sname(S).replace(/^\d+\s·\s/, '').split(' — ')[0] + ' · ' + ref + ' →';
+    el.dref.href = '/sourate/' + S + '/#ayah-s-' + S + '-' + e.a;
+    el.dtrain.innerHTML = md(e.trad);
+    measure();
+  }
+  function measure() { tw = el.dtrain.offsetWidth; tc = el.dtrain.parentNode.clientWidth; }
+  function slide(g) {
+    var pad = 16, x;
+    if (tw + 2 * pad <= tc) x = (tc - tw) / 2;
+    else x = pad - (tw + 2 * pad - tc) * Math.min(1, Math.max(0, g));
+    el.dtrain.style.transform = 'translateX(' + x.toFixed(1) + 'px)';
+  }
   function mark() {
     var cur = el.list.querySelector('.ec-v.on'); if (cur) cur.classList.remove('on');
     var e = entries[idx]; if (!e) return;
     var node = $('ec-v' + idx); if (node) node.classList.add('on');
     el.list.querySelectorAll('.ec-v').forEach(function (n, i) { n.classList.toggle('done', i < idx); });
     el.chips.querySelectorAll('.bloc-chip').forEach(function (n, k) { n.classList.toggle('is-on', k === e.b); });
+    setDefil();
     var v = e.a + sub;
     el.now.textContent = sname(S).replace(/^\d+\s·\s/, 'S' + S + ' · ').split(' — ')[0] + ' · bloc ' + (e.b + 1) + '/' + blocks.length + ' · verset ' + v;
     var pct = (CUM[S - 1] + v) / TOTAL * 100;
@@ -93,6 +111,7 @@
     var n = $('ec-v' + idx); if (!n) return;
     var span = e.z - e.a + 1, g = Math.min(1, (sub + f) / span);
     n.querySelector('.ec-bar i').style.width = (g * 100) + '%';
+    slide(g); lastG = g;
     if (mode === 'livre') el.seg.style.width = ((CUM[S - 1] + e.a + sub - 1 + f) / TOTAL * 100) + '%';
     else { var B = blocks[e.b], sp = mode === 'bloc' ? (B.t - B.f + 1) : COUNTS[S - 1], st = mode === 'bloc' ? B.f : 1;
       el.seg.style.width = Math.min(100, (e.a + sub - st + f) / sp * 100) + '%'; }
@@ -100,7 +119,6 @@
   function scrollTo() {
     if (!follow) return;
     var n = $('ec-v' + idx); if (!n) return;
-    programmatic = Date.now();
     n.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
@@ -171,7 +189,6 @@
     p.play().then(preload).catch(fail);
   }
   players.forEach(function (p, k) {
-    p.addEventListener('timeupdate', function () { if (k === ap && p.duration) bar(p.currentTime / p.duration); });
     p.addEventListener('ended', function () { if (k === ap && playing) advance(); });
     p.addEventListener('error', function () { if (k === ap && playing) fail(); });
   });
@@ -228,7 +245,7 @@
     timerId = setTimeout(function () { if (playing) pause(); say('Minuteur écoulé : lecture arrêtée.'); el.timer.value = '0'; }, m * 60000);
     say('La lecture s\'arrêtera dans ' + m + ' minutes.');
   });
-  function userScrolled() { if (Date.now() - programmatic < 900) return; if (follow && playing) { follow = false; el.follow.setAttribute('aria-pressed', 'false'); say('Suivi interrompu. Appuyez sur « Suivi » pour revenir à la voix.'); } }
+  function userScrolled() { if (follow && playing) { follow = false; el.follow.setAttribute('aria-pressed', 'false'); say('Suivi interrompu. Appuyez sur « Suivi » pour revenir à la voix.'); } }
   addEventListener('wheel', userScrolled, { passive: true });
   addEventListener('touchmove', userScrolled, { passive: true });
   addEventListener('keydown', function (e) {
@@ -240,6 +257,28 @@
     navigator.mediaSession.setActionHandler('play', play); navigator.mediaSession.setActionHandler('pause', pause);
     navigator.mediaSession.setActionHandler('previoustrack', function () { step(-1); }); navigator.mediaSession.setActionHandler('nexttrack', function () { step(1); });
   }
+
+  /* ── boucle d'animation : bandeau et page suivent la position réelle de l'audio ── */
+  function followScroll(g) {
+    var n = $('ec-v' + idx); if (!n) return;
+    var nav = document.querySelector('.site-nav'), top = (nav ? nav.getBoundingClientRect().bottom : 76) + 14;
+    var bottom = el.dock.getBoundingClientRect().top - 14, avail = bottom - top;
+    var r = n.getBoundingClientRect();
+    var want = r.height <= avail ? top + (avail - r.height) / 2 : top - (r.height - avail) * Math.min(1, Math.max(0, g));
+    var d = r.top - want;
+    if (Math.abs(d) > 1) window.scrollBy({ top: d * 0.14, left: 0, behavior: 'instant' });
+  }
+  function frame() {
+    if (playing) {
+      var p = players[ap];
+      if (p.duration && !p.paused) { bar(p.currentTime / p.duration); }
+      if (follow) followScroll(lastG);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  addEventListener('resize', function () { measure(); slide(lastG); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measure(); slide(lastG); });
 
   /* ── démarrage ── */
   var opts = ''; for (var n = 1; n <= 114; n++) opts += '<option value="' + n + '">' + esc(sname(n)) + '</option>';
