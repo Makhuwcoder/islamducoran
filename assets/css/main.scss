@@ -188,9 +188,9 @@ body::before {
   .site-nav__search-btn { display: none; }
 }
 
-/* Barre du haut sur trois lignes de 5 (écran large) */
+/* Barre du haut sur trois lignes : 5, 4 et 6 liens (écran large) */
 @media (min-width: 769px) {
-  /* trois lignes de 5, centrées, sans colonnes alignées (pas de « trous ») */
+  /* trois lignes (5, 4, 6), centrées, sans colonnes alignées (pas de « trous ») */
   .site-nav__links {
     display: flex; flex-wrap: wrap;
     justify-content: center; align-content: center;
