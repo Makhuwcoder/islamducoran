@@ -29,6 +29,22 @@
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function md(s) { return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>'); }
+  /* mots : chaque mot (porteur d'une lettre) devient <span class="w" data-n="poids"> ; la ponctuation et les signes de pause restent hors des mots */
+  var LET = /\p{L}/gu;
+  function weight(w) { var m = w.match(LET); return m ? m.length : 0; }
+  function wrapW(s, italics) {
+    var out = '';
+    String(s).replace(italics ? /\*([^*]+)\*|[^*]+/g : /[\s\S]+/g, function (seg, em) {
+      var isEm = italics && typeof em === 'string' && em !== '', txt = isEm ? em : seg;
+      txt.split(/(\s+)/).forEach(function (tok) {
+        if (!tok) return;
+        var n = /^\s+$/.test(tok) ? 0 : weight(tok), h = esc(tok);
+        if (isEm) h = '<em>' + h + '</em>';
+        out += n ? '<span class="w" data-n="' + n + '">' + h + '</span>' : h;
+      });
+    });
+    return out;
+  }
   function pad(n) { return ('000' + n).slice(-3); }
   function url(s, v) { return BASE + pad(s) + pad(v) + '.mp3'; }
   function sname(n) { var t = D.titles[n] || ('Sourate ' + n); return t.replace(/^Sourate\s+/, ''); }
@@ -54,7 +70,7 @@
 
   /* ── rendu ── */
   function render() {
-    var h = '', lastB = -1;
+    var h = '', lastB = -1; HL.i = -1; HL.set = [];
     entries.forEach(function (e, i) {
       var b = blockIndex(e.a); e.b = b;
       if (b !== lastB) {
@@ -66,8 +82,8 @@
       var ref = 'S' + S + ':' + e.a + (e.z > e.a ? '–' + e.z : '');
       h += '<article class="ec-v" id="ec-v' + i + '" data-i="' + i + '">' +
         '<button type="button" class="ec-ref" data-i="' + i + '" aria-label="Écouter à partir de ' + ref + '">▶ ' + ref + '</button>' +
-        '<div class="ec-ar" lang="ar" dir="rtl">' + esc(e.ar) + '</div>' +
-        '<p class="ec-trl">' + esc(e.trl) + '</p><p class="ec-trad">' + md(e.trad) + '</p><div class="ec-bar"><i></i></div></article>';
+        '<div class="ec-ar" lang="ar" dir="rtl">' + wrapW(e.ar) + '</div>' +
+        '<p class="ec-trl">' + wrapW(e.trl) + '</p><p class="ec-trad">' + wrapW(e.trad, true) + '</p><div class="ec-bar"><i></i></div></article>';
     });
     el.list.innerHTML = h;
     var c = '';
@@ -106,12 +122,37 @@
     el.play.textContent = playing ? '❚❚ Pause' : '▶ Lecture';
     document.title = (playing ? '▶ ' : '') + 'Écouter · S' + S + ':' + v + ' — islamducoran.fr';
   }
+  /* surveillance mot à mot : chaque langue avance en proportion de la durée de l'audio (pas d'horodatage mot à mot disponible : estimation par longueur des mots) */
+  var HL = { i: -1, set: [] };
+  function prep(i) {
+    var n = $('ec-v' + i); if (!n) return null;
+    if (n._hl) return n._hl;
+    var H = [];
+    ['.ec-ar', '.ec-trl', '.ec-trad'].forEach(function (sel) {
+      var ws = [].slice.call(n.querySelectorAll(sel + ' .w')), tot = 0, c = 0;
+      ws.forEach(function (w) { tot += +w.dataset.n; });
+      var list = ws.map(function (w) { var a = c / tot; c += +w.dataset.n; return { w: w, a: a, z: c / tot }; });
+      H.push(list);
+    });
+    return (n._hl = H);
+  }
+  function clearHL() { if (HL.i < 0) return; var n = $('ec-v' + HL.i); if (n) n.querySelectorAll('.w.on').forEach(function (w) { w.classList.remove('on'); }); HL.i = -1; HL.set = []; }
+  function hl(g) {
+    if (HL.i !== idx) clearHL();
+    var H = prep(idx); if (!H) return; HL.i = idx;
+    var q = Math.min(1, Math.max(0, (g - 0.02) / 0.96));
+    H.forEach(function (list, k) {
+      if (!list.length) return;
+      var j = 0; while (j < list.length - 1 && q >= list[j].z) j++;
+      if (HL.set[k] !== j) { if (HL.set[k] !== undefined) list[HL.set[k]].w.classList.remove('on'); list[j].w.classList.add('on'); HL.set[k] = j; }
+    });
+  }
   function bar(f) {
     var e = entries[idx]; if (!e) return;
     var n = $('ec-v' + idx); if (!n) return;
     var span = e.z - e.a + 1, g = Math.min(1, (sub + f) / span);
     n.querySelector('.ec-bar i').style.width = (g * 100) + '%';
-    slide(g); lastG = g;
+    slide(g); lastG = g; hl(g);
     if (mode === 'livre') el.seg.style.width = ((CUM[S - 1] + e.a + sub - 1 + f) / TOTAL * 100) + '%';
     else { var B = blocks[e.b], sp = mode === 'bloc' ? (B.t - B.f + 1) : COUNTS[S - 1], st = mode === 'bloc' ? B.f : 1;
       el.seg.style.width = Math.min(100, (e.a + sub - st + f) / sp * 100) + '%'; }
@@ -264,8 +305,15 @@
     var nav = document.querySelector('.site-nav'), top = (nav ? nav.getBoundingClientRect().bottom : 76) + 14;
     var bottom = el.dock.getBoundingClientRect().top - 14, avail = bottom - top;
     var r = n.getBoundingClientRect();
-    var want = r.height <= avail ? top + (avail - r.height) / 2 : top - (r.height - avail) * Math.min(1, Math.max(0, g));
-    var d = r.top - want;
+    var d;
+    if (r.height <= avail) d = r.top - (top + (avail - r.height) / 2);
+    else {
+      var a = n.querySelector('.ec-ar .w.on'), tr = n.querySelector('.ec-trad .w.on'), y;
+      var ya = a ? a.getBoundingClientRect().top + a.offsetHeight / 2 : null, yt = tr ? tr.getBoundingClientRect().top + tr.offsetHeight / 2 : null;
+      if (ya !== null && yt !== null && Math.abs(ya - yt) < avail * 0.7) y = (ya + yt) / 2;
+      else y = ya !== null ? ya : (yt !== null ? yt : r.top + r.height * g);
+      d = y - (top + avail * 0.4);
+    }
     if (Math.abs(d) > 1) window.scrollBy({ top: d * 0.14, left: 0, behavior: 'instant' });
   }
   function frame() {

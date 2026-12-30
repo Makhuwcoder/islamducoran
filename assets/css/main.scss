@@ -3029,6 +3029,9 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .ec-v.on .ec-bar { opacity: 1; }
 .ec-bar i { display: block; height: 100%; width: 0; background: var(--or2); }
 .ec-dock { position: sticky; bottom: 0; z-index: 30; background: rgba(216,204,156,.97); border-top: 2px solid var(--or2); padding: .7rem 1rem .9rem; margin: 0 -1rem; display: flex; flex-direction: column; gap: .5rem; backdrop-filter: blur(6px); }
+.ec-ar .w, .ec-trl .w, .ec-trad .w { border-radius: 3px; transition: background-color .18s, box-shadow .18s; }
+.ec-ar .w.on, .ec-trl .w.on, .ec-trad .w.on { background: rgba(192, 144, 48, .34); box-shadow: 0 0 0 2px rgba(192, 144, 48, .34); }
+@media (prefers-reduced-motion: reduce) { .ec-ar .w, .ec-trl .w, .ec-trad .w { transition: none; } }
 .ec-defil { background: var(--bg4); border: 1px solid var(--bg5); border-top: 2px solid var(--or3); border-radius: 2px; padding: .35rem 0 .4rem; overflow: hidden; }
 .ec-defil__ref { display: block; padding: 0 .9rem; font-family: var(--font-titre); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--or-text); text-decoration: none; }
 .ec-defil__ref:hover { text-decoration: underline; }
