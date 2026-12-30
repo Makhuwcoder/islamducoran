@@ -1,0 +1,251 @@
+/* ════════════════════════════════════════════════
+   ÉCOUTE CONTINUE — islamducoran.fr  (/ecoute/)
+   Trois modes : bloc par bloc, sourate par sourate, livre entier.
+   Textes : /assets/lab/v/sN.json (déjà utilisés par l'Atelier).
+   Blocs : _data/verse_bridge.yml (injectés par la page).
+   Audio : everyayah.com, Ḥuṣarī 128 kbps (même source que audio.js).
+════════════════════════════════════════════════ */
+(function () {
+  'use strict';
+  var root = document.getElementById('ecoute');
+  if (!root) return;
+  var D = window.ECOUTE || { titles: {}, bridge: {} };
+  var BASE = 'https://everyayah.com/data/Husary_128kbps/';
+  /* nombre de versets de chacune des 114 sourates (total 6 236) */
+  var COUNTS = [7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+  var TOTAL = 6236, CUM = [0];
+  COUNTS.forEach(function (c, i) { CUM[i + 1] = CUM[i] + c; });
+
+  var $ = function (id) { return document.getElementById(id); };
+  var el = { sel: $('ec-sel'), chips: $('ec-chips'), list: $('ec-list'), status: $('ec-status'), chain: $('ec-chain'),
+    chainL: $('ec-chain-l'), resume: $('ec-resume'), seg: $('ec-seg').firstElementChild, now: $('ec-now'), pos: $('ec-pos'),
+    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), follow: $('ec-follow') };
+
+  var S = 1, entries = [], blocks = [], idx = 0, sub = 0;   // position : sourate, entrée (a..z), verset dans l'entrée
+  var mode = 'bloc', chain = false, playing = false, follow = true, rate = 1;
+  var cache = {}, ap = 0, programmatic = 0, timerId = 0, loadTok = 0;
+  var players = [new Audio(), new Audio()];
+  players.forEach(function (p) { p.preload = 'auto'; });
+
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function md(s) { return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>'); }
+  function pad(n) { return ('000' + n).slice(-3); }
+  function url(s, v) { return BASE + pad(s) + pad(v) + '.mp3'; }
+  function sname(n) { var t = D.titles[n] || ('Sourate ' + n); return t.replace(/^Sourate\s+/, ''); }
+  function say(m) { el.status.textContent = m; }
+  function save() { try { localStorage.setItem('ecoute.pos', JSON.stringify({ s: S, v: entries[idx] ? entries[idx].a : 1 })); } catch (e) {} }
+  function saved() { try { return JSON.parse(localStorage.getItem('ecoute.pos') || 'null'); } catch (e) { return null; } }
+
+  /* ── données ── */
+  function fetchS(n) {
+    return cache[n] || (cache[n] = fetch('/assets/lab/v/s' + n + '.json').then(function (r) {
+      if (!r.ok) throw new Error(r.status); return r.json();
+    }).catch(function (e) { delete cache[n]; throw e; }));
+  }
+  function blocksOf(n, ents) {
+    var b = (D.bridge['s' + n] || []).slice();
+    if (!b.length) b = [{ f: ents[0].a, t: ents[ents.length - 1].z, u: '', n: '' }];
+    return b;
+  }
+  function blockIndex(a) {
+    for (var k = 0; k < blocks.length; k++) if (a >= blocks[k].f && a <= blocks[k].t) return k;
+    return Math.max(0, blocks.length - 1);
+  }
+
+  /* ── rendu ── */
+  function render() {
+    var h = '', lastB = -1;
+    entries.forEach(function (e, i) {
+      var b = blockIndex(e.a); e.b = b;
+      if (b !== lastB) {
+        lastB = b; var B = blocks[b];
+        h += '<h2 class="ec-b" id="ec-b' + b + '"><span class="ec-b__n">Bloc ' + (b + 1) + ' / ' + blocks.length + ' · S' + S + ':' + B.f + '–' + B.t + '</span>' +
+          (B.n ? '<span class="ec-b__t">' + esc(B.n) + '</span>' : '') +
+          (B.u ? '<a class="ec-b__a" href="' + esc(B.u) + '">Ouvrir l\'étude</a>' : '') + '</h2>';
+      }
+      var ref = 'S' + S + ':' + e.a + (e.z > e.a ? '–' + e.z : '');
+      h += '<article class="ec-v" id="ec-v' + i + '" data-i="' + i + '">' +
+        '<button type="button" class="ec-ref" data-i="' + i + '" aria-label="Écouter à partir de ' + ref + '">▶ ' + ref + '</button>' +
+        '<div class="ec-ar" lang="ar" dir="rtl">' + esc(e.ar) + '</div>' +
+        '<p class="ec-trl">' + esc(e.trl) + '</p><p class="ec-trad">' + md(e.trad) + '</p><div class="ec-bar"><i></i></div></article>';
+    });
+    el.list.innerHTML = h;
+    var c = '';
+    blocks.forEach(function (B, k) { c += '<button type="button" class="bloc-chip" data-b="' + k + '"><span class="bloc-chip__n">' + (k + 1) + '</span><span class="bloc-chip__t">S' + S + ':' + B.f + '–' + B.t + '</span></button>'; });
+    el.chips.innerHTML = blocks.length > 1 ? c : '';
+    el.sel.value = String(S);
+  }
+  function mark() {
+    var cur = el.list.querySelector('.ec-v.on'); if (cur) cur.classList.remove('on');
+    var e = entries[idx]; if (!e) return;
+    var node = $('ec-v' + idx); if (node) node.classList.add('on');
+    el.list.querySelectorAll('.ec-v').forEach(function (n, i) { n.classList.toggle('done', i < idx); });
+    el.chips.querySelectorAll('.bloc-chip').forEach(function (n, k) { n.classList.toggle('is-on', k === e.b); });
+    var v = e.a + sub;
+    el.now.textContent = sname(S).replace(/^\d+\s·\s/, 'S' + S + ' · ').split(' — ')[0] + ' · bloc ' + (e.b + 1) + '/' + blocks.length + ' · verset ' + v;
+    var pct = (CUM[S - 1] + v) / TOTAL * 100;
+    el.pos.textContent = mode === 'livre' ? Math.round(pct) + ' % du livre' : '';
+    el.play.textContent = playing ? '❚❚ Pause' : '▶ Lecture';
+    document.title = (playing ? '▶ ' : '') + 'Écouter · S' + S + ':' + v + ' — islamducoran.fr';
+  }
+  function bar(f) {
+    var e = entries[idx]; if (!e) return;
+    var n = $('ec-v' + idx); if (!n) return;
+    var span = e.z - e.a + 1, g = Math.min(1, (sub + f) / span);
+    n.querySelector('.ec-bar i').style.width = (g * 100) + '%';
+    if (mode === 'livre') el.seg.style.width = ((CUM[S - 1] + e.a + sub - 1 + f) / TOTAL * 100) + '%';
+    else { var B = blocks[e.b], sp = mode === 'bloc' ? (B.t - B.f + 1) : COUNTS[S - 1], st = mode === 'bloc' ? B.f : 1;
+      el.seg.style.width = Math.min(100, (e.a + sub - st + f) / sp * 100) + '%'; }
+  }
+  function scrollTo() {
+    if (!follow) return;
+    var n = $('ec-v' + idx); if (!n) return;
+    programmatic = Date.now();
+    n.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  /* ── chargement d'une sourate ── */
+  function loadS(n, i, andPlay) {
+    var tok = ++loadTok;
+    say('Chargement de la sourate ' + n + '…');
+    return fetchS(n).then(function (ents) {
+      if (tok !== loadTok) return;
+      S = n; entries = ents; blocks = blocksOf(n, ents);
+      render();
+      idx = Math.max(0, Math.min(entries.length - 1, i || 0)); sub = 0;
+      players.forEach(function (p) { delete p.dataset.k; });
+      mark(); bar(0); save(); hash();
+      if (andPlay) startUnit(); else say('Prêt : S' + S + '. Appuyez sur Lecture.');
+      scrollTo();
+    }).catch(function () { say('La sourate ' + n + ' n\'a pas pu être chargée. Vérifiez la connexion et réessayez.'); playing = false; mark(); });
+  }
+  function hash() { try { history.replaceState(null, '', '#s' + S + (entries[idx] ? ':' + entries[idx].a : '')); } catch (e) {} }
+  function entryFor(v) { for (var i = 0; i < entries.length; i++) if (v >= entries[i].a && v <= entries[i].z) return i; return 0; }
+
+  /* ── lecture ── */
+  function key(i, k) { return S + ':' + entries[i].a + ':' + k; }
+  function setSrc(p, s, v, k) { var u = url(s, v); if (p.dataset.u !== u) { p.src = u; p.dataset.u = u; } p.dataset.k = k; }
+  function startUnit() {
+    var e = entries[idx]; if (!e) return;
+    var p = players[ap];
+    setSrc(p, S, e.a + sub, key(idx, sub));
+    p.playbackRate = rate; p.currentTime = 0;
+    mark(); bar(0); save();
+    if (playing) p.play().then(function () { say('Lecture en continu. Le texte suit la voix.'); preload(); }).catch(fail);
+  }
+  function peek() { /* prochain verset dans la même sourate, sinon null */
+    var e = entries[idx]; if (!e) return null;
+    if (e.a + sub < e.z) return { s: S, v: e.a + sub + 1 };
+    if (idx + 1 < entries.length) return { s: S, v: entries[idx + 1].a };
+    return null;
+  }
+  function preload() { var n = peek(); if (n) setSrc(players[1 - ap], n.s, n.v, 'pre'); }
+  function fail() { playing = false; mark(); say('Le son ne peut pas démarrer (réseau ou autorisation du navigateur). Appuyez de nouveau sur Lecture.'); }
+  function atEnd() {
+    playing = false; mark();
+    var e = entries[idx];
+    if (mode === 'bloc') say('Fin du bloc ' + (e.b + 1) + '. Appuyez sur Suivant ou cochez « Enchaîner les blocs ».');
+    else say('Fin de la sourate ' + S + '.');
+  }
+  function advance() {
+    var e = entries[idx];
+    if (e.a + sub < e.z) { sub++; ap = 1 - ap; players[ap].playbackRate = rate; return playNow(); }
+    if (idx + 1 < entries.length) {
+      var nb = blockIndex(entries[idx + 1].a);
+      if (mode === 'bloc' && !chain && nb !== e.b) { sub = 0; idx++; ap = 1 - ap; mark(); bar(0); save(); return atEnd(); }
+      idx++; sub = 0; ap = 1 - ap; players[ap].playbackRate = rate; return playNow(true);
+    }
+    /* fin de sourate */
+    if (mode === 'livre' || (mode === 'sourate' && chain)) {
+      if (S < 114) return loadS(S + 1, 0, true);
+      playing = false; mark(); return say('Fin du livre : les 114 sourates ont été écoutées.');
+    }
+    atEnd();
+  }
+  function playNow(scroll) {
+    var p = players[ap], e = entries[idx];
+    if (p.dataset.k !== 'pre' || p.dataset.u !== url(S, e.a + sub)) setSrc(p, S, e.a + sub, key(idx, sub)); else p.dataset.k = key(idx, sub);
+    p.currentTime = 0; p.playbackRate = rate;
+    mark(); bar(0); save(); hash();
+    if (scroll) scrollTo();
+    p.play().then(preload).catch(fail);
+  }
+  players.forEach(function (p, k) {
+    p.addEventListener('timeupdate', function () { if (k === ap && p.duration) bar(p.currentTime / p.duration); });
+    p.addEventListener('ended', function () { if (k === ap && playing) advance(); });
+    p.addEventListener('error', function () { if (k === ap && playing) fail(); });
+  });
+
+  function play() { playing = true; mark(); startUnit(); scrollTo(); }
+  function pause() { playing = false; players[ap].pause(); mark(); say('En pause.'); }
+  function jump(i, andPlay) {
+    players.forEach(function (p) { p.pause(); }); ap = 0;
+    idx = Math.max(0, Math.min(entries.length - 1, i)); sub = 0;
+    if (andPlay) playing = true;
+    startUnit(); scrollTo(); hash();
+  }
+  function step(dir) {
+    if (mode === 'bloc') {
+      var b = entries[idx].b + dir;
+      if (b < 0 || b >= blocks.length) { if (b < 0 && S > 1) return loadS(S - 1, 0, playing); if (b >= blocks.length && S < 114) return loadS(S + 1, 0, playing); return; }
+      for (var i = 0; i < entries.length; i++) if (entries[i].b === b) return jump(i, playing);
+    } else {
+      var n = S + dir; if (n < 1 || n > 114) return;
+      players.forEach(function (p) { p.pause(); });
+      loadS(n, 0, playing);
+    }
+  }
+
+  /* ── modes et réglages ── */
+  function setMode(m) {
+    mode = m;
+    document.querySelectorAll('.ec-mode').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.mode === m ? 'true' : 'false'); });
+    root.setAttribute('data-mode', m);
+    el.chain.parentNode.hidden = (m === 'livre');
+    el.chips.hidden = (m !== 'bloc');
+    el.chainL.textContent = m === 'bloc' ? 'Enchaîner les blocs' : 'Enchaîner la sourate suivante';
+    chain = (m === 'sourate'); el.chain.checked = chain;
+    el.resume.hidden = !(m === 'livre' && saved());
+    say(m === 'bloc' ? 'Bloc par bloc : la lecture s\'arrête à la fin de chaque bloc.' : m === 'sourate' ? 'Sourate par sourate : la sourate suivante démarre à la fin.' : 'Livre entier : lecture de la sourate 1 à la sourate 114, sans arrêt.');
+    mark(); bar(0);
+  }
+  document.querySelectorAll('.ec-mode').forEach(function (b) { b.addEventListener('click', function () { setMode(b.dataset.mode); }); });
+  el.chain.addEventListener('change', function () { chain = el.chain.checked; });
+  el.sel.addEventListener('change', function () { players.forEach(function (p) { p.pause(); }); loadS(+el.sel.value, 0, playing); });
+  el.chips.addEventListener('click', function (e) {
+    var c = e.target.closest('[data-b]'); if (!c) return; var b = +c.dataset.b;
+    for (var i = 0; i < entries.length; i++) if (entries[i].b === b) return jump(i, true);
+  });
+  el.list.addEventListener('click', function (e) { var r = e.target.closest('.ec-ref'); if (r) { follow = true; el.follow.setAttribute('aria-pressed', 'true'); jump(+r.dataset.i, true); } });
+  el.resume.addEventListener('click', function () { var s = saved(); if (!s) return; loadS(s.s, 0, false).then(function () { jump(entryFor(s.v), true); }); });
+  el.play.addEventListener('click', function () { playing ? pause() : play(); });
+  el.prev.addEventListener('click', function () { if (players[ap].currentTime > 3) return jump(idx, playing); step(-1); });
+  el.next.addEventListener('click', function () { step(1); });
+  el.rate.addEventListener('change', function () { rate = +el.rate.value; players.forEach(function (p) { p.playbackRate = rate; }); });
+  el.follow.addEventListener('click', function () { follow = !follow; el.follow.setAttribute('aria-pressed', follow); if (follow) scrollTo(); });
+  el.timer.addEventListener('change', function () {
+    clearTimeout(timerId); var m = +el.timer.value; if (!m) return say('Minuteur désactivé.');
+    timerId = setTimeout(function () { if (playing) pause(); say('Minuteur écoulé : lecture arrêtée.'); el.timer.value = '0'; }, m * 60000);
+    say('La lecture s\'arrêtera dans ' + m + ' minutes.');
+  });
+  function userScrolled() { if (Date.now() - programmatic < 900) return; if (follow && playing) { follow = false; el.follow.setAttribute('aria-pressed', 'false'); say('Suivi interrompu. Appuyez sur « Suivi » pour revenir à la voix.'); } }
+  addEventListener('wheel', userScrolled, { passive: true });
+  addEventListener('touchmove', userScrolled, { passive: true });
+  addEventListener('keydown', function (e) {
+    if (e.target.closest && e.target.closest('input,select,textarea,button,a')) return;
+    if (e.code === 'Space') { e.preventDefault(); el.play.click(); }
+    else if (e.code === 'ArrowRight') el.next.click(); else if (e.code === 'ArrowLeft') el.prev.click();
+  });
+  if ('mediaSession' in navigator) {
+    navigator.mediaSession.setActionHandler('play', play); navigator.mediaSession.setActionHandler('pause', pause);
+    navigator.mediaSession.setActionHandler('previoustrack', function () { step(-1); }); navigator.mediaSession.setActionHandler('nexttrack', function () { step(1); });
+  }
+
+  /* ── démarrage ── */
+  var opts = ''; for (var n = 1; n <= 114; n++) opts += '<option value="' + n + '">' + esc(sname(n)) + '</option>';
+  el.sel.innerHTML = opts;
+  setMode('bloc');
+  var m = (location.hash || '').match(/^#s(\d{1,3})(?::(\d{1,3}))?/), s0 = 1, v0 = 1;
+  if (m && +m[1] >= 1 && +m[1] <= 114) { s0 = +m[1]; v0 = m[2] ? +m[2] : 1; }
+  loadS(s0, 0, false).then(function () { if (v0 > 1) { idx = entryFor(v0); mark(); bar(0); setTimeout(scrollTo, 150); } });
+})();

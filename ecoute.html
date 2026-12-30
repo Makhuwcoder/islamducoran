@@ -1,0 +1,61 @@
+---
+layout: default
+title: "Écouter le Kitāb"
+permalink: /ecoute/
+description: "Écoute audio continue du Coran, bloc par bloc, sourate par sourate ou le livre en entier, avec le texte arabe, la translittération et la traduction qui défilent avec la voix."
+search: false
+---
+{% assign sp = site.pages | where: "layout", "sourate" %}
+<div class="site-main ecoute" id="ecoute">
+  <header class="page-header">
+    <div class="page-header__categorie">Écouter · lecture audio continue</div>
+    <h1 class="page-header__title">Écouter le Kitāb</h1>
+    <p class="page-header__subtitle">Le texte défile avec la voix. Trois façons d'écouter.</p>
+  </header>
+
+  <div class="ec-modes" role="tablist" aria-label="Mode d'écoute">
+    <button type="button" role="tab" class="ec-mode" data-mode="bloc" aria-selected="true">Bloc par bloc</button>
+    <button type="button" role="tab" class="ec-mode" data-mode="sourate" aria-selected="false">Sourate par sourate</button>
+    <button type="button" role="tab" class="ec-mode" data-mode="livre" aria-selected="false">Le livre en entier</button>
+  </div>
+
+  <div class="ec-pick">
+    <label class="ec-pick__l" for="ec-sel">Sourate</label>
+    <select id="ec-sel" class="ec-sel"></select>
+    <label class="ec-chain"><input type="checkbox" id="ec-chain"> <span id="ec-chain-l">Enchaîner les blocs</span></label>
+    <button type="button" class="ec-resume" id="ec-resume" hidden>Reprendre où j'en étais</button>
+  </div>
+  <div class="bloc-chips ec-chips" id="ec-chips" aria-label="Aller au bloc"></div>
+
+  <p class="ec-status" id="ec-status" role="status" aria-live="polite">Choisissez un mode, puis appuyez sur Lecture.</p>
+  <p class="ec-credit">Récitation : Ḥuṣarī, via everyayah.com. Textes : traduction et translittération du site.</p>
+
+  <section id="ec-list" class="ec-list" aria-label="Texte de la sourate"></section>
+
+  <aside class="ec-dock" id="ec-dock" aria-label="Lecteur audio">
+    <div class="ec-seg" id="ec-seg" aria-hidden="true"><i></i></div>
+    <div class="ec-row">
+      <span class="ec-now" id="ec-now">—</span>
+      <span class="ec-pos" id="ec-pos"></span>
+    </div>
+    <div class="ec-row ec-ctrl">
+      <button type="button" class="ec-btn" id="ec-prev" aria-label="Précédent">⏮</button>
+      <button type="button" class="ec-btn ec-btn--main" id="ec-play">▶ Lecture</button>
+      <button type="button" class="ec-btn" id="ec-next" aria-label="Suivant">⏭</button>
+      <span class="ec-sp"></span>
+      <label class="ec-hid" for="ec-rate">Vitesse</label>
+      <select id="ec-rate" class="ec-sel ec-sel--s"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
+      <label class="ec-hid" for="ec-timer">Minuteur</label>
+      <select id="ec-timer" class="ec-sel ec-sel--s"><option value="0">Minuteur</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">1 h</option></select>
+      <button type="button" class="ec-btn ec-btn--t" id="ec-follow" aria-pressed="true" title="Le texte suit la voix">Suivi</button>
+    </div>
+  </aside>
+</div>
+
+<script>
+window.ECOUTE = {
+  titles: { {% for p in sp %}"{{ p.sourate_key | remove: 's' }}": {{ p.title | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %} },
+  bridge: { {% for kv in site.data.verse_bridge %}"{{ kv[0] }}": [{% for b in kv[1] %}{% assign d = site.etudes | where: "url", b.url | first %}{"f": {{ b.from }}, "t": {{ b.to }}, "u": {{ b.url | jsonify }}, "n": {{ d.title | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]{% unless forloop.last %},{% endunless %}{% endfor %} }
+};
+</script>
+<script src="{{ '/assets/js/ecoute.js' | relative_url }}" defer></script>

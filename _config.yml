@@ -70,6 +70,8 @@ nav_items:
     url: "/etudes/"
   - title: "Traduction Linguistique du Coran"
     url: "/traduction/"
+  - title: "Écouter"
+    url: "/ecoute/"
   - title: "Recherche"
     url: "/recherche/"
   - title: "Coran vs Hadith"
