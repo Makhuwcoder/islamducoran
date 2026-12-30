@@ -164,7 +164,7 @@
   }
 
   /* ── chargement d'une sourate ── */
-  function loadS(n, i, andPlay) {
+  function loadS(n, i, andPlay, quiet) {
     var tok = ++loadTok;
     say('Chargement de la sourate ' + n + '…');
     return fetchS(n).then(function (ents) {
@@ -175,7 +175,7 @@
       players.forEach(function (p) { delete p.dataset.k; });
       mark(); bar(0); save(); hash();
       if (andPlay) startUnit(); else say('Prêt : S' + S + '. Appuyez sur Lecture.');
-      scrollTo();
+      if (!quiet) scrollTo();
     }).catch(function () { say('La sourate ' + n + ' n\'a pas pu être chargée. Vérifiez la connexion et réessayez.'); playing = false; mark(); });
   }
   function hash() { try { history.replaceState(null, '', '#s' + S + (entries[idx] ? ':' + entries[idx].a : '')); } catch (e) {} }
@@ -334,5 +334,5 @@
   setMode('bloc');
   var m = (location.hash || '').match(/^#s(\d{1,3})(?::(\d{1,3}))?/), s0 = 1, v0 = 1;
   if (m && +m[1] >= 1 && +m[1] <= 114) { s0 = +m[1]; v0 = m[2] ? +m[2] : 1; }
-  loadS(s0, 0, false).then(function () { if (v0 > 1) { idx = entryFor(v0); mark(); bar(0); setTimeout(scrollTo, 150); } });
+  loadS(s0, 0, false, true).then(function () { if (v0 > 1) { idx = entryFor(v0); mark(); bar(0); setTimeout(scrollTo, 150); } });
 })();
