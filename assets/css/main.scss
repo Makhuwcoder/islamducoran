@@ -3062,6 +3062,7 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
   .ec-btn { min-width: 36px; height: 40px; padding: 0 .4rem; }
   .ec-sel--s { min-height: 40px; padding: .3rem .1rem; font-size: .85rem; width: 4.8rem; }
   #ec-rate { width: 3.6rem; }
+  #ec-rep { width: 4.4rem; }
   .ec-btn--main { min-width: 84px; padding: 0 .4rem; }
   .ec-row { gap: .35rem; }
   .ec-sp { display: none; }
@@ -3072,3 +3073,6 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .sm-w { border-radius: 3px; transition: background-color .18s, box-shadow .18s; }
 .sm-w.sm-on { background: rgba(192, 144, 48, .34); box-shadow: 0 0 0 2px rgba(192, 144, 48, .34); }
 @media (prefers-reduced-motion: reduce) { .sm-w { transition: none; } }
+/* Répétition des lecteurs */
+.sm-rep { flex-shrink: 0; font: inherit; font-size: .72rem; color: #6e4c04; background: #f0e8d8; border: 1px solid #c09030; border-radius: 3px; padding: .15rem .25rem; cursor: pointer; }
+.defil__audio .sm-rep { display: block; margin: .4rem auto 0; }
