@@ -72,8 +72,6 @@ nav_items:
     url: "/traduction/"
   - title: "Écouter"
     url: "/ecoute/"
-  - title: "Recherche"
-    url: "/recherche/"
   - title: "Coran vs Hadith"
     url: "https://coranvshadith.islamducoran.fr/"
   - title: "Coran vs Fatwā"
@@ -92,6 +90,8 @@ nav_items:
     url: "/baraa/"
   - title: "Fréquentation"
     url: "/frequentation/"
+  - title: "Recherche"
+    url: "/recherche/"
 
 # Sidebar verticale
 nav_sidebar:
