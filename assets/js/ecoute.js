@@ -19,11 +19,11 @@
   var $ = function (id) { return document.getElementById(id); };
   var el = { sel: $('ec-sel'), chips: $('ec-chips'), list: $('ec-list'), status: $('ec-status'), chain: $('ec-chain'),
     chainL: $('ec-chain-l'), resume: $('ec-resume'), seg: $('ec-seg').firstElementChild, now: $('ec-now'), pos: $('ec-pos'),
-    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), rep: $('ec-rep'), follow: $('ec-follow'), dock: $('ec-dock'), dref: $('ec-defil-ref'), dtrain: $('ec-defil-train') };
+    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), rep: $('ec-rep'), scope: $('ec-scope'), follow: $('ec-follow'), dock: $('ec-dock'), dref: $('ec-defil-ref'), dtrain: $('ec-defil-train') };
 
   var S = 1, entries = [], blocks = [], idx = 0, sub = 0;   // position : sourate, entrée (a..z), verset dans l'entrée
   var mode = 'bloc', chain = false, playing = false, follow = true, rate = 1;
-  var repN = 1, repDone = 0, lastG = 0, cache = {}, ap = 0, timerId = 0, loadTok = 0, shown = '', tw = 0, tc = 0;
+  var repN = 1, repDone = 0, blockDone = 0, scope = 'verset', lastG = 0, cache = {}, ap = 0, timerId = 0, loadTok = 0, shown = '', tw = 0, tc = 0;
   var players = [new Audio(), new Audio()];
   players.forEach(function (p) { p.preload = 'auto'; });
 
@@ -188,7 +188,7 @@
     var e = entries[idx]; if (!e) return;
     var p = players[ap];
     setSrc(p, S, e.a + sub, key(idx, sub));
-    p.playbackRate = rate; p.currentTime = 0; repDone = 0;
+    p.playbackRate = rate; p.currentTime = 0; repDone = 0; blockDone = 0;
     mark(); bar(0); save();
     if (playing) p.play().then(function () { say('Lecture en continu. Le texte suit la voix.'); preload(); }).catch(fail);
   }
@@ -209,6 +209,14 @@
   function advance() {
     var e = entries[idx];
     if (e.a + sub < e.z) { sub++; ap = 1 - ap; players[ap].playbackRate = rate; return playNow(); }
+    /* fin d'un bloc, répétition « par bloc » : on reprend au premier verset du bloc */
+    if (scope === 'bloc' && (idx + 1 >= entries.length || blockIndex(entries[idx + 1].a) !== e.b) && (repN === 0 || blockDone < repN - 1)) {
+      blockDone++;
+      for (var f = 0; f < entries.length; f++) if (entries[f].b === e.b) break;
+      idx = f; sub = 0; ap = 1 - ap; players[ap].playbackRate = rate;
+      say(repN === 0 ? 'Bloc répété en boucle.' : 'Bloc répété : ' + (blockDone + 1) + ' / ' + repN + '.');
+      return playNow(true);
+    }
     if (idx + 1 < entries.length) {
       var nb = blockIndex(entries[idx + 1].a);
       if (mode === 'bloc' && !chain && nb !== e.b) { sub = 0; idx++; ap = 1 - ap; mark(); bar(0); save(); return atEnd(); }
@@ -232,7 +240,7 @@
   players.forEach(function (p, k) {
     p.addEventListener('ended', function () {
       if (k !== ap || !playing) return;
-      if (repN === 0 || repDone < repN - 1) { repDone++; p.currentTime = 0; p.playbackRate = rate; say(repN === 0 ? 'Répétition en boucle.' : 'Répétition ' + (repDone + 1) + ' / ' + repN + '.'); p.play().catch(fail); return; }
+      if (scope === 'verset' && (repN === 0 || repDone < repN - 1)) { repDone++; p.currentTime = 0; p.playbackRate = rate; say(repN === 0 ? 'Répétition en boucle.' : 'Répétition ' + (repDone + 1) + ' / ' + repN + '.'); p.play().catch(fail); return; }
       advance();
     });
     p.addEventListener('error', function () { if (k === ap && playing) fail(); });
@@ -283,7 +291,9 @@
   el.play.addEventListener('click', function () { playing ? pause() : play(); });
   el.prev.addEventListener('click', function () { if (players[ap].currentTime > 3) return jump(idx, playing); step(-1); });
   el.next.addEventListener('click', function () { step(1); });
-  el.rep.addEventListener('change', function () { repN = +el.rep.value; say(repN === 1 ? 'Pas de répétition.' : repN === 0 ? 'Chaque verset est répété en boucle.' : 'Chaque verset est répété ' + repN + ' fois.'); });
+  function saveRep() { try { localStorage.setItem('sm.rep', String(repN)); localStorage.setItem('sm.scope', scope); } catch (e) {} }
+  el.scope.addEventListener('change', function () { scope = el.scope.value; blockDone = 0; saveRep(); say(scope === 'bloc' ? 'La répétition porte sur le bloc entier.' : 'La répétition porte sur chaque verset.'); });
+  el.rep.addEventListener('change', function () { repN = +el.rep.value; blockDone = 0; saveRep(); say(repN === 1 ? 'Pas de répétition.' : repN === 0 ? 'Chaque verset est répété en boucle.' : 'Chaque verset est répété ' + repN + ' fois.'); });
   el.rate.addEventListener('change', function () { rate = +el.rate.value; players.forEach(function (p) { p.playbackRate = rate; }); });
   el.follow.addEventListener('click', function () { follow = !follow; el.follow.setAttribute('aria-pressed', follow); if (follow) scrollTo(); });
   el.timer.addEventListener('change', function () {
@@ -336,6 +346,7 @@
   /* ── démarrage ── */
   var opts = ''; for (var n = 1; n <= 114; n++) opts += '<option value="' + n + '">' + esc(sname(n)) + '</option>';
   el.sel.innerHTML = opts;
+  try { var r0 = localStorage.getItem('sm.rep'), s0r = localStorage.getItem('sm.scope'); if (r0 !== null && el.rep.querySelector('option[value="' + r0 + '"]')) { repN = +r0; el.rep.value = r0; } if (s0r === 'bloc') { scope = 'bloc'; el.scope.value = 'bloc'; } } catch (e) {}
   setMode('bloc');
   var m = (location.hash || '').match(/^#s(\d{1,3})(?::(\d{1,3}))?/), s0 = 1, v0 = 1;
   if (m && +m[1] >= 1 && +m[1] <= 114) { s0 = +m[1]; v0 = m[2] ? +m[2] : 1; }
