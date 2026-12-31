@@ -25,6 +25,12 @@
   var mode = 'bloc', chain = false, playing = false, follow = true, rate = 1;
   var repN = 1, repDone = 0, blockDone = 0, scope = 'verset', lastG = 0, cache = {}, ap = 0, timerId = 0, loadTok = 0, shown = '', tw = 0, tc = 0;
   var players = [new Audio(), new Audio()];
+  /* horodatage exact des mots (alignement forcé sur les fichiers audio) : /assets/lab/t/sN.json ; absent ou peu fiable → estimation */
+  var TT = {}, CONF_MIN = 0.35;
+  function fetchT(n) {
+    if (n in TT) return; TT[n] = null;
+    fetch('/assets/lab/t/s' + n + '.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { TT[n] = j; }).catch(function () {});
+  }
   players.forEach(function (p) { p.preload = 'auto'; });
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -137,22 +143,36 @@
     return (n._hl = H);
   }
   function clearHL() { if (HL.i < 0) return; var n = $('ec-v' + HL.i); if (n) n.querySelectorAll('.w.on').forEach(function (w) { w.classList.remove('on'); }); HL.i = -1; HL.set = []; }
-  function hl(g) {
+  /* position (0..1) dans le texte arabe du verset d'après l'instant exact de chaque mot ; null si indisponible */
+  function exactQ(H, p) {
+    var e = entries[idx]; if (!p || !e || e.a !== e.z || !p.duration || !H) return null;
+    var T = TT[S] && TT[S].v && TT[S].v[e.a], L = H[0];
+    if (!T || T.c < CONF_MIN || !L || !L.length || T.w.length !== 2 * L.length) return null;
+    if (Math.abs(p.duration - T.d) > Math.max(0.25, T.d * 0.015)) return null;
+    var w = T.w, n = L.length, ct = p.currentTime, j = -1, k;
+    for (k = 0; k < n; k++) { if (w[2 * k] <= ct) j = k; else break; }
+    if (j < 0) return 0;
+    var s1 = j + 1 < n ? w[2 * j + 2] : w[2 * j + 1] + 0.3;
+    var fr = Math.min(0.98, Math.max(0, (ct - w[2 * j]) / Math.max(0.05, s1 - w[2 * j])));
+    return L[j].a + fr * (L[j].z - L[j].a);
+  }
+  function hl(g, qx) {
     if (HL.i !== idx) clearHL();
     var H = prep(idx); if (!H) return; HL.i = idx;
-    var q = Math.min(1, Math.max(0, (g - 0.02) / 0.96));
+    var q = (qx !== null && qx !== undefined) ? qx : Math.min(1, Math.max(0, (g - 0.02) / 0.96));
     H.forEach(function (list, k) {
       if (!list.length) return;
       var j = 0; while (j < list.length - 1 && q >= list[j].z) j++;
       if (HL.set[k] !== j) { if (HL.set[k] !== undefined) list[HL.set[k]].w.classList.remove('on'); list[j].w.classList.add('on'); HL.set[k] = j; }
     });
   }
-  function bar(f) {
+  function bar(f, p) {
     var e = entries[idx]; if (!e) return;
     var n = $('ec-v' + idx); if (!n) return;
     var span = e.z - e.a + 1, g = Math.min(1, (sub + f) / span);
     n.querySelector('.ec-bar i').style.width = (g * 100) + '%';
-    slide(g); lastG = g; hl(g);
+    var qx = exactQ(prep(idx), p);
+    slide(qx !== null ? (sub + qx) / span : g); lastG = g; hl(g, qx);
     if (mode === 'livre') el.seg.style.width = ((CUM[S - 1] + e.a + sub - 1 + f) / TOTAL * 100) + '%';
     else { var B = blocks[e.b], sp = mode === 'bloc' ? (B.t - B.f + 1) : COUNTS[S - 1], st = mode === 'bloc' ? B.f : 1;
       el.seg.style.width = Math.min(100, (e.a + sub - st + f) / sp * 100) + '%'; }
@@ -166,6 +186,7 @@
   /* ── chargement d'une sourate ── */
   function loadS(n, i, andPlay, quiet) {
     var tok = ++loadTok;
+    fetchT(n);
     say('Chargement de la sourate ' + n + '…');
     return fetchS(n).then(function (ents) {
       if (tok !== loadTok) return;
@@ -334,7 +355,7 @@
   function frame() {
     if (playing) {
       var p = players[ap];
-      if (p.duration && !p.paused) { bar(p.currentTime / p.duration); }
+      if (p.duration && !p.paused) { bar(p.currentTime / p.duration, p); }
       if (follow) followScroll(lastG);
     }
     requestAnimationFrame(frame);
