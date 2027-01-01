@@ -57,6 +57,21 @@ Usage:
       {% endif %}
     {% endif %}
   {% endif %}
+  {% comment %} Manuscrits anciens : variantes de graphie ou de découpage relevées sur elktb.net (_data/manuscrits.yml) {% endcomment %}
+  {% if page.layout == 'sourate' and include.ref contains 'S.' %}
+    {% assign mn_parts = include.ref | split: ':' %}
+    {% assign mn_key = mn_parts[0] | remove: 'S.' | prepend: 's' %}
+    {% assign mn_tab = site.data.manuscrits[mn_key] %}
+    {% if mn_tab %}
+      {% assign mn_a = mn_parts[1] | split: '–' | first | split: '-' | first | plus: 0 %}
+      {% assign mn_z = mn_parts[1] | split: '–' | last | split: '-' | last | plus: 0 %}
+      {% capture mn_items %}{% for m in mn_tab %}{% if m.v >= mn_a and m.v <= mn_z %}<li><span class="verset__ms-ar" dir="rtl" lang="ar">{{ m.mot }}</span> : écrit <span class="verset__ms-ar" dir="rtl" lang="ar">{{ m.lu }}</span> ({% if m.type == 'decoupage' %}mots joints ou séparés autrement{% else %}graphie différente{% endif %}) dans {{ m.n }} manuscrits : {{ m.ms | join: ', ' }}.</li>{% endif %}{% endfor %}{% endcapture %}
+      {% assign mn_len = mn_items | strip | size %}
+      {% if mn_len > 0 %}
+  <details class="verset__ms"><summary>Manuscrits anciens : écarts de graphie</summary><ul>{{ mn_items }}</ul><p class="verset__ms-src">Relevé d'après les transcriptions de <a href="https://elktb.net/Home" rel="noopener" target="_blank">elktb.net</a>, non vérifié sur les images des manuscrits. Les écarts de points et de voyelles longues ne sont pas comptés.</p></details>
+      {% endif %}
+    {% endif %}
+  {% endif %}
   <!-- Lecteur audio auto-généré -->
   <div class="verset__audio" aria-label="Écouter ce verset"></div>
 </div>

@@ -3119,6 +3119,13 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .ec-pill:hover { filter: brightness(.96); }
 @media (max-width: 600px) { .ec-sr { padding: .6rem .7rem; gap: .6rem; } .ec-lv { padding: .9rem .9rem; } .ec-lv__tx { font-size: 1.15rem; } }
 @media print { .ecoute .ec-sl, .ecoute .ec-livre { display: none !important; } }
+/* Manuscrits anciens (écarts de graphie, d'après elktb.net) */
+.verset__ms { margin: .8rem 0 0; font-size: .95rem; color: var(--texte2); }
+.verset__ms summary { cursor: pointer; font-family: var(--font-titre); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--or-text); }
+.verset__ms ul { margin: .5rem 0 0; padding-left: 1.1rem; }
+.verset__ms-ar { font-family: var(--font-arabe); font-size: 1.15rem; color: var(--arabe-c); }
+.verset__ms-src { margin: .4rem 0 0; font-size: .82rem; font-style: italic; color: var(--texte3); }
+@media print { .verset__ms { display: none; } }
 /* Surveillance mot à mot (récitation) */
 .sm-w { border-radius: 3px; transition: background-color .18s, box-shadow .18s; }
 .sm-w.sm-on { background: rgba(192, 144, 48, .34); box-shadow: 0 0 0 2px rgba(192, 144, 48, .34); }

@@ -1,0 +1,767 @@
+s2:
+- v: 115
+  mot: فَاَيْنَمَا
+  lu: فاين ما
+  type: decoupage
+  n: 2
+  ms:
+  - Rampur Raza
+  - Topkapı
+- v: 148
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 5
+  ms:
+  - Tiem
+  - Topkapı
+  - Topkapı-50385
+  - Topkapı-50386
+  - Tübingen-157
+- v: 229
+  mot: فِيمَا
+  lu: في ما
+  type: decoupage
+  n: 3
+  ms:
+  - Hüseyni
+  - Kahire-Mefi
+  - Topkapı-50386
+- v: 234
+  mot: فِيمَا
+  lu: في ما
+  type: decoupage
+  n: 7
+  ms:
+  - Arabe-331
+  - Berlin-1913
+  - Hüseyni
+  - Kahire-Mefi
+  - Sanaa
+  - Tiem
+  - Topkapı Emanet-13
+- v: 235
+  mot: فِيمَا
+  lu: في ما
+  type: decoupage
+  n: 2
+  ms:
+  - Kahire-Mefi
+  - Sanaa
+- v: 240
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 12
+  ms:
+  - Arabe-331
+  - Arabe-399
+  - Arabe-5122
+  - Berlin-1913
+  - Hüseyni
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Tiem
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+  - Topkapı-50386
+s3:
+- v: 112
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 7
+  ms:
+  - Arabe-399
+  - Kahire-Mefi
+  - Sanaa
+  - Tiem
+  - Topkapı
+  - Topkapı-50385
+  - Topkapı-50386
+- v: 153
+  mot: لِكَيْلَا
+  lu: لكي لا
+  type: decoupage
+  n: 11
+  ms:
+  - Arabe-328
+  - Arabe-399
+  - Arabe-5122
+  - Berlin-1913
+  - Hüseyni
+  - Kahire-Mefi
+  - Sanaa
+  - Tiem
+  - Topkapı
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+- v: 184
+  mot: وَالزُّبُرِ
+  lu: وبالزبر
+  type: autre
+  n: 2
+  ms:
+  - Arabe-328
+  - Topkapı Medine Nr1
+s4:
+- v: 67
+  mot: لَدُنَّا
+  lu: لدننا
+  type: autre
+  n: 2
+  ms:
+  - Berlin-1913
+  - Topkapı Emanet-13
+- v: 78
+  mot: اَيْنَمَا
+  lu: اين ما
+  type: decoupage
+  n: 7
+  ms:
+  - Arabe-328
+  - Arabe-399
+  - Arabe-5122
+  - Rampur Raza
+  - Sanaa
+  - Topkapı Medine Nr1
+  - Topkapı-50386
+- v: 91
+  mot: كُلَّ
+  lu: كلما
+  type: decoupage
+  n: 9
+  ms:
+  - Arabe-328
+  - Arabe-399
+  - Arabe-5122
+  - Hüseyni
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Tiem
+  - Topkapı Emanet-13
+  - Topkapı-50385
+s5:
+- v: 48
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 8
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Hüseyni
+  - Rampur Raza
+  - Topkapı
+  - Topkapı-50385
+  - Topkapı-50386
+  - Walters Sanat Müzesi-552
+s6:
+- v: 32
+  mot: وَلَلدَّارُ
+  lu: ولدار
+  type: autre
+  n: 2
+  ms:
+  - Arabe-328
+  - Topkapı Emanet-13
+- v: 134
+  mot: اِنَّ
+  lu: انما
+  type: decoupage
+  n: 2
+  ms:
+  - Kahire-Mefi
+  - Topkapı-50386
+- v: 145
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 5
+  ms:
+  - Arabe-399
+  - Nuruosmaniye 4036&4037
+  - Topkapı
+  - Topkapı-50386
+  - Walters Sanat Müzesi-552
+- v: 165
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 7
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Sanaa
+  - Topkapı
+  - Walters Sanat Müzesi-552
+s7:
+- v: 37
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 4
+  ms:
+  - Arabe-399
+  - Rampur Raza
+  - Tiem
+  - Tübingen-153
+- v: 38
+  mot: كُلَّمَا
+  lu: كل ما
+  type: decoupage
+  n: 6
+  ms:
+  - Arabe-5122
+  - Hüseyni
+  - Kahire-Mefi
+  - Topkapı
+  - Topkapı Medine Nr1
+  - Topkapı-50386
+- v: 150
+  mot: ابْنَ
+  lu: ابنوم
+  type: autre
+  n: 3
+  ms:
+  - Nuruosmaniye 4036&4037
+  - Topkapı-50385
+  - Tübingen-153
+- v: 166
+  mot: عَنْ
+  lu: عما
+  type: autre
+  n: 5
+  ms:
+  - Berlin-1913
+  - Nuruosmaniye 4036&4037
+  - Topkapı
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+s8:
+- v: 26
+  mot: وَرَزَقَكُمْ
+  lu: ورقكم
+  type: autre
+  n: 2
+  ms:
+  - Topkapı Emanet-13
+  - Tübingen-153
+s9:
+- v: 109
+  mot: اَمْ
+  lu: ا
+  type: autre
+  n: 2
+  ms:
+  - Hüseyni
+  - Topkapı Medine Nr1
+s10:
+- v: 54
+  mot: وَلَوْ
+  lu: ولون
+  type: autre
+  n: 2
+  ms:
+  - Hüseyni
+  - Topkapı Medine Nr1
+- v: 78
+  mot: عَمَّا
+  lu: عن ما
+  type: decoupage
+  n: 4
+  ms:
+  - Berlin-1913
+  - Kahire-Mefi
+  - Topkapı
+  - Topkapı Emanet-13
+- v: 93
+  mot: فِيمَا
+  lu: في ما
+  type: decoupage
+  n: 6
+  ms:
+  - Berlin-1913
+  - Hüseyni
+  - Kahire-Mefi
+  - Londra
+  - Sanaa
+  - Topkapı Emanet-13
+s11:
+- v: 38
+  mot: وَكُلَّمَا
+  lu: وكل ما
+  type: decoupage
+  n: 2
+  ms:
+  - Rampur Raza
+  - Sanaa
+- v: 80
+  mot: لَوْ
+  lu: لون
+  type: autre
+  n: 2
+  ms:
+  - Topkapı Medine Nr1
+  - Tübingen-153
+s12:
+- v: 11
+  mot: مَا
+  lu: ملك
+  type: autre
+  n: 2
+  ms:
+  - Londra
+  - Sanaa
+s13:
+- v: 40
+  mot: وَاِنْ
+  lu: واما
+  type: autre
+  n: 3
+  ms:
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Topkapı Medine Nr1
+s17:
+- v: 97
+  mot: كُلَّمَا
+  lu: كل ما
+  type: decoupage
+  n: 2
+  ms:
+  - Arabe-331
+  - Tübingen-165
+- v: 110
+  mot: اَيًّا
+  lu: ايما
+  type: autre
+  n: 7
+  ms:
+  - Berlin-1913
+  - Rampur Raza
+  - Topkapı
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+  - Topkapı-50386
+  - Tübingen-165
+s18:
+- v: 36
+  mot: مِنْهَا
+  lu: منهما
+  type: autre
+  n: 4
+  ms:
+  - Kahire-Mefi
+  - Topkapı
+  - Topkapı-50386
+  - Tübingen-165
+s19:
+- v: 31
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 5
+  ms:
+  - Arabe-399
+  - Tiem
+  - Topkapı Medine Nr1
+  - Topkapı-50386
+  - Tübingen-148
+s20:
+- v: 69
+  mot: اِنَّمَا
+  lu: ان ما
+  type: decoupage
+  n: 2
+  ms:
+  - Londra
+  - Topkapı
+- v: 118
+  mot: اَلَّا
+  lu: ان لا
+  type: decoupage
+  n: 3
+  ms:
+  - Berlin-1913
+  - Rampur Raza
+  - Tübingen-165
+s21:
+- v: 87
+  mot: اَنْ
+  lu: الا
+  type: autre
+  n: 8
+  ms:
+  - Arabe-399
+  - Hüseyni
+  - Kahire-Mefi
+  - Londra
+  - Tiem
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+  - Tübingen-165
+- v: 102
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 7
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Sanaa
+  - Topkapı Medine Nr1
+  - Tübingen-165
+s22:
+- v: 5
+  mot: لِكَيْلَا
+  lu: لكي لا
+  type: decoupage
+  n: 3
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Topkapı-50386
+s23:
+- v: 44
+  mot: كُلَّ
+  lu: كلما
+  type: decoupage
+  n: 6
+  ms:
+  - Arabe-399
+  - Berlin-1913
+  - Hüseyni
+  - Sanaa
+  - Topkapı Emanet-13
+  - Tübingen-148
+s24:
+- v: 14
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 15
+  ms:
+  - Arabe-327
+  - Arabe-399
+  - Berlin-1913
+  - Hüseyni
+  - Leiden-6814
+  - Londra
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Sanaa
+  - Topkapı
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+  - Topkapı-50386
+  - Tübingen-148
+s26:
+- v: 92
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 10
+  ms:
+  - Berlin-1913
+  - Hüseyni
+  - Londra
+  - Rampur Raza
+  - Tiem
+  - Topkapı
+  - Topkapı Emanet-13
+  - Topkapı-50385
+  - Topkapı-50386
+  - Tübingen-165
+- v: 102
+  mot: فَلَوْ
+  lu: فلون
+  type: autre
+  n: 3
+  ms:
+  - Sanaa
+  - Topkapı Medine Nr1
+  - Tübingen-165
+- v: 146
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 5
+  ms:
+  - Arabe-399
+  - Hüseyni
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Tübingen-148
+s28:
+- v: 77
+  mot: فِيمَا
+  lu: في ما
+  type: decoupage
+  n: 3
+  ms:
+  - Kahire-Mefi
+  - Topkapı
+  - Topkapı Medine Nr1
+s30:
+- v: 28
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 8
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Leiden-6814
+  - Rampur Raza
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+  - Topkapı-50386
+  - Tübingen-148
+s31:
+- v: 27
+  mot: وَلَوْ
+  lu: ولون
+  type: autre
+  n: 3
+  ms:
+  - Hüseyni
+  - Topkapı-50386
+  - Tübingen-165
+- v: 30
+  mot: وَاَنَّ
+  lu: وانما
+  type: decoupage
+  n: 2
+  ms:
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+s33:
+- v: 37
+  mot: لِكَيْ
+  lu: لكيلا
+  type: autre
+  n: 3
+  ms:
+  - Rampur Raza
+  - Topkapı
+  - Topkapı-50385
+- v: 50
+  mot: لِكَيْلَا
+  lu: لكي لا
+  type: decoupage
+  n: 2
+  ms:
+  - Arabe-399
+  - Topkapı
+- v: 61
+  mot: اَيْنَمَا
+  lu: اين ما
+  type: decoupage
+  n: 4
+  ms:
+  - Kahire-Mefi
+  - Rampur Raza
+  - Sanaa
+  - Tübingen-148
+s39:
+- v: 3
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 9
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Rampur Raza
+  - Topkapı
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+  - Topkapı-50386
+  - Tübingen-148
+- v: 46
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 9
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Kahire-Mefi
+  - Rampur Raza
+  - Tiem
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+  - Topkapı-50386
+  - Tübingen-148
+- v: 47
+  mot: وَلَوْ
+  lu: ولون
+  type: autre
+  n: 2
+  ms:
+  - Hüseyni
+  - Topkapı Medine Nr1
+s40:
+- v: 73
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 3
+  ms:
+  - Arabe-5122
+  - Tiem
+  - Topkapı-50385
+s42:
+- v: 30
+  mot: فَبِمَا
+  lu: بما
+  type: autre
+  n: 7
+  ms:
+  - Berlin-1913
+  - Kahire-Mefi
+  - Londra
+  - Sanaa
+  - Topkapı
+  - Topkapı Medine Nr1
+  - Topkapı-50386
+s43:
+- v: 71
+  mot: تَشْتَهِيهِ
+  lu: تشتهي
+  type: autre
+  n: 5
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Hüseyni
+  - Nuruosmaniye 4036&4037
+  - Tiem
+s45:
+- v: 8
+  mot: كَاَنْ
+  lu: كا
+  type: autre
+  n: 2
+  ms:
+  - Arabe-328
+  - Hüseyni
+s52:
+- v: 48
+  mot: وَاصْبِرْ
+  lu: فاصبر
+  type: autre
+  n: 2
+  ms:
+  - Kahire-Mefi
+  - Sanaa
+s56:
+- v: 61
+  mot: فِي
+  lu: فيما
+  type: decoupage
+  n: 7
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Sanaa
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+s57:
+- v: 4
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 5
+  ms:
+  - Arabe-331
+  - Arabe-399
+  - Arabe-5122
+  - Tiem
+  - Topkapı-50386
+s58:
+- v: 7
+  mot: اَيْنَ
+  lu: اينما
+  type: decoupage
+  n: 6
+  ms:
+  - Arabe-399
+  - Arabe-5122
+  - Nuruosmaniye 4036&4037
+  - Tiem
+  - Topkapı-50385
+  - Topkapı-50386
+s60:
+- v: 12
+  mot: اَنْ
+  lu: الا
+  type: autre
+  n: 2
+  ms:
+  - Nuruosmaniye 4036&4037
+  - Topkapı Medine Nr1
+s63:
+- v: 10
+  mot: مِنْ
+  lu: مما
+  type: autre
+  n: 5
+  ms:
+  - Arabe-399
+  - Kahire-Mefi
+  - Nuruosmaniye 4036&4037
+  - Rampur Raza
+  - Topkapı-50385
+s67:
+- v: 8
+  mot: كُلَّمَا
+  lu: كل ما
+  type: decoupage
+  n: 5
+  ms:
+  - Arabe-328
+  - Hüseyni
+  - Nuruosmaniye 4036&4037
+  - Topkapı
+  - Topkapı-50386
+s71:
+- v: 7
+  mot: كُلَّمَا
+  lu: كل ما
+  type: decoupage
+  n: 2
+  ms:
+  - Topkapı
+  - Topkapı-50386
+s73:
+- v: 20
+  mot: اَنْ
+  lu: الن
+  type: autre
+  n: 3
+  ms:
+  - Kahire-Mefi
+  - Rampur Raza
+  - Topkapı-50386
+s75:
+- v: 3
+  mot: اَلَّنْ
+  lu: ان لن
+  type: decoupage
+  n: 4
+  ms:
+  - Topkapı Emanet-13
+  - Topkapı Medine Nr1
+  - Topkapı-50385
+  - Topkapı-50386
