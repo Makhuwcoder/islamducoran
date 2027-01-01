@@ -61,5 +61,11 @@ permalink: /sources-lexicographiques/
         En cas de divergence entre un sens lexicographique et le sens que le Coran lui-même établit par ses propres occurrences, le sens intra-coranique prévaut. Le Coran définit ses propres termes.
       </div>
     </div>
+
+    <div class="content-block">
+      <h2>Ressource externe : manuscrits et racines (elktb.net)</h2>
+      <p><a href="https://elktb.net/Home" rel="noopener" target="_blank">elktb.net</a> est une plateforme turque de recherche coranique (interface en turc, texte en arabe). Elle permet de consulter des manuscrits coraniques anciens page par page et de les comparer verset par verset. Elle propose aussi une analyse mot à mot, des fiches par racine, de la grammaire et des lectures (<em>qirāʾāt</em>). Les manuscrits viennent de bibliothèques comme la BnF, Berlin, le Topkapı ou Londres.</p>
+      <p>Ce site est un <strong>lien de référence</strong> : nous n'en copions ni n'en indexons les données, dont la licence n'est pas précisée. Il propose aussi des tafsirs et des traductions, que la méthode de ce site n'utilise pas. Nous n'avons contrôlé ni la qualité de ses transcriptions ni ses fichiers téléchargeables ; à vérifier verset par verset avant de s'y appuyer.</p>
+    </div>
   </div>
 </div>
