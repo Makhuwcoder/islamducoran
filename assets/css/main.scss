@@ -3028,7 +3028,7 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .ec-bar { height: 3px; background: var(--bg3); border-radius: 2px; margin-top: .8rem; overflow: hidden; opacity: 0; transition: opacity .3s; }
 .ec-v.on .ec-bar { opacity: 1; }
 .ec-bar i { display: block; height: 100%; width: 0; background: var(--or2); }
-.ec-dock { position: sticky; bottom: 0; z-index: 30; background: rgba(216,204,156,.97); border-top: 2px solid var(--or2); padding: .7rem 1rem .9rem; margin: 0 -1rem; display: flex; flex-direction: column; gap: .5rem; backdrop-filter: blur(6px); }
+.ec-dock { background: rgba(216,204,156,.97); border-top: 2px solid var(--or2); border-radius: 4px; padding: .7rem 1rem .9rem; margin: 0 0 1rem; display: flex; flex-direction: column; gap: .5rem; }
 .ec-ar .w, .ec-trl .w, .ec-trad .w { border-radius: 3px; transition: background-color .18s, box-shadow .18s; }
 .ec-ar .w.on, .ec-trl .w.on, .ec-trad .w.on { background: rgba(192, 144, 48, .34); box-shadow: 0 0 0 2px rgba(192, 144, 48, .34); }
 @media (prefers-reduced-motion: reduce) { .ec-ar .w, .ec-trl .w, .ec-trad .w { transition: none; } }
@@ -3058,7 +3058,7 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
   .ec-ar { font-size: 1.7rem; }
   .ec-defil__train { font-size: 1.05rem; }
   .ec-defil__ref { font-size: .58rem; letter-spacing: .08em; }
-  .ec-dock { margin: 0 -.6rem; padding: .6rem .6rem .8rem; }
+  .ec-dock { padding: .6rem .6rem .8rem; }
   .ec-btn { min-width: 36px; height: 40px; padding: 0 .4rem; }
   .ec-sel--s { min-height: 40px; padding: .3rem .1rem; font-size: .85rem; width: 4.8rem; }
   #ec-rate { width: 3.6rem; }

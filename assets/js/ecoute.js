@@ -422,7 +422,7 @@
   function followScroll(g) {
     var n = $('ec-v' + idx); if (!n) return;
     var nav = document.querySelector('.site-nav'), top = (nav ? nav.getBoundingClientRect().bottom : 76) + 14;
-    var bottom = el.dock.getBoundingClientRect().top - 14, avail = bottom - top;
+    var bottom = window.innerHeight - 14, avail = bottom - top;
     var r = n.getBoundingClientRect();
     var d;
     if (r.height <= avail) d = r.top - (top + (avail - r.height) / 2);
