@@ -27,6 +27,25 @@ search: false
   </div>
   <div class="bloc-chips ec-chips" id="ec-chips" aria-label="Aller au bloc"></div>
 
+  <div class="ec-sl" id="ec-sl" role="list" aria-label="Les 114 sourates" hidden></div>
+
+  <section class="ec-livre" id="ec-livre" aria-label="Le livre en entier" hidden>
+    <div class="ec-tiles">
+      <div class="ec-tile"><span class="ec-tile__l">Sourates</span><span class="ec-tile__v">114</span></div>
+      <div class="ec-tile"><span class="ec-tile__l">Versets</span><span class="ec-tile__v">6&nbsp;236</span></div>
+      <div class="ec-tile"><span class="ec-tile__l">Reprise</span><span class="ec-tile__v" id="ec-tile-r">—</span></div>
+    </div>
+    <div class="ec-lv">
+      <div class="ec-lv__h"><span id="ec-lv-s">Sourate 1 · en lecture</span><span id="ec-lv-p">0 % des versets lus</span></div>
+      <div class="ec-lv__segs" id="ec-lv-segs" role="img" aria-label="Progression dans les 114 sourates"></div>
+      <div class="ec-lv__ax"><span>1</span><span>57</span><span>114</span></div>
+      <div class="ec-lv__c"><div class="ec-lv__ref" id="ec-lv-ref">—</div><div class="ec-lv__tx" id="ec-lv-tx"></div></div>
+    </div>
+    <div class="ec-lv__row"><span class="ec-pick__l">Minuteur</span>
+      <button type="button" class="ec-pill" data-t="0" aria-pressed="true">Aucun</button><button type="button" class="ec-pill" data-t="30" aria-pressed="false">30 min</button><button type="button" class="ec-pill" data-t="60" aria-pressed="false">1 h</button><button type="button" class="ec-pill" data-t="fin" aria-pressed="false">Fin de la sourate</button></div>
+    <div class="ec-lv__row"><button type="button" class="ec-pill" id="ec-goto">Aller à une sourate</button><button type="button" class="ec-pill" id="ec-debut">Revenir au début du livre</button></div>
+  </section>
+
   <p class="ec-status" id="ec-status" role="status" aria-live="polite">Choisissez un mode, puis appuyez sur Lecture.</p>
   <p class="ec-credit">Récitation : Ḥuṣarī, via everyayah.com. Textes : traduction et translittération du site.</p>
 
@@ -54,7 +73,7 @@ search: false
       <label class="ec-hid" for="ec-scope">Portée de la répétition</label>
       <select id="ec-scope" class="ec-sel ec-sel--s" title="Répéter chaque verset ou le bloc entier"><option value="verset" selected>par verset</option><option value="bloc">par bloc</option></select>
       <label class="ec-hid" for="ec-timer">Minuteur</label>
-      <select id="ec-timer" class="ec-sel ec-sel--s"><option value="0">Minuteur</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">1 h</option></select>
+      <select id="ec-timer" class="ec-sel ec-sel--s"><option value="0">Minuteur</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">1 h</option><option value="fin">Fin de la sourate</option></select>
       <button type="button" class="ec-btn ec-btn--t" id="ec-follow" aria-pressed="true" title="Le texte suit la voix">Suivi</button>
     </div>
   </aside>

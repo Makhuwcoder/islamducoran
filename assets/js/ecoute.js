@@ -19,11 +19,12 @@
   var $ = function (id) { return document.getElementById(id); };
   var el = { sel: $('ec-sel'), chips: $('ec-chips'), list: $('ec-list'), status: $('ec-status'), chain: $('ec-chain'),
     chainL: $('ec-chain-l'), resume: $('ec-resume'), seg: $('ec-seg').firstElementChild, now: $('ec-now'), pos: $('ec-pos'),
-    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), rep: $('ec-rep'), scope: $('ec-scope'), follow: $('ec-follow'), dock: $('ec-dock'), dref: $('ec-defil-ref'), dtrain: $('ec-defil-train') };
+    play: $('ec-play'), prev: $('ec-prev'), next: $('ec-next'), rate: $('ec-rate'), timer: $('ec-timer'), rep: $('ec-rep'), scope: $('ec-scope'), follow: $('ec-follow'), dock: $('ec-dock'), dref: $('ec-defil-ref'), dtrain: $('ec-defil-train'), segw: $('ec-seg'), sl: $('ec-sl'), livre: $('ec-livre'), selL: document.querySelector('.ec-pick__l'),
+    tileR: $('ec-tile-r'), lvS: $('ec-lv-s'), lvP: $('ec-lv-p'), lvSegs: $('ec-lv-segs'), lvRef: $('ec-lv-ref'), lvTx: $('ec-lv-tx'), pills: document.querySelectorAll('.ec-pill[data-t]'), goto: $('ec-goto'), debut: $('ec-debut') };
 
   var S = 1, entries = [], blocks = [], idx = 0, sub = 0;   // position : sourate, entrée (a..z), verset dans l'entrée
-  var mode = 'bloc', chain = false, playing = false, follow = true, rate = 1;
-  var repN = 1, repDone = 0, blockDone = 0, scope = 'verset', lastG = 0, cache = {}, ap = 0, timerId = 0, loadTok = 0, shown = '', tw = 0, tc = 0;
+  var touched = false, stopEnd = false, mode = 'bloc', chain = false, playing = false, follow = true, rate = 1;
+  var repN = 1, repDone = 0, blockDone = 0, scope = 'verset', lastG = 0, cache = {}, lastF = 0, ap = 0, timerId = 0, loadTok = 0, shown = '', tw = 0, tc = 0;
   var players = [new Audio(), new Audio()];
   /* horodatage exact des mots (alignement forcé sur les fichiers audio) : /assets/lab/t/sN.json ; absent ou peu fiable → estimation */
   var TT = {}, CONF_MIN = 0.35;
@@ -55,7 +56,15 @@
   function url(s, v) { return BASE + pad(s) + pad(v) + '.mp3'; }
   function sname(n) { var t = D.titles[n] || ('Sourate ' + n); return t.replace(/^Sourate\s+/, ''); }
   function say(m) { el.status.textContent = m; }
-  function save() { try { localStorage.setItem('ecoute.pos', JSON.stringify({ s: S, v: entries[idx] ? entries[idx].a : 1 })); } catch (e) {} }
+  function save() {
+    if (!touched) return;   /* le chargement initial ne doit pas écraser la position à reprendre */
+    var v = entries[idx] ? entries[idx].a + sub : 1;
+    try {
+      localStorage.setItem('ecoute.pos', JSON.stringify({ s: S, v: entries[idx] ? entries[idx].a : 1 }));
+      var pg = prog(); if (!(pg[S] >= v)) { pg[S] = v; localStorage.setItem('ecoute.prog', JSON.stringify(pg)); }
+    } catch (e) {}
+  }
+  function prog() { try { return JSON.parse(localStorage.getItem('ecoute.prog') || '{}') || {}; } catch (e) { return {}; } }
   function saved() { try { return JSON.parse(localStorage.getItem('ecoute.pos') || 'null'); } catch (e) { return null; } }
 
   /* ── données ── */
@@ -81,12 +90,12 @@
       var b = blockIndex(e.a); e.b = b;
       if (b !== lastB) {
         lastB = b; var B = blocks[b];
-        h += '<h2 class="ec-b" id="ec-b' + b + '"><span class="ec-b__n">Bloc ' + (b + 1) + ' / ' + blocks.length + ' · S' + S + ':' + B.f + '–' + B.t + '</span>' +
+        h += '<h2 class="ec-b" id="ec-b' + b + '" data-b="' + b + '"><span class="ec-b__e"></span><span class="ec-b__n">Bloc ' + (b + 1) + ' / ' + blocks.length + ' · S' + S + ':' + B.f + '–' + B.t + '</span>' +
           (B.n ? '<span class="ec-b__t">' + esc(B.n) + '</span>' : '') +
           (B.u ? '<a class="ec-b__a" href="' + esc(B.u) + '">Ouvrir l\'étude</a>' : '') + '</h2>';
       }
       var ref = 'S' + S + ':' + e.a + (e.z > e.a ? '–' + e.z : '');
-      h += '<article class="ec-v" id="ec-v' + i + '" data-i="' + i + '">' +
+      h += '<article class="ec-v" id="ec-v' + i + '" data-i="' + i + '" data-b="' + b + '">' +
         '<button type="button" class="ec-ref" data-i="' + i + '" aria-label="Écouter à partir de ' + ref + '">▶ ' + ref + '</button>' +
         '<div class="ec-ar" lang="ar" dir="rtl">' + wrapW(e.ar) + '</div>' +
         '<p class="ec-trl">' + wrapW(e.trl) + '</p><p class="ec-trad">' + wrapW(e.trad, true) + '</p><div class="ec-bar"><i></i></div></article>';
@@ -96,6 +105,65 @@
     blocks.forEach(function (B, k) { c += '<button type="button" class="bloc-chip" data-b="' + k + '"><span class="bloc-chip__n">' + (k + 1) + '</span><span class="bloc-chip__t">S' + S + ':' + B.f + '–' + B.t + '</span></button>'; });
     el.chips.innerHTML = blocks.length > 1 ? c : '';
     el.sel.value = String(S);
+    buildSeg();
+  }
+  /* ── barre de progression : un segment par bloc (mode bloc), sinon une barre continue ── */
+  var segs = [];
+  function buildSeg() {
+    var h = '';
+    if (mode === 'bloc' && blocks.length > 1) { for (var k = 0; k < blocks.length; k++) h += '<b class="ec-seg__b"><i></i></b>'; el.segw.classList.add('ec-seg--blocs'); }
+    else { h = '<i></i>'; el.segw.classList.remove('ec-seg--blocs'); }
+    el.segw.innerHTML = h;
+    segs = el.segw.classList.contains('ec-seg--blocs') ? [].slice.call(el.segw.children) : [];
+    el.seg = segs.length ? null : el.segw.firstElementChild;
+  }
+  function setSeg(pct, e) {
+    if (!segs.length) { if (el.seg) el.seg.style.width = pct + '%'; return; }
+    segs.forEach(function (b, k) { b.firstChild.style.width = k < e.b ? '100%' : k === e.b ? pct + '%' : '0'; b.classList.toggle('is-done', k < e.b); b.classList.toggle('is-on', k === e.b); });
+  }
+  /* ── mode « Le livre en entier » : tuiles, barre des 114 sourates ── */
+  (function () { var h = ''; for (var k = 1; k <= 114; k++) h += '<i data-s="' + k + '" title="' + esc(sname(k)) + '"></i>'; el.lvSegs.innerHTML = h; })();
+  function updLivre() {
+    var e = entries[idx]; if (!e || mode !== 'livre') return;
+    var v = e.a + sub, pct = (CUM[S - 1] + v) / TOTAL * 100;
+    el.lvS.textContent = 'Sourate ' + S + (playing ? ' · en lecture' : '');
+    el.lvP.textContent = Math.round(pct) + ' % des versets lus';
+    el.lvSegs.childNodes.forEach(function (n, k) { n.className = k + 1 < S ? 'is-done' : k + 1 === S ? 'is-on' : ''; });
+    el.lvRef.textContent = 'S.' + S + ':' + v + ' · bloc ' + (e.b + 1) + ' / ' + blocks.length;
+    el.lvTx.innerHTML = md(e.trad);
+    var r = saved(); el.tileR.textContent = r ? 'S' + r.s + ':' + r.v : 'S' + S + ':' + v;
+  }
+  /* ── mode « Sourate par sourate » : liste des 114 sourates ── */
+  (function () {
+    var h = '';
+    for (var k = 1; k <= 114; k++) {
+      var nm = sname(k).replace(/^\d+\s·\s/, '').split(' — ')[0];
+      h += '<button type="button" class="ec-sr" role="listitem" data-s="' + k + '"><span class="ec-sr__i" aria-hidden="true">▶</span><span class="ec-sr__n">' + k + '</span>' +
+        '<span class="ec-sr__t"><span class="ec-sr__nm">' + esc(nm) + '</span><span class="ec-sr__d"></span><span class="ec-sr__b"><i></i></span></span></button>';
+    }
+    el.sl.innerHTML = h;
+  })();
+  function updSL() {
+    var pg = prog();
+    el.sl.childNodes.forEach(function (n) {
+      var k = +n.dataset.s, c = COUNTS[k - 1], v = Math.min(c, pg[k] || 0), cur = (k === S && entries.length);
+      if (cur) v = Math.max(v, entries[idx].a + sub);
+      var done = v >= c && (!cur || v >= c);
+      n.classList.toggle('is-on', !!cur); n.classList.toggle('is-done', done && !cur);
+      n.querySelector('.ec-sr__i').textContent = cur ? (playing ? '❚❚' : '▶') : done ? '✓' : '▶';
+      n.querySelector('.ec-sr__d').textContent = c + ' versets' + (done && !cur ? ' · écoutée' : v > 1 || cur ? ' · verset ' + v + ' sur ' + c : '');
+      n.querySelector('.ec-sr__b i').style.width = (v / c * 100) + '%';
+      if (cur) n.setAttribute('aria-current', 'true'); else n.removeAttribute('aria-current');
+    });
+  }
+  /* ── mode « Bloc par bloc » : bloc lu / en lecture / suivant, les autres blocs sont masqués ── */
+  function updBlocs() {
+    var e = entries[idx]; if (!e) return; var b = e.b;
+    el.list.querySelectorAll('[data-b]').forEach(function (n) {
+      var k = +n.dataset.b, st = k === b ? 'cur' : k === b - 1 ? 'lu' : k === b + 1 ? 'suiv' : 'hors';
+      n.setAttribute('data-st', st);
+      var t = n.querySelector('.ec-b__e'); if (t) t.textContent = st === 'lu' ? 'Lu' : st === 'cur' ? (playing ? 'En lecture' : 'Bloc courant') : st === 'suiv' ? 'Suivant' : '';
+    });
   }
   /* ── bandeau défilant : traduction française, glissée au rythme de la voix ── */
   function setDefil() {
@@ -122,10 +190,11 @@
     el.chips.querySelectorAll('.bloc-chip').forEach(function (n, k) { n.classList.toggle('is-on', k === e.b); });
     setDefil();
     var v = e.a + sub;
-    el.now.textContent = sname(S).replace(/^\d+\s·\s/, 'S' + S + ' · ').split(' — ')[0] + ' · bloc ' + (e.b + 1) + '/' + blocks.length + ' · verset ' + v;
+    el.now.textContent = mode === 'bloc' ? 'Bloc ' + (e.b + 1) + ' / ' + blocks.length + ' · S.' + S + ':' + blocks[e.b].f + (blocks[e.b].t > blocks[e.b].f ? '–' + blocks[e.b].t : '') : sname(S).replace(/^\d+\s·\s/, 'S' + S + ' · ').split(' — ')[0] + ' · bloc ' + (e.b + 1) + '/' + blocks.length + ' · verset ' + v;
     var pct = (CUM[S - 1] + v) / TOTAL * 100;
     el.pos.textContent = mode === 'livre' ? Math.round(pct) + ' % du livre' : '';
     el.play.textContent = playing ? '❚❚ Pause' : '▶ Lecture';
+    updBlocs(); updLivre(); updSL();
     document.title = (playing ? '▶ ' : '') + 'Écouter · S' + S + ':' + v + ' — islamducoran.fr';
   }
   /* surveillance mot à mot : chaque langue avance en proportion de la durée de l'audio (pas d'horodatage mot à mot disponible : estimation par longueur des mots) */
@@ -172,10 +241,10 @@
     var span = e.z - e.a + 1, g = Math.min(1, (sub + f) / span);
     n.querySelector('.ec-bar i').style.width = (g * 100) + '%';
     var qx = exactQ(prep(idx), p);
-    slide(qx !== null ? (sub + qx) / span : g); lastG = g; hl(g, qx);
-    if (mode === 'livre') el.seg.style.width = ((CUM[S - 1] + e.a + sub - 1 + f) / TOTAL * 100) + '%';
+    slide(qx !== null ? (sub + qx) / span : g); lastG = g; lastF = f; hl(g, qx);
+    if (mode === 'livre') setSeg((CUM[S - 1] + e.a + sub - 1 + f) / TOTAL * 100, e);
     else { var B = blocks[e.b], sp = mode === 'bloc' ? (B.t - B.f + 1) : COUNTS[S - 1], st = mode === 'bloc' ? B.f : 1;
-      el.seg.style.width = Math.min(100, (e.a + sub - st + f) / sp * 100) + '%'; }
+      setSeg(Math.min(100, (e.a + sub - st + f) / sp * 100), e); }
   }
   function scrollTo() {
     if (!follow) return;
@@ -244,6 +313,7 @@
       idx++; sub = 0; ap = 1 - ap; players[ap].playbackRate = rate; return playNow(true);
     }
     /* fin de sourate */
+    if (stopEnd) { stopEnd = false; el.timer.value = '0'; syncPills(); playing = false; players.forEach(function (p) { p.pause(); }); mark(); return say('Minuteur : lecture arrêtée à la fin de la sourate ' + S + '.'); }
     if (mode === 'livre' || (mode === 'sourate' && chain)) {
       if (S < 114) return loadS(S + 1, 0, true);
       playing = false; mark(); return say('Fin du livre : les 114 sourates ont été écoutées.');
@@ -267,15 +337,17 @@
     p.addEventListener('error', function () { if (k === ap && playing) fail(); });
   });
 
-  function play() { playing = true; mark(); startUnit(); scrollTo(); }
+  function play() { touched = true; playing = true; mark(); startUnit(); scrollTo(); }
   function pause() { playing = false; players[ap].pause(); mark(); say('En pause.'); }
   function jump(i, andPlay) {
+    touched = true;
     players.forEach(function (p) { p.pause(); }); ap = 0;
     idx = Math.max(0, Math.min(entries.length - 1, i)); sub = 0;
     if (andPlay) playing = true;
     startUnit(); scrollTo(); hash();
   }
   function step(dir) {
+    touched = true;
     if (mode === 'bloc') {
       var b = entries[idx].b + dir;
       if (b < 0 || b >= blocks.length) { if (b < 0 && S > 1) return loadS(S - 1, 0, playing); if (b >= blocks.length && S < 114) return loadS(S + 1, 0, playing); return; }
@@ -294,20 +366,29 @@
     root.setAttribute('data-mode', m);
     el.chain.parentNode.hidden = (m === 'livre');
     el.chips.hidden = (m !== 'bloc');
+    el.sl.hidden = (m !== 'sourate'); el.livre.hidden = (m !== 'livre');
+    el.sel.hidden = el.selL.hidden = (m !== 'bloc'); el.timer.hidden = false;
+    if (blocks.length) buildSeg();
     el.chainL.textContent = m === 'bloc' ? 'Enchaîner les blocs' : 'Enchaîner la sourate suivante';
     chain = (m === 'sourate'); el.chain.checked = chain;
     el.resume.hidden = !(m === 'livre' && saved());
     say(m === 'bloc' ? 'Bloc par bloc : la lecture s\'arrête à la fin de chaque bloc.' : m === 'sourate' ? 'Sourate par sourate : la sourate suivante démarre à la fin.' : 'Livre entier : lecture de la sourate 1 à la sourate 114, sans arrêt.');
-    mark(); bar(0);
+    mark(); bar(lastF);
   }
   document.querySelectorAll('.ec-mode').forEach(function (b) { b.addEventListener('click', function () { setMode(b.dataset.mode); }); });
   el.chain.addEventListener('change', function () { chain = el.chain.checked; });
-  el.sel.addEventListener('change', function () { players.forEach(function (p) { p.pause(); }); loadS(+el.sel.value, 0, playing); });
+  el.sel.addEventListener('change', function () { touched = true; players.forEach(function (p) { p.pause(); }); loadS(+el.sel.value, 0, playing); });
   el.chips.addEventListener('click', function (e) {
     var c = e.target.closest('[data-b]'); if (!c) return; var b = +c.dataset.b;
     for (var i = 0; i < entries.length; i++) if (entries[i].b === b) return jump(i, true);
   });
   el.list.addEventListener('click', function (e) { var r = e.target.closest('.ec-ref'); if (r) { follow = true; el.follow.setAttribute('aria-pressed', 'true'); jump(+r.dataset.i, true); } });
+  el.sl.addEventListener('click', function (e) { var r = e.target.closest('[data-s]'); if (!r) return; touched = true; follow = true; el.follow.setAttribute('aria-pressed', 'true'); players.forEach(function (p) { p.pause(); }); loadS(+r.dataset.s, 0, true); });
+  function syncPills() { el.pills.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === el.timer.value)); }); }
+  el.pills.forEach(function (b) { b.addEventListener('click', function () { el.timer.value = b.dataset.t; el.timer.dispatchEvent(new Event('change')); }); });
+  el.goto.addEventListener('click', function () { el.sel.hidden = el.selL.hidden = !el.sel.hidden; if (!el.sel.hidden) el.sel.focus(); });
+  el.lvSegs.addEventListener('click', function (e) { var n = e.target.closest('[data-s]'); if (n) { touched = true; players.forEach(function (p) { p.pause(); }); loadS(+n.dataset.s, 0, playing); } });
+  el.debut.addEventListener('click', function () { touched = true; players.forEach(function (p) { p.pause(); }); playing = false; loadS(1, 0, false); });
   el.resume.addEventListener('click', function () { var s = saved(); if (!s) return; loadS(s.s, 0, false).then(function () { jump(entryFor(s.v), true); }); });
   el.play.addEventListener('click', function () { playing ? pause() : play(); });
   el.prev.addEventListener('click', function () { if (players[ap].currentTime > 3) return jump(idx, playing); step(-1); });
@@ -318,8 +399,10 @@
   el.rate.addEventListener('change', function () { rate = +el.rate.value; players.forEach(function (p) { p.playbackRate = rate; }); });
   el.follow.addEventListener('click', function () { follow = !follow; el.follow.setAttribute('aria-pressed', follow); if (follow) scrollTo(); });
   el.timer.addEventListener('change', function () {
-    clearTimeout(timerId); var m = +el.timer.value; if (!m) return say('Minuteur désactivé.');
-    timerId = setTimeout(function () { if (playing) pause(); say('Minuteur écoulé : lecture arrêtée.'); el.timer.value = '0'; }, m * 60000);
+    clearTimeout(timerId); stopEnd = el.timer.value === 'fin'; syncPills();
+    if (stopEnd) return say('La lecture s\'arrêtera à la fin de la sourate.');
+    var m = +el.timer.value; if (!m) return say('Minuteur désactivé.');
+    timerId = setTimeout(function () { if (playing) pause(); say('Minuteur écoulé : lecture arrêtée.'); el.timer.value = '0'; syncPills(); }, m * 60000);
     say('La lecture s\'arrêtera dans ' + m + ' minutes.');
   });
   function userScrolled() { if (follow && playing) { follow = false; el.follow.setAttribute('aria-pressed', 'false'); say('Suivi interrompu. Appuyez sur « Suivi » pour revenir à la voix.'); } }
