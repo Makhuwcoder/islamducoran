@@ -72,6 +72,13 @@ Usage:
       {% endif %}
     {% endif %}
   {% endif %}
+  {% comment %} Images des manuscrits anciens : page « Manuscrits » du verset sur Corpus Coranicum (lien externe) {% endcomment %}
+  {% if page.layout == 'sourate' and include.ref contains 'S.' %}
+    {% assign cc_parts = include.ref | split: ':' %}
+    {% assign cc_s = cc_parts[0] | remove: 'S.' | plus: 0 %}
+    {% assign cc_v = cc_parts[1] | split: '–' | first | split: '-' | first | plus: 0 %}
+  <div class="verset__bridge"><a class="verset__note-badge" href="https://corpuscoranicum.de/fr/verse-navigator/sura/{{ cc_s }}/verse/{{ cc_v }}/manuscripts" rel="noopener" target="_blank" title="Images de manuscrits anciens contenant ce verset (Corpus Coranicum, site externe)">▸ Manuscrits anciens (images)</a></div>
+  {% endif %}
   <!-- Lecteur audio auto-généré -->
   <div class="verset__audio" aria-label="Écouter ce verset"></div>
 </div>
