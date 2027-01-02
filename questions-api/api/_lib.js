@@ -32,6 +32,15 @@ ALTER TABLE questions ADD COLUMN IF NOT EXISTS reponse text;
 ALTER TABLE questions ADD COLUMN IF NOT EXISTS reponse_le timestamptz;
 ALTER TABLE questions ADD COLUMN IF NOT EXISTS publie_le timestamptz;
 CREATE INDEX IF NOT EXISTS questions_statut_echeance ON questions (statut, echeance);
+CREATE TABLE IF NOT EXISTS difficultes (
+  cle text PRIMARY KEY,
+  recu_le timestamptz NOT NULL DEFAULT now(),
+  maj_le timestamptz NOT NULL DEFAULT now(),
+  argument text NOT NULL,
+  reponse text NOT NULL,
+  motif text NOT NULL,
+  n int NOT NULL DEFAULT 1
+);
 CREATE TABLE IF NOT EXISTS limites (
   cle text PRIMARY KEY,
   n int NOT NULL DEFAULT 0,
@@ -81,10 +90,10 @@ function clientIp(req) {
   return String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
 }
 // Empreinte d'adresse à sel quotidien : jamais l'adresse elle-même, valable 1 jour.
-async function limite(req, max) {
+async function limite(req, max, usage = '') {
   const p = await ensure();
   const jour = new Date().toISOString().slice(0, 10);
-  const cle = sha('ip:' + jour + ':' + (process.env.RATE_SALT || 'sel') + ':' + clientIp(req));
+  const cle = sha(usage + 'ip:' + jour + ':' + (process.env.RATE_SALT || 'sel') + ':' + clientIp(req));
   const r = await p.query(
     `INSERT INTO limites (cle, n) VALUES ($1, 1)
      ON CONFLICT (cle) DO UPDATE SET n = limites.n + 1 RETURNING n`, [cle]);

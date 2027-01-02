@@ -32,6 +32,24 @@
     return flags;
   }
 
+  // Passages des sous-domaines (assets/lab/freres.json, reconstruit à chaque publication).
+  var VIDES = /^(les|des|une|est|que|qui|dans|pour|par|sur|pas|plus|avec|sans|son|ses|aux|cette|ces|mais|donc|comme|tout|tous|faut|fait|etre|sont|nous|vous|ils|elle|leur|votre|notre|coran|allaah|verset|versets)$/;
+  function plat(t) { return String(t).normalize('NFD').replace(/[\u0300-\u036f\u064B-\u065F\u0670ʿʾ]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/\br(u|o|ou)q(u)?i?y+a[th]?\b/g, 'roquiya'); }
+  function chercher(docs, q) {
+    var mots = (plat(q).match(/[a-zʿʾ\u0621-\u064A]{3,}/g) || []).filter(function (w, i, a) { return !VIDES.test(w) && a.indexOf(w) === i; }).slice(0, 25);
+    if (!mots.length) return [];
+    var textes = docs.map(function (d) { return d._p || (d._p = ' ' + plat(d.t + ' ' + d.x).replace(/[^a-zʿʾ\u0621-\u064A]+/g, ' ') + ' '); });
+    var poids = mots.map(function (w) { var n = 0; textes.forEach(function (t) { if (t.indexOf(' ' + w) >= 0) n++; }); return n ? Math.log(1 + docs.length / n) : 0; });
+    var notes = textes.map(function (t, i) {
+      var s = 0, k = 0;
+      mots.forEach(function (w, j) { var n = Math.min(t.split(' ' + w).length - 1, 3); if (n) { s += poids[j] * (1 + 0.3 * (n - 1)); k++; } });
+      return { d: docs[i], s: s * k, k: k };
+    }).filter(function (r) { return r.k >= Math.min(2, mots.length); }).sort(function (a, b) { return b.s - a.s; });
+    var vus = {}, out = [];
+    notes.forEach(function (r) { var page = r.d.u.split('#')[0]; if (out.length < 4 && !vus[page]) { vus[page] = 1; out.push(r.d); } });
+    return out;
+  }
+
   function ground(q) {
     var parts = [], chips = [], refs = [], seen = {};
     function addRef(s, v) { var k = s + ':' + v; if (!seen[k] && refs.length < 12 && s >= 1 && s <= 114) { seen[k] = 1; refs.push([s, v]); } }
@@ -62,11 +80,18 @@
     // études pertinentes
     chain = chain.then(function () { return import('/pagefind/pagefind.js').then(function (pf) { return pf.init().then(function () { return pf.search(q); }).then(function (res) {
       return Promise.all(res.results.slice(0, 6).map(function (r) { return r.data(); })).then(function (items) {
-        items = items.filter(function (d) { return /^\/etudes\//.test(d.url); }).slice(0, 4);
+        items = items.filter(function (d) { return /^\/(etudes|methode|concepts|pourquoi|corrections)\//.test(d.url); }).slice(0, 4);
         if (items.length) parts.push('Études et blocs de traduction du site qui correspondent :\n' + items.map(function (d) { return '- ' + ((d.meta && d.meta.title) || d.url) + ' → https://islamducoran.fr' + d.url + '\n  extrait : ' + strip(d.excerpt).slice(0, 240); }).join('\n'));
         items.slice(0, 3).forEach(function (d) { chips.push({ t: ((d.meta && d.meta.title) || d.url).slice(0, 60), u: d.url }); });
       }); }); }).catch(function () {}); });
-    return chain.then(function () { return { text: parts.join('\n\n').slice(0, 12000), chips: chips }; });
+    var freres = '';
+    chain = chain.then(function () { return jget('freres').then(function (docs) {
+      var trouves = chercher(docs, q);
+      if (!trouves.length) return;
+      freres = 'Passages des sous-domaines qui correspondent (les textes extérieurs qui y sont cités sont examinés, jamais normatifs) :\n' + trouves.map(function (d) { return '- ' + d.t + ' → ' + d.u + '\n  extrait : ' + d.x.slice(0, 700); }).join('\n');
+      trouves.slice(0, 3).forEach(function (d) { chips.push({ t: d.t.slice(0, 60), u: d.u }); });
+    }).catch(function () {}); });
+    return chain.then(function () { var main = parts.join('\n\n').slice(0, freres ? 9000 : 12000); return { text: [main, freres].filter(Boolean).join('\n\n'), chips: chips }; });
   }
 
   // Vérifie les références et les citations arabes d'une réponse contre le corpus.

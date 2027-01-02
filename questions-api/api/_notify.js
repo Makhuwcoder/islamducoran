@@ -22,4 +22,20 @@ async function prevenir(texte) {
   })));
   return true;
 }
-module.exports = { prevenir };
+async function alerter(sujet, texte) {
+  const dest = [process.env.NOTIFY_EMAIL_1, process.env.NOTIFY_EMAIL_2].filter(Boolean);
+  if (!process.env.SMTP_USER || !process.env.SMTP_PASS || !dest.length) {
+    console.error('notification : e-mail non configuré'); return false;
+  }
+  const t = nodemailer.createTransport({
+    host: process.env.SMTP_HOST || 'smtp.gmail.com', port: 465, secure: true,
+    auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
+    connectionTimeout: 5000, socketTimeout: 8000
+  });
+  const r = await Promise.allSettled(dest.map(a => t.sendMail({
+    from: '"islamducoran.fr · Débats" <' + process.env.SMTP_USER + '>', to: a, subject: sujet, text: texte
+  })));
+  r.filter(x => x.status === 'rejected').forEach(x => console.error('notification', x.reason.message));
+  return r.some(x => x.status === 'fulfilled');
+}
+module.exports = { prevenir, alerter };
