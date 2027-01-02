@@ -132,7 +132,7 @@ body::before {
 }
 .site-nav__logo-img {
   height: 68px;
-  width: auto;
+  width: 68px;
   display: block;
   object-fit: contain;
 }
@@ -224,7 +224,7 @@ body::before {
     width: 200px; align-self: stretch; justify-content: center;
     padding: 0; border-right: 2px solid var(--bg5);
   }
-  .site-nav__logo-img { height: 74px; }
+  .site-nav__logo-img { height: 84px; width: 84px; }
   /* la marge de gauche égale la place prise par la loupe : le menu est centré sur le contenu */
   .with-sidebar .site-nav__links { padding: 0 0 0 56px; column-gap: 1.5rem; }
   .site-nav__links a { font-size: .74rem; letter-spacing: .08em; }
