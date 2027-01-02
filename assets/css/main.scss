@@ -3126,6 +3126,9 @@ a.porte:hover { border-color: var(--or2); transform: translateY(-2px); }
 .verset__ms-ar { font-family: var(--font-arabe); font-size: 1.15rem; color: var(--arabe-c); }
 .verset__ms-src { margin: .4rem 0 0; font-size: .82rem; font-style: italic; color: var(--texte3); }
 @media print { .verset__ms { display: none; } }
+.verset__ext { margin-left: .6rem; font-size: .8rem; font-style: italic; color: var(--texte3); }
+.verset__ext a { color: inherit; text-decoration: underline dotted; }
+@media print { .verset__ext { display: none; } }
 /* Surveillance mot à mot (récitation) */
 .sm-w { border-radius: 3px; transition: background-color .18s, box-shadow .18s; }
 .sm-w.sm-on { background: rgba(192, 144, 48, .34); box-shadow: 0 0 0 2px rgba(192, 144, 48, .34); }

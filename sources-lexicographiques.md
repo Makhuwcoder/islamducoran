@@ -62,10 +62,17 @@ permalink: /sources-lexicographiques/
       </div>
     </div>
 
+    <div class="content-block" id="manuscrits-images">
+      <h2>Images de manuscrits anciens : un regard offert à titre d'illustration</h2>
+      <p>Sous chaque verset, un lien mène vers les images de manuscrits anciens proposées par le <a href="https://corpuscoranicum.de/fr/" rel="noopener" target="_blank">Corpus Coranicum</a>, projet de l'Académie des sciences de Berlin-Brandebourg. Ces images sont présentées <strong>à titre d'illustration seulement</strong>.</p>
+      <p>Ce site est indépendant du nôtre : nous n'avons avec lui <strong>aucun lien, aucune affiliation, aucun partenariat</strong>, et nous ne sommes pas responsables de son contenu. Il propose aussi des commentaires et des rapprochements qui ne relèvent pas de notre méthode, et que nous ne reprenons pas.</p>
+      <p>Mais la richesse de ces manuscrits est telle que nous ne voulions pas en priver nos lecteurs. Voir l'écriture des premiers siècles, c'est aussi retrouver le texte à sa source, et nous ne fermons pas la porte à ce qui peut l'éclairer, d'où que cela vienne. Les droits des images restent ceux des bibliothèques qui les conservent.</p>
+    </div>
+
     <div class="content-block">
       <h2>Ressource externe : manuscrits et racines (elktb.net)</h2>
       <p><a href="https://elktb.net/Home" rel="noopener" target="_blank">elktb.net</a> est une plateforme turque de recherche coranique (interface en turc, texte en arabe). Elle permet de consulter des manuscrits coraniques anciens page par page et de les comparer verset par verset. Elle propose aussi une analyse mot à mot, des fiches par racine, de la grammaire et des lectures (<em>qirāʾāt</em>). Les manuscrits viennent de bibliothèques comme la BnF, Berlin, le Topkapı ou Londres.</p>
-      <p>Pour voir les <strong>images</strong> des manuscrits, chaque verset renvoie à la page « Manuscrits » du <a href="https://corpuscoranicum.de/fr/" rel="noopener" target="_blank">Corpus Coranicum</a> (Académie de Berlin-Brandebourg), qui réunit des dizaines de manuscrits par verset, dont beaucoup n'ont qu'une partie du texte : certains versets en ont peu, voire aucun. Les droits des images restent ceux de leurs bibliothèques. Quant à elktb.net, c'est un <strong>lien de référence</strong> : nous n'en copions ni n'en indexons les données, dont la licence n'est pas précisée. Il propose aussi des tafsirs et des traductions, que la méthode de ce site n'utilise pas. Nous n'avons contrôlé ni la qualité de ses transcriptions ni ses fichiers téléchargeables ; à vérifier verset par verset avant de s'y appuyer.</p>
+      <p>Ce site est un <strong>lien de référence</strong> : nous n'en copions ni n'en indexons les données, dont la licence n'est pas précisée. Il propose aussi des tafsirs et des traductions, que la méthode de ce site n'utilise pas. Nous n'avons contrôlé ni la qualité de ses transcriptions ni ses fichiers téléchargeables ; à vérifier verset par verset avant de s'y appuyer.</p>
     </div>
   </div>
 </div>
